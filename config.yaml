@@ -30,7 +30,7 @@ subscriptions:
     description: 检索水电站水力调峰及其引起的短时间尺度水文、水动力和水温波动对鱼类生态过程影响的研究，重点关注流量、水位、流速、变化速率、频率、持续时间和温度调峰等因子，以及作用机制、定量响应、生态阈值和减缓措施。
     enabled: true
     paper_sources:
-    - openalex
+    - arxiv
     keywords:
     - keyword: hydropeaking effects
       keyword_cn: 水力调峰影响
