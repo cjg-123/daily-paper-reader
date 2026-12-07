@@ -25,3 +25,137 @@ subscriptions:
     stage: A
     diff_threshold_pct: 15
   keyword_recall_mode: or
+  intent_profiles:
+    - tag: hydropeaking
+      description: 检索水电站水力调峰及其引起的短时间尺度水文、水动力和水温波动对鱼类生态过程影响的研究，重点关注流量、水位、流速、变化速率、频率、持续时间和温度调峰等因子，以及作用机制、定量响应、生态阈值和减缓措施。
+      enabled: true
+      paper_sources:
+        - arxiv
+      keywords:
+        - keyword: hydropeaking effects
+          keyword_cn: 水力调峰影响
+          query: Effects of hydropeaking on fish ecological processes in river systems
+        - keyword: water level fluctuation
+          keyword_cn: 水位涨落
+          query: Water level fluctuations caused by hydropeaking and effects on fish habitat and life stages
+        - keyword: riverine fish
+          keyword_cn: 河流鱼类
+          query: Riverine fish responses to hydropeaking disturbance
+      intent_queries:
+        - query: >-
+            Mechanisms by which hydropeaking induced short term flow, water level, velocity, and temperature
+            fluctuations affect fish ecological processes in rivers
+          query_cn: 水力调峰引起的短时间尺度流量、水位、流速和水温波动影响河流鱼类生态过程的作用机制
+          enabled: true
+          source: manual
+          note: ''
+        - query: >-
+            Quantitative response relationships and ecological thresholds of riverine, mountain stream, cyprinid, and
+            schizothoracine fishes to hydropeaking ramping rate, frequency, and duration
+          query_cn: 河流鱼类、山地河流鱼类、鲤科鱼类和裂腹鱼类对调峰流量变化速率、频率和持续时间的定量响应关系与生态阈值
+          enabled: true
+          source: manual
+          note: ''
+      updated_at: '2026-12-07T02:41:36.683Z'
+    - tag: fish-habitat
+      description: >-
+        检索河流鱼类栖息地评价、生态水力学及生态修复研究，重点关注基于水动力数值模拟、野外生态调查、鱼类行为观测与追踪技术构建的栖息地适宜度模型，以及产卵场、索饵场、越冬场、早期生活史栖息地和洄游通道识别评价与水文情势变化下的栖息地演变。
+      enabled: true
+      paper_sources:
+        - arxiv
+      keywords:
+        - keyword: river fish habitat
+          keyword_cn: 河流鱼类栖息地
+          query: river fish habitat assessment and suitability modeling
+        - keyword: composite suitability index
+          keyword_cn: 综合适宜度指数
+          query: composite habitat suitability index integrating flow depth temperature substrate and turbulence
+        - keyword: Schizothorax prenanti
+          keyword_cn: 齐口裂腹鱼
+          query: Research on Schizothorax prenanti ecology, life history, and conservation in upper Yangtze rivers
+        - keyword: Schizothoracinae fishes
+          keyword_cn: 裂腹鱼亚科鱼类
+          query: Ecological and life-history studies of Schizothoracinae fishes in mountain rivers of the upper Yangtze basin
+        - keyword: growth development
+          keyword_cn: 生长发育
+          query: Growth, ontogeny, and developmental responses of freshwater fish to environmental conditions
+      intent_queries:
+        - query: >-
+            How are habitat suitability curves and composite suitability indices developed for river fish using
+            hydrodynamic simulation and field ecological surveys?
+          query_cn: 如何利用水动力模拟和野外生态调查构建河流鱼类的栖息地适宜度曲线与综合适宜度指数？
+          enabled: true
+          source: manual
+          note: ''
+        - query: >-
+            How can weighted usable area and habitat suitability models identify fish spawning feeding overwintering and
+            early life history habitats?
+          query_cn: 加权可利用面积和栖息地适宜度模型如何识别鱼类产卵场、索饵场、越冬场及早期生活史栖息地？
+          enabled: true
+          source: manual
+          note: ''
+        - query: >-
+            How do hydrological regime changes affect spatiotemporal evolution fragmentation and connectivity of river
+            fish habitats and migration corridors?
+          query_cn: 水文情势变化如何影响河流鱼类栖息地及洄游通道的时空演变、破碎化和连通性？
+          enabled: true
+          source: manual
+          note: ''
+        - query: >-
+            How are fish behavior observation and tracking technologies integrated into ecohydraulic habitat assessment
+            and river restoration?
+          query_cn: 鱼类行为观测与追踪技术如何集成到生态水力学栖息地评价和河流修复中？
+          enabled: true
+          source: manual
+          note: ''
+      updated_at: '2026-12-07T02:48:09.405Z'
+    - tag: reservoir-wq
+      description: >-
+        请帮我检索水库、湖泊及囤蓄型水库水质演变机制、水生态环境风险及调控方面的研究。重点关注外源污染输入、水动力扰动、水位变化、水温分层与季节性翻转对水体氮磷循环、沉积物内源释放、溶解氧、叶绿素a、微生物群落及藻类水华的影响。关注沉积物—水界面物质交换、底泥再悬浮、消落带淹没释放、水体富营养化及水质风险形成机制。优先关注基于现场监测、控制实验、水动力—水质耦合模型、机器学习及多源数据融合开展的水质评价、污染溯源、风险预测、预警及水库生态调控研究。
+      enabled: true
+      paper_sources:
+        - arxiv
+      keywords:
+        - keyword: Phosphorus
+          keyword_cn: 磷
+          query: l
+        - keyword: internal nutrient release
+          keyword_cn: 内源营养释放
+          query: sediment internal nitrogen and phosphorus release in reservoirs
+        - keyword: sediment resuspension
+          keyword_cn: 沉积物再悬浮
+          query: sediment resuspension and its effects on water quality
+        - keyword: thermal stratification
+          keyword_cn: 水温分层
+          query: thermal stratification and seasonal turnover effects on water quality
+      intent_queries:
+        - query: >-
+            Studies on water quality evolution and eutrophication risk mechanisms in reservoirs and lakes under external
+            pollution input, hydrodynamic disturbance, water level changes, and thermal stratification.
+          query_cn: 研究外源污染输入、水动力扰动、水位变化和水温分层条件下水库与湖泊水质演变及富营养化风险机制。
+          enabled: true
+          source: manual
+          note: ''
+        - query: >-
+            Field monitoring, control experiments, and coupled hydrodynamic water quality models for sediment water
+            interface exchange, internal nutrient release, dissolved oxygen, chlorophyll a, and algal blooms.
+          query_cn: 基于现场监测、控制实验和水动力—水质耦合模型研究沉积物—水界面交换、内源营养释放、溶解氧、叶绿素a及藻类水华。
+          enabled: true
+          source: manual
+          note: ''
+      updated_at: '2026-12-07T02:45:31.313Z'
+source_backends:
+  arxiv:
+    papers_table: arxiv_papers
+    use_vector_rpc: true
+    vector_rpc: match_arxiv_papers
+    vector_rpc_exact: match_arxiv_papers_exact
+    use_bm25_rpc: true
+    bm25_rpc: match_arxiv_papers_bm25
+    sync_table: arxiv_sync_status
+    sync_success_value: success
+    schema: public
+    kind: supabase
+    enabled: true
+    url: https://lyucdwgefyfbmaiopjbk.supabase.co
+    anon_key: sb_publishable_lX-oi64Uxyd7SIVv3_w2Uw_MTOojeKq
