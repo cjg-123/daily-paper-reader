@@ -1,0 +1,24 @@
+{
+  "label": "2026-11-28 ~ 2026-12-07",
+  "date": "2026-11-28 ~ 2026-12-07",
+  "generated_at": "2026-12-07T02:54:19",
+  "count": 1,
+  "papers": [
+    {
+      "paper_id": "20261128-20261207/2612.04786v1-from-quantity-to-quality-cross-domain-spatial-temporal-imputation-for-water-quality-data-with-missing-values",
+      "section": "quick",
+      "title_en": "From Quantity to Quality: Cross-Domain Spatial-Temporal Imputation for Water Quality Data with Missing Values",
+      "authors": "Kexin Zhang, Ruiyao Xu, Noah Rudko, Ting Liu, Chen Ma, Rebecca L. Muenich, K. Selcuk Candan, Kaize Ding",
+      "date": "2026-12-03",
+      "pdf": "https://arxiv.org/pdf/2612.04786v1",
+      "score": "6.0",
+      "evidence": "水质营养盐稀疏数据的跨域时空插补",
+      "tldr": "针对水质指标因测量困难而稀疏、且传统时空插补方法对每个指标独立训练的问题，作者提出跨域时空插补框架，将同站点密集的流量等水量数据作为源域知识迁移到稀疏的水质指标目标域。模型显式利用两类指标共享的空间拓扑关系进行联合建模。结果表明该框架能更准确地重建缺失的营养盐浓度，为水质监测评价、污染溯源与多源数据融合预警提供了实用方法支撑。",
+      "tags": "query:reservoir-wq",
+      "abstract_en": "Hydrological systems routinely monitor both water quantity data (e.g., daily discharge) and water quality data (e.g., nutrient concentrations) at the same set of stations. These indicators share a common spatial topology but differ in temporal dynamics and data completeness: quantity data are densely recorded, whereas quality data are sparse due to measurement difficulties or costs. This raises a key research problem: imputing sparsely observed water quality indicators (i.e., target domain) by transferring knowledge from abundant water quantity indicators (i.e., source domain). Existing spatial-temporal imputation methods are typically trained independently for each indicator, failing to explicitly leverage the shared spatial topology or adapt to target-specific temporal dynamics. We propose a cross-domain diffusion model for spatial-temporal imputation. It integrates a shared spatial graph neural network to capture spatially invariant dependencies across domains, together with domain-specific temporal transformers that model distinct temporal patterns. Knowledge transfer is further enhanced by dual-level alignment: (i) spatial structural alignment that encourages similarity between the correlation matrices of spatial nodes across domains, and (ii) frequency-domain temporal alignment that transfers shared low-frequency trends to mitigate distribution discrepancy. Experiments on three water quality indicators from one hydrological monitoring network, under both point-wise and block-wise missingness, show that our method achieves the best accuracy in most settings, with the clearest gains under block-wise missingness. Code implementation is available https://github.com/kexin-kxzhang/CAPRI.",
+      "source": "arxiv",
+      "selection_source": "fresh_fetch"
+    }
+  ],
+  "errors": []
+}

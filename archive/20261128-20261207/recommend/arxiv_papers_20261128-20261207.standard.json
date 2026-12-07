@@ -1,0 +1,69 @@
+{
+  "mode": "standard",
+  "generated_at": "2026-12-07T02:53:50.518404+00:00",
+  "stats": {
+    "mode": "standard",
+    "tag_count": 3,
+    "deep_divecandidates": 0,
+    "deep_cap": 8,
+    "deep_selected": 0,
+    "quick_candidates": 1,
+    "quick_skim_target": 13,
+    "quick_selected": 1
+  },
+  "deep_dive": [],
+  "quick_skim": [
+    {
+      "id": "2612.04786v1",
+      "source": "arxiv",
+      "title": "From Quantity to Quality: Cross-Domain Spatial-Temporal Imputation for Water Quality Data with Missing Values",
+      "abstract": "Hydrological systems routinely monitor both water quantity data (e.g., daily discharge) and water quality data (e.g., nutrient concentrations) at the same set of stations. These indicators share a common spatial topology but differ in temporal dynamics and data completeness: quantity data are densely recorded, whereas quality data are sparse due to measurement difficulties or costs. This raises a key research problem: imputing sparsely observed water quality indicators (i.e., target domain) by transferring knowledge from abundant water quantity indicators (i.e., source domain). Existing spatial-temporal imputation methods are typically trained independently for each indicator, failing to explicitly leverage the shared spatial topology or adapt to target-specific temporal dynamics. We propose a cross-domain diffusion model for spatial-temporal imputation. It integrates a shared spatial graph neural network to capture spatially invariant dependencies across domains, together with domain-specific temporal transformers that model distinct temporal patterns. Knowledge transfer is further enhanced by dual-level alignment: (i) spatial structural alignment that encourages similarity between the correlation matrices of spatial nodes across domains, and (ii) frequency-domain temporal alignment that transfers shared low-frequency trends to mitigate distribution discrepancy. Experiments on three water quality indicators from one hydrological monitoring network, under both point-wise and block-wise missingness, show that our method achieves the best accuracy in most settings, with the clearest gains under block-wise missingness. Code implementation is available https://github.com/kexin-kxzhang/CAPRI.",
+      "authors": [
+        "Kexin Zhang",
+        "Ruiyao Xu",
+        "Noah Rudko",
+        "Ting Liu",
+        "Chen Ma",
+        "Rebecca L. Muenich",
+        "K. Selcuk Candan",
+        "Kaize Ding"
+      ],
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "published": "2026-12-03T01:10:17+00:00",
+      "link": "https://arxiv.org/pdf/2612.04786v1",
+      "tags": [
+        "keyword:fish-habitat",
+        "keyword:hydropeaking",
+        "keyword:reservoir-wq",
+        "query:fish-habitat",
+        "query:hydropeaking",
+        "query:reservoir-wq"
+      ],
+      "llm_score": 6.0,
+      "llm_evidence_en": "cross-domain spatiotemporal imputation of sparse water quality nutrient data",
+      "llm_evidence_cn": "水质营养盐稀疏数据的跨域时空插补",
+      "llm_evidence": "水质营养盐稀疏数据的跨域时空插补",
+      "canonical_evidence": "水质营养盐稀疏数据的跨域时空插补",
+      "llm_tldr_en": "The paper transfers knowledge from dense water quantity records to sparse water quality indicators through a cross-domain spatial-temporal imputation model, improving nutrient concentration reconstruction at monitoring stations.",
+      "llm_tldr_cn": "针对水质指标因测量困难而稀疏、且传统时空插补方法对每个指标独立训练的问题，作者提出跨域时空插补框架，将同站点密集的流量等水量数据作为源域知识迁移到稀疏的水质指标目标域。模型显式利用两类指标共享的空间拓扑关系进行联合建模。结果表明该框架能更准确地重建缺失的营养盐浓度，为水质监测评价、污染溯源与多源数据融合预警提供了实用方法支撑。",
+      "llm_tldr": "针对水质指标因测量困难而稀疏、且传统时空插补方法对每个指标独立训练的问题，作者提出跨域时空插补框架，将同站点密集的流量等水量数据作为源域知识迁移到稀疏的水质指标目标域。模型显式利用两类指标共享的空间拓扑关系进行联合建模。结果表明该框架能更准确地重建缺失的营养盐浓度，为水质监测评价、污染溯源与多源数据融合预警提供了实用方法支撑。",
+      "llm_title_zh": "从数量到质量：面向缺失值的水质数据跨域时空插补",
+      "llm_motivation_cn": "水质指标观测稀疏，而水量数据密集，现有插补方法未能跨指标共享信息。",
+      "llm_method_cn": "构建跨域时空插补模型，将密集水量数据知识迁移至稀疏水质指标并利用共同空间拓扑。",
+      "llm_result_cn": "显著提升了缺失水质营养盐浓度的重建精度。",
+      "llm_conclusion_cn": "为水质评价、污染溯源与多源数据融合预警提供可复用技术路径。",
+      "llm_tags": [
+        "query:reservoir-wq:composite"
+      ],
+      "matched_query_tag": "query:reservoir-wq:composite",
+      "matched_query_text": "Papers central to 请帮我检索水库、湖泊及囤蓄型水库水质演变机制、水生态环境风险及调控方面的研究。重点关注外源污染输入、水动力扰动、水位变化、水温分层与季节性翻转对水体氮磷循环、沉积物内源释放、溶解氧、叶绿素a、微生物群落及藻类水华的影响。关注沉积物—水界面物质交换、底泥再悬浮、消落带淹没释放、水体富营养化及水质风险形成机制。优先关注基于现场监测、控制实验、水动力—水质耦合模型、机器学习及多源数据融合开展的水质评价、污染溯源、风险预测、预警及水库生态调控研究。, especially work that connects or combines: l; sediment internal nitrogen and phosphorus release in reservoirs; sediment resuspension and its effects on water quality; thermal stratification and seasonal turnover effects on water quality; Studies on water quality evolution and eutrophication risk mechanisms in reservoirs and lakes under external pollution input, hydrodynamic disturbance, water level changes, and thermal stratification.; Field monitoring, control experiments, and coupled hydrodynamic water quality models for sediment water interface exchange, internal nutrient release, dissolved oxygen, chlorophyll a, and algal blooms..",
+      "matched_requirement_id": "req-composite-reservoir-wq",
+      "selection_source": "fresh_fetch",
+      "quick_tier": "6"
+    }
+  ]
+}

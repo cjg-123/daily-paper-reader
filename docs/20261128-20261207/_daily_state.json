@@ -1,0 +1,25 @@
+{
+  "date": "20261128-20261207",
+  "date_label": "2026-11-28 ~ 2026-12-07",
+  "generated_at": "2026-12-07 02:54:18 UTC",
+  "recommend_exists": true,
+  "run_count": 1,
+  "papers": [
+    {
+      "paper_id": "2612.04786v1",
+      "route": "20261128-20261207/2612.04786v1-from-quantity-to-quality-cross-domain-spatial-temporal-imputation-for-water-quality-data-with-missing-values",
+      "title": "From Quantity to Quality: Cross-Domain Spatial-Temporal Imputation for Water Quality Data with Missing Values",
+      "section": "quick",
+      "tags": [
+        {
+          "kind": "query",
+          "label": "reservoir-wq"
+        }
+      ],
+      "score": 6.0,
+      "evidence": "水质营养盐稀疏数据的跨域时空插补",
+      "first_seen_at": "2026-12-07 02:54:18 UTC",
+      "updated_at": "2026-12-07 02:54:18 UTC"
+    }
+  ]
+}

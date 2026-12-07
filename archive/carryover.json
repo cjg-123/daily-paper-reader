@@ -1,6 +1,22 @@
 {
-  "generated_at": "2026-03-06T19:11:18.471356+00:00",
-  "updated_date": "20260306",
+  "generated_at": "2026-12-07T02:53:50.519115+00:00",
+  "updated_date": "20261128-20261207",
   "carryover_days": 9,
-  "items": []
+  "tag_states": {
+    "hydropeaking": {
+      "updated_date": "20261128-20261207",
+      "carryover_days": 9,
+      "items": []
+    },
+    "fish-habitat": {
+      "updated_date": "20261128-20261207",
+      "carryover_days": 9,
+      "items": []
+    },
+    "reservoir-wq": {
+      "updated_date": "20261128-20261207",
+      "carryover_days": 9,
+      "items": []
+    }
+  }
 }
