@@ -424,6 +424,7 @@ window.SubscriptionsManager = (function () {
 
   const PAPER_SOURCE_ORDER = [
     'arxiv',
+    'openalex',
     'biorxiv',
     'medrxiv',
     'chemrxiv',
@@ -434,7 +435,7 @@ window.SubscriptionsManager = (function () {
     'emnlp',
     'aaai',
   ];
-  const VISIBLE_PAPER_SOURCES = ['arxiv', 'biorxiv'];
+  const VISIBLE_PAPER_SOURCES = ['arxiv', 'openalex', 'biorxiv'];
   const SOURCE_BACKEND_DEFAULTS = {
     arxiv: {
       papers_table: 'arxiv_papers',
@@ -474,7 +475,7 @@ window.SubscriptionsManager = (function () {
     if (window.DPR_RUNTIME_SOURCE_BACKENDS && typeof window.DPR_RUNTIME_SOURCE_BACKENDS === 'object') {
       runtimeCandidates.push(...Object.keys(window.DPR_RUNTIME_SOURCE_BACKENDS || {}));
     }
-    ['arxiv', ...Object.keys(rawBackends || {}), ...runtimeCandidates].forEach((key) => {
+    ['arxiv', 'openalex', ...Object.keys(rawBackends || {}), ...runtimeCandidates].forEach((key) => {
       const normalized = normalizeSourceKey(key);
       if (!normalized || seen.has(normalized)) return;
       seen.add(normalized);

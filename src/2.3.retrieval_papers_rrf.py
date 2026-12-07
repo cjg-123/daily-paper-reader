@@ -208,6 +208,11 @@ def main() -> None:
   bm25_queries = bm25_data.get("queries") or []
   emb_queries = emb_data.get("queries") or []
 
+  from source_backend_router import deduplicate_result_papers
+  combined_papers = build_paper_map(bm25_data.get("papers") or [])
+  combined_papers = merge_paper_maps(combined_papers, build_paper_map(emb_data.get("papers") or []))
+  combined_papers = deduplicate_result_papers(combined_papers, bm25_queries + emb_queries)
+
   bm25_map = {make_query_key(q): q for q in bm25_queries}
   emb_map = {make_query_key(q): q for q in emb_queries}
 
@@ -215,8 +220,7 @@ def main() -> None:
   log(f"[INFO] RRF keys={len(all_keys)} | bm25_queries={len(bm25_queries)} | emb_queries={len(emb_queries)}")
 
   group_start("Step 2.3 - merge papers")
-  id_to_paper = build_paper_map(bm25_data.get("papers") or [])
-  id_to_paper = merge_paper_maps(id_to_paper, build_paper_map(emb_data.get("papers") or []))
+  id_to_paper = combined_papers
   log(f"[INFO] merged papers={len(id_to_paper)}")
   group_end()
 

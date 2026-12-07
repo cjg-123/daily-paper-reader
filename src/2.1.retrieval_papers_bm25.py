@@ -124,6 +124,11 @@ class Paper:
   published: str | None = None
   link: str | None = None
   source: str = "arxiv"
+  doi: str = ""
+  journal: str = ""
+  pdf_url: str = ""
+  official_link: str = ""
+  is_oa: bool = False
   tags: Set[str] = field(default_factory=set)
 
   @property
@@ -151,6 +156,12 @@ class Paper:
       "categories": self.categories,
       "published": self.published,
       "link": self.link,
+      "doi": self.doi,
+      "journal": self.journal,
+      "pdf_url": self.pdf_url,
+      "official_link": self.official_link,
+      "is_oa": self.is_oa,
+
       "tags": sorted(self.tags),
     }
 
@@ -563,6 +574,11 @@ def load_paper_pool(path: str) -> List[Paper]:
         categories=[str(c) for c in (item.get("categories") or [])],
         published=str(item.get("published") or "") or None,
         link=str(item.get("link") or "") or None,
+        doi=str(item.get("doi") or ""),
+        journal=str(item.get("journal") or ""),
+        pdf_url=str(item.get("pdf_url") or ""),
+        official_link=str(item.get("official_link") or ""),
+        is_oa=bool(item.get("is_oa")),
       )
       if p.id:
         papers.append(p)
@@ -1020,19 +1036,28 @@ def main() -> None:
       f"embedding_only_legacy={comparison.get('embedding_only_legacy_count', 0)}"
     )
   if not queries:
-    log("[ERROR] 未能从订阅配置中解析到 BM25 查询，退出。")
+    log("[INFO] 当前没有 BM25 查询，写入空结果。")
+    save_tagged_results({"papers": {}, "queries": []}, args.output or os.path.join(FILTERED_DIR, f"arxiv_papers_{TODAY_STR}.bm25.json"))
     return
 
   query_groups = group_queries_by_source(queries)
   for source_key in query_groups:
-    if source_key == ARXIV_SOURCE_KEY:
+    if source_key in (ARXIV_SOURCE_KEY, "openalex"):
       continue
     if not get_source_backend(config, source_key):
       log(f"[ERROR] 词条引用了论文源「{source_key}」，但未配置 source_backends.{source_key}。")
       return
-  multi_source_backend = resolve_multi_source_bm25_backend(config, queries) if multi_source_rpc_enabled() else None
+  multi_source_backend = resolve_multi_source_bm25_backend(config, queries) if multi_source_rpc_enabled() and not any("openalex" in normalize_source_list(q.get("paper_sources")) for q in queries) else None
 
   def run_supabase_rank_for_source(output_path: str, source_key: str, source_queries: List[dict]) -> dict | None:
+    if source_key == "openalex":
+      candidate_path = os.path.join(RAW_DIR, "openalex_candidates.json")
+      papers = [p for p in load_paper_pool(candidate_path) if p.source == "openalex"] if os.path.exists(candidate_path) else []
+      if not papers:
+        return {"queries": [], "papers": {}}
+      local_top_k = args.top_k if args.top_k and args.top_k > 0 else estimate_dynamic_top_k(len(papers))
+      return rank_papers_for_queries(bm25=build_bm25_index(papers, k1=float(args.k1), b=float(args.b)),
+          papers=papers, queries=source_queries, top_k=local_top_k)
     backend_conf = supabase_conf if source_key == ARXIV_SOURCE_KEY else get_source_backend(config, source_key)
     backend_enabled = (
       bool(backend_conf.get("enabled"))
@@ -1148,7 +1173,7 @@ def main() -> None:
 
     need_local_arxiv = bool(arxiv_queries) and arxiv_hits <= 0
     if need_local_arxiv:
-      papers = load_paper_pool(input_path)
+      papers = [p for p in load_paper_pool(input_path) if p.source == ARXIV_SOURCE_KEY]
       if not papers:
         log(f"[ERROR] 论文池为空，且 arxiv 查询无法从 Supabase 命中：{input_path}")
       else:
@@ -1184,7 +1209,6 @@ def main() -> None:
     merged = merge_pipeline_results(merged_results)
     if not merged.get("queries"):
       log(f"[WARN] 当前文件没有产出任何 BM25 结果：{input_path}")
-      return
     save_tagged_results(merged, output_path)
 
   if args.input:
@@ -1208,7 +1232,7 @@ def main() -> None:
     process_single_file(input_path, output_path)
   else:
     if os.path.isdir(RAW_DIR):
-      raw_files = sorted(f for f in os.listdir(RAW_DIR) if f.lower().endswith(".json"))
+      raw_files = sorted(f for f in os.listdir(RAW_DIR) if f.lower().endswith(".json") and f != "openalex_candidates.json")
     else:
       raw_files = []
 

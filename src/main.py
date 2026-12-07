@@ -52,6 +52,11 @@ def should_skip_fetch(config: dict | None = None) -> bool:
     """
     if config is None:
         config = _load_full_config()
+    from subscription_plan import build_pipeline_inputs
+    plan = build_pipeline_inputs(config)
+    active_queries = (plan.get("bm25_queries") or []) + (plan.get("embedding_queries") or [])
+    if active_queries and all("arxiv" not in (q.get("paper_sources") or ["arxiv"]) for q in active_queries):
+        return True
     sb = get_source_backend(config, "arxiv")
     if not sb.get("enabled", False):
         return False
@@ -699,9 +704,8 @@ def main() -> None:
 
     if skip_fetch:
         print(
-            "[INFO] 跳过 Step 1（全量数据拉取）："
-            "Supabase 已完全接管检索（BM25 + 向量 RPC），"
-            "后续步骤将直接使用数据库端召回。",
+            "[INFO] 跳过 Step 1（arXiv 全量数据拉取）："
+            "当前来源无需本地 arXiv 数据，后续步骤按来源执行检索。",
             flush=True,
         )
     else:

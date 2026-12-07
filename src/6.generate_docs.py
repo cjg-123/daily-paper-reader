@@ -1863,7 +1863,7 @@ def build_markdown_content(
     published = str(paper.get("published") or "").strip()
     if published:
         published = published[:10]
-    pdf_url = str(paper.get("pdf_url") or paper.get("link") or "").strip()
+    pdf_url = resolve_paper_pdf_url(paper)
     score = paper.get("llm_score")
     evidence = str(paper.get("canonical_evidence") or "").strip()
     tldr = (
@@ -1931,6 +1931,7 @@ def build_markdown_content(
     for extra_key in (
         "id",
         "doi",
+        "journal",
         "canonical_id",
         "publication_date",
         "publication_date_precision",
@@ -2092,7 +2093,7 @@ def ensure_reading_content(paper, section, md_path, txt_path, client, *, require
     if missing and require_complete:
         raise RuntimeError('论文内容未生成完整：' + ', '.join(missing))
 
-    pdf_url = str(paper.get('pdf_url') or paper.get('link') or meta.get('pdf') or '').strip()
+    pdf_url = resolve_paper_pdf_url(paper) if paper.get('source') == 'openalex' else str(paper.get('pdf_url') or paper.get('link') or meta.get('pdf') or '').strip()
     effective_section = section
     downgrade_reason = ''
     if effective_section == 'deep' and not extract_section_tail(text, '论文详细总结（自动生成）'):
@@ -2133,6 +2134,13 @@ def ensure_reading_content(paper, section, md_path, txt_path, client, *, require
     return meta
 
 
+def resolve_paper_pdf_url(paper: Dict[str, Any]) -> str:
+    # A DOI landing page is not a PDF. Closed-access works use the abstract.
+    if paper.get("source") == "openalex":
+        return str(paper.get("pdf_url") or "").strip()
+    return str(paper.get("pdf_url") or paper.get("link") or "").strip()
+
+
 def process_paper(
     paper: Dict[str, Any],
     section: str,
@@ -2143,6 +2151,9 @@ def process_paper(
     route: str | None = None,
     require_complete: bool = False,
 ) -> Tuple[str, str]:
+    if paper.get("source") == "openalex" and not resolve_paper_pdf_url(paper):
+        # 即使全速览模式也生成中文摘要，且不得把 DOI 页面当成全文。
+        glance_only = False
     title = (paper.get("title") or "").strip()
     arxiv_id = str(paper.get("id") or paper.get("paper_id") or "").strip()
     md_path, txt_path, paper_id = prepare_paper_paths(docs_dir, date_str, title, arxiv_id)
@@ -2153,7 +2164,7 @@ def process_paper(
         md_path = os.path.join(docs_dir, route + '.md')
         txt_path = os.path.join(docs_dir, route + '.txt')
     abstract_en = (paper.get("abstract") or "").strip()
-    pdf_url = str(paper.get("pdf_url") or paper.get("link") or "").strip()
+    pdf_url = resolve_paper_pdf_url(paper)
     paper_llm_client = create_llm_client()
     if paper_llm_client is not None and paper.get('selection_source') == 'long-range':
         paper_llm_client.kwargs['thinking'] = {'type': 'disabled'}
@@ -2345,7 +2356,7 @@ def process_paper(
                 return paper_id, title
 
             # 生成详细总结
-            pdf_url = str(paper.get("pdf_url") or paper.get("link") or "").strip()
+            pdf_url = resolve_paper_pdf_url(paper)
             fulltext_ok = False
             if pdf_url:
                 try:
@@ -2413,7 +2424,7 @@ def process_paper(
         return paper_id, title
 
     # 新文件：生成完整内容
-    pdf_url = str(paper.get("pdf_url") or paper.get("link") or "").strip()
+    pdf_url = resolve_paper_pdf_url(paper)
     fulltext_ok = False
     if pdf_url:
         try:

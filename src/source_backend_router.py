@@ -2,6 +2,10 @@ from __future__ import annotations
 
 from collections import OrderedDict
 from typing import Any, Dict, List, Tuple
+try:
+    from paper_dedupe import deduplicate_papers
+except ImportError:
+    from src.paper_dedupe import deduplicate_papers
 
 try:
     from source_config import ARXIV_SOURCE_KEY, normalize_source_list
@@ -69,6 +73,41 @@ def _merge_sim_scores(target: Dict[str, Any], incoming: Dict[str, Any]) -> None:
                 existing[key] = value
 
 
+def deduplicate_result_papers(papers: Dict[str, Any], queries: List[Dict[str, Any]]) -> Dict[str, Any]:
+    """Merge OpenAlex duplicates and remap every query hit to the retained id."""
+    rows = [dict(p) if isinstance(p, dict) else p.to_dict() for p in papers.values()]
+    for row in rows:
+        row["tags"] = sorted(row.get("tags") or [])
+    if not any(p.get("source") == "openalex" for p in rows):
+        return papers
+    aliases, merged = {}, {}
+    for group in deduplicate_papers(rows)["papers"]:
+        pid = group["id"]
+        versions = group["versions"]
+        tags = sorted({tag for row in versions for tag in row.get("tags", [])})
+        original = papers[pid]
+        for row in versions:
+            aliases[row["id"]] = pid
+        # Fill metadata from duplicate records; preserve the representative's source.
+        for key in ("doi", "journal", "pdf_url", "official_link"):
+            value = group.get(key) or next((p.get(key) for p in versions if p.get(key)), "")
+            if isinstance(original, dict):
+                original[key] = value
+            elif hasattr(original, key):
+                setattr(original, key, value)
+        if isinstance(original, dict):
+            original["tags"] = set(tags) if isinstance(original.get("tags"), set) else tags
+        else:
+            original.tags = set(tags)
+        merged[pid] = original
+    for query in queries:
+        hits = {}
+        for pid, meta in (query.get("sim_scores") or {}).items():
+            _merge_sim_scores(hits, {aliases.get(pid, pid): meta})
+        query["sim_scores"] = hits
+    return merged
+
+
 def merge_pipeline_results(results: List[Dict[str, Any]]) -> Dict[str, Any]:
     merged_queries: "OrderedDict[Tuple[str, str, str, str, str, str], Dict[str, Any]]" = OrderedDict()
     merged_papers: Dict[str, Any] = {}
@@ -95,6 +134,7 @@ def merge_pipeline_results(results: List[Dict[str, Any]]) -> Dict[str, Any]:
             merged_sources = normalize_source_list(target.get("paper_sources")) + normalize_source_list(query.get("paper_sources"))
             target["paper_sources"] = normalize_source_list(merged_sources)
 
+    merged_papers = deduplicate_result_papers(merged_papers, list(merged_queries.values()))
     total_hits = sum(len((query.get("sim_scores") or {})) for query in merged_queries.values())
     non_empty_queries = sum(1 for query in merged_queries.values() if query.get("sim_scores"))
     return {
