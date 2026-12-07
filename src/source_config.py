@@ -24,6 +24,7 @@ except Exception:  # pragma: no cover
 ARXIV_SOURCE_KEY = "arxiv"
 DEFAULT_SUPPORTED_SOURCES = (
     ARXIV_SOURCE_KEY,
+    "openalex",
     "biorxiv",
     "medrxiv",
     "chemrxiv",
