@@ -51,14 +51,14 @@
       <span class="dpr-home-dashboard-kicker">2026-11-28 ~ 2026-12-07</span>
       <h3 class="dpr-home-dashboard-title">今日汇总</h3>
     </div>
-    <strong class="dpr-home-dashboard-count">共 1 篇</strong>
+    <strong class="dpr-home-dashboard-count">共 4 篇</strong>
   </div>
   <dl class="dpr-home-dashboard-stats">
-    <div class="dpr-home-dashboard-stat"><dt>累计更新</dt><dd>1 次</dd></div>
-    <div class="dpr-home-dashboard-stat"><dt>精读</dt><dd>0</dd></div>
-    <div class="dpr-home-dashboard-stat"><dt>速读</dt><dd>1</dd></div>
+    <div class="dpr-home-dashboard-stat"><dt>累计更新</dt><dd>2 次</dd></div>
+    <div class="dpr-home-dashboard-stat"><dt>精读</dt><dd>1</dd></div>
+    <div class="dpr-home-dashboard-stat"><dt>速读</dt><dd>3</dd></div>
   </dl>
-  <p class="dpr-home-dashboard-body">最近更新：2026-12-07 02:54:18 UTC<br>状态：成功</p>
+  <p class="dpr-home-dashboard-body">最近更新：2026-12-07 06:42:18 UTC<br>状态：成功</p>
 </section>
 <section class="dpr-home-dashboard-card dpr-home-brief-card">
   <div class="dpr-home-dashboard-header">
@@ -69,7 +69,7 @@
     <strong class="dpr-home-dashboard-count">AI</strong>
   </div>
   <div class="dpr-home-dashboard-body">
-<p>今日速读1篇，聚焦缺失值下的跨域水质时空插补，从“数量”转向“质量”。这篇6.0分论文提示：利用跨域时空信息补全缺失水质数据是值得关注的方向。普通读者可先看其插补思路与适用场景，再判断是否跟进原文。</p>
+<p>本期围绕金沙江下游漂流性卵鱼类栖息地、阿尔卑斯水库调度缓解热压力与水文波动等 4 篇水文生态论文展开，精读 1 篇、速读 3 篇。最值得关注的是水库调度对下游热压力与水文波动的缓解（9.0 分），以及金沙江漂流性卵鱼类繁殖对核心物理栖息地因子的响应（8.0 分）。普通读者可优先从这两篇入手，理解水库运行如何同时影响鱼类繁殖与下游水温生态。</p>
   </div>
 </section>
 <section class="dpr-home-dashboard-card dpr-home-deep-card">
@@ -78,12 +78,12 @@
       <span class="dpr-home-dashboard-kicker">今日累计</span>
       <h3 class="dpr-home-dashboard-title">精读推荐</h3>
     </div>
-    <strong class="dpr-home-dashboard-count">0 篇</strong>
+    <strong class="dpr-home-dashboard-count">1 篇</strong>
   </div>
   <div class="dpr-home-dashboard-body">
-<p class="dpr-home-dashboard-empty">今日暂无推荐。</p>
+<ul class="dpr-home-dashboard-paper-list"><li><span class="dpr-home-dashboard-paper-title" title="Spawning Responses of Drifting-Egg Fish to Core Physical Habitat Factors in the Lower Jinsha River, China: Implications for Sustainable River Basin Management">Spawning Responses of Drifting-Egg Fish to Core Physical Habitat Factors in the Lower Jinsha River, China: Implications for Sustainable River Basin Management</span></li></ul>
   </div>
-
+  <div class="dpr-home-dashboard-tags"><span class="dpr-home-dashboard-tag">hydropeaking <strong>1</strong></span></div>
 </section>
 <section class="dpr-home-dashboard-card dpr-home-skim-card">
   <div class="dpr-home-dashboard-header">
@@ -91,12 +91,12 @@
       <span class="dpr-home-dashboard-kicker">今日累计</span>
       <h3 class="dpr-home-dashboard-title">速读推荐</h3>
     </div>
-    <strong class="dpr-home-dashboard-count">1 篇</strong>
+    <strong class="dpr-home-dashboard-count">3 篇</strong>
   </div>
   <div class="dpr-home-dashboard-body">
-<ul class="dpr-home-dashboard-paper-list"><li><span class="dpr-home-dashboard-paper-title" title="From Quantity to Quality: Cross-Domain Spatial-Temporal Imputation for Water Quality Data with Missing Values">From Quantity to Quality: Cross-Domain Spatial-Temporal Imputation for Water Quality Data with Missing Values</span></li></ul>
+<ul class="dpr-home-dashboard-paper-list"><li><span class="dpr-home-dashboard-paper-title" title="Mitigating downstream thermal stress and hydropeaking through reservoir operation in Alpine systems">Mitigating downstream thermal stress and hydropeaking through reservoir operation in Alpine systems</span></li><li><span class="dpr-home-dashboard-paper-title" title="Hydrodynamic regulation and trophic dynamics of fish communities downstream of Xiangjiaba Dam, Lower Jinsha River">Hydrodynamic regulation and trophic dynamics of fish communities downstream of Xiangjiaba Dam, Lower Jinsha River</span></li><li><span class="dpr-home-dashboard-paper-title" title="From Quantity to Quality: Cross-Domain Spatial-Temporal Imputation for Water Quality Data with Missing Values">From Quantity to Quality: Cross-Domain Spatial-Temporal Imputation for Water Quality Data with Missing Values</span></li></ul>
   </div>
-  <div class="dpr-home-dashboard-tags"><span class="dpr-home-dashboard-tag">reservoir-wq <strong>1</strong></span></div>
+  <div class="dpr-home-dashboard-tags"><span class="dpr-home-dashboard-tag">hydropeaking <strong>2</strong></span><span class="dpr-home-dashboard-tag">reservoir-wq <strong>1</strong></span></div>
 </section>
 </div>
 

@@ -1,10 +1,58 @@
 {
   "date": "20261128-20261207",
   "date_label": "2026-11-28 ~ 2026-12-07",
-  "generated_at": "2026-12-07 02:54:18 UTC",
+  "generated_at": "2026-12-07 06:42:18 UTC",
   "recommend_exists": true,
-  "run_count": 1,
+  "run_count": 2,
   "papers": [
+    {
+      "paper_id": "openalex-W7237037831",
+      "route": "20261128-20261207/openalex-W7237037831-mitigating-downstream-thermal-stress-and-hydropeaking-through-reservoir-operation-in-alpine-systems",
+      "title": "Mitigating downstream thermal stress and hydropeaking through reservoir operation in Alpine systems",
+      "section": "quick",
+      "tags": [
+        {
+          "kind": "query",
+          "label": "hydropeaking"
+        }
+      ],
+      "score": 9.0,
+      "evidence": "水库调度明确缓解水力调峰与下游热应激",
+      "first_seen_at": "2026-12-07 06:42:18 UTC",
+      "updated_at": "2026-12-07 06:42:18 UTC"
+    },
+    {
+      "paper_id": "openalex-W7242575393",
+      "route": "20261128-20261207/openalex-W7242575393-spawning-responses-of-drifting-egg-fish-to-core-physical-habitat-factors-in-the-lower-jinsha-river-china-implications-for-sustainable-river-basin-management",
+      "title": "Spawning Responses of Drifting-Egg Fish to Core Physical Habitat Factors in the Lower Jinsha River, China: Implications for Sustainable River Basin Management",
+      "section": "deep",
+      "tags": [
+        {
+          "kind": "query",
+          "label": "hydropeaking"
+        }
+      ],
+      "score": 8.0,
+      "evidence": "梯级水电的流量与热力情势驱动鱼类产卵非线性响应",
+      "first_seen_at": "2026-12-07 06:42:18 UTC",
+      "updated_at": "2026-12-07 06:42:18 UTC"
+    },
+    {
+      "paper_id": "openalex-W7125593753",
+      "route": "20261128-20261207/openalex-W7125593753-hydrodynamic-regulation-and-trophic-dynamics-of-fish-communities-downstream-of-xiangjiaba-dam-lower-jinsha-river",
+      "title": "Hydrodynamic regulation and trophic dynamics of fish communities downstream of Xiangjiaba Dam, Lower Jinsha River",
+      "section": "quick",
+      "tags": [
+        {
+          "kind": "query",
+          "label": "hydropeaking"
+        }
+      ],
+      "score": 7.0,
+      "evidence": "大坝引起的水动力变化塑造下游鱼类营养结构",
+      "first_seen_at": "2026-12-07 06:42:18 UTC",
+      "updated_at": "2026-12-07 06:42:18 UTC"
+    },
     {
       "paper_id": "2612.04786v1",
       "route": "20261128-20261207/2612.04786v1-from-quantity-to-quality-cross-domain-spatial-temporal-imputation-for-water-quality-data-with-missing-values",
