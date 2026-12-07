@@ -54,11 +54,11 @@
     <strong class="dpr-home-dashboard-count">共 1 篇</strong>
   </div>
   <dl class="dpr-home-dashboard-stats">
-    <div class="dpr-home-dashboard-stat"><dt>累计更新</dt><dd>1 次</dd></div>
+    <div class="dpr-home-dashboard-stat"><dt>累计更新</dt><dd>2 次</dd></div>
     <div class="dpr-home-dashboard-stat"><dt>精读</dt><dd>0</dd></div>
     <div class="dpr-home-dashboard-stat"><dt>速读</dt><dd>1</dd></div>
   </dl>
-  <p class="dpr-home-dashboard-body">最近更新：2026-12-07 02:54:18 UTC<br>状态：成功</p>
+  <p class="dpr-home-dashboard-body">最近更新：2026-12-07 07:04:53 UTC<br>状态：成功</p>
 </section>
 <section class="dpr-home-dashboard-card dpr-home-brief-card">
   <div class="dpr-home-dashboard-header">
@@ -69,7 +69,7 @@
     <strong class="dpr-home-dashboard-count">AI</strong>
   </div>
   <div class="dpr-home-dashboard-body">
-<p>今日速读1篇，聚焦缺失值下的跨域水质时空插补，从“数量”转向“质量”。这篇6.0分论文提示：利用跨域时空信息补全缺失水质数据是值得关注的方向。普通读者可先看其插补思路与适用场景，再判断是否跟进原文。</p>
+<p>今日速读 1 篇水质数据修复论文，聚焦缺失值下的跨域时空插补。该研究提出从“数量”转向“质量”的插补思路，探索跨域时空信息提升水质数据缺失修复效果，适合关注环境监测数据质量的方向。普通读者可留意数据质量而非仅补全率，后续可关注该方法在真实水质监测场景的验证。</p>
   </div>
 </section>
 <section class="dpr-home-dashboard-card dpr-home-deep-card">
