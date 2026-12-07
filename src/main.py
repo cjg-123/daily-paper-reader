@@ -717,10 +717,42 @@ def main() -> None:
         )
     if trace_ids:
         print_trace_retrieval("RAW", raw_path, trace_ids)
-    status_reporter.report(step_code="step2.1", step_label="Step 2.1 BM25 关键词召回", force=True)
+
+    # OpenAlex 文献抓取
+    from openalex_source import fetch_openalex
+
+    openalex_path = fetch_openalex(
+        days=args.fetch_days
+    )
+
+    if openalex_path is not None:
+        print(
+            f"[INFO] OpenAlex 候选论文池：{openalex_path}",
+            flush=True
+        )
+
+    status_reporter.report(
+        step_code="step2.1",
+        step_label="Step 2.1 BM25 关键词召回",
+        force=True
+    )
+
     run_step(
         "Step 2.1 - BM25",
-        [python, os.path.join(SRC_DIR, "2.1.retrieval_papers_bm25.py")],
+        [
+            python,
+            os.path.join(
+                SRC_DIR,
+                "2.1.retrieval_papers_bm25.py"
+            ),
+            *(
+                [
+                    "--input", raw_path,
+                    "--output", bm25_path
+                ]
+                if openalex_path is not None else []
+            ),
+        ],
     )
     if trace_ids:
         print_trace_retrieval("BM25", bm25_path, trace_ids)
@@ -734,6 +766,13 @@ def main() -> None:
             str(args.embedding_device),
             "--batch-size",
             str(args.embedding_batch_size),
+            *(
+                [
+                    "--input", raw_path,
+                    "--output", embedding_path
+                ]
+                if openalex_path is not None else []
+            ),
         ],
     )
     if trace_ids:
