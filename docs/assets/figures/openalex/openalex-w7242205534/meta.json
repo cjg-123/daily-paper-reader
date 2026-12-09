@@ -1,0 +1,70 @@
+{
+  "version": 2,
+  "extractor": "pymupdf-images",
+  "figures": [
+    {
+      "url": "assets/figures/openalex/openalex-w7242205534/fig-001.webp",
+      "caption": "",
+      "page": 4,
+      "index": 1,
+      "width": 2404,
+      "height": 2368
+    },
+    {
+      "url": "assets/figures/openalex/openalex-w7242205534/fig-002.webp",
+      "caption": "",
+      "page": 11,
+      "index": 2,
+      "width": 3204,
+      "height": 2489
+    },
+    {
+      "url": "assets/figures/openalex/openalex-w7242205534/fig-003.webp",
+      "caption": "",
+      "page": 12,
+      "index": 3,
+      "width": 3204,
+      "height": 2473
+    },
+    {
+      "url": "assets/figures/openalex/openalex-w7242205534/fig-004.webp",
+      "caption": "",
+      "page": 13,
+      "index": 4,
+      "width": 3204,
+      "height": 2373
+    },
+    {
+      "url": "assets/figures/openalex/openalex-w7242205534/fig-005.webp",
+      "caption": "",
+      "page": 14,
+      "index": 5,
+      "width": 3379,
+      "height": 2635
+    },
+    {
+      "url": "assets/figures/openalex/openalex-w7242205534/fig-006.webp",
+      "caption": "",
+      "page": 15,
+      "index": 6,
+      "width": 2976,
+      "height": 2951
+    },
+    {
+      "url": "assets/figures/openalex/openalex-w7242205534/fig-007.webp",
+      "caption": "",
+      "page": 17,
+      "index": 7,
+      "width": 2959,
+      "height": 3259
+    },
+    {
+      "url": "assets/figures/openalex/openalex-w7242205534/fig-008.webp",
+      "caption": "",
+      "page": 18,
+      "index": 8,
+      "width": 2176,
+      "height": 3632
+    }
+  ]
+}

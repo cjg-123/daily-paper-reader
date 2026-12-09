@@ -1,0 +1,2123 @@
+Title: 6568663
+
+URL Source: https://dergipark.org.tr/en/download/article-file/6568663
+
+Published Time: Wed, 02 Dec 2026 20:58:44 GMT
+
+Number of Pages: 12
+
+Markdown Content:
+© 2026 The Author(s). Published by ARBASOP. Open access under the CC BY 4.0 licence ( https://creativecommons.org/licenses/by/4.0/). 
+
+J. Anatolian Environ. Anim. Sci. , 2026; 11: 1 –12 https://doi.org/10.35229/jaes.2065283 1 of 12 
+
+# Journal of Anatolian Environmental and Animal Sciences 
+
+e-ISSN 2548 -0006 · dergipark.org.tr/jaes · ARBASOP · Year 2026 · Vol. 11 · pp. 1 –12 
+
+RESEARCH ARTICLE  OPEN ACCESS 
+
+# Integrated Assessment of Water Quality, Environmental 
+
+# Interactions, and Carrying Capacity in Borçka Dam Lake 
+
+# (Artvin, Türkiye) 
+
+Kenan İnce 1*  | Bülent Verep 2
+
+> 1
+
+Lider Gıda San. ve Dış Tic. Ltd. Şti., Ortahisar, Trabzon, Türkiye  | 2Faculty of Fisheries and Aquatic Sciences, Recep Tayyip Erdoğan University, 
+
+Rize, Türkiye 
+
+Corresponding author:  Kenan İnce (kenann_incee@hotmail.com) 
+
+Received:  18.10.2026 |  Accepted:  27.11.2026 |  Published:  02.12.2026 
+
+Keywords:  Catchment pressures | Çoruh River | Ecological carrying capacity | Phosphorus loading | Reservoir aquaculture | Water 
+
+quality 
+
+## ABSTRACT 
+
+Expansion of cage aquaculture in Artvin's dam reservoirs raises concerns about cumulative nutrient pressures in watersheds 
+
+also affected by settlements, municipal discharges and other facilities. This study evaluated physicochemical water quality, 
+
+nutrient enrichment and the implications for ecological carrying capacity in Borçka Dam Lake (Çoruh River basin, Türkiye). 
+
+Water -quality observations were obtained monthly at seven stations from February 2023 to January 2024 and interpreted in 
+
+relation to the spat ial distribution of aquaculture operations and potential catchment inputs. Mean pH, electrical conductivi-
+
+ty and total dissolved solids were 8.3, 204 μS cm⁻¹ and 119 mg L⁻¹, respectively; station mean orthophosphate -P ranged from 
+
+0.054 to 0.089 mg P L⁻¹, and mean nitrite -N was approximately 0.01 mg L⁻¹. Station mean total phosphorus concentrations 
+
+ranged from 0.104 to 0.280 mg P L⁻¹, exceeding the 0.060 mg P L⁻¹ screening concentration adopted in this study. Elevated 
+
+concentrations at both the upstream A -1 s tation and downstream A -6 station suggest multiple potential catchment and local 
+
+influences; however, concentration gradients alone cannot establish the relative contributions of municipal sources, other fa-
+
+cilities and cage aquaculture. For the phosphorus -loading assessment, reservoir volume (419 × 10⁶ m³) and area (10.84 km²) 
+
+yield a calculated mean depth of 38.65 m at normal water level. Overall, the findings support an integrated catchment –
+
+aquaculture monitoring strategy and an adaptive, phosphorus -budge t-based approach to reservoir management, rather than 
+
+assigning nutrient enrichment exclusively to fish farming. 
+
+Borçka Baraj Gölü'nde Su Kalitesi, Çevresel Etkileşimler ve Taşıma Kapasitesinin Bütünleşik 
+
+Değerlendirmesi (Artvin, Türkiye) 
+
+ÖZ 
+
+Artvin ilindeki baraj göllerinde ağ kafes yetiştiriciliğinin yaygınlaşması, yerleşimler, kentsel atık su deşarjları ve diğer 
+
+tesislerden de etkilenen havzalarda kümülatif besin elementi yüklenmesine ilişkin endişeleri artırmaktadır. Bu çalışmada 
+
+Borçka Baraj Gölü'nün (Çoruh Nehri Havzası, Türkiye) fizikokimyasal su kalitesi, besin elementi zenginleşmesi ve bunların 
+
+ekolojik taşıma kapasitesine etkileri değerlendirilmiştir. Su kalitesi gözlemleri Şubat 2023 –Ocak 2024 döneminde yedi ista-
+
+syonda aylık olarak ya pılmış; sonuçlar yetiştiricilik tesislerinin mekânsal dağılımı ve olası havza girdileri dikkate alınarak 
+
+yorumlanmıştır. Ortalama pH, elektriksel iletkenlik ve toplam çözünmüş katı madde sırasıyla 8,3; 204 μS cm⁻¹ ve 119 mg 
+
+L⁻¹ olarak belirlenmiştir. İstasyon ortalaması ortofosfat fosforu (PO₄ -P) 0,054 –0,089 mg P L⁻¹ arasında, ortalama nitrit azotu 
+
+(NO₂ -N) ise yaklaşık 0,01 mg L⁻¹ bulunmuştur. İstasyon ortalaması toplam fosfor (TP) konsantrasyonları 0,104 –0,280 mg P 
+
+L⁻¹ arasında değişmiş ve çalışmada esas a lınan 0,060 mg P L⁻¹ eşik değerinin üzerinde kalmıştır. Memba kesimindeki A -1 ve 
+
+mansap kesimindeki A -6 istasyonlarındaki yüksek değerler, havza ve yerel ölçekte birden fazla kaynağın etkili olabileceğine 
+
+işaret etmektedir; ancak konsantrasyon farkları tek başına kentsel kaynakların, diğer tesislerin ve kafes yetiştiriciliğinin 
+
+göreceli katkılarını belirlemeye yetmez. Fosfor yükü değerlendirmesinde, göl hacmi (419×10⁶ m³) ve yüzey alanından (10,84 
+
+km²) normal su seviyesindeki ortalama derinlik 38,65 m olara k hesaplanmıştır. Bulgular, besin zenginleşmesinin yalnızca 
+
+balık yetiştiriciliğine atfedilmesi yerine bütünleşik bir havza –akuakültür izleme stratejisini ve fosfor bütçesine dayalı uyar-
+
+lanabilir bir göl yönetimini desteklemektedir. Anahtar Kelimeler:  Baraj göllerinde su ürünleri yetiştiriciliği | Çoruh Nehri | Ekolojik taşıma kapasitesi | Fosfor yüklenmesi |       
+
+> Havza kaynaklı çevresel baskılar | Su kalitesi
+> How to cite: İnce, K., & Verep, B. (2026). Integrated assessment of water quality, environmental interactions, and carrying capacity in Bo rçka Dam Lake
+> (Artvin, Türkiye). J. Anatolian Environ. Anim. Sci., 11 , 1 –12. https://doi.org/10.35229/jaes.2065283
+> Atıf için: İnce, K., & Verep, B. (2026). Borçka Baraj Gölü'nde su kalitesi, çevresel etkileşimler ve taşıma kapasitesinin bütünleşik değ erlendirmesi (Artvin,
+> Türkiye). Anadolu Çev. Hay. Bil. Derg., 11 , 1 –12. https://doi.org/10.35229/jaes.2065283
+
+## 1 | Introduction 
+
+Freshwater reservoirs have increasingly become multi-
+
+functional ecosystems supporting hydropower generation, 
+
+water regulation, biodiversity, recreation, and intensive 
+
+aquaculture. Unlike natural lakes, dam reservoirs are sub-
+
+ject to operating rules that alter residence time, longitudi-
+
+nal transport and vertical mixing. These hydrological con-
+
+trols interact with external catchment loads to shape nu-
+
+trient availability, oxygen conditions and ecological re-
+
+sponses. Eutrophication is particularly relevant because 
+
+exc essive phosphorus and nitrogen can modify algal pro-
+
+duction, water clarity and oxygen demand, while the rela-
+
+tionship between nutrients and ecosystem response is in-
+
+fluenced by site -specific conditions (Dillon & Rigler, 
+
+1974a, 1974b; Schindler et al., 2008; Smith & Schindler, 
+
+2009). Consequently, water -quality classifications alone do 
+
+not establish the sustainable intensity of economic activi-
+
+ties in reservoirs. 
+
+Net -cage aquaculture is an important use of reservoirs be-
+
+cause it can expand fish production without large land -
+
+based infrastructure. Nevertheless, culture cages represent 
+
+an open exchange system: uneaten feed and feces are re-
+
+leased as particles, while fish excretion contributes dis-
+
+solved nitrogen and phosphorus. The mass of these releas-
+
+es depends on feed formulation, feed conversion ratio, 
+
+growth, production intensity and farm management. 
+
+Waste dispersion and deposition are shaped by water 
+
+movement, depth  and sediment processes rather than by 
+
+farm output alone (Cromey et al., 2002; Islam, 2005; 
+
+Holmer, 2010). Therefore, an apparently well -oxygenated 
+
+water column may coexist with localized sediment en-
+
+richment, and monitoring programs should consider both 
+
+receiving -water concentrations and prospective benthic re-
+
+sponses. 
+
+International evidence demonstrates that ecological im-
+
+pacts vary with scale and setting. In a tropical lake sup-
+
+porting tilapia cages, differences in dissolved oxygen, pH 
+
+and chlorophyll -a between farming and non -farming sites 
+
+occurred alongside marked seasonal variation and sub-
+
+stantial tributary contributions (Venturoti et al., 2015). Re-
+
+search in Lake Victoria identified changes in nutrient and 
+
+plankton variables without a uniform deterioration across 
+
+all indicators (Kashindye et al., 2015). Likewise, evide nce 
+
+from Lake Volta indicates that water -column and sedi-
+
+ment responses may diverge and that local farm effects 
+
+should be assessed against wider background variability 
+
+(Karikari et al., 2020). These observations discourage sim-
+
+ple causal attribution based on a single concentration 
+
+measurement or a single downstream station. 
+
+Studies from Türkiye provide particularly relevant com-
+
+parisons for trout production in reservoir cages. In Kesik-
+
+köprü Reservoir, Pulatsü, Karaca and Akçora (2003) de-
+
+tected localized enrichment of total phosphorus and am-
+
+monia near a cage farm, and Alpaslan and Pulatsü (2008) 
+
+found enhanced sediment carbon, nitrogen, phosphorus 
+
+and organic matter under cages relative to a reference sta-
+
+tion. Karaca and Pulatsü (2003) also documented benthic 
+
+macrofaunal differences in the same reservoir. However, 
+
+the magnitude  of measured effects is not universal. Varol 
+
+(2019), investigating rainbow -trout cage farms in Keban 
+
+Reservoir, observed limited changes in water -column 
+
+chemistry while detecting differences in sediment proper-
+
+ties at farm and reference stations. Ozdemir et al. (2014) 
+
+assessed reservoir water quality around cages at Bereket 
+
+HES IV Dam Lake and highlighted the need to interpret 
+
+farm -area results at reservoir scale. Such findings show 
+
+that strong dilution cannot be equated with an absence of 
+
+environmental press ure. 
+
+Aquaculture carrying capacity provides a complementary 
+
+management framework by linking environmental loading 
+
+to the response and assimilative capacity of the receiving 
+
+water. Classical lake nutrient -budget approaches account 
+
+for phosphorus loading, retention, mean depth and hy-
+
+draulic renewal (Dillon & Rigler, 1974b). Applications to 
+
+reservoir cage farming include the phosphorus -budget es-
+
+timate for Kesikköprü Reservoir (Pulatsü, 2003), the as-
+
+sessment of Almus Dam Lake (Buhan et al., 2010), and the 
+
+phosphorus -loading scenarios for Kılıçkaya Reservoir 
+
+(Buhan & Yüzer, 2022). These studies demonstrate the 
+
+usefulness of site -specific models, but also underscore that 
+
+a concentration threshold alone cannot yield a defensible 
+
+permissible fish -production tonnage without inflow, out-
+
+flow, retention, and fish -feed nutrient -balance data. 
+
+The eastern Black Sea region of Türkiye is especially sensi-
+
+tive to interactions between rapidly modified river basins 
+
+and aquaculture. The Çoruh River has been transformed 
+
+by a cascade of reservoirs, and Borçka Dam Lake receives 
+
+inflows influenced by upstream land use, settlements and 
+
+tributaries as well as production activities within the res-İnce & Verep  
+
+> J. Anatolian Environ. Anim. Sci. , 2026; 11: 1 –12 3 of 12
+
+ervoir. A previous multivariate assessment of Borçka Res-
+
+ervoir identified spatial and depth -related differences in 
+
+nutrient and chlorophyll -a variables and classified the 
+
+studied waters as mesotrophic (Bilgin, 2015). Against this 
+
+baseline, expanding interest in reservoir -based trout farms 
+
+across Artvin raises a practical environmental -
+
+management question: to what extent do the increasing 
+
+number and/or intensity of cage -culture operations add to 
+
+existing catchment pressures, and how much nutrient -
+
+loading hea droom is available before reservoir objectives 
+
+are compromised? The trend in local farm numbers or li-
+
+censed biomass, however, requires confirmation from offi-
+
+cial time -series records and is treated here as the regional 
+
+management motivation rather than a quantified finding 
+
+of the monitoring campaign. 
+
+The rationale for the present investigation is therefore to 
+
+evaluate potential cumulative environmental pressure aris-
+
+ing from the development of fish farms in Artvin's dam 
+
+reservoirs, using Borçka Dam Lake as a representative case 
+
+study. More specifically, we integrate (i) monthly physico-
+
+chemical patterns across seven longitudinal stations dur-
+
+ing February 2023 –January 2024, (ii) nitrogen and phos-
+
+phorus signals in relation to aquaculture facilities and 
+
+tributary/catchment influences, and (iii) a critical app rais-
+
+al of phosphorus -based ecological carrying capacity. The 
+
+design is observational; without matched upstream –
+
+downstream flow measurements, farm nutrient budgets 
+
+and a formal before –after –control –impact structure, spa-
+
+tial patterns cannot identify individual discharge sources 
+
+unambiguously. This integrated approach is intended to 
+
+provide a defensible basis for targeted monitoring, precau-
+
+tionary licensing decisions and future quantification of 
+
+cumulative aquaculture pressure in Artvin's reservoirs. 
+
+1.1  | National development and economic 
+
+significance of aquaculture 
+
+Aquaculture is now a major component of the Turkish 
+
+aquatic -food economy, rather than a marginal supplement 
+
+to capture fisheries. Official statistics recorded 577,124 t of 
+
+aquaculture production in 2024 and 626,591 t in 2025, rep-
+
+resenting approximately 61.8% and 60.4% of total national 
+
+aquatic production, respectively (Turkish Statistical Insti-
+
+tute [TurkStat], 2025, 2026). Of the 2025 farmed output, 
+
+440,817 t originated from marine systems and 185,774 t 
+
+from inland waters; inland trout accounted for 185,310  t. 
+
+The sustained expansion of this sector contributes to food 
+
+supply, hatchery and feed demand, processing, cold -chain 
+
+services, logistics, employment and export -oriented value 
+
+creation. Importantly, a national production aggregate 
+
+cannot be used as a proxy for production at an individual 
+
+reservoir. 
+
+The economic importance extends beyond landed farm 
+
+output. The Ministry of Agriculture and Forestry reported 
+
+approximately US$2.3 billion in total fisheries and aqua-
+
+culture exports for 2025, including approximately US$0.5 
+
+billion attributed to Turkish salmon (Ministry of Agricul-
+
+ture and Forestry, 2026). These are national fisheries -
+
+sector export figures, not the export value generated by 
+
+Borçka Dam Lake or by cage culture alone. Accordingly, 
+
+macroeconomic figures provide sectoral context but 
+
+should not be u sed to monetize a local environmental 
+
+trade -off without verified regional production, prices, em-
+
+ployment and value -chain data. 
+
+1.2  | Eastern Black Sea production systems and 
+
+the Artvin reservoir context 
+
+The Eastern Black Sea region presents a connected yet 
+
+heterogeneous production system. Coastal provinces, no-
+
+tably Trabzon, rely substantially on marine cage opera-
+
+tions and fish processing, whereas inland reservoir facili-
+
+ties support freshwater phases of rainbow trout production 
+
+and other inland aquaculture functions. The Trabzon Pro-
+
+vincial Directorate reported 21 marine net -cage facilities 
+
+with combined licensed project capacity of 38,740 t year⁻¹ 
+
+in 2025; these are licensed capacities and must not be con-
+
+fu sed with realized harvests (Trabzon Provincial Direc-
+
+torate of Agriculture and Forestry, 2025). In a later admin-
+
+istrative report, exported aquatic products from Trabzon 
+
+were 21,000 t in 2024 and 23,000 t in 2025 (Trabzon Pro-
+
+vincial Directorate of Agriculture and Forestry, 2026). The 
+
+export amounts also should not be interpreted as local 
+
+farming production, because exported products may move 
+
+through processing and trading chains. 
+
+Within Artvin, large Çoruh River reservoirs have created 
+
+opportunities for cage aquaculture alongside their hydro-
+
+power function. For Deriner Reservoir, an official state-
+
+ment in February 2025 identified 24 designated culture 
+
+sites with planned annual capacity of 8,300 t, of which 18 
+
+operations had completed licensing and nine had stocked 
+
+fish; approximately 250 t were harvested during initial tri-
+
+als in 2024 (Artvin Provincial Directorate of Agriculture 
+
+and Forestry, 2025). These figures distinguish designate d
+
+or licensed production capacity from achieved output. For 
+
+Borçka Reservoir, the thesis (İnce, 2024) describes an ap-
+
+proximate historical facility capacity of 6,000 t year⁻¹ and a 
+
+4,500 t year⁻¹ production scenario. A January 2026 minis-
+
+try statement refers to 11 facilities and an economic con-
+
+tribution of approximately TRY 765 million in connection 
+
+with Borçka, but the specific valuation basis and time 
+
+frame were not provided in the statement; this should not 
+
+be treated as a measured annual net benefit of th e reser-
+
+voir (Ministry of Agriculture and Forestry, 2026). İnce & Verep  
+
+> J. Anatolian Environ. Anim. Sci. , 2026; 11: 1 –12
+
+4 of 12 
+
+Although these regional examples demonstrate economic 
+
+opportunities and increasing pressure for reservoir use, 
+
+they do not establish a quantitative time trend of farm 
+
+numbers within Borçka during the February 2023 –January 
+
+2024 sampling campaign. Such a trend would require ar-
+
+chived licensing, farm stocking and harvest records. The 
+
+ecological assessment is therefore motivated by document-
+
+ed expansion and investment interest at the wider regional 
+
+scale, while the field observations evaluate the environ-
+
+mental co nditions measured during the study period. 
+
+## 2 | Materials and Methods 
+
+2.1  | Study area and station design 
+
+The investigation was conducted at Borçka Dam Lake, 
+
+Artvin, in the Çoruh River basin. At normal water level, 
+
+the reservoir has a calculated mean depth of 38.65 m (res-
+
+ervoir volume divided by surface area) and a surface area 
+
+of approximately 10.84 km². Seven stations (A -1 to A -7; 
+
+Table 1, Figure 1) followed the longitudinal waterway, in-
+
+cluding the Hatila Valley outlet, positions near aquacul-
+
+ture installations and the Murgul -basin junction. These are 
+
+location descriptors rather than a randomized impact –
+
+contro l design.               
+
+> TABLE 1 | Locations and descriptions of the sampling stations in
+> Borçka Dam Lake.
+> Station Site description Coordinates
+> A-1Hatila Valley outlet 41°13′49″N; 41°46′53″E
+> A-2Önder fish facility
+> entrance
+> 41°15′27″N; 41°46′34″E
+> A-3Ayder Yem fish facility
+> outlet
+> 41°16′46″N; 41°45′28″E
+> A-4Kuzuoğlu aquaculture
+> facility entrance
+> 41°17′39″N; 41°45′04″E
+> A-5Aydersom aquaculture
+> facility entrance
+> 41°19′05″N; 41°43′50″E
+> A-6Opposite İbrikli pier 41°20′08″N; 41°42′00″E
+> A-7Murgul tributary
+> confluence
+> 41°20′36″N; 41°41′20″E
+> Note. Coordinates and station descriptions are reproduced from İnce (2024),
+> Table 3. Positions refer to sampling locations, not necessarily facility footprints.
+> FIGURE 1 | Illustrative map of the seven sampling stations and sur-
+> rounding settlements and aquaculture facilities in Borçka Dam Lake,
+> Artvin, Türkiye.
+
+2.2  | Sampling and laboratory determinations 
+
+Sampling was performed monthly from February 2023 to 
+
+January 2024. Water samples were collected from approx-
+
+imately 6 –7 m below the water surface into rinsed sam-
+
+pling containers and transported to the laboratory on the 
+
+day of sampling. Temperature, pH, conductivity and dis-
+
+solved oxygen were measured in situ with portable mul-
+
+tiparameter meters (YSI Professional Plus and Hach 
+
+HQ40D). Nutrients were determined colorimetrical-
+
+ly/spectrophotometrically using Hach DR2800 and Hach 
+
+Lange LT200 equipment (İnce, 2024).  Detailed reagent 
+
+methods, the total -P digestion procedure, quality -control 
+
+standards, detection limits and replicate structure are not 
+
+reported here, which limits full reproducibility. 
+
+2.3  | Data handling and statistical analysis 
+
+Monthly data were taken from the ten station -by -month 
+
+measurement tables of İnce (2024) (seven stations × 12 
+
+months for each parameter). Descriptive summaries use 
+
+the arithmetic mean and observed minimum –maximum; 
+
+these ranges do not constitute confidence intervals. Ex-
+
+ploratory Friedman rank tests assessed calendar -month 
+
+patterns with stations as matched blocks (12 levels; 7 
+
+blocks) and station patterns with months as matched 
+
+blocks (7 levels; 12 blocks). Kendall’s W was calculated as 
+
+χ²/[n(k−1)]. Because te mporal autocorrelation, common 
+
+waterbody exposure, spatial non -independence and in-
+
+strumental uncertainty were not modeled, resulting p val-İnce & Verep  
+
+> J. Anatolian Environ. Anim. Sci. , 2026; 11: 1 –12
+
+5 of 12 
+
+ues are descriptive/exploratory, not definitive causal evi-
+
+dence. No multiplicity -adjusted significance declarations 
+
+or aquaculture impact –control inference are made. No in-
+
+dependent replicate observations were available for these 
+
+repeated measures. 
+
+2.4  | Phosphorus -based carrying -capacity 
+
+framework 
+
+Reservoir geometry was reconstructed from the reported 
+
+volume (419 × 10⁶ m³) and surface area (10.84 × 10⁶ m²) at 
+
+normal water level. Mean depth was calculated as z = V/A 
+
+= 38.65 m and was used in place of the literature -reported 
+
+48 m value. These normal -pool values should not be inter-
+
+preted as monthly mean lake level or water -column depth 
+
+at every station. The reservoir -wide volumetric phospho-
+
+rus inventory corresponding to a specified concentration 
+
+can be screened as M = C × V. At the 0.060 mg P L⁻¹ ref-
+
+ere nce concentration, the equivalent standing inventory is 
+
+25.14 tonnes P. This is a standing stock, not a permissible 
+
+annual nutrient load: conversion to a flux requires hydrau-
+
+lic residence time, inflow phosphorus and sediment reten-
+
+tion or release. 
+
+For the feed -input sensitivity exercise, gross feed -derived 
+
+phosphorus input per tonne of harvested fish was calculat-
+
+ed as P_feed,gross = FCR × 1,000 kg feed t⁻¹ fish × 0.015 
+
+kg P kg⁻¹ feed. This gives 15.0, 22.5 and 30.0 kg P per 
+
+tonne of fish at FCR 1.0, 1.5 and 2.0, respectively. Actual 
+
+phosphorus released to the reservoir is lower or otherwise 
+
+altered by phosphorus retained in harvested biomass, mor-
+
+talities, uneaten feed and sedimentation; fish -body phos-
+
+phorus content and discharge partitioning were not  avail-
+
+able and were therefore not assumed. The reported 4,500 
+
+and 6,000 t year⁻¹ fish production figures are treated as 
+
+scenario levels and not as verified contemporaneous 2023 –
+
+2024 production. 
+
+The Vollenweider/Dillon –Rigler lake phosphorus -loading 
+
+approach (Dillon & Rigler, 1974b; Vollenweider, 1976) was 
+
+used as the conceptual framework, with an allowable in -
+
+lake total -P screening concentration of 60 mg P m⁻³ (0.060 
+
+mg P L⁻¹) for trout -oriented evaluation (İnce, 2024). In a 
+
+general nutrient -budget representation, allowable net load 
+
+depends on the change from background to target phos-
+
+phorus concentration, reservoir mean depth, hydraulic 
+
+flushing and phosphorus retention. An allowable addi-
+
+tional to nnage cannot be inferred solely from a concentra-
+
+tion comparison. Necessary components include measured 
+
+inflow/outflow and retention, background source alloca-
+
+tion, farm feed and harvest data, feed phosphorus content, 
+
+fish phosphorus retention and credible ranges of FCR. 
+
+Feed P of 1.5% and alternative FCR values (1.0, 1.5 and 2.0) 
+
+were considered (Table 2); however, the available data 
+
+were insufficient for a validated numerical production -
+
+capacity estimate.            
+
+> TABLE 2 | Feed phosphorus input sensitivity (gross input, not envi-
+> ronmental discharge).
+> FCR (kg feed
+> kg⁻¹ fish)
+> Feed P (kg P
+> t⁻¹ fish)
+> 4,500 t fish
+> year⁻¹ (t P
+> year⁻¹)
+> 6,000 t fish
+> year⁻¹ (t P
+> year⁻¹)
+> 1.0 15.0 67.50 90.00
+> 1.5 22.5 101.25 135.00
+> 2.0 30.0 135.00 180.00
+> Note. Values represent gross phosphorus supplied in feed, calculated using 1.5%
+> feed phosphorus and the indicated FCR and production scenarios. They are not
+> net phosphorus emissions or estimates of permissible production.
+
+## 3 | Results 
+
+3.1  | Seasonal physicochemical characteristics 
+
+Mean water temperature was 15.2 °C, mean pH 8.3, con-
+
+ductivity 204 μS cm⁻¹ and total dissolved solids 119 mg L⁻¹ 
+
+(Table 4). Monthly temperature values show pronounced 
+
+summer warming, approaching 25 °C in August at certain 
+
+stations, and cooler winter conditions. Figure 2 presents 
+
+time -resolved descriptive profiles. Temperature alone does 
+
+not establish that the entire water column remained suita-
+
+ble for trout because profiles and time -resolved cage -depth 
+
+oxygen conditions were not documented.  
+
+> FIGURE 2 | Monthly station -averaged temperature and dissolved
+> oxygen in Borçka Dam Lake (February 2023 –January 2024). Enve-
+> lopes indicate observed minimum –maximum values across seven sta-
+> tions, not confidence intervals. Based on the monthly station data of
+> İnce (2024).
+
+3.2  | Nutrient patterns and spatial attribution 
+
+The laboratory -checked station summaries (Table 3; Fig-
+
+ure 3) indicate mean total phosphorus (TP) concentrations 
+
+between 0.104 and 0.280 mg P L⁻¹ across the seven sta-
+
+tions. The highest mean TP was found at A -6 (0.280 mg P 
+
+L⁻¹), followed by A -1 (0.195), A -3 (0.188), A -7 (0.180), A -5
+
+(0.154), A -2 (0.135), and A -4 (0.104). The orthophosphate -
+
+P station means ranged from 0.054 to 0.089 mg P L⁻¹. İnce & Verep 
+
+J. Anatolian Environ. Anim. Sci. , 2026; 11: 1 –12 6 of 12 
+
+These values are laboratory -checked revisions of the sta-
+
+tion summaries given in İnce (2024, Table 14); the month-
+
+ly series used for the exploratory tests (Table 4) are those of 
+
+the original thesis tables. 
+
+TABLE 3  | Station -level total phosphorus (TP) and orthophosphate phosphorus (PO₄ –P) concentrations in Borçka Dam Lake based on the cor-
+
+rected laboratory summaries. 
+
+Station  TP mean (mg P L⁻¹)  TP maximum (mg P L⁻¹)  PO₄ –P mean (mg P L⁻¹)  PO₄ –P maximum (mg P 
+
+L⁻¹) 
+
+A-1 0.195  0.400  0.054  0.160 
+
+A-2 0.135  0.450  0.089  0.260 
+
+A-3 0.188  0.370  0.077  0.250 
+
+A-4 0.104  0.152  0.079  0.090 
+
+A-5 0.154  0.510  0.066  0.260 
+
+A-6 0.280  0.570  0.060  0.220 
+
+A-7 0.180  0.600  0.087  0.220   
+
+> Note. Concentrations are expressed on an elemental phosphorus basis (mg P L⁻¹). To convert values to mg P m⁻³, multiply by 1,000. M ean and maximum denote the
+> reported station -wise summary and the highest observed concentration, respectively; the two maxima are not necessarily from the same sampling date. All numerical
+> values are retained from the corrected laboratory summary.
+
+FIGURE 3  | Corrected station -wise mean TP and orthophosphate -P
+
+(mg P L⁻¹) based on the laboratory -checked station summaries (Table 
+
+3). The dotted horizontal line indicates the 0.060 mg P L⁻¹ screening 
+
+concentration applied in this study. 
+
+3.3  | Exploratory repeated -measures patterns 
+
+Station × month data for 10 water -quality indicators were 
+
+taken from the monthly tables of İnce (2024, Tables 4 –13). 
+
+Table 4 gives descriptive ranges and two block -matched 
+
+Friedman tests. Strong calendar -month variation in tem-
+
+perature is apparent, but the p -values should be treated as 
+
+exploratory because the seven stations are connected along 
+
+one reservoir and month -to -month measurements are not 
+
+fully independent. Relative station differences can reflect 
+
+longitudinal gradients, tributary inputs and farm pro ximi-
+
+ty; they must not be attributed uniquely to cages without a 
+
+matched control design. 
+
+TABLE 4  | Descriptive statistics and exploratory Friedman repeated -measures tests for temporal and spatial variation in water -quality parame-
+
+ters. 
+
+Water -quality 
+
+variable 
+
+Mean  Observed min –
+
+max 
+
+Month effect p  Month effect W  Station effect p  Station effect W 
+
+Temperature (°C)  15.2  8.2 –25.3  <0.001  1.00  0.653  0.06 
+
+pH  8.25  7.05 –9.2  <0.001  0.95  0.036  0.19 
+
+Conductivity (μS 
+
+cm⁻¹) 
+
+204  153 –272  <0.001  0.86  0.075  0.16 
+
+Dissolved oxygen 
+
+(mg L⁻¹) 
+
+8.88  7.3 –10.2  <0.001  0.92  0.062  0.17 
+
+Secchi depth (cm)  152  30 –260  <0.001  0.75  <0.001  0.70 
+
+Suspended solids 
+
+(mg L⁻¹) 
+
+7.9  1–26  <0.001  0.67  0.025  0.20 
+
+Total dissolved 
+
+solids (mg L⁻¹) 
+
+119  88.9 –133  <0.001  0.98  0.107  0.15 
+
+Orthophosphate -P
+
+(mg L⁻¹) 
+
+0.0904  0.01 –0.63  <0.001  0.69  0.029  0.19 
+
+Nitrate -N (mg L⁻¹)  0.865  0.3 –2.4  <0.001  0.48  0.702  0.05 
+
+Nitrite -N (mg L⁻¹)  0.0104  0.001 –0.033  <0.001  0.86  0.048  0.18   
+
+> Note. The mean and observed range were calculated from the monthly station tables of İnce (2024). The month -effect Friedman test treated seven stations as matched
+> blocks (12 monthly levels), while the station -effect test treated 12 months as matched blocks (seven station levels). W = Kendall’s coefficient of concordance (effect
+> size). Reported p -values are unadjusted and exploratory; spatial and temporal dependence, multiple testing and laboratory replication require c onsideration. Ortho-
+> phosphate -P values are ba sed on the original monthly thesis tables and may differ from the corrected station summaries in Table 3. No causal attributi on to aquacul-
+> ture is implied. İnce & Verep
+> J. Anatolian Environ. Anim. Sci. , 2026; 11: 1 –12 7 of 12
+
+3.4  | Nutrient context and phosphorus threshold 
+
+sensitivity 
+
+The updated laboratory -checked station mean TP concen-
+
+trations are 0.195, 0.135, 0.188, 0.104, 0.154, 0.280, and 
+
+0.180 mg P L⁻¹ (A -1 to A -7). Every station mean exceeds 
+
+the 0.060 mg P L⁻¹ comparison value used in this study. 
+
+The largest relative exceedance is at A -6 (4.67 times), 
+
+whereas A -4 is the lowest (1.73 times). This comparison is 
+
+a concentration -based screening assessment, not a meas-
+
+urement of phosphorus mass loading or proof of causal 
+
+contribution from any source. Seasonal nitrate -N and ni-
+
+trite -N pa tterns are shown in Figure 4. 
+
+A phosphorus mass -balance estimate of available aquacul-
+
+ture headroom would require an empirically supported 
+
+background concentration (P_in), acceptable target con-
+
+centration (P_target), reservoir water volume V and sur-
+
+face area A, water exchange rate Q/V, a defensible sedi-
+
+ment retention fraction, external loads, and farm -specific 
+
+phosphorus releases from feed and harvest. Farm P output 
+
+could be approximated as L_P,farm = FCR × M_fish × 
+
+f_P,feed − M_fish × f_P,fish, adjusted for production sys-
+
+tem and losses,  only once feed composition, feed consump-
+
+tion and fish phosphorus retention are known. The input 
+
+values used here (feed P  ≈1.5%; hypothetical FCR 1.0, 1.5 
+
+and 2.0) are scenarios and should not be mistaken for ob-
+
+served site -specific inventories. A numerical annual ton-
+
+nage limit is therefore withheld pending discharge and 
+
+mass -balance verification.  
+
+> FIGURE 4 | Seasonal changes in nitrate -N and nitrite -N across sev-
+> en stations. Lines indicate seven -station monthly means and shading
+> shows the observed station range. Values are based on the monthly
+> station tables of İnce (2024) and are presented descriptively.
+
+3.5  | Phosphorus input scenarios and carrying -
+
+capacity interpretation 
+
+Scenario calculations yield gross phosphorus quantities en-
+
+tering farms through feed of 67.5 –135.0 tonnes P year⁻¹ for 
+
+a 4,500 t year⁻¹ production scenario and 90 –180 tonnes P 
+
+year⁻¹ for a 6,000 t year⁻¹ scenario (FCR 1.0 –2.0; feed 
+
+phosphorus 1.5%). These figures are not measured phos-
+
+phorus releases and cannot be compared directly with a 
+
+reservoir concentration threshold or interpreted as exceed-
+
+ance of an annual assimilative capacity. No credible per-
+
+mitted annual harvest tonnage can currently be calculated 
+
+without hydraulic throughput, background inputs, fish 
+
+phosphorus retention, and an empirically justified sedi-
+
+ment -retention coefficient. 
+
+The normal -pool geometry gives 38.65 m calculated mean 
+
+depth; the literature figure of 48 m is not used in model 
+
+calculations. Revised station mean total -P values range 
+
+from 0.104 to 0.280 mg P L⁻¹. Inferring a permissible ton-
+
+nage of cage -cultured fish still requires validated hydraulic 
+
+turnover, retention, background sources, and net P emis-
+
+sion estimates. 
+
+All seven total -P station means exceed the 0.060 mg P L⁻¹ 
+
+benchmark. This is a screening -level signal of limited 
+
+headroom for additional nutrient enrichment; it is not by 
+
+itself proof that aquaculture has caused the exceedance 
+
+nor a quantified estimate of admissible additional annual 
+
+cage production. The thesis (İnce, 2024) discusses a change 
+
+in fish output from approximately 6,000 to 4,500 tonnes 
+
+per year, but causal effects of that change cannot be estab-
+
+lished without matched hydrologic and input records. 
+
+## 4 | Discussion 
+
+The exploratory statistics reinforce an essential distinction: 
+
+pronounced temporal variability, spatial nutrient differ-
+
+ences and a concentration -based phosphorus screening ex-
+
+ceedance are evidence of the reservoir’s environmental 
+
+condition, but they do not quantify the causal contribution 
+
+of cage farms. In particular, substantial nutrient concen-
+
+trations at the upstream A -1 station mean catchment, set-
+
+tlements, tributary and upstream dam contributions must 
+
+be evaluated before allocating loads to aquaculture. F uture 
+
+monitoring should add upstream reference stations, farm -
+
+distance gradients, depth -resolved profiles, benthic sedi-
+
+ment measurements, and paired flows across the reservoir 
+
+under different release regimes. 
+
+The central interpretation of the present study is that nu-
+
+trient enrichment in Borçka Dam Lake should be exam-
+
+ined as an outcome of interacting catchment and aquacul-
+
+ture pressures rather than attributed to fish cages alone. 
+
+The station means of total phosphorus (TP) were 0.195, 
+
+0.135, 0.188, 0.104, 0.154, 0.280 and 0.180 mg P L⁻¹ from İnce & Verep  
+
+> J. Anatolian Environ. Anim. Sci. , 2026; 11: 1 –12 8 of 12
+
+A-1 to A -7, respectively (Table 3). Thus, an elevated mean 
+
+was already present at the upstream station A -1, before the 
+
+cage -associated monitoring points along the reservoir axis, 
+
+while the highest mean occurred at A -6. This spatial pat-
+
+tern is consistent with the possibility of substantial incom-
+
+ing nutrient loads as well as local inputs, although concen-
+
+trations alone cannot establish their sources or load mag-
+
+nitudes. Tributary flow, upstream reservoir operations, 
+
+municipal inputs, land disturbance and cage f eeding all 
+
+require direct quantification before source apportionment. 
+
+A longitudinal gradient also need not imply a simple uni-
+
+directional dilution process. In river –reservoir transitions, 
+
+sedimentation, inflow mixing, changing residence time 
+
+and phosphorus retention or release may alter concentra-
+
+tions as water moves through the basin. The differences 
+
+between stations should therefore be interpreted together 
+
+with hydrological measurements, seasonal storage chang-
+
+es, and flow -weighted river inputs. Bilgin (2015) previously 
+
+applied multivariate statistical analysis to Borçka Rese r-
+
+voir water quality, reinforcing the relevance of a catch-
+
+ment -scale approach. The present data provide a later one -
+
+year station network focused on aquaculture -related envi-
+
+ronmental assessment, but do not constitute a controlled 
+
+before –after or cage -versus -reference experiment. 
+
+For an integrated source –pathway –receptor framework, 
+
+the sources include catchment runoff, settlements and aq-
+
+uaculture feed and fish metabolism; the pathways include 
+
+dissolved transport, particle settling, resuspension and hy-
+
+drological export; and the receptors include the water col-
+
+umn, sediments and aquatic biota. Cage farms plausibly 
+
+contribute dissolved nitrogen and phosphorus as well as 
+
+particulate feed and fecal matter, as established by aqua-
+
+culture nutrient -budget reviews (Islam, 2005; Holmer, 
+
+2010).  However, no directly measured farm -specific phos-
+
+phorus mass balance is available in this study, and the 
+
+magnitude of that contribution remains undetermined. 
+
+The corrected laboratory summary shows that the highest 
+
+mean TP occurs at A -6 (0.280 mg P L⁻¹) rather than at the 
+
+upstream A-1 station (0.195 mg P L⁻¹); other station 
+
+means include A -3 (0.188), A -5 (0.154) and A -7 (0.180 mg 
+
+P L⁻¹). The elevated A -1 value remains compatible with 
+
+catchment -derived inputs, while high levels at A -6 indicate 
+
+potentially important local inputs, hydrological mixing, 
+
+reservoir processes, or other influences. These possibilities 
+
+cannot be apportioned quantitatively with concentratio n-
+
+only observations. 
+
+Because the station means do not exhibit a simple, mono-
+
+tonic inlet -to -outlet decline, no longitudinal dilution trend 
+
+should be claimed. Differences among stations may reflect 
+
+tributary mixing, wastewater inputs, cage -related releases, 
+
+sediment processes, seasonal timing and hydraulic opera-
+
+tions. Flow -weighted source measurements and validated 
+
+sampling chronology are necessary to determine mass 
+
+fluxes and distinguish causation from spatial association. 
+
+Accordingly, environmental management should proceed 
+
+at the catchment scale: reduction of untreated municipal 
+
+and other point -source discharges, control of diffuse run-
+
+off, and improved feed conversion and waste management 
+
+in cage facilities are complementary rather than competing 
+
+interventions. These results support integrated monitoring 
+
+and source apportionment before assigning regulatory re-
+
+sponsibility or estimating permissible expansion of aqua-
+
+culture capacity. 
+
+Water -column concentrations, ecosystem trophic status 
+
+and production suitability are distinct questions. This 
+
+study documented substantial seasonal warming and gen-
+
+erally oxygenated sampled waters, whereas the wider res-
+
+ervoir food -web response was not directly quantified with 
+
+concurrent chlorophyll -a, phytoplankton biomass or vali-
+
+dated trophic -state metrics. In particular, the observation 
+
+of oxygen concentrations at the sampled depth cannot rule 
+
+out localized depletion immediately beneath cages or in 
+
+deeper  sediment –water interfaces. The earlier characteri-
+
+zation of the lake as oligotrophic to mesotrophic (İnce, 
+
+2024) should consequently be treated as provisional pend-
+
+ing an explicitly defined trophic classification supported by 
+
+independent indicators. 
+
+The reported TP station means were all higher than the 
+
+0.060 mg P L⁻¹ comparison concentration used in the car-
+
+rying -capacity assessment. This is an important enrich-
+
+ment signal but not proof of realized eutrophication, and 
+
+the selected comparison level should not be presented as a 
+
+universal legal threshold. Ecological effects of nutrient en-
+
+richment depend on light, water exchange, temperature, 
+
+limiting nutrients and food -web dynamics. Long -term evi-
+
+dence emphasizes the importance of phosphorus control 
+
+for fre shwater eutrophication (Carpenter, 2008; Schindler 
+
+et al., 2008; Smith & Schindler, 2009), although lake -
+
+specific responses may differ markedly. 
+
+The laboratory -checked phosphorus summary (Table 3) is 
+
+internally consistent: at all seven stations, both the means 
+
+and maxima of orthophosphate -P are lower than those of 
+
+TP. The corrected TP station means differ from the values 
+
+originally tabulated in the thesis at A -5, A -6 and A -7, and 
+
+the spatial interpretation in this article is based on the cor-
+
+rected values. The monthly orthophosphate series used for 
+
+Table 4 derive from the original thesis tables and should be 
+
+re -examined against the corrected laborato ry records. 
+
+A useful intermediate result is the feed phosphorus input 
+
+sensitivity in Table 2. Under the stated assumptions, 
+
+changing FCR from 1.0 to 2.0 doubles gross phosphorus 
+
+supplied in feed per unit fish production. This identifies 
+
+FCR and feed phosphorus composition as management İnce & Verep  
+
+> J. Anatolian Environ. Anim. Sci. , 2026; 11: 1 –12 9 of 12
+
+levers. However, apparent differences in water -column 
+
+phosphorus cannot be partitioned into fish -farm and wa-
+
+tershed sources without a flow -weighted mass balance; 
+
+moreover, summer reservoir level changes can change V, 
+
+A, z and hydraulic flushing. 
+
+The phosphorus -budget framework associated with Vol-
+
+lenweider and Dillon –Rigler links the acceptable in -lake 
+
+phosphorus concentration to loading, mean depth, hydrau-
+
+lic flushing and phosphorus retention (Dillon & Rigler, 
+
+1974b; Vollenweider, 1976; Beveridge, 1984). Pulatsü 
+
+(2003) demonstrated a phosphorus -budget application for 
+
+cage aquaculture in Kesikköprü Reservoir, and Buhan et 
+
+al. (2010) evaluated Almus Dam Lake water quality along-
+
+side estimates of trout carrying capacity. These Turkish 
+
+case studies supp ort the methodological relevance of the 
+
+framework, but their load estimates or allowable tonnages 
+
+cannot be transferred directly to Borçka because hydroge-
+
+omorphology, upstream inputs and production regimes 
+
+differ. 
+
+An essential distinction is that phosphorus concentration 
+
+(mg P L⁻¹) is not phosphorus load (kg P year⁻¹). To esti-
+
+mate the permissible additional production of trout, the 
+
+analysis must reconstruct an annual mass budget using 
+
+independently verified reservoir volume, inflow/outflow 
+
+discharge, residence time, sediment retention, existing 
+
+catchment loads and fish -farm phosphorus releases. Pro-
+
+duction -related emissions should be estimated from rec-
+
+orded feed use, feed phosphorus content, fish harvested 
+
+and retaine d fish phosphorus, with feed -conversion ratio 
+
+(FCR) scenarios and uncertainties reported transparently. 
+
+This study considered 1.5% feed phosphorus and FCR al-
+
+ternatives of 1.0, 1.5 and 2.0, but complete hydrological 
+
+and retention inputs were not available for a reproducible 
+
+calculation of allowable fish production. 
+
+Accordingly, the observation that all seven station -mean 
+
+TP values exceed the screening concentration indicates 
+
+constrained phosphorus headroom and justifies precau-
+
+tionary monitoring. It does not, on its own, justify a nu-
+
+merically precise maximum production tonnage, an alloca-
+
+tion of excess phosphorus to farms, or a causal assertion 
+
+that the reported production reduction from approximate-
+
+ly 6,000 to 4,500 tonnes year⁻¹ improved water quality. A 
+
+future management model should quantify the baseline 
+
+phosphorus budget first, estimate the aquaculture -
+
+attributable fraction second, and then evaluate production 
+
+scenarios under seasonal low -flushing and warm -water 
+
+conditions. 
+
+The most relevant comparison from Türkiye is the sedi-
+
+ment investigation in Kesikköprü Reservoir by Alpaslan 
+
+and Pulatsü (2008). Their cage -associated sampling loca-
+
+tion exhibited higher sediment organic matter, total car-
+
+bon, total nitrogen and total phosphorus than the control 
+
+site; reported cage -site TP and total carbon were approxi-
+
+mately 2.6 -fold and 1.4 -fold the control values, respective-
+
+ly. This demonstrates that local benthic effects can be pro-
+
+nounced even when a reservoir remains sufficiently mixed 
+
+to  disperse dissolved waste. It does not demonstrate an 
+
+equivalent impact in Borçka, where matching under -cage 
+
+sediment and reference samples were not collected in this 
+
+study. 
+
+Varol (2019) examined three trout farms in Keban Reser-
+
+voir, sampling water and sediment at graded distances 
+
+from cage margins and reference stations. Relatively minor 
+
+water -column differences were accompanied by sediment -
+
+chemistry gradients; a fish -free period was associated with 
+
+improved sediment conditions. This comparison is particu-
+
+larly instructive because it shows that weak immediate wa-
+
+ter -column signals should not be equated with absence of 
+
+local deposition and that fallowing may be a useful site -
+
+spec ific management option. Its effectiveness in Borçka 
+
+requires measurements of sediment organic carbon, total 
+
+P, sulfide, redox potential and macroinvertebrate assem-
+
+blages before and after a documented fallow period. 
+
+Suspended and deposited solids near cage sites can be 
+
+mapped using cage positions, bathymetry and current 
+
+measurements. Deposition modeling such as DEPOMOD 
+
+(Cromey et al., 2002) provides a methodological precedent, 
+
+although calibrated hydrodynamics and feed -waste inputs 
+
+would be needed for transfer to this reservoir. More broad-
+
+ly, rainbow trout escape, competition and disease transfer 
+
+to wild fish are biologically plausible risks in open systems, 
+
+yet no escapee counts, species -interaction data, genetic 
+
+anal yses or fish -health surveys are available for Borçka; 
+
+these aspects are therefore identified as ecological risks for 
+
+future research rather than measured outcomes. 
+
+The management implication is an integrated, catchment -
+
+to -cage monitoring program with a defined causal design. 
+
+First, collect simultaneous samples at upstream tributary 
+
+inputs, suitably distant reference locations, immediately 
+
+adjacent cage facilities and downstream reaches. Sampling 
+
+should span surface, cage depth and near -bottom layers, 
+
+with temperature –oxygen profiles during summer stratifi-
+
+cation and altered upstream dam -release conditions. Sec-
+
+ond, measure tributary discharges and municipal inputs so 
+
+th at source loads are expressed in kg N or P per unit time 
+
+rather than inferred from concentrations alone. Third, ob-
+
+tain audited cage locations, feed delivery, feeding practice, 
+
+FCR, feed P and fish harvest data to build a farm nutrient 
+
+mass balance. 
+
+Sediment sampling should be paired with cage -distance 
+
+transects, including redox potential, loss on igni-
+
+tion/organic matter, organic carbon, TP, TN, sulfide and 
+
+benthic macroinvertebrate indices. A seasonal monitoring 
+
+protocol and a cautious site -fallowing assessment would İnce & Verep  
+
+> J. Anatolian Environ. Anim. Sci. , 2026; 11: 1 –12 10 of 12
+
+test the hypothesis that localized deposition persists de-
+
+spite longitudinal reservoir flushing. Supporting work in 
+
+Kesikköprü and Keban indicates why sediment and water -
+
+column evidence should be jointly interpreted rather than 
+
+used interchangeably (Alpaslan & Pulatsü, 2008; Varol, 
+
+2019). 
+
+This study has several limitations: no validated flow -
+
+weighted phosphorus budget, no robust impact –control 
+
+station allocation, no replicated sediment or biological ob-
+
+servations, and incomplete documentation of laboratory 
+
+quality assurance for the original phosphorus records. 
+
+Consequently, the study should be regarded primarily as 
+
+an integrated baseline and hypothesis -generating assess-
+
+ment of potentially cumulative pressures in an intensively 
+
+used reservoir —not as a definitive causal estimate of cage -
+
+farm po llution or a complete, calibrated ecological carry-
+
+ing -capacity model. Its particular value for Artvin is to 
+
+identify measurements needed as reservoir fish farming 
+
+expands and water resources serve competing uses. 
+
+The Turkish and Eastern Black Sea production context 
+
+shows why reservoir aquaculture cannot be managed sole-
+
+ly as a pollution source, nor solely as a growth opportunity. 
+
+At the national scale, aquaculture generates a growing 
+
+share of aquatic food and export receipts, while Artvin res-
+
+ervoirs offer production opportunities in a region con-
+
+strained by mountainous terrain and limited agricultural 
+
+land. Nevertheless, licensed tonnage, realized annual har-
+
+vest, national exports and local gross sales are different in-
+
+dicators; combining them as if they represented the same 
+
+economic outcome would overstate the evidence. Any 
+
+cost –benefit assessment for Borçka should separately doc-
+
+ument farm -level value added, seasonal jobs, downstream 
+
+processing activity, water -use conflicts and the costs of nu-
+
+trient removal or ecological degradation. 
+
+The corrected phosphorus dataset indicates a reservoir -
+
+wide concern that requires management across several 
+
+sources. The highest mean total P was observed at A -6
+
+(0.280 mg P L⁻¹), while A -1 also showed an elevated mean 
+
+(0.195 mg P L⁻¹), making exclusive attribution to cages un-
+
+tenable. A sustainable development strategy must first 
+
+characterize the background catchment load and then es-
+
+timate incremental farm releases. The measured concen-
+
+tration comparison with 0.060 mg P L⁻¹ is a screening ex-
+
+ercise —not a vali dated legal ceiling or a fish -tonnage car-
+
+rying -capacity estimate. Thus, no additional licensed bio-
+
+mass should be scientifically justified on the basis of water 
+
+surface area or favorable oxygen observations alone. 
+
+A staged, evidence -led management program is recom-
+
+mended. In the first stage, the reservoir authority, local 
+
+administrations and farmers should establish an annually 
+
+updated georeferenced registry of cages, stocking biomass, 
+
+harvested tonnage, feed use, feed P concentration, actual 
+
+FCR, mortality, and discharge points. Simultaneous moni-
+
+toring should encompass the Hatila and Murgul tributar-
+
+ies, major settlement outfalls, non -farm reference stations, 
+
+near -cage locations and downstream stations, with dis-
+
+charge  measurements allowing nutrient concentrations to 
+
+be converted into mass fluxes. Monitoring should cover 
+
+seasonal temperature/oxygen profiles, orthophosphate and 
+
+total P, nitrogen species, chlorophyll -a, transparency and 
+
+suspended solids; analytical quality assurance and correct-
+
+ed monthly phosphorus records are prerequisites to infer-
+
+ence. 
+
+In the second stage, independently audited nutrient inputs 
+
+and outputs should be incorporated into a calibrated sea-
+
+sonal reservoir phosphorus budget that accounts for nor-
+
+mal and low -flow conditions, controlled releases from up-
+
+stream dams, sediment retention and internal recycling. 
+
+This enables separation of the catchment -derived baseline 
+
+from fish -farm contributions and quantitative evaluation 
+
+of alternative feed, FCR and stocking scenarios with un-
+
+certainty intervals. The reservoir -normal -water -level geo-
+
+met ric depth of 38.65 m should be used where appropriate, 
+
+but changing water level and hydrological residence time 
+
+should not be assumed constant. Spatially explicit sedi-
+
+ment sampling beneath and away from cages should estab-
+
+lish whether site rotation or fallowing would materially 
+
+reduce local deposition. 
+
+In the third stage, site -specific thresholds and adaptive 
+
+management triggers should be agreed before licensing 
+
+decisions. These could include nutrient load allocations 
+
+across external sources, seasonal restrictions during warm 
+
+or poorly flushed periods, verified feed efficiency and 
+
+stocking targets, inspection of cage anchoring and escape 
+
+prevention, and corrective action when sediment or oxy-
+
+gen monitoring indicates deterioration. Municipal 
+
+wastewater treatment, other point -source controls and 
+
+tributary ca tchment management are equally necessary to 
+
+prevent unfair allocation of the entire nutrient burden to 
+
+aquaculture. Management outcomes should be reviewed 
+
+annually using common ecological and economic indica-
+
+tors, allowing fish farming to create regional value without 
+
+eroding the reservoir ecosystem that supports production. 
+
+## 5 | Conclusions 
+
+The present study provides an integrated assessment of 
+
+water quality, nutrient enrichment and phosphorus -based 
+
+carrying -capacity constraints in Borçka Dam Lake, where 
+
+cage aquaculture operates alongside multiple watershed 
+
+activities. Monthly observations at seven stations between 
+
+February 2023 and January 2024 demonstrated marked 
+
+seasonal thermal variation and a spatially widespread 
+
+phosphorus signal. The total phosphorus station means 
+
+were above the selected comparison concentration of 0.060 İnce & Verep  
+
+> J. Anatolian Environ. Anim. Sci. , 2026; 11: 1 –12
+
+11 of 12 
+
+mg P L⁻¹ at all stations. These findings identify a need for 
+
+precautionary nutrient management, but exceedance of 
+
+this screening value alone does not establish a specific 
+
+trophic classification or quantify ecosystem damage. 
+
+An important conclusion is that nutrient enrichment can-
+
+not be attributed exclusively to cage aquaculture. The ele-
+
+vated total phosphorus concentration at the upstream A -1
+
+station, compared with several downstream locations, is 
+
+consistent with the possibility of substantial catchment -
+
+derived inputs before or alongside farm -related releases. 
+
+Municipal wastewater, settlements, tributaries and other 
+
+facilities are potential contributors, while uneaten feed and 
+
+fish excretion may add further local loads. Neverthe less, 
+
+concentration gradients cannot establish source -specific 
+
+mass contributions without paired discharge measure-
+
+ments, source inventories and a flow -weighted nutrient 
+
+budget. The appropriate management unit is therefore the 
+
+reservoir and its contributing catchment, rather than cage -
+
+farm sites considered in isolation. 
+
+The phosphorus -based carrying -capacity evaluation also 
+
+requires a clear distinction between observed concentra-
+
+tion, permissible nutrient loading and allowable annual 
+
+fish production. Using the reservoir volume (419 × 10⁶ m³) 
+
+and surface area (10.84 × 10⁶ m²), the calculated mean 
+
+depth at normal water level is approximately 38.65 m, ra-
+
+ther than the literature value of 48 m. The feed -
+
+phosphorus and feed -conversion -ratio scenarios demon-
+
+strate sensitivity of gross feed phosphorus inputs to farm-
+
+ing practices; ho wever, they do not yield a defensible max-
+
+imum production tonnage without verified annual in-
+
+flow/outflow, water renewal, phosphorus retention, back-
+
+ground nutrient inputs and fish phosphorus retention. 
+
+Thus, the reported reduction in production from approxi-
+
+mately 6,000 to 4,500 tonnes per year cannot by itself be in-
+
+terpreted as evidence of an ecological recovery. 
+
+For environmental management in Artvin's increasingly 
+
+utilized dam reservoirs, we recommend an integrated and 
+
+adaptive monitoring program combining (i) synchronized 
+
+tributary, municipal -discharge, reference, cage -adjacent 
+
+and downstream sampling; (ii) seasonal depth -resolved 
+
+temperature and dissolved oxygen profiles; (iii) measured 
+
+discharge and flow -weighted nitrogen and phosphorus 
+
+loads; (iv) verified farm feed use, feed composition, feed -
+
+conversion ratios and harvest inventories; and (v) sedi-
+
+ment chemist ry and benthic -community monitoring be-
+
+neath cages and at reference sites. Such observations 
+
+would permit separation of catchment and farm contribu-
+
+tions, testing of localized depositional effects and calcula-
+
+tion of transparent, uncertainty -bounded production sce-
+
+narios. Expansion decisions should be based on this cumu-
+
+lative load assessment rather than reservoir area or cage 
+
+density alone. 
+
+Finally, this study is a reservoir -wide baseline assessment 
+
+rather than a definitive apportionment of pollution 
+
+sources. The corrected phosphorus summary shows con-
+
+sistent TP and orthophosphate -P means and maxima at all 
+
+seven stations; the monthly series and exploratory statis-
+
+tics, which are based on the original thesis tables, should 
+
+be re -examined against the corrected laboratory records. A 
+
+defensible ecological capacity assessment further requires 
+
+independently validated discharge, sediment phosphorus 
+
+ret ention, watershed source loads and farm -related phos-
+
+phorus releases. 
+
+At the same time, aquaculture contributes to national sea-
+
+food supply, export activity and regional development. 
+
+Long -term viability in Borçka will therefore depend on in-
+
+tegrating independently measured economic benefits with 
+
+a catchment -scale nutrient budget, transparent licensing, 
+
+municipal discharge controls, farm -specific waste account-
+
+ing, and adaptive water -column and sediment monitoring. 
+
+Regional industry statistics describe the wider sector and 
+
+must not be interpreted as a measured economic effect of 
+
+this one -year water -quality survey. 
+
+## Declarations 
+
+Author contributions:  Both authors contributed jointly to the 
+
+conception, design, data analysis and writing of the study, and 
+
+read and approved the final manuscript. 
+
+Conflict of interest:  The authors declare that there is no conflict 
+
+of interest. 
+
+Ethics approval:  Not applicable. This study did not involve ani-
+
+mal experiments or human participants; therefore, ethics com-
+
+mittee approval was not required. 
+
+Use of artificial intelligence:  During the preparation of this 
+
+manuscript, the authors used ChatGPT (OpenAI) to assist with 
+
+language editing and improving readability. The authors re-
+
+viewed and edited all content and take full responsibility for the 
+
+content of the publication. 
+
+Note:  This study is derived from a master's thesis titled "A Study 
+
+on the Environmental Interaction of Aquaculture in the Artvin 
+
+Region: The Case of Borçka Dam Lake," conducted by Kenan İnce 
+
+in 2024 within the Fisheries Master's Program at the Graduate 
+
+School of Natural and Applied Sciences of Recep Tayyip Erdoğan 
+
+University. 
+
+## References    
+
+> Alpaslan, A., & Pulatsü, S. (2008). The effect of rainbow trout ( On-
+> corhynchus mykiss Walbaum, 1792) cage culture on sediment qual-
+> ity in Kesikköprü Reservoir, Turkey. Turkish Journal of Fisheries
+> and Aquatic Sciences, 8, 65 –70.
+> https://www.trjfas.org/abstract.php?id=591
+> Artvin Provincial Directorate of Agriculture and Forestry. (2025). In-
+> vestments continue in Deriner Reservoir. 14 February 2025.
+> https://artvin.tarimorman.gov.tr/Haber/778/Deriner -Barajinda -
+> Yatirimlar -Devam -Ediyor
+> Beveridge, M. C. M. (1984). Cage and pen fish farming: Carrying ca-
+> pacity models and environmental impact. FAO Fisheries Tech-
+> nical Paper No. 255. Food and Agriculture Organization.
+> Bilgin, A. (2015). Evaluation of Borçka Reservoir water quality by a
+> multivariate statistical method. Celal Bayar University Journal of
+> Science, 11(2). https://doi.org/10.18466/cbujos.81428 İnce & Verep
+> J. Anatolian Environ. Anim. Sci. , 2026; 11: 1 –12
+
+12 of 12 
+
+Buhan, E., & Yüzer, M. (2022). Ecological carrying capacity: Carrying 
+
+capacity estimation for Kılıçkaya Dam Lake using phosphorus 
+
+based loading model. Journal of Anatolian Environmental and 
+
+Animal Sciences, 7(3). 
+
+> https://dergipark.org.tr/tr/pub/jaes/article/1153542
+
+Buhan, E., Koçer, M. A. T., Polat, F., Dogan, H. M., Dirim, S., & 
+
+Neary, E. T. (2010). Almus Baraj Gölü Su Kalitesinin Alabalık 
+
+Yetiştiriciliği Açısından Değerlendirilmesi ve Taşıma Kapasitesin-
+
+in Tahmini. Journal of Agricultural Faculty of Gaziosmanpaşa 
+
+University, 2010(1), 57 –65. 
+
+> https://dergipark.org.tr/tr/pub/gopzfd/article/95962
+
+Carpenter, S. R. (2008). Phosphorus control is critical to mitigating 
+
+eutrophication. Proceedings of the National Academy of Sciences, 
+
+105(32), 11039 –11040. 
+
+> https://pmc.ncbi.nlm.nih.gov/articles/PMC2516213/
+
+Cromey, C. J., Nickell, T. D., & Black, K. D. (2002). DEPOMOD —
+
+modelling the deposition and biological effects of waste solids 
+
+from marine cage farms. Aquaculture, 214, 211 –239. 
+
+> https://doi.org/10.1016/S0044 -8486(02)00368 -X
+
+Dillon, P. J., & Rigler, F. H. (1974a). The phosphorus –chlorophyll re-
+
+lationship in lakes. Limnology and Oceanography, 19, 767 –773. 
+
+> https://doi.org/10.4319/lo.1974.19.5.0767
+
+Dillon, P. J., & Rigler, F. H. (1974b). A test of a simple nutrient budget 
+
+model predicting the phosphorus concentration in lake water. 
+
+Journal of the Fisheries Research Board of Canada, 31, 1771 –1778. 
+
+> https://hero.epa.gov/reference/761280/
+
+Holmer, M. (2010). Environmental issues of fish farming in offshore 
+
+waters: Perspectives, concerns and research needs. Aquaculture 
+
+Environment Interactions, 1, 57 –70. 
+
+> https://doi.org/10.3354/aei00007
+
+İnce, K. (2024). Artvin Bölgesi Kültür Balıkçılığı Çevresel Etkileşimi 
+
+Üzerine Bir Çalışma: Borçka Baraj Gölü Örneği. Master’s thesis, 
+
+Recep Tayyip Erdoğan University, Rize, Türkiye. 
+
+Islam, M. S. (2005). Nitrogen and phosphorus budget in coastal and 
+
+marine cage aquaculture and impacts of effluent loading on eco-
+
+system: Review and analysis towards model development. Marine 
+
+Pollution Bulletin, 50, 48 –61. 
+
+> https://doi.org/10.1016/j.marpolbul.2004.08.008
+
+Karaca, İ., & Pulatsü, S. (2003). The effect of rainbow trout ( On-
+
+corhynchus mykiss  Walbaum, 1792) cage culture on benthic 
+
+macrofauna in Kesikköprü Dam Lake. Turkish Journal of Veteri-
+
+nary and Animal Sciences, 27. 
+
+> https://journals.tubitak.gov.tr/veterinary/vol27/iss5/15/
+
+Karikari, A. Y., Asmah, R., Anku, W. W., et al. (2020). Heavy metal 
+
+concentrations and sediment quality of a cage farm on Lake Volta, 
+
+Ghana. Aquaculture Research, 51, 2041 –2051. 
+
+> https://doi.org/10.1111/are.14555
+
+Kashindye, B. B., Nsinda, P., Kayanda, R., Ngupula, G. W., Mashafi, 
+
+C. A., & Ezekiel, C. N. (2015). Environmental impacts of cage cul-
+
+ture in Lake Victoria: The case of Shirati Bay –Sota, Tanzania. 
+
+SpringerPlus, 4, 475.  https://doi.org/10.1186/s40064 -015 -1241 -y
+
+Ministry of Agriculture and Forestry. (2026). Fisheries exports 
+
+reached US$2.3 billion in 2025. General Directorate of Fisheries 
+
+and Aquaculture, 30 January 2026. 
+
+> https://www.tarimorman.gov.tr/BSGM/Haber/352/Bakan -Yumakli -
+> Su -Urunlerinde -23 -Milyar -Dolarlik -Ihracat -Rakamina -Ulastik
+
+Ozdemir, N., Demirak, A., & Keskin, F. (2014). Quality of water used 
+
+during cage cultivation of rainbow trout ( Oncorhynchus mykiss ) in 
+
+Bereket HES IV Dam Lake (Muğla, Turkey). Environmental Moni-
+
+toring and Assessment, 186, 8463 –8472. 
+
+> https://doi.org/10.1007/s10661 -014 -4030 -0
+
+Pulatsü, S. (2003). The application of a phosphorus budget model es-
+
+timating the carrying capacity of Kesikköprü Dam Lake. Turkish 
+
+Journal of Veterinary and Animal Sciences, 27, 1127 –1130. 
+
+> https://journals.tubitak.gov.tr/veterinary/vol27/iss5/13/
+
+Pulatsü, S., Karaca, İ., & Akçora, A. (2003). The effects of cage culture 
+
+of rainbow trout  Oncorhynchus mykiss  on water physico -chemical 
+
+parameters in Kesikköprü Dam Lake, Ankara. Journal of Agricul-
+
+tural Sciences, 9(1). 
+
+> https://dergipark.org.tr/en/pub/ankutbd/article/861736
+
+Schindler, D. W., Hecky, R. E., Findlay, D. L., et al. (2008). Eutrophi-
+
+cation of lakes cannot be controlled by reducing nitrogen input: 
+
+Results of a 37 -year whole -ecosystem experiment. Proceedings of 
+
+the National Academy of Sciences, 105, 11254 –11258. 
+
+> https://doi.org/10.1073/pnas.0805108105
+
+Smith, V. H., & Schindler, D. W. (2009). Eutrophication science: 
+
+Where do we go from here? Trends in Ecology & Evolution, 24, 
+
+201 –207.  https://doi.org/10.1016/j.tree.2008.11.009 
+
+Trabzon Provincial Directorate of Agriculture and Forestry. (2025). 
+
+Turkish salmon and sea bass production. 14 January 2025. 
+
+> https://trabzon.tarimorman.gov.tr/Sayfalar/Detay.aspx?TermId=edd3e
+> bad -7b98 -490d -a10a -55785a9924e2&TermSetId=79f2f663 -7aec -4bc1 -
+> b40a -56e75866bfb3&TermStoreId=368e785b -af33 -487d -a98d -
+> c11d5495130b&UrlSuffix=919%2FTurk -Somonu -Ve -Levrek -Uretimi
+
+Trabzon Provincial Directorate of Agriculture and Forestry. (2026). 
+
+Aquaculture and animal production unit report, 5 May 2026. 
+
+> https://trabzon.tarimorman.gov.tr/Sayfalar/GormeEngellilerDetay.asp
+> x?Liste=Haber&OgeId=1064
+
+Turkish Statistical Institute (TurkStat). (2025). Fisheries statistics, 
+
+2024. Official statistical bulletin, 4 June 2025. 
+
+> https://veriportali.tuik.gov.tr/tr/press/54193
+
+Turkish Statistical Institute (TurkStat). (2026). Fisheries statistics, 
+
+2025. Official statistical bulletin, 4 June 2026. 
+
+> https://veriportali.tuik.gov.tr/tr/press/58013/metadata
+
+Varol, M. (2019). Impacts of cage fish farms in a large reservoir on wa-
+
+ter and sediment chemistry. Environmental Pollution, 252, 1448 –
+
+1454.  https://doi.org/10.1016/j.envpol.2019.06.090 
+
+Venturoti, G. P., Veronez, A. C., Salla, R. V., & Gomes, L. C. (2015). 
+
+Variation of limnological parameters in a tropical lake used for ti-
+
+lapia cage farming. Aquaculture Reports, 2, 152 –157. 
+
+> https://doi.org/10.1016/j.aqrep.2015.09.006
+
+Vollenweider, R. A. (1976). Advances in defining critical loading lev-
+
+els for phosphorus in lake eutrophication. Memorie dell'Istituto 
+
+Italiano di Idrobiologia, 33, 53 –83. 
+
+Sustainable Development Goals

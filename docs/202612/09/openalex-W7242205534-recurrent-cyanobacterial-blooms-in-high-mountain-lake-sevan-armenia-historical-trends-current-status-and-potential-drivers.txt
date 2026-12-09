@@ -1,0 +1,1200 @@
+Title: Recurrent Cyanobacterial Blooms in High-Mountain Lake Sevan (Armenia): Historical Trends, Current Status, and Potential Drivers
+
+URL Source: https://www.mdpi.com/2673-9917/5/4/53/pdf
+
+Final URL: https://mdpi-res.com/d_attachment/hydrobiology/hydrobiology-05-00053/article_deploy/hydrobiology-05-00053.pdf?version=1796198165
+
+Published Time: Wed, 02 Dec 2026 07:56:05 GMT
+
+Number of Pages: 26
+
+Markdown Content:
+Academic Editor: Dae-Yeol Bae   
+
+> Received: 31 October 2026
+> Revised: 27 November 2026
+> Accepted: 28 November 2026
+> Published: 2 December 2026
+> Copyright: © 2026 by the authors. Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license .
+
+Article 
+
+# Recurrent Cyanobacterial Blooms in High-Mountain Lake Sevan (Armenia): Historical Trends, Current Status, and Potential Drivers 
+
+Gor Gevorgyan 1 , Anahit Hovsepyan 1 , *, Armine Hayrapetyan 1 , Narek Tarasyan 1 , Anita Varagyan 1 ,Pargev Gharibyan 1 , Karen Huruntz 2 , Karsten Rinke 3 , 4 , Martin Schultze 3 and Termine Khachikyan 1 
+
+> 1
+
+Scientific Center of Zoology and Hydroecology, Yerevan 0014, Armenia; gor.gevorgyan@sczhe.sci.am (G.G.); armine.hayrapetyan@sczhe.sci.am (A.H.); tarasyan16@gmail.com (N.T.); anita.varagyan@sczhe.sci.am (A.V.); pargev.gharibyan@sczhe.sci.am (P.G.); termine.khachikyan@sczhe.sci.am (T.K.)  
+
+> 2
+
+Department of Biology, Yerevan State University, Yerevan 0025, Armenia; k.k.huruntz@ysu.am  
+
+> 3
+
+Helmholtz-Centre for Environmental Research—UFZ, 39114 Magdeburg, Germany; karsten.rinke@ufz.de (K.R.); martin.schultze@ufz.de (M.S.)  
+
+> 4
+
+Faculty of Environment and Natural Sciences, Brandenburg University of Technology, 03013 Cottbus, Germany 
+
+* Correspondence: anahit1703@gmail.com 
+
+Abstract 
+
+Lake Sevan, a large high-mountain lake in Armenia, has undergone major hydrological and trophic changes over the past century, but the long-term development and contem -
+
+porary controls of its occasionally occurring cyanobacterial blooms remain incompletely understood. We combined historical records (1947–2018) with monthly field observa -
+
+tions (April 2020–March 2023), Sentinel-2-derived normalized difference chlorophyll index (NDCI; June–August 2018–2022), sedimentary akinete counts, a sediment recruitment experiment, and a short-term bloom-water incubation assay. Historical evidence shows that recurrent blooms of  Anabaena  (now  Dolichospermum ) became established during eu -
+
+trophication in the 1960s–1970s; published bloom records became sparse thereafter, and blooms have recurred frequently since 2018. Major blooms in July 2020 and July 2022 were dominated by diazotrophic  Dolichospermum flos-aquae , which reached 198.3  × 10 6 cells L −1 in Big Sevan in 2022, comparable to the highest historical count (212.5  × 10 6 cells L −1 in 1968). NO 3 − -N concentrations were lower and soluble reactive phosphorus (SRP) concentrations were higher during both blooms than in July 2021, when no major bloom developed despite similar or higher temperatures; during that period, NO 3 − -N concentrations peaked, and SRP concentrations were among their lowest. Molar ratios of dissolved inorganic nitrogen to SRP were lower during both bloom events than in July 2021, consistent with the hypothesis that these nutrient conditions may have favored diazotrophic  Dolichospermum . The absence of a major bloom in 2021 was further supported by Sentinel-2 observations throughout June–August, which showed no pronounced NDCI elevations comparable to those observed during the 2020 and 2022 blooms. NDCI showed broad increases during the 2020 and 2022 blooms and similar summer increases in 2018 and 2019, with marked spatial heterogeneity and higher values mainly in Big Sevan. Akinetes were present at both investigated sediment stations (Big Sevan: 478–506; Small Sevan: 240–309 akinetes g −1 wet weight), and viable 
+
+Dolichospermum  and  Aphanizomenon  developed from sediment mainly under light, with lower yields in diluted lake water with reduced nutrient concentrations. In bloom-water incubations, optical density increased more rapidly and reached higher values at higher temperatures (21 °C and 25 °C), but also declined more rapidly, whereas it persisted longer at 14 °C; it did not increase in continuous darkness and declined markedly during the first four days. Neither warm conditions nor a sedimentary seed bank alone explained bloom occurrence; the balance of nitrogen and phosphorus during bloom development best 
+
+Hydrobiology 2026 , 5, 53 https://doi.org/10.3390/hydrobiology5040053 Hydrobiology 2026 , 5, 53 2 of 26 
+
+distinguished bloom years from the non-bloom year and warrants direct tests of nutrient limitation and N 2 fixation. Our study also demonstrates the benefits of combining multiple sources of information to explain sudden ecosystem shifts, such as cyanobacterial blooms. 
+
+Keywords:  Lake Sevan; cyanobacterial blooms;  Dolichospermum ; akinetes; nutrient dynamics; water temperature; eutrophication 
+
+# 1.  Introduction 
+
+Cyanobacterial blooms have become a major concern in freshwater, brackish, and coastal ecosystems worldwide [ 1,2]. Their development is often closely linked to eutrophi -
+
+cation caused by excessive nutrient inputs, particularly phosphorus and nitrogen [ 3]. How -
+
+ever, nutrients alone do not determine whether blooms develop. Cyanobacterial growth and dominance are shaped by the combined effects of physical, chemical, and biological conditions, including temperature, light availability, water-column stability, hydrology, and interactions with other organisms [ 4–6]. Some cyanobacteria can regulate their buoyancy with gas vesicles, fix atmospheric nitrogen, or form resting stages, traits that allow them to form extensive surface accumulations and to persist and become dominant under a range of environmental conditions. Such blooms can alter aquatic food webs, reduce water quality, and affect the ecological functioning and use of lakes and reservoirs [ 4,7]. Some bloom-forming taxa also produce toxins, such as microcystins, which can threaten human and animal health [ 3,7]. 
+
+Although cyanobacterial blooms have been reported for more than a century, their increasing occurrence and severity in many aquatic ecosystems have attracted growing attention in recent decades [ 4,6,8]. Reductions in external nutrient inputs do not necessarily result in a rapid ecological response, as internal nutrient loading and ecosystem hysteresis can delay recovery [ 9]. Some lakes recover following long-term restoration measures, whereas others continue to experience cyanobacterial blooms or show signs of renewed eutrophication [ 10 ]. Even in oligotrophic lakes, cyanobacterial blooms have been observed increasingly in recent years [ 11 ]. Climate warming may further favor cyanobacteria through higher water temperatures and longer, more stable stratification [ 12 ]. 
+
+Among bloom-forming cyanobacteria, members of the order Nostocales, such as 
+
+Dolichospermum , have traits that strongly influence when and where blooms develop. These diazotrophic taxa can fix atmospheric N 2 in specialized cells (heterocysts), which may provide a competitive advantage when dissolved inorganic nitrogen (DIN) is scarce relative to soluble reactive phosphorus (SRP) [ 13 ]. Low ratios of DIN:SRP are therefore expected to favor these taxa over non-diazotrophic phytoplankton, although N 2 fixation is energetically costly. They also form akinetes, resting cells that settle to the sediments, survive unfavorable periods, and can germinate when conditions improve, potentially providing an inoculum for subsequent blooms [ 14 ,15 ]. Sedimentary akinete pools can therefore contribute to the persistence and seasonal recurrence of cyanobacterial populations [ 15 ]. Germination of akinetes and recruitment from cyanobacterial resting stages more generally are influenced by environmental factors, including temperature, light, and nutrient availability [ 14 –17 ]. 
+
+High-mountain lakes are sensitive to environmental change and can serve as indicators of changes in aquatic ecosystem conditions [ 18 ]. In monomictic lakes, seasonal thermal stratification can promote bottom-water oxygen depletion and internal phosphorus loading from sediments, potentially contributing to the persistence of eutrophic conditions [ 19 ]. 
+
+Lake Sevan in Armenia is a striking example of a large lake that has undergone ma -
+
+jor human-induced changes over the past century, including recurrent but non-persistent cyanobacterial blooms. It is the largest freshwater body in the Caucasus region and one of    
+
+> https://doi.org/10.3390/hydrobiology5040053 Hydrobiology 2026 ,5, 53 3 of 26
+
+the world’s largest high-mountain freshwater lakes. Lake Sevan is an important national resource for irrigation, fisheries, hydropower, recreation, and tourism and has considerable ecological, economic, and cultural importance [ 20 ]. During the twentieth century, however, the lake underwent profound hydrological changes. Large-scale water extraction for energy production and agriculture, beginning in the 1930s, lowered the water level by approxi -
+
+mately 19 m. At the same time, increasing human activity within the catchment contributed to nutrient inputs and eutrophication. The drawdown reduced the lake’s volume and is thought to have altered mixing and near-bottom oxygen conditions, which control nutrient release from sediments [ 21 ,22 ]. Sedimentary nutrients may thus contribute to the persis -
+
+tence of eutrophic conditions, as Dadi et al. [ 23 ] identified a substantial potentially mobile phosphorus pool in Lake Sevan sediments. In addition, air and water temperatures in the Lake Sevan basin have increased over recent decades [ 24 ], and longer, more stable summer stratification is projected under future climatic conditions [ 25 ]. 
+
+From the 1980s onward, efforts were made to halt or even reverse the decline in water volume, including reductions in water withdrawal and the diversion of additional water into Lake Sevan through the Arpa–Sevan tunnel. These measures have raised the lake level by approximately 4 m, but they have not resolved problems such as eutrophication [ 26 ] or hypolimnetic oxygen depletion [ 27 ]. Published records of cyanobacterial blooms became sparse after the 1970s, and it is unclear whether this reflects fewer blooms or less monitoring. In recent years, Lake Sevan has again shown signs of eutrophication, accompanied by changes in phytoplankton composition and the development of pronounced cyanobacterial blooms during summer [ 26 ,28 –30 ]. During a bloom in 2018, microcystins were detected in the phytoplankton [ 26 ]. These recent blooms raise the question of whether they represent a new phenomenon or the latest stage of a much longer ecological transition in the lake. 
+
+Although Lake Sevan has undergone considerable ecological change over the past century, the long-term history of its cyanobacterial blooms has not yet been brought to -
+
+gether into a single, coherent record. Previous studies have documented phytoplankton and ecological conditions during different periods, e.g., refs. [ 30 –36 ], but these observations are distributed across different periods and sources, including publications in Russian or Armenian, and have not been systematically synthesized. Consequently, an integrated understanding of the historical development of cyanobacterial blooms in Lake Sevan, in -
+
+cluding changes in their occurrence and taxonomic composition and their relationship to the lake’s broader environmental history, remains limited. Because cyanobacterial blooms are often spatially heterogeneous, satellite remote sensing is increasingly used alongside field observations to characterize their spatial distribution across lakes [ 37 ,38 ], but the spatial extent of recent blooms across Lake Sevan remains poorly characterized [ 39 ]. It is also unknown what controls the recent blooms: whether bloom years differ from non-bloom years in nitrogen and phosphorus availability, whether the lake’s sediments hold a viable akinete pool (to our knowledge, not previously reported for Lake Sevan), and how light and temperature affect recruitment and bloom development. 
+
+Here, we combine historical records with field observations, satellite data, and experi -
+
+ments to reconstruct the development of cyanobacterial blooms in Lake Sevan and to assess the factors associated with their recent recurrence. By integrating these lines of evidence, we aim to develop a multifactor framework for understanding the recurrence of cyanobacterial blooms in the lake. 
+
+# 2.  Materials and Methods 
+
+2
+
+.1
+
+. Study Area and Sampling 
+
+Lake Sevan is located in eastern Armenia at an elevation of approximately 1900 m above sea level and consists of two subbasins (Figure  1): Small Sevan, covering about 338 km 2 with    
+
+> https://doi.org/10.3390/hydrobiology5040053 Hydrobiology 2026 ,5, 53 4 of 26
+
+a maximum depth of 80 m, and the larger but shallower Big Sevan, covering about 939 km 2
+
+with a maximum depth of 30 m. The Lake Sevan basin has a continental mountain-steppe climate, with mean annual temperatures ranging from approximately –2.3 °C to 6.4 °C and annual precipitation from about 386 to 857 mm, varying mainly according to altitude [ 40 ]. Lake Sevan is monomictic: thermal stratification develops in late spring to early summer (May–June), and the water column mixes from late autumn to late spring (November–May), with only weak inverse stratification in winter (December–February) [ 25 ,27 ].  
+
+> Figure 1. Bathymetric map of Lake Sevan showing the locations of the sampling stations (SS and SS1 in Small Sevan; BS in Big Sevan). The inset shows the location of Lake Sevan within the South Caucasus.
+
+Contemporary conditions were investigated through field sampling conducted between April 2020 and March 2023. Field sampling and in situ measurements were carried out using a research vessel (Yaroslavets RM-376, Yaroslavl Shipyard, Yaroslavl, USSR). 
+
+From April 2020 to March 2021, water for phytoplankton and nutrient analyses was collected monthly from a depth of 0.5 m at two stations: SS, at the deepest point of Small Sevan, and BS, at the deepest point of Big Sevan (Figure  1, Table  1), with two exceptions. Sampling was not conducted in June 2020 due to COVID-19 restrictions. In July 2020, surface-water samples were collected instead. From April 2021 to March 2023, sampling was conducted monthly in surface waters at three stations, including an additional station in Small Sevan near a fish farm (SS1) (Figure  1, Table  1). Samples from a depth of 0.5 m were collected using a Molchanov bathometer (GR-18, Gidrometpribor, Moscow, Russia), whereas surface-water samples were collected using a bucket attached to a rope. All samples collected during the major cyanobacterial blooms in July 2020 and July 2022 were obtained from the water surface, as were the July 2021 samples used for comparison. Scum samples were not included in the quantitative dataset presented in this study. The samples intended for phytoplankton identification and quantification were preserved with 40% formaldehyde solution to obtain a final concentration of 1%.     
+
+> https://doi.org/10.3390/hydrobiology5040053 Hydrobiology 2026 ,5, 53 5 of 26
+> Table 1. Location and geographic coordinates of the sampling stations in Lake Sevan.
+
+Station  Location  Latitude (N)  Longitude (E) 
+
+SS  Deepest site in Small Sevan  40°36 ′8.16″  45°3 ′32.64″ 
+
+SS1  Near fish farm in Small Sevan  40°28 ′0.40″  45°6 ′23.10″ 
+
+BS  Deepest site in Big Sevan  40°22 ′21.0″  45°22 ′42.30″ 
+
+During each sampling event, surface-water (0–0.5 m) temperature (T) was measured using a multiparameter sonde equipped with a temperature sensor (EXO3, YSI Incorpo -
+
+rated, Yellow Springs, OH, USA). Phytoplankton and cyanobacterial chlorophyll-a (chl-a) concentrations were also measured on board by in vivo fluorescence in a black plastic bucket using a portable fluorometer (AlgaeTorch, bbe Moldaenke, Schwentinental, Germany). 
+
+Surface sediments for akinete quantification and the recruitment experiment (for details, see below) were collected in March 2021 from the SS and BS stations using a Van Veen grab sampler (SG-400, Itera, St. Petersburg, Russia). Sediments were transferred to black plastic zip bags and maintained at 4–8 °C in cool boxes until further processing. Sediment sampling for akinete quantification was repeated at the same stations in March 2022 using the same procedure. For the recruitment experiment, water immediately overlying the sediment was also collected in March 2021 using a Molchanov bathometer (GR-18, Gidrometpribor, Moscow, Russia). 
+
+A separate surface-water sample was collected in July 2022 to investigate the growth response of bloom-forming cyanobacteria to different temperature and light conditions (for details, see below). The sample was taken from a location where a cyanobacterial bloom was visually observed to be at an early stage of development, with phytoplankton and cyanobac -
+
+terial chl-a concentrations of 7.4 and 6.9  μg L −1 , respectively, measured fluorometrically (AlgaeTorch, bbe Moldaenke, Schwentinental, Germany). 
+
+2
+
+.2
+
+. Historical Records 
+
+To reconstruct the historical occurrence of cyanobacteria in Lake Sevan, we compiled published records of phytoplankton composition, cyanobacterial abundance, chl-a con -
+
+centrations, and bloom observations from 1947 to 2018 [ 26 ,29 –32 ,34 –36 ,40 –43 ]. Sources were identified from the available scientific literature, including publications in Armenian, Russian, and English. Records were included when they provided quantitative or qual -
+
+itative information on cyanobacterial occurrence or phytoplankton composition in Lake Sevan and contained sufficient information to assign the observation to a sampling period and a subbasin. For each record, we extracted the date, subbasin, reported variable (cell abundance, share of annual biomass, chl-a), dominant taxa, and sampling depth. 
+
+2
+
+.3
+
+. Phytoplankton and Nutrient Analyses 
+
+Preserved phytoplankton samples were concentrated using the sedimentation method [ 44 ]and identified microscopically (Micromed 2, 3–20 ×, St. Petersburg, Russia) to the lowest possible taxonomic level using standard freshwater identification keys [ 45 –49 ]. Cell counts were performed in a cell counting chamber (Nageotte type, MTPK-LOMO, St. Petersburg, Russia) under the same microscope. 
+
+Water samples were filtered through 0.45-μm cellulose acetate filters (MFAS-OS-2, CJSC STC Vladipor, Vladimir, Russia) prior to nutrient analyses. Concentrations of NO 3 − , NH 4 + ,and SRP in surface-water samples (July 2020 and April 2021–March 2023) were determined spectrophotometrically (DR3900, Hach Company, Loveland, CO, USA), following standard analytical procedures as described in the respective instrumental methods [ 50 ]. 
+
+NO 3 − , NH 4 + , and SRP concentrations in samples collected at 0.5 m depth (April 2020–March 2021, except July 2020) were analyzed by the Environmental Monitoring and    
+
+> https://doi.org/10.3390/hydrobiology5040053 Hydrobiology 2026 ,5, 53 6 of 26
+
+Information Center of the Ministry of Environment of the Republic of Armenia accord -
+
+ing to AST ISO 10304-1:2015, GOST 33045:2014, and ISO 6878:2004, respectively [ 51 –53 ]. Concentrations of NH 4 + and SRP were determined spectrophotometrically (Specord 210 Plus, Analytik Jena, Jena, Germany), while NO 3 − was quantified by ion chromatography (940 Professional IC Vario, Metrohm AG, Herisau, Switzerland). The analytical limits of the methods used to determine nutrient concentrations are summarized in Table  2 [51 –56 ]. For graphical presentation, nutrient concentrations below the corresponding analytical limits were represented by half of the respective analytical limits.  
+
+> Table 2. Analytical limits of methods used to determine nutrient concentrations in Lake Sevan.
+
+Nutrient  Instrument  Analytical Method 
+
+Analytical Limit (mg L −1 ) Measurement Period  Sampling Depth (m) 
+
+NO 3 − -N 
+
+Metrohm 940 Professional IC Vario 
+
+AST ISO 10304-1:2015  0.011 
+
+April 2020–March 2021, except July 2020  0.5 
+
+NH 4 + -N  SPECORD 210 Plus 
+
+GOST 33045:2014  0.0023 
+
+SRP (PO 4 3− -P)  ISO 6878:2004  0.016 
+
+NO 3 − -N 
+
+Hach DR3900 
+
+Cadmium reduction, Method 8192 
+
+0.01 
+
+July 2020 and April 2021–March 2023  Surface 
+
+NH 4 + -N  Nessler, Method 8038  0.02 
+
+SRP (PO 4 3− -P)  Ascorbic acid, Method 8048  0.01 
+
+DIN was calculated as the sum of NO 3 − -N and NH 4 + -N concentrations. DIN:SRP ratios were calculated on a molar basis using the molar concentrations of DIN and SRP. 
+
+2
+
+.4
+
+. Akinete Quantification and Recruitment Experiment 
+
+For akinete quantification, 3 g of sediment (wet weight) from each sample was mixed with 12 mL of a sucrose density gradient of about 1.29 g cm −3 , prepared as a 77%  w/v
+
+solution, in a centrifuge tube and shaken vigorously to disperse the sediment. The sus -
+
+pension was centrifuged at 5000 rpm for 15 min (EBA 20, Hettich, Tuttlingen, Germany), so mineral particles formed a pellet while the less dense akinetes remained in the super -
+
+natant. The supernatant was filtered under gentle vacuum through a 0.8-μm polycarbonate filter (Nuclepore, Whatman, Maidstone, UK), and the akinetes retained on the filter were washed off into 5 mL of 2% formaldehyde solution by vortexing, which also preserved them. Akinetes in this suspension were identified microscopically (Micromed 2, 3–20 ×,St. Petersburg, Russia) and counted in a cell counting chamber (Nageotte type, MTPK-LOMO, St. Petersburg, Russia). 
+
+To test whether viable cyanobacteria could develop from the sediment (akinete germi -
+
+nation and subsequent growth), 3 g of sediment (wet weight) was placed in 120-mL plastic containers and filled with 100 mL of lake water filtered through 0.2-μm polycarbonate filters (Nuclepore track-etched membranes, Whatman, Maidstone, UK) to remove cyanobacteria. Experimental samples were incubated for 28 days at 22 °C in incubators (H2200-HC, Bench -
+
+mark Scientific, Sayreville, NJ, USA). This temperature, which is close to summer surface water temperatures in Lake Sevan [ 24 ], was chosen to test recruitment potential rather than to reproduce conditions at the sediment surface. Four treatments were used, each in triplicate: lake water under a 14 h light: 10 h dark cycle; 10-fold diluted lake water under    
+
+> https://doi.org/10.3390/hydrobiology5040053 Hydrobiology 2026 ,5, 53 7 of 26
+
+a 14 h light: 10 h dark cycle; lake water under continuous darkness; and 10-fold diluted lake water under continuous darkness. Lake water was diluted with distilled water for the diluted treatments to reduce nutrient concentrations. Incubators used for dark treatments were made opaque to prevent external light penetration, whereas illumination in the light treatments was provided by internal 4-W LEDs. The containers were periodically inverted to resuspend the sediment. 
+
+After 28 days, cyanobacteria were concentrated onto 0.2-μm polycarbonate filters (Nuclepore track-etched membranes, Whatman, Maidstone, UK), resuspended in distilled water, and preserved in formaldehyde at a final concentration of 2%. Cyanobacteria were identified microscopically (Micromed 2, 3–20 ×, St. Petersburg, Russia) and quantified using a cell counting chamber (Nageotte type, MTPK-LOMO, St. Petersburg, Russia). 
+
+2
+
+.5
+
+. Bloom-Water Incubation 
+
+Surface water collected during the early stage of the July 2022 cyanobacterial bloom was transferred to plastic containers and incubated for 16 days under four temperature– light treatments, each performed in triplicate: 25 °C under a light–dark cycle; 25 °C under continuous darkness; 21 °C under a light–dark cycle; and 14 °C under a light–dark cycle. Temperature was maintained using incubators (H2200-HC, Benchmark Scientific, Sayreville, NJ, USA). The continuous-dark treatment was protected from external light, whereas the remaining treatments were exposed to natural room light and darkness. 
+
+Cyanobacterial bloom development was monitored every two days by measuring optical density (OD) using a spectrophotometer (DV-8200, Drawell Scientific, Chongqing, China). OD was measured at 565, 680, and 750 nm to characterize complementary changes in pigment-associated absorbance and light scattering by suspended bloom material. OD at 565 nm was used to monitor general changes in suspension optical density, whereas OD at 680 nm reflected optical changes in the spectral region associated with chl-a absorption. OD at 750 nm was used to characterize changes primarily associated with light scattering by suspended material. 
+
+2
+
+.6
+
+. Satellite-Based Analysis of Bloom Spatial Patterns 
+
+The normalized difference chlorophyll index (NDCI) was applied to investigate the spatial and temporal variability of chl-a-related spectral signals in Lake Sevan and to char -
+
+acterize phytoplankton bloom conditions. Originally proposed by Mishra and Mishra [ 57 ], NDCI combines the chl-a absorption feature in the red region with the reflectance peak in the red-edge region, whose magnitude increases with chl-a, providing a useful spectral indicator of chl-a variability in productive inland waters. The applicability of Sentinel-2-derived NDCI for monitoring chl-a concentrations in lakes has also been evaluated by Salls et al. [ 58 ]. 
+
+Sentinel-2 MSI Level-2A surface reflectance imagery was obtained from the harmonized Sentinel-2 collection (COPERNICUS/S2_SR_HARMONIZED) [ 59 ] and processed using Google Earth Engine (GEE) [ 60 ]. Pixels affected by clouds and cloud shadows were masked using the scene classification layer (SCL). Pixels classified as no data (SCL = 0), saturated or defective (1), cloud shadows (3), medium- and high-probability clouds (8–9), thin cirrus (10), and snow or ice (11) were excluded. Where overlapping Sentinel-2 granules were available for the same date, cloud-cover information was also considered during image mosaicking. A vector-based lake boundary was used to restrict the analysis to Lake Sevan and to exclude the surrounding terrestrial areas. 
+
+Satellite image selection considered cloud-free coverage over Lake Sevan and the suitability of observations for illustrating bloom development. For the July 2020 bloom, the image acquired on the field sampling date (15 July) was affected by substantial cloud cover;    
+
+> https://doi.org/10.3390/hydrobiology5040053 Hydrobiology 2026 ,5, 53 8 of 26
+
+therefore, an observation from 20 July was selected. For the July 2022 bloom, two suitable images acquired on 15 and 20 July, one and six days after field sampling, respectively, are presented for comparison in the Supplementary Materials (Figure S1). The 15 July image provides a closer temporal correspondence with field observations, whereas the 20 July image, retained in the main manuscript, illustrates the more pronounced spatial pattern of elevated NDCI observed later during the bloom period. Both images are displayed using the same NDCI color scale to facilitate direct visual comparison and improve transparency in image selection. Sentinel-2 NDCI images acquired during June–August 2021 are provided in the Supplementary Materials (Figure S2) to complement field observations during the non-bloom year. NDCI was calculated from the surface reflectance of Sentinel-2 Band 5 (red-edge, 705 nm) and Band 4 (red, 665 nm) as follows: 
+
+NDCI  = ρB5 − ρB4
+
+ρB5 + ρB4
+
+where  ρB5 and  ρB4 are the surface reflectance values of Bands 5 and 4, respectively. Since Band 5 has a native spatial resolution of 20 m and Band 4 has a native resolution of 10 m, the NDCI outputs were generated at a 20 m spatial resolution, with the band data aligned to the output grid during processing. 
+
+Field observations were used to confirm the occurrence and taxonomic composition of cyanobacterial blooms in 2020 and 2022. For these years, satellite images corresponding to field-confirmed bloom periods were selected, together with images representing non-bloom conditions for comparison. For 2018, the interpretation of satellite observations was supported by previously published field data [ 26 ]. Sentinel-2 imagery was examined throughout June–August in both 2019 and 2021 to assess phytoplankton bloom-related signals, given the absence of field observations in 2019 and the absence of a major bloom during field sampling in 2021. In 2019, the representative image dated 1 July was selected based on elevated NDCI values, as corresponding field observations were unavailable. In 2021, the satellite assessment was used to investigate potential bloom development between monthly field sampling dates. 
+
+To ensure consistent visual comparison, all NDCI maps were displayed using the same continuous color scale ranging from  −0.25 to 1.00. These limits were used for visualization purposes only and were not interpreted as thresholds defining bloom intensity. As no site-specific calibration between NDCI and in situ chl-a concentrations was performed, NDCI values were interpreted as relative indicators of chl-a-related variability rather than as direct estimates of chl-a concentration. 
+
+OriginPro (ver. 2026, OriginLab Corporation, Northampton, MA, USA) and Excel (ver. 2019, Microsoft Corporation, Redmond, WA, USA) were used for the preparation of graphs, while Excel was also used for the preparation of tables. The bathymetric map was prepared using QGIS (ver. 3.34, QGIS Development Team, Zürich, Switzerland), based on the bathymetric contours reported by Kireev [ 61 ]. The depth values of the contours were adjusted to account for the change in Lake Sevan’s water level since the original bathymetric survey. 
+
+# 3.  Results 
+
+3
+
+.1
+
+. Historical Development of Cyanobacterial Blooms in Lake Sevan 
+
+Historical records show a pronounced shift in the phytoplankton community of Lake Sevan during the twentieth century. In 1947, during the early stage of lake-level lowering, phytoplankton was quantitatively dominated by diatoms, which accounted for 71% of the average annual biomass, followed by green algae (25%), whereas cyanobacteria represented only 3%. Among cyanobacteria,  Aphanothece clathrata  was the dominant species during this    
+
+> https://doi.org/10.3390/hydrobiology5040053 Hydrobiology 2026 ,5, 53 9 of 26
+
+period [ 32 ]. This situation changed considerably over the following decades as eutrophica -
+
+tion intensified. By 1971, cyanobacteria had become the dominant phytoplankton group, accounting for 45% of the average annual biomass [ 42 ]. This shift was accompanied by the development of massive cyanobacterial blooms during the 1960s and 1970s [ 33 ,62 –64 ]. 
+
+The first recorded cyanobacterial bloom in Lake Sevan occurred in October 1964 and was associated with the rapid proliferation of  Anabaena  (now  Dolichospermum ) flos-aquae ,which reached an abundance of up to 7  × 10 6 cells L −1 in surface water (Table  3) and was recorded in the lake for the first time [ 33 ]. In the following year,  Anabaena lemmermannii  was also recorded for the first time, and both species subsequently formed blooms at different times between July and September in different years [ 33 ,62 –64 ] (Table  3). Historical abun -
+
+dance records show that these bloom-forming cyanobacteria were repeatedly present in both Small and Big Sevan between 1965 and 1972, although their abundance varied considerably among sampling dates and between the two subbasins (Table  3). The highest abundance was recorded in August 1968, when  Anabaena  abundance reached 212.5  × 10 6 cells L −1 in surface water of Small Sevan [ 62 ].  A
+
+. flos-aquae  and  A
+
+. lemmermannii  remained the principal bloom-forming species throughout this period (Table  3). While cyanobacterial blooms prior to 1973 were primarily associated with species of the genus  Anabaena , the mass development of other nitrogen-fixing cyanobacterial genera, including  Nodularia  and  Aphanizomenon , was also reported during 1973–1975, although quantitative data were largely unavailable [ 64 ]. 
+
+Another notable bloom was documented in 1975, although its seasonal succession differed from that of the earlier events. An  Anabaena -dominated bloom developed during May–June, with phytoplankton chl-a concentrations reaching up to 22  μg L −1 in surface water, and was subsequently replaced by an  Aphanizomenon flos-aquae  bloom in August, when concentrations reached up to 35.6  μg L −1 [65 ]. Together, the historical records indicate that cyanobacterial blooms had already become a recurrent feature of Lake Sevan by the mid-1960s and continued through the period of pronounced eutrophication in the 1970s.  
+
+> Table 3. Available data on cyanobacterial blooms in surface waters of Lake Sevan before 2020 (for references to data sources, see text).
+
+Date  Subbasin  Species  Abundance, 10 6 Cells L −1
+
+1964 October  Lake Sevan  Dolichospermum  (A
+
+. flos-aquae ) 7.0 * 
+
+1965 September 17  Small Sevan  Dolichospermum  (A
+
+. flos-aquae , A
+
+. lemmermannii ) 10.0 
+
+1966 August 18 September 03 September 16 
+
+Big Sevan Small Sevan Big Sevan Small Sevan Big Sevan Small Sevan 
+
+Dolichospermum  (A
+
+. flos-aquae , A
+
+. lemmermannii )
+
+Dolichospermum  (A
+
+. flos-aquae , A
+
+. lemmermannii )
+
+Dolichospermum  (A
+
+. flos-aquae , A
+
+. lemmermannii )
+
+Dolichospermum  (A
+
+. flos-aquae , A
+
+. lemmermannii )
+
+Dolichospermum  (A
+
+. flos-aquae , A
+
+. lemmermannii )
+
+Dolichospermum  (A
+
+. flos-aquae , A
+
+. lemmermannii )
+
+0.3 1.6 2.4 2.3 13.3 13.3 
+
+1968 August 21  Big Sevan Small Sevan 
+
+Dolichospermum  (A
+
+. flos-aquae , A
+
+. lemmermannii )
+
+Dolichospermum  (A
+
+. flos-aquae , A
+
+. lemmermannii )
+
+96.0 212.5 
+
+1969 September 20  Big Sevan  Dolichospermum  (A
+
+. flos-aquae , A
+
+. lemmermannii ) 10.0 
+
+1970 August 17  Big Sevan  Dolichospermum  (A
+
+. flos-aquae , A
+
+. lemmermannii ) 14.8     
+
+> https://doi.org/10.3390/hydrobiology5040053 Hydrobiology 2026 ,5, 53 10 of 26
+> Table 3. Cont
+> .
+
+Date  Subbasin  Species  Abundance, 10 6 Cells L −1
+
+1971 July 22 August 04 
+
+Big Sevan Small Sevan Big Sevan Small Sevan 
+
+Dolichospermum  (A
+
+. flos-aquae , A
+
+. lemmermannii )
+
+Dolichospermum  (A
+
+. flos-aquae , A
+
+. lemmermannii )
+
+Dolichospermum  (A
+
+. flos-aquae , A
+
+. lemmermannii )
+
+Dolichospermum  (A
+
+. flos-aquae , A
+
+. lemmermannii )
+
+25 4.7 1.7 5.1 
+
+1972 July 18 July 31 August 09 August 21 
+
+Big Sevan Small Sevan Big Sevan Small Sevan Big Sevan Small Sevan Big Sevan Small Sevan 
+
+Dolichospermum  (A
+
+. flos-aquae , A
+
+. lemmermannii )
+
+Dolichospermum  (A
+
+. flos-aquae , A
+
+. lemmermannii )
+
+Dolichospermum  (A
+
+. flos-aquae , A
+
+. lemmermannii )
+
+Dolichospermum  (A
+
+. flos-aquae , A
+
+. lemmermannii )
+
+Dolichospermum  (A
+
+. flos-aquae , A
+
+. lemmermannii )
+
+Dolichospermum  (A
+
+. flos-aquae , A
+
+. lemmermannii )
+
+Dolichospermum  (A
+
+. flos-aquae , A
+
+. lemmermannii )
+
+Dolichospermum  (A
+
+. flos-aquae , A
+
+. lemmermannii )
+
+0.8 1.6 44.0 9.2 4.8 8.5 0.03 1.5 
+
+2006 July 27  Small Sevan  Aphanizomenon flos-aquae  23.5 
+
+2016 October 05  Big Sevan  Dolichospermum  (A
+
+. flos-aquae ) 2.6 
+
+2018 July  Big Sevan Small Sevan 
+
+Dolichospermum  (A
+
+. flos-aquae )
+
+Dolichospermum  (A
+
+. flos-aquae )
+
+28.0 ** 13.0 ** 
+
+> * Only the maximum reported cyanobacterial abundance is available for the 1964 bloom; the subbasin and sampling day were not specified. ** Values were estimated from the published graph; the sampling day was not specified.
+
+Published records of major cyanobacterial blooms became sparse after the 1970s; it is unclear whether this reflects fewer blooms or reduced monitoring. The available quantitative records nevertheless show that bloom-forming taxa persisted in the 2000s (Table  3). In July 2006,  Aphanizomenon flos-aquae  reached 23.5  × 10 6 cells L −1 in surface water of Small Sevan [ 36 ], while in October 2016,  Anabaena 
+
+(Dolichospermum 
+
+) flos-aquae 
+
+reached 2.6  × 10 6 cells L −1 in surface water of Big Sevan [ 43 ]. Although these abundances were substantially lower than the maximum recorded in 1968, they demonstrate that bloom-forming cyanobacteria remained an important component of the lake’s phytoplankton decades after the major bloom period of the 1960s–1970s. 
+
+A further major bloom developed in July 2018, when  Dolichospermum flos-aquae 
+
+again became dominant [ 26 ,30 ,40 ]. Cyanobacterial abundance averaged approximately 28  × 10 6 cells L −1 and 13  × 10 6 cells L −1 in surface waters of Big and Small Sevan, respec -
+
+tively [ 30 ], and microcystins and other potentially toxic metabolites were detected in the phytoplankton [ 26 ]. Table  3 summarizes the available data on cyanobacterial blooms. They are very heterogeneous regarding temporal and spatial resolution. 
+
+3
+
+.2
+
+. Contemporary Phytoplankton Dynamics and Environmental Conditions 
+
+Environmental conditions and phytoplankton dynamics showed clear temporal vari -
+
+ation during the 2020–2023 observation period (Figures  2–4). T followed a pronounced seasonal cycle at all stations, rising to about 18–22 °C in mid-summer (July) and falling to approximately 2–4 °C in mid-winter (January). On the bloom sampling dates (July 2020 and July 2022), T was about 18–19 °C, similar to or lower than in July 2021 (about 18–22 °C), when no major bloom developed. Nutrients followed a less regular pattern. SRP (PO 4 3− -P) showed repeated pulses, whereas NH 4 + -N and NO 3 − -N displayed several pronounced    
+
+> https://doi.org/10.3390/hydrobiology5040053 Hydrobiology 2026 ,5, 53 11 of 26
+
+peaks, particularly outside the major July bloom periods. Relative to Armenian water-quality norms established for Lake Sevan [ 66 ], SRP concentrations periodically exceeded the upper limit for Class II water quality (0.023 mg L −1 ), whereas NO 3 − -N and NH 4 + -N concentrations generally remained below the corresponding upper limits (0.12 mg L −1 for NO 3 − -N and 0.28 mg L −1 for NH 4 + -N), with occasional exceedances (Table S1). A closer examination of the bloom periods indicated a temporal separation between nitrogen and phosphorus dynamics (Figures  2–4). Before the July 2022 bloom (late June), NO 3 − -N concentrations were 0.05–0.06 mg L −1 , NH 4 + -N concentrations were 0.06–0.08 mg L −1 , and SRP concentrations were 0.013 mg L −1 at BS, <0.010 mg L −1 at SS, and 0.029 mg L −1 at SS1. Pre-bloom conditions in 2020 are less clear because June 2020 was not sampled and NH 4 + -N concentrations in May 2020 were relatively high. At BS and SS, SRP concentrations were higher on the July 2022 bloom date (0.033 mg L −1 at both stations) than in late June 2022 and subsequently declined. Following the July 2020 bloom, SRP fell to very low concentrations through late summer and autumn. A comparable pattern was observed in 2022, although SRP concentrations declined more gradually and reached very low concentrations later. In July 2021, when no major bloom developed, NO 3 − -N reached its highest concentra -
+
+tions of the study at all three stations, while SRP concentrations were among the lowest recorded. The ratio of molar DIN (NO 3 − N + NH 4 + -N) to molar SRP was therefore higher in July 2021 (>59.7 at BS, >88.5 at SS, >77.4 at SS1) than during the 2020 and 2022 blooms (8.0–16.6) (Table  4). In late May 2021, by contrast, NO 3 − -N concentrations were low, and SRP concentrations were high at all three stations.         
+
+> Figure 2. Temporal variation in phytoplankton and environmental factors in surface water (0–0.5 m) at the BS station. The upper panel shows T values and SRP, NH 4+-N, and NO 3−-N concentrations. The lower panel shows phytoplankton abundance and taxonomic composition, alongside phytoplankton and cyanobacterial chl-a concentrations. The upper right-hand y-axes correspond to the nutrients indicated by matching colors; axis breaks are marked on the respective axes. Nutrient concentrations below the analytical limits are plotted at half of the respective analytical limits.
+> https://doi.org/10.3390/hydrobiology5040053 Hydrobiology 2026 ,5, 53 12 of 26
+
+Figure 3.  Temporal variation in phytoplankton and environmental factors in surface water (0–0.5 m) at the SS station. The upper panel shows T values and SRP, NH 4 + -N, and NO 3 − -N concentrations. The lower panel shows phytoplankton abundance and taxonomic composition, alongside phytoplankton and cyanobacterial chl-a concentrations. The upper right-hand y-axes correspond to the nutrients indicated by matching colors; axis breaks are marked on the respective axes. Nutrient concentrations below the analytical limits are plotted at half of the respective analytical limits. 
+
+Table 4.  Nutrient concentrations and molar DIN:SRP ratios during selected summer sampling periods in Lake Sevan (2020–2022). Sampling dates correspond to the major cyanobacterial bloom events in 2020 and 2022 and the comparable non-bloom period in 2021. 
+
+Date  Station  Major Bloom  NO 3 − -N (mg L −1 ) NH 4 + -N (mg L −1 ) SRP (mg L −1 ) Molar DIN:SRP 
+
+15 July 2020  BS  Yes  0.07  0.09  0.023  15.4 
+
+SS  Yes  0.06  0.09  0.020  16.6 
+
+22 July 2021 
+
+BS  No  0.19  0.08  <0.010  >59.7 
+
+SS  No  0.32  0.08  <0.010  >88.5 
+
+SS1  No  0.26  0.09  <0.010  >77.4 
+
+14 July 2022 
+
+BS  Yes  0.07  0.10  0.033  11.4 
+
+SS  Yes  0.07  0.05  0.033  8.0 
+
+SS1  Yes  0.05  0.05  0.016  13.8 
+
+Phytoplankton abundance increased sharply during the major summer bloom pe -
+
+riods. The strongest increases occurred in July 2020 and July 2022, when cyanobacteria dominated the phytoplankton community in surface waters at the BS and SS stations, ac -
+
+counting for about 80% to nearly 100% of total cell abundance and about 98% to nearly 100% of phytoplankton chl-a. The 2022 event was also evident in surface water at the SS1 station, where cyanobacteria accounted for about 99% of both total cell abundance and    
+
+> https://doi.org/10.3390/hydrobiology5040053 Hydrobiology 2026 ,5, 53 13 of 26
+
+phytoplankton chl-a; this station was sampled from April 2021 onward (Figures  2–4). In August 2022, cyanobacteria remained abundant in surface water at the BS station (about 23  × 10 6 cells L −1 , with a chl-a concentration of 14.1  μg L −1 ), although abundance and chl-a had declined by about 88% and 95%, respectively, from the July peak. Taxonomic analysis showed that the blooms were dominated by  Dolichospermum , particularly  D
+
+. flos-aquae , which accounted for about 80% to nearly 100% of total cyanobacterial abundance (Figure  5). In July 2020,  D
+
+. flos-aquae  reached 105.1  × 10 6 cells L −1 in surface water at BS and 8  × 10 6 cells L −1 in surface water at SS (Figures  2 and  3; Tables S2 and S3). During the July 2022 bloom,  D
+
+. flos-aquae  reached 198.3  × 10 6 cells L −1 in surface water at the BS station and was also abundant in surface waters at the SS (19  × 10 6 cells L −1 ) and SS1 (13.7  × 10 6 cells L −1 ) stations (Figures  2–4; Tables S2–S4). Several other cyanobacterial taxa, including  Microcystis aeruginosa , were present at substantially lower relative abundances (Figure  5). Cyanobacterial abundance was higher in surface water at the BS station than in surface water at the SS station during both the July 2020 and July 2022 bloom periods, by about an order of magnitude (Figures  2 and  3; Tables S2 and S3). Outside the major bloom periods, the phytoplankton community was more mixed, with diatoms and green algae contributing more substantially alongside cyanobacteria, though their relative dominance varied considerably across sampling dates and stations.          
+
+> Figure 4. Temporal variation in phytoplankton and environmental factors in surface water (0–0.5 m) at the SS1 station. The upper panel shows T values and SRP, NH 4+-N, and NO 3−-N concentrations. The lower panel shows phytoplankton abundance and taxonomic composition, alongside phytoplankton and cyanobacterial chl-a concentrations. The upper right-hand y-axes correspond to the nutrients indicated by matching colors; axis breaks are marked on the respective axes. Nutrient concentrations below the analytical limits are plotted at half of the respective analytical limits.
+> https://doi.org/10.3390/hydrobiology5040053 Hydrobiology 2026 ,5, 53 14 of 26
+> Figure 5. Cyanobacterial species composition and relative abundance during the July 2020 and July 2022 blooms in surface waters of Lake Sevan. Numerical values indicate the relative abundance (%) of individual species.
+
+3
+
+.3
+
+. Spatial Development of Recent Blooms from Satellite Observations 
+
+The satellite-derived NDCI observations provided a spatial perspective on the bloom events identified by field sampling and extended the contemporary record beyond the field-observation period (Figure  6). In 2020 and 2022, the selected bloom-period images (20 July in both years, 5 and 6 days after field sampling, respectively) showed pronounced increases in NDCI (Figure  6), consistent with the high cyanobacterial abundance and cyanobacterial chl-a concentrations recorded at the sampling stations during the July blooms (Figures  2–4). These increases were not confined to the sampling locations but extended across broad areas of the lake. Comparison of the Sentinel-2 images acquired on 15 and 20 July 2022 revealed considerable short-term variability in the spatial distribution of NDCI (Figure S1). On 15 July, elevated NDCI values were largely restricted to localized areas of Small Sevan and the southern and southwestern margins of Big Sevan, whereas on 20 July, elevated values were more spatially extensive in both subbasins, forming distinct filament- and eddy-like patterns. These differences highlight the importance of acquisition date when interpreting satellite-derived bloom spatial patterns. A similar temporal pattern was evident in 2018 and 2019, before field observations began in April 2020, with relatively low NDCI in the selected pre-bloom images, marked increases during the bloom period, and subsequent decreases in the post-bloom images. However, this temporal pattern partly reflects the image selection procedure, as the pre- and post-bloom images were selected to represent non-bloom conditions. The 2018 increase coincided with the  Dolichospermum -dominated bloom documented by field sampling in July 2018 [ 26 ,40 ]. The 2019 increase indicates an elevated chl-a-related signal, although the taxonomic composition of the bloom could not be confirmed.     
+
+> https://doi.org/10.3390/hydrobiology5040053 Hydrobiology 2026 ,5, 53 15 of 26
+> Figure 6. Spatial patterns of the NDCI across Lake Sevan before, during, and after summer phyto -
+> plankton bloom periods in 2018, 2019, 2020, and 2022, derived from Sentinel-2 MSI imagery. Higher NDCI values (green) indicate relatively higher chl-a concentrations. Each map represents conditions on the indicated date and should be interpreted as a spatial snapshot rather than the maximum bloom extent for that year. NDCI observations for summer 2021 are presented in Supplementary Figure S2.
+
+Examination of Sentinel-2 imagery throughout June–August 2021 did not reveal pro -
+
+nounced NDCI elevations comparable to those observed during the major bloom periods in 2020 and 2022 (Figures  6 and S2). This finding was consistent with field observations, which did not detect a major cyanobacterial bloom during the 2021 sampling (Figures  2–4), and provided additional evidence supporting the absence of a major bloom in summer 2021. 
+
+Bloom-period images also showed considerable spatial heterogeneity, with areas of ele -
+
+vated and lower NDCI occurring simultaneously within the lake. The highest NDCI values occurred mainly in Big Sevan, where they formed filament- and eddy-like patterns, whereas elevated NDCI in Small Sevan was generally limited to localized patches (Figure  6). This difference between the subbasins is consistent with the higher cyanobacterial abundance recorded at BS than at SS during the 2020 and 2022 blooms (Figures  2–4). The NDCI distri -
+
+bution within Big Sevan also differed among years: elevated values extended across most of the subbasin in 2018 and 2020 but were concentrated mainly in its southern and western parts in 2019 and 2022 (Figure  6). Because each image represents a single-date snapshot, differences in NDCI distribution among years should not be interpreted as differences in overall bloom magnitude, duration, or maximum spatial extent.    
+
+> https://doi.org/10.3390/hydrobiology5040053 Hydrobiology 2026 ,5, 53 16 of 26
+
+3
+
+.4
+
+. Sedimentary Akinete Abundance and Recruitment Potential 
+
+Akinetes were detected in surface sediments at both the BS and SS stations in March 2021 and March 2022 (Table  5), demonstrating the presence of a sedimentary resting-stage pool at both stations. Akinete abundance in surface sediment at the BS station was 478 akinetes g −1 wet weight in 2021 and 506 akinetes g-1 wet weight in 2022, whereas the corresponding values at the SS station were 240 and 309 akinetes g −1 wet weight, respectively. Thus, akinete abundance in the sampled sediment was about twice as high at the BS station as at the SS station in both years. This spatial pattern corresponded with the water-column observations, as cyanobacterial abundance during the July 2020 and July 2022 blooms was approximately ten times higher at the BS station than at the SS station (Figures  2–4). The March 2021 samples were collected after the 2020 bloom, whereas the March 2022 samples were collected before the 2022 bloom.    
+
+> Table 5. Akinete abundance (mean ±standard deviation (SD) of triplicate measurements) in surface sediments collected at the BS and SS stations in March 2021 and March 2022.
+
+Year  BS (Akinete g −1 ) SS (Akinete g −1 )
+
+2021  478  ± 199  240  ± 142 
+
+2022  506  ± 126  309  ± 105 
+
+Cyanobacterial populations developed from the sediment in the recruitment ex -
+
+periment (Figure  7), consistent with the germination of sedimentary akinetes. The response differed among experimental conditions, stations, and genera. Under the light–dark cycle with undiluted lake water,  Dolichospermum  developed from both BS and SS sediments, with a higher but highly variable mean abundance in the BS treat -
+
+ment (8750 cells from 1 g of sediment) than in the SS treatment (6110 cells from 1 g of sediment).  Aphanizomenon  showed a stronger station contrast under the same con -
+
+dition, reaching 12,250 cells from 1 g of sediment in the BS treatment, whereas it was not detected in the SS treatment. Dilution of the lake water while maintaining the light–dark cycle reduced recruitment markedly, particularly for  Aphanizomenon  in the BS treatment (by about 94%, to 750 cells from 1 g of sediment) and  Dolichospermum  in the SS treatment (by about 83%, to 1060 cells from 1 g of sediment), whereas the decline of  Dolichospermum  in the BS treatment was less intense, at about 42% (to 5090 cells from 1 g of sediment). Under continuous darkness,  Dolichospermum  was essentially absent from incubations of both sediments, while  Aphanizomenon  was absent or occurred only at low abundance, reaching 843 cells from 1 g of sediment in the BS treatment under condition 3, similar to condition 2. 
+
+3
+
+.5
+
+. Effect of Temperature and Light in the Bloom-Water Incubation 
+
+The experiment showed clear differences in OD trajectories among temperature and light treatments, with similar temporal patterns at 565, 680, and 750 nm (Figure  8). The close correspondence between OD750 and the measurements at 565 and 680 nm indicates that light scattering by suspended material contributed substantially to the observed OD dynamics. Because OD was measured at 2-day intervals, the timing of peaks and declines reported below is approximate. All treatments began at similar OD values (0.51–0.58), but their trajectories diverged within the first several days. Under the light–dark treatments, OD increased most rapidly at 25 °C, with raw OD peaking on day 2 at all three wavelengths (OD565 = 1.07, OD680 = 1.01, and OD750 = 0.89). At 21 °C and 14 °C, OD rose more slowly and peaked on day 4. Peak OD at 21 °C was similar to that at 25 °C (OD 565 = 0.98), whereas at 14 °C it was lower (OD 565 = 0.78) and remained near this level until day 6. Following the peak, OD collapsed at 25 °C and 21 °C,    
+
+> https://doi.org/10.3390/hydrobiology5040053 Hydrobiology 2026 ,5, 53 17 of 26
+
+falling by more than 80% between days 4 and 6, and approached the lowest values (about 0.03–0.10) by day 8. In contrast, at 14 °C, OD declined more gradually after day 6 and remained elevated for longer, approaching the lowest values (about 0.01–0.06) by day 12. Overall, among the light–dark treatments, higher temperatures were associated with an earlier OD response and a more rapid subsequent decline, whereas the response at 14 °C developed more slowly and persisted longer. In the 25 °C continuous-dark treatment, no initial increase in OD was observed at 565 and 680 nm; OD remained near its initial value until day 2 and then fell sharply by day 4, whereas at 750 nm it declined from the start. By the end of the experiment (day 16), OD in all treatments was about a tenth of its initial value or less. 
+
+Figure 7.  Cyanobacteria developing from BS and SS sediments after 28 days under four experimental conditions: filtered lake water under a 14 h light: 10 h dark cycle; 10-fold diluted filtered lake water under the same light–dark cycle; filtered lake water under continuous darkness; and 10-fold diluted filtered lake water under continuous darkness. Panels show cells developed from the sediment for 
+
+Dolichospermum  and  Aphanizomenon . Values represent means  ± SD of triplicate incubations.    
+
+> https://doi.org/10.3390/hydrobiology5040053 Hydrobiology 2026 ,5, 53 18 of 26
+
+Figure 8.  Temporal changes in OD at 565, 680, and 750 nm in incubations of bloom water collected in July 2022, under four temperature–light treatments over 16 days: 25 °C under room light–dark conditions, 25 °C under continuous darkness, 21 °C under room light–dark conditions, and 14 °C under room light–dark conditions. Values represent means of triplicate measurements, with corresponding SDs provided in Supplementary Table S5. 
+
+# 4.  Discussion 
+
+The contemporary observations place the recent blooms within the longer trajectory of episodic eutrophication in Lake Sevan. Cyanobacteria were a minor component of phy -
+
+toplankton in the 1940s but became prominent during the period of lake-level decline, nutrient enrichment, and broader ecosystem reorganization, with recurrent blooms docu -
+
+mented from the 1960s onward. Published bloom records became sparse after the 1970s, and because monitoring intensity in the following decades is uncertain, we cannot deter -
+
+mine whether blooms became less frequent or monitoring effort was insufficient. The July 2020 and July 2022 events are nevertheless consistent with a typical feature of Lake Sevan’s phytoplankton communities, namely sudden shifts toward cyanobacterial dominance, and therefore do not necessarily indicate an entirely new phenomenon. This interpretation    
+
+> https://doi.org/10.3390/hydrobiology5040053 Hydrobiology 2026 ,5, 53 19 of 26
+
+agrees with recent evidence of renewed eutrophication and  Dolichospermum -dominated bloom development in Lake Sevan [ 26 ,28 –30 ]. The recent blooms also reached cell abun -
+
+dances comparable to the highest historical counts:  D
+
+. flos-aquae  reached 198.3  × 10 6 cells L −1
+
+in surface water at BS in July 2022, compared with 212.5  × 10 6 cells L −1 of  Anabaena  (A
+
+.
+
+flos-aquae  and  A
+
+. lemmermannii  combined) in surface water of Small Sevan in August 1968. 
+
+Nutrient conditions distinguished bloom periods from the non-bloom summer of 2021 more clearly than temperature did. In addition to external nutrient inputs, sedimentary phosphorus may contribute to the lake’s nutrient availability. Dadi et al. [ 23 ] identified substantial potentially mobile phosphorus in Lake Sevan sediments and suggested that internal phosphorus loading could play an important role in the lake’s eutrophication. During the July 2020 and July 2022 blooms, NO 3 − -N was lower and SRP higher than in July 2021, and SRP declined after the blooms. Pre-bloom conditions in 2020 are less certain because June 2020 was not sampled. A similar sequence was reported during the 2018 Lake Sevan bloom, when DIN depletion preceded strong SRP depletion and heterocyst-bearing  Dolichospermum  dominated the community [ 26 ]. The dominance of  D
+
+.
+
+flos-aquae  in the present study is ecologically consistent with these conditions, as diazotrophic 
+
+Dolichospermum  has the capacity to supplement nitrogen demand through N 2 fixation when fixed inorganic nitrogen is scarce relative to phosphorus. This capacity may provide an advantage over non-diazotrophic phytoplankton under potentially nitrogen-limited conditions, although  Dolichospermum  growth and N 2 fixation remain strongly influenced by nitrogen and phosphorus availability [ 13 ]. The subsequent decline in SRP is consistent with phosphorus drawdown during bloom development and may indicate increasing phosphorus constraint later in the bloom cycle. 
+
+The summer of 2021 provides a useful contrast. T was similar to or higher than in the bloom years, and akinetes were present in the sediment, yet no major bloom developed. Im -
+
+portantly, the absence of a major bloom in 2021 was supported not only by field observations but also by the examination of Sentinel-2 imagery throughout the summer (June–August). Unlike the bloom years, when pronounced increases in NDCI indicated extensive phyto -
+
+plankton accumulations, no comparable elevations in NDCI were detected during summer 2021. Thus, the satellite observations provide additional evidence that the absence of a major bloom in 2021 was not merely an artifact of the monthly field sampling frequency. In July 2021, NO 3 − -N concentrations reached their highest values of the study, whereas SRP concentrations were among the lowest recorded. These observations suggest that favorable temperature conditions and the presence of a sedimentary akinete pool were not sufficient on their own to trigger a major bloom. The contrast is consistent with the hypothesis that lower molar DIN:SRP ratios may have favored diazotrophic  Dolichospermum  during the 2020 and 2022 blooms. The molar DIN:SRP ratios during the 2020 bloom (15.4–16.6) were close to the Redfield N:P ratio of 16:1 [ 67 ], whereas those during the 2022 bloom (8.0–13.8) were generally below this reference. In contrast, substantially higher ratios were observed during the non-bloom period in 2021 (>59.7 at BS, >88.5 at SS, >77.4 at SS1). The contrast in molar DIN:SRP ratios between bloom and non-bloom years is consistent with the hypothesis that lower ratios may provide a competitive advantage to diazotrophic  Dolichospermum 
+
+over non-diazotrophic phytoplankton through its capacity for N 2 fixation. Conversely, the substantially higher ratios observed in July 2021 coincided with the absence of a major bloom. Because total nitrogen, total phosphorus, nutrient uptake rates, N 2 -fixation rates, and heterocyst frequencies were not measured, the presence of nutrient limitation and the quantitative contribution of N 2 fixation cannot be determined from the available data. 
+
+Several limitations should be considered when interpreting the temporal relationship between nutrient availability and cyanobacterial blooms. Monthly field sampling did not fully capture short-term changes in nutrient concentrations, particularly before bloom devel -   
+
+> https://doi.org/10.3390/hydrobiology5040053 Hydrobiology 2026 ,5, 53 20 of 26
+
+opment, and June 2020 was not sampled. Although summer-wide Sentinel-2 observations helped assess bloom occurrence between field sampling dates, very short-lived or local -
+
+ized events cannot be entirely excluded. Differences in sampling depth may also affect comparisons of phytoplankton abundance across the full monitoring period. However, all samples collected during the major bloom periods in July 2020 and July 2022, as well as during the non-bloom period in July 2021, were obtained from the surface. The quantitative dataset did not include samples from visible cyanobacterial scums. Surface sampling is particularly relevant for detecting accumulations of buoyant cyanobacteria, which may be substantially less concentrated at 0.5 m depth. Furthermore, differences in analytical methods and instrumentation may have introduced variability into nutrient measurements across sampling periods. 
+
+Sedimentary resting stages provide an additional component of bloom development. Akinetes were present in surface sediments at both the BS and SS stations in March 2021 and March 2022, and the recruitment experiment showed that viable cyanobacteria were present in the sediment, consistent with akinete germination.  Dolichospermum  developed from sediments from both stations under illuminated conditions in both undiluted and diluted lake water, whereas  Aphanizomenon  showed a particularly strong response from BS sediment. Dilution reduced recruitment markedly, by about 94% for  Aphanizomenon  in the BS treatment and 83% for  Dolichospermum  in the SS treatment, indicating that recruit -
+
+ment and early growth depended on the nutrient content of the overlying water. Although 
+
+Aphanizomenon  showed a stronger experimental response, the 2020 and 2022 blooms were dominated by  Dolichospermum . This may indicate that conditions after recruitment, rather than the seed bank alone, determine which genus becomes dominant. Environmental cues, including temperature, light, and nutrient conditions, are known to influence akinete germination and subsequent development of vegetative populations [ 17 ]. The sedimen -
+
+tary pool may therefore provide a source of recruits for subsequent pelagic populations, although its actual contribution to bloom initiation in Lake Sevan was not measured directly. Sediment collection during the cold season (March), when conditions were unfavorable for active cyanobacterial growth, supports the interpretation that akinete germination may have contributed to the observed development. Moreover, akinetes were quantified in sediment collected from the same stations in March 2021, confirming the presence of resting cells. Nevertheless, because the initial abundance of vegetative filaments was not assessed, their potential contribution to subsequent cyanobacterial growth cannot be excluded. The sampled sediments came from the deepest points of the two subbasins (about 30 m at BS and 80 m at SS), where light and temperature at the sediment surface are probably too low for germination, consistent with the absence of  Dolichospermum  development in continuous darkness. These deep sediments may act mainly as akinete reservoirs, with recruitment depending on resuspension during mixing or occurring mainly from shallower sediments. 
+
+The spatial correspondence between sedimentary and water-column observations is noteworthy but requires cautious interpretation. Cyanobacterial abundance during the blooms, akinete abundance, and experimental recruitment response were all higher at BS than at SS. These observations are consistent with the possibility that local resting-stage abundance or viability contributes to spatial differences in recruitment potential. The magnitudes differ, however: bloom abundance was about ten times higher at BS, whereas akinete abundance was only about twice as high, which argues against a simple proportional control of bloom size by the seed bank. The relationship may also run in the opposite direction: larger blooms at BS could deposit more akinetes, and both sets of sediment samples were collected after the 2020 bloom. Sedimentary akinete abundance is also affected by deposition, transport, resuspension, preservation, and previous germination, and differences in depth and sedimentary conditions between BS and SS may influence their    
+
+> https://doi.org/10.3390/hydrobiology5040053 Hydrobiology 2026 ,5, 53 21 of 26
+
+accumulation. Akinete abundance was expressed per gram of wet sediment to reflect the natural sediment conditions at the sampling stations. Although sediment dry weight was not determined, dry-weight measurements would allow comparisons of akinete abundance between stations without the influence of differences in sediment water content. Thus, the observed difference represents higher akinete abundance per gram of wet sediment at BS than at SS. Furthermore, only one sediment station was examined in each subbasin. The observed BS–SS difference therefore cannot be extrapolated to the entire subbasin or interpreted as evidence of a direct causal relationship between sedimentary akinetes and bloom magnitude. 
+
+The bloom-water incubation provides limited but complementary evidence on the effects of temperature and light. Under the light–dark regime, higher temperatures accel -
+
+erated the early optical response but did not prolong it. The abrupt collapse at 25 °C and 21 °C, when OD fell by more than 80% within two days, may reflect nutrient exhaustion in the closed incubation system; faster growth at higher temperatures could exhaust nutrients sooner. If nutrients were exhausted, phosphorus may have become limiting, given the potential capacity of diazotrophic cyanobacteria to supplement nitrogen demand through N2 fixation. In continuous darkness at 25 °C, no increase in OD was observed, indicating that favorable temperature alone was insufficient to produce an increase in OD under the experimental conditions. These patterns are consistent with the broader understanding that temperature and light jointly influence cyanobacterial development [ 7,12 ,68 ]. Because natural early-bloom water was used and OD, which was dominated by light scattering, was measured rather than cell-specific growth, these responses should be interpreted at the level of the bloom assemblage rather than as species-specific growth rates or thermal optima. In addition, light intensity under natural room-light conditions was not quantified, limiting the precise reproducibility of the illumination conditions. 
+
+The relatively short response observed experimentally does not necessarily conflict with longer bloom expression at the lake scale. Unlike the closed incubations, the lake is resupplied with nutrients through mixing, inflows, and internal loading, although during summer stratification, resupply to the surface layer by mixing and internal loading is likely limited. Cyanobacteria remained abundant at BS in August 2022, about three weeks after the July peak, although abundance had fallen by about 90%; the lake population thus also declined steeply, but over weeks rather than days. Satellite-derived NDCI showed substantial spatial heterogeneity in chl-a-related spectral signals, consistent with the possi -
+
+bility that different areas of Lake Sevan may develop and decline asynchronously. Such spatial variation could contribute to prolonged lake-wide bloom expression even when local populations undergo shorter growth–decline cycles. Satellite observations therefore complement station-based measurements by providing a lake-wide spatial perspective and also extend the contemporary evidence to 2018 and 2019, although the 2019 signal could not be attributed to cyanobacteria without field data. However, because each NDCI image represents a single-date snapshot, the images cannot be used to compare annual bloom magnitude, duration, or maximum spatial extent. 
+
+Taken together, the findings support a multifactor framework for recurrent cyanobac -
+
+terial blooms in Lake Sevan, although its components rest on different kinds of evidence. The lake’s eutrophic legacy, documented by the historical record, provides the underlying resource environment, while viable sedimentary resting stages represent a potential source of recruits, although their in situ contribution was not measured. Low DIN relative to SRP coincided with the 2020 and 2022 blooms and may favor diazotrophic taxa such as  Dolichos -
+
+permum , while later phosphorus drawdown may increasingly constrain bloom development. Physical conditions further influence bloom development. In both 2020 and 2022, the major blooms occurred in mid-July, when surface-water temperatures were approaching their    
+
+> https://doi.org/10.3390/hydrobiology5040053 Hydrobiology 2026 ,5, 53 22 of 26
+
+annual maxima. Elevated temperatures and stable stratification favor the growth, compet -
+
+itive success, and surface accumulation of bloom-forming cyanobacteria [ 7,12 ]. During summer stratification, Lake Sevan typically exceeds a surface temperature of 20 °C [ 24 ], and cyanobacteria consistently occur during the warmest phases of the temperature dynamics. However, simplistic rules with thresholds do not work, as surface temperatures in July 2021 were similar to or higher than those in the bloom years, yet no major bloom developed. Warm conditions therefore coincided with the blooms but were not sufficient to predict bloom formation. More broadly, eutrophication is widely recognized as a major driver of harmful cyanobacterial blooms, while climate and hydrological change can amplify bloom-favorable conditions [ 4,6,7,69 ]. This relationship is particularly relevant for Lake Sevan in the context of ongoing climate change. Khachatryan et al. [ 24 ] documented increasing air temperatures in the Lake Sevan basin over recent decades, while Shikhani et al. [ 25 ]projected longer and more stable summer stratification under future climatic conditions. Consistent with these projections, Lake Sevan modeling scenarios also indicated that warm -
+
+ing enhanced simulated cyanobacterial development [ 70 ]. These changes could increase the frequency of years in which bloom-favorable conditions coincide, particularly in combina -
+
+tion with nutrient enrichment. The absence of a major bloom in the warm summer of 2021 shows, however, that warmth alone is not sufficient and that the recurrence of blooms is better understood as the outcome of interacting physical, chemical, and biological processes than as a response to any single environmental driver. 
+
+From a management perspective, this framework emphasizes the need to monitor the sequence of conditions leading to bloom formation rather than only peak summer condi -
+
+tions. Monitoring that integrates spring resting-stage dynamics, early-summer nutrient trajectories (including DIN:SRP) and stratification, field-based phytoplankton observa -
+
+tions, and satellite assessment of chl-a-related spectral patterns would better capture both the seasonal and spatial development of blooms. Most importantly, sampling frequency must be higher than monthly, with at least weekly observations required during periods of bloom formation. This study also showed that remote sensing could contribute to closing this monitoring gap to some extent. Because microcystins have already been detected in Lake Sevan [ 26 ], monitoring should also include cyanotoxins, given the lake’s importance for recreation, fisheries, and tourism. For nutrient management, controlling phosphorus, including internal loading, is likely to be important, given the potential capacity of dia -
+
+zotrophic taxa to compensate partially for low inorganic nitrogen availability through N 2
+
+fixation. This is also supported by Lake Sevan modeling scenarios, in which reduced phos -
+
+phorus loading resulted in lower simulated cyanobacterial development [ 70 ]. However, effective long-term bloom management may ultimately require reductions in both nitrogen and phosphorus inputs [ 10 ]. If internal phosphorus loading contributes substantially to nutrient availability, reductions in external nutrient inputs alone may not produce an imme -
+
+diate improvement in water quality because phosphorus stored in sediments can continue to be released. Nutrient management in the Lake Sevan basin should therefore combine reductions in external nitrogen and phosphorus inputs with assessment and monitoring of sediment phosphorus release to inform long-term restoration strategies. Future studies should include higher-frequency sampling, more spatially extensive sediment sampling, including shallower sites, direct measurements of in situ recruitment, N 2 fixation, hete -
+
+rocyst frequency, complete N and P budgets, and denser satellite time series, including phycocyanin-based indices that distinguish cyanobacteria from other phytoplankton. Such integration would help test the proposed mechanisms, improve prediction of bloom onset, and support management of recurrent cyanobacterial blooms in Lake Sevan.    
+
+> https://doi.org/10.3390/hydrobiology5040053 Hydrobiology 2026 ,5, 53 23 of 26
+
+# 5.  Conclusions 
+
+Historical and contemporary evidence indicates that recurrent cyanobacterial blooms in Lake Sevan are part of a long-term ecological response associated with eutrophication and hydrological change, and recent blooms have reached cell abundances comparable to the highest historical counts. Bloom development appears to reflect interactions among the lake’s eutrophic legacy, seasonal physical conditions, nutrient availability, and the potential contribution of sedimentary akinetes to cyanobacterial recruitment. Bloom years were associated with lower NO 3 − -N and higher SRP than the non-bloom summer of 2021, which was at least as warm and had a sedimentary akinete pool; neither warm conditions nor a seed bank was therefore sufficient on its own. Molar DIN:SRP ratios were lower during both bloom events than in July 2021. This contrast suggests that lower DIN:SRP ratios may have provided a competitive advantage to diazotrophic  Dolichospermum , a hypothesis that now requires direct tests of nutrient limitation and N 2 fixation. Overall, these findings provide an integrated framework for understanding recurrent cyanobacterial blooms in Lake Sevan and highlight the value of combining field observations with satellite monitoring for improved bloom assessment. Because diazotrophic taxa can compensate for scarce nitrogen, phosphorus control, including internal loading, is likely to be central to management, and monitoring should include cyanotoxins. This becomes more important as climate warming may make bloom-favorable conditions more frequent. 
+
+Supplementary Materials:  The following supporting information can be downloaded at:  https: //www.mdpi.com/article/10.3390/hydrobiology5040053/s1 . Figure S1. Spatial distribution of the NDCI across Lake Sevan on 15 and 20 July 2022, derived from Sentinel-2 MSI imagery acquired one and six days after field sampling, respectively. Both maps are displayed using the same NDCI color scale to facilitate direct comparison of chl-a-related spectral signals; Figure S2. Spatial distribution of the NDCI derived from Sentinel-2 MSI imagery of Lake Sevan during summer 2021 (June–August). The images illustrate the absence of pronounced NDCI elevations comparable to those observed during the major phytoplankton blooms in 2018–2020 and 2022 (Figure  6). The same NDCI color scale as in Figure  6 was used to facilitate comparison; Table S1. Concentrations (mg L −1 ) of nutrients at the BS, SS, and SS1 stations in Lake Sevan during 2020–2023; Table S2. Abundance (cells mL −1 )of phytoplankton groups at the BS station in Lake Sevan during 2020–2023; Table S3. Abundance (cells mL −1 ) of phytoplankton groups at the SS station in Lake Sevan during 2020–2023; Table S4. Abundance (cells mL −1 ) of phytoplankton groups at the SS1 station in Lake Sevan during 2021–2023; Table S5. OD  ± SD of triplicate measurements for four incubation treatments at 565, 680, and 750 nm. 
+
+Author Contributions:  Conceptualization, G.G.; methodology, G.G., T.K. and A.H. (Anahit Hov -
+
+sepyan); validation, G.G., K.R. and M.S.; formal analysis, G.G., T.K., N.T. and K.H.; investigation, G.G., T.K., A.H. (Anahit Hovsepyan) and A.H. (Armine Hayrapetyan); resources, G.G. and K.R.; data curation, G.G., T.K. and A.H. (Anahit Hovsepyan); writing—original draft preparation, G.G., T.K., A.H. (Armine Hayrapetyan), A.V. and P.G.; writing—review and editing, G.G., K.R., M.S. and K.H.; visualization, G.G., T.K., N.T., A.V. and P.G.; supervision, G.G. and K.R.; project administration, G.G. and K.R.; funding acquisition, G.G. and K.R. All authors have read and agreed to the published version of the manuscript. 
+
+Funding:  The study was partly supported by the Higher Education and Science Committee of the Ministry of Education, Science, Culture and Sports (MESCS) of the Republic of Armenia under research projects Nos. 23LCG-1F005 and 21T-1F222, as well as by the SEVAMOD2 project, funded by the International Bureau of the German Federal Ministry of Education and Research (BMBF) under grant No. 01DK20038. 
+
+Data Availability Statement:  All data are presented in the article. If additional information is needed, it is available from the corresponding author upon reasonable request. 
+
+Conflicts of Interest:  The authors declare no conflicts of interest.    
+
+> https://doi.org/10.3390/hydrobiology5040053 Hydrobiology 2026 ,5, 53 24 of 26
+
+# References 
+
+1.  Svirčev, Z.; Lalić, D.; Savić, G.B.; Tokodi, N.; Backović, D.D.; Chen, L.; Meriluoto, J.; Codd, G.A. Global geographical and historical overview of cyanotoxin distribution and cyanobacterial poisonings.  Arch 
+
+. Toxicol 
+
+. 2019 , 93 , 2429–2481. [ CrossRef ] [ PubMed ]
+
+2.  Feng, L.; Wang, Y.; Hou, X.; Qin, B.; Kuster, T.; Qu, F.; Chen, N.; Paerl, H.W.; Zheng, C. Harmful algal blooms in inland waters. 
+
+Nat 
+
+. Rev 
+
+. Earth Environ 
+
+. 2024 , 5, 631–644. [ CrossRef ] [ PubMed ]
+
+3.  Bláha, L.; Babica, P.; Maršálek, B. Toxins produced in cyanobacterial water blooms—Toxicity and risks.  Interdiscip 
+
+. Toxicol 
+
+. 2009 , 2,36–41. [ CrossRef ] [ PubMed ]
+
+4.  Paerl, H.W.; Fulton, R.S.; Moisander, P.H.; Dyble, J. Harmful freshwater algal blooms, with an emphasis on cyanobacteria.  Sci 
+
+.
+
+World J 
+
+. 2001 , 1, 76–113. [ CrossRef ] [ PubMed ]
+
+5.  Paerl, H.W.; Hall, N.S.; Calandrino, E.S. Controlling harmful cyanobacterial blooms in a world experiencing anthropogenic and climatic-induced change.  Sci 
+
+. Total Environ 
+
+. 2011 , 409 , 1739–1745. [ CrossRef ] [ PubMed ]
+
+6.  O’Neil, J.M.; Davis, T.W.; Burford, M.A.; Gobler, C.J. The rise of harmful cyanobacteria blooms: The potential roles of eutrophication and climate change.  Harmful Algae  2012 , 14 , 313–334. [ CrossRef ]
+
+7.  Huisman, J.; Codd, G.A.; Paerl, H.W.; Ibelings, B.W.; Verspagen, J.M.H.; Visser, P.M. Cyanobacterial blooms.  Nat 
+
+. Rev 
+
+. Microbiol 
+
+.
+
+2018 , 16 , 471–483. [ CrossRef ] [ PubMed ]
+
+8.  Brenckman, C.M.; Jayalakshmamma, M.P.; Pennock, W.H.; Ashraf, F.; Borgaonkar, A.D. A review of harmful algal blooms: Causes, effects, monitoring, and prevention methods.  Water  2025 , 17 , 1980. [ CrossRef ]
+
+9.  Schindler, D.W. The dilemma of controlling cultural eutrophication of lakes.  Proc 
+
+. R
+
+. Soc 
+
+. B 2012 , 279 , 4322–4333. [ CrossRef ][PubMed ]
+
+10.  Paerl, H.W.; Havens, K.E.; Xu, H.; Zhu, G.; McCarthy, M.J.; Newell, S.E.; Scott, J.T.; Hall, N.S.; Otten, T.G.; Qin, B. Mitigating eutrophication and toxic cyanobacterial blooms in large lakes: The evolution of a dual nutrient (N and P) reduction paradigm. 
+
+Hydrobiologia  2020 , 847 , 4359–4375. [ CrossRef ]
+
+11.  Reinl, K.L.; Brookes, J.D.; Carey, C.C.; Harris, T.D.; Ibelings, B.W.; Morales-Williams, A.M.; De Senerpont Domis, L.N.; Atkins, K.S.; Isles, P.D.F.; Mesman, J.P.; et al. Cyanobacterial blooms in oligotrophic lakes: Shifting the high-nutrient paradigm.  Freshw 
+
+.
+
+Biol 
+
+. 2021 , 66 , 1846–1859. [ CrossRef ]
+
+12.  Paerl, H.W.; Huisman, J. Climate change: A catalyst for global expansion of harmful cyanobacterial blooms.  Environ 
+
+. Microbiol 
+
+.
+
+Rep 
+
+. 2009 , 1, 27–37. [ CrossRef ] [ PubMed ]
+
+13.  Kramer, B.J.; Jankowiak, J.G.; Nanjappa, D.; Harke, M.J.; Gobler, C.J. Nitrogen and phosphorus significantly alter growth, nitrogen fixation, anatoxin-a content, and the transcriptome of the bloom-forming cyanobacterium,  Dolichospermum . Front 
+
+. Microbiol 
+
+. 2022 ,
+
+13 , 955032. [ CrossRef ] [ PubMed ]
+
+14.  Kaplan-Levy, R.N.; Hadas, O.; Summers, M.L.; Rücker, J.; Sukenik, A. Akinetes: Dormant cells of cyanobacteria. In  Dormancy and Resistance in Harsh Environments ; Lubzens, E., Ed.; Springer: Berlin/Heidelberg, Germany, 2010; pp. 5–27. [ CrossRef ]
+
+15.  Ho, H.I.; Park, C.H.; Yoo, K.E.; Kim, N.Y.; Hwang, S.J. Survival and development strategies of cyanobacteria through akinete formation and germination in the life cycle.  Water  2024 , 16 , 770. [ CrossRef ]
+
+16.  Ståhl-Delbanco, A.; Hansson, L.-A.; Gyllström, M. Recruitment of resting stages may induce blooms of  Microcystis  at low N:P ratios.  J
+
+. Plankton Res 
+
+. 2003 , 25 , 1099–1106. [ CrossRef ]
+
+17.  Kwon, D.; Kim, K.; Jo, H.; Lee, S.D.; Yun, S.M.; Park, C. Environmental factors affecting akinete germination and resting cell awakening of two cyanobacteria.  Appl 
+
+. Microsc 
+
+. 2023 , 53 , 2. [ CrossRef ] [ PubMed ]
+
+18.  Moser, K.A.; Baron, J.S.; Brahney, J.; Oleksy, I.A.; Saros, J.E.; Hundey, E.J.; Sadro, S.A.; Kopáček, J.; Sommaruga, R.; Kainz, M.J.; et al. Mountain lakes: Eyes on global environmental change.  Glob 
+
+. Planet 
+
+. Change  2019 , 178 , 77–95. [ CrossRef ]
+
+19.  Olsson, F.; Mackay, E.B.; Barker, P.; Davies, S.; Hall, R.; Spears, B.; Exley, G.; Thackeray, S.J.; Jones, I.D. Can reductions in water residence time be used to disrupt seasonal stratification and control internal loading in a eutrophic monomictic lake?  J
+
+. Environ 
+
+.
+
+Manag 
+
+. 2022 , 304 , 114169. [ CrossRef ] [ PubMed ]
+
+20.  Wilkinson, I.P. Lake Sevan: Evolution, biotic variability and ecological degradation. In  Large Asian Lakes in a Changing World 
+
+:
+
+Natural State and Human Impact ; Mischke, S., Ed.; Springer: Cham, Switzerland, 2020; pp. 35–63. [ CrossRef ]
+
+21.  Hovhanissian, R.H.; Gabrielyan, B.K. Ecological problems associated with the biological resource use of Lake Sevan, Armenia. 
+
+Ecol 
+
+. Eng 
+
+. 2000 , 16 , 175–180. [ CrossRef ]
+
+22.  Gabrielyan, B.; Khosrovyan, A.; Schultze, M. A review of anthropogenic stressors on Lake Sevan, Armenia.  J
+
+. Limnol 
+
+. 2022 , 81 ,2061. [ CrossRef ]
+
+23.  Dadi, T.; von Tümpling, W.; Mi, C.; Schultze, M.; Friese, K. Assessment of phosphorus behavior in sediments of Lake Sevan, Armenia.  J
+
+. Limnol 
+
+. 2022 , 81 , 2132. [ CrossRef ]
+
+24.  Khachatryan, G.; Gevorgyan, A.; Vaseashta, A.; Misakyan, A.; Rinke, K.; Gevorgyan, A.; Ghukasyan, L.; Gevorgyan, G. Climate change and thermal dynamics of the Lake Sevan Basin (Armenia): Observational insights and future projections.  Water  2026 , 18 ,352. [ CrossRef ]   
+
+> https://doi.org/10.3390/hydrobiology5040053 Hydrobiology 2026 ,5, 53 25 of 26
+
+25.  Shikhani, M.; Feldbauer, J.; Ladwig, R.; Mercado-Bettín, D.; Moore, T.N.; Gevorgyan, A.; Misakyan, A.; Mi, C.; Schultze, M.; Boehrer, B.; et al. Combining a multi-lake model ensemble and a multidomain CORDEX climate data ensemble for assessing climate change impacts on Lake Sevan.  Water Resour 
+
+. Res 
+
+. 2024 , 60 , e2023WR036511. [ CrossRef ] [ PubMed ]
+
+26.  Gevorgyan, G.; Rinke, K.; Schultze, M.; Mamyan, A.; Kuzmin, A.; Belykh, O.; Sorokovikova, E.; Hayrapetyan, A.; Hovsepyan, A.; Khachikyan, T.; et al. First report about toxic cyanobacterial bloom occurrence in Lake Sevan, Armenia.  Int 
+
+. Rev 
+
+. Hydrobiol 
+
+. 2020 ,
+
+105 , 131–142. [ CrossRef ]
+
+27.  Garlitska, L.; Mokievsky, V.; Gevorgyan, G.; Hakobyan, S.; Hayrapetyan, A.; Azovsky, A. Current state of meiofauna in mountain Lake Sevan, Armenia–preliminary data.  Limnology  2026 , 27 , 653–673. [ CrossRef ]
+
+28.  Sakharova, E.G.; Krylov, A.V.; Sabitova, R.Z.; Tsvetkov, A.I.; Hambaryan, L.R.; Mamyan, A.S.; Gabrielyan, B.K.; Hayrapetyan, A.O.; Khachikyan, T.G. Horizontal and vertical distribution of phytoplankton in alpine Lake Sevan (Armenia) during the summer water blooms of Cyanoprokaryota.  Contemp 
+
+. Probl 
+
+. Ecol 
+
+. 2020 , 13 , 60–70. [ CrossRef ]
+
+29.  Hambaryan, L.R.; Stepanyan, L.G.; Mikaelyan, M.V.; Gyurjyan, Q.G. The bloom and toxicity of cyanobacteria in Lake Sevan.  Proc 
+
+.
+
+YSU B Chem 
+
+. Biol 
+
+. Sci 
+
+. 2020 , 54 , 168–176. [ CrossRef ]
+
+30.  Asatryan, V.; Stepanyan, L.; Hovsepyan, A.; Khachikyan, T.; Mamyan, A.; Hambaryan, L. The dynamics of phytoplankton seasonal development and its horizontal distribution in Lake Sevan (Armenia).  Environ 
+
+. Monit 
+
+. Assess 
+
+. 2022 , 194 , 757. [ CrossRef ][PubMed ]
+
+31.  Vladimirova, K.S. Phytoplankton of Lake Sevan.  Proc 
+
+. Sevan Hydrobiol 
+
+. Stn 
+
+. 1947 , 9, 69–109. (In Russian) 
+
+32.  Stroykina, V.G. Phytoplankton in the pelagic zone of Lake Sevan.  Proc 
+
+. Sevan Hydrobiol 
+
+. Stn 
+
+. 1953 , 18 , 171–212. (In Russian) 
+
+33.  Legovich, N.A. Changes in the qualitative composition of phytoplankton of Lake Sevan due to a decrease in its water level.  Biol 
+
+. J
+
+.
+
+Arm 
+
+. 1968 , 21 , 31–42. (In Russian) 
+
+34.  Nikulina, V.N.; Mnatsakanyan, A.T. Phytoplankton of Lake Sevan in 1979–1981.  Proc 
+
+. Sevan Hydrobiol 
+
+. Stn 
+
+. 1984 , 19 , 18–43. (In Russian) 
+
+35.  Hambaryan, L.R. Phytoplankton Succession During the Period of the Re-Lowering of Lake Sevan Level. Ph.D. Thesis, Institute of Hydroecology and Ichthyology, Yerevan, Armenia, 2001. (In Russian) 
+
+36.  Hovsepyan, A.A. Changes in the Phytoplankton Community Under Conditions of Rising Water Level in Lake Sevan. Ph.D. Thesis, Institute of Hydroecology and Ichthyology, Yerevan, Armenia, 2013. (In Armenian) 
+
+37.  Shi, K.; Zhang, Y.; Qin, B.; Zhou, B. Remote sensing of cyanobacterial blooms in inland waters: Present knowledge and future challenges.  Sci 
+
+. Bull 
+
+. 2019 , 64 , 1540–1556. [ CrossRef ] [ PubMed ]
+
+38.  Sharp, S.L.; Forrest, A.L.; Bouma-Gregson, K.; Jin, Y.; Cortés, A.; Schladow, S.G. Quantifying scales of spatial variability of cyanobacteria in a large, eutrophic lake using multiplatform remote sensing tools.  Front 
+
+. Environ 
+
+. Sci 
+
+. 2021 , 9, 612934. [ CrossRef ]
+
+39.  Asmaryan, S.; Khlghatyan, A.; Hovsepyan, A.; Muradyan, V.; Avetisyan, R.; Gevorgyan, G.; Hayrapetyan, A.; Eissa, M.M.A.A.; Bernert, H.; Schultze, M.; et al. Satellite-based detection of algal blooms in large alpine Lake Sevan: Can satellite data overcome the unavoidable limitations in field observations?  Remote Sens 
+
+. 2024 , 16 , 3734. [ CrossRef ]
+
+40.  Gevorgyan, G.; Khachikyan, T.; Mamyan, A.; Aghayan, S.; Belykh, O.; Rinke, K.; Schultze, M.; Lipko, I.; Kan, G.; Zimens, E.; et al. The first high-throughput sequencing of bacterioplankton sheds light on bacterial and cyanobacterial diversity in high-altitude Lake Sevan, Armenia.  Sci 
+
+. Rep 
+
+. 2026 , 16 , 12480. [ CrossRef ] [ PubMed ]
+
+41.  Mnatsakanyan, A.T. Changes in the species composition and biomass of phytoplankton in Lake Sevan. In  Abstracts of Reports of the All-Union Conference on Limnology of Mountain Reservoirs ; Publishing House of the Academy of Sciences of the ArmSSR: Yerevan, Armenia, 1984; pp. 172–173. (In Russian) 
+
+42.  Mikaelyan, A.L. Allogenic Succession of the Phytoplankton Community of Lake Sevan. Ph.D. Dissertation, Institute of Botany of the National Academy of Sciences of the Republic of Armenia (Institute of Botany NAS RA), Yerevan, Armenia, 1996; 24p. (In Russian) 
+
+43.  Hovsepyan, A.A.; Hambaryan, L.R.; Mamyan, A.S. Some information about “bloom” of Lake Sevan water with blue-green algae. In  Proceedings of the First International Conference 
+
+“Lakes of Eurasia 
+
+: Problems and Solutions 
+
+”, Petrozavodsk 
+
+, Russia 
+
+, 11–15 September 2017 ; Karelian Research Centre of RAS: Petrozavodsk, Russia, 2017; pp. 547–550. (In Russian) 
+
+44.  Abakumov, V.A. (Ed.)  Guide on the hydrobiological Monitoring of Freshwater Ecosystems ; Gidrometeoizdat: St. Petersburg, Russia, 1992. (In Russian) 
+
+45.  Tsarenko, P.M.  Brief Guide to Chlorococcal Algae of the Ukrainian SSR ; Naukova Dumka: Kiev, Ukraine, 1990. (In Russian) 
+
+46.  Han, M.; Shu, Y. (Eds.)  Atlas of Freshwater Biota in China ; China Ocean Press: Beijing, China, 1995. 
+
+47.  Barinova, S.S.; Medvedeeva, L.A.  Atlas of Algae-Indicators of Saprobity 
+
+(Russian Far East 
+
+); Dalnenauka: Vladivostok, Russia, 1996. (In Russian) 
+
+48.  Streble, H.; Krauter, D.  Das Leben im Wassertropfen ; Kosmos Verlag: Stuttgart, Germany, 2001. 
+
+49.  John, D.M.; Whitton, B.A.; Brook, A.J.  The Freshwater Algal Flora of the British Isles 
+
+: An Identification Guide to Freshwater and Terrestrial Algae ; Cambridge University Press: Cambridge, UK, 2002.    
+
+> https://doi.org/10.3390/hydrobiology5040053 Hydrobiology 2026 ,5, 53 26 of 26
+
+50.  Hach Company. Water Analysis Handbook. Available online:  https://www.hach.com/resources/water-analysis-handbook 
+
+(accessed on 16 March 2021). 
+
+51.  AST ISO 10304-1-2015 ; Water Quality—Determination of Dissolved Anions by Liquid Chromatography of Ions—Part 1: Deter -
+
+mination of Bromide, Chloride, Fluoride, Nitrate, Nitrite, Phosphate and Sulfate. National Institute of Standards of Armenia: Yerevan, Armenia, 2015. (In Armenian) 
+
+52.  GOST No .33045-2014 ; Water—Methods for Determination of NITROGEN-Containing Matters. Interstate Council for Standardiza -
+
+tion, Metrology and Certification: Minsk, Belarus, 2014. (In Russian) 
+
+53.  ISO Standard No 
+
+. 6878 
+
+:2004 ; Water Quality—Determination of Phosphorus—Ammonium Molybdate Spectrometric Method. International Organization for Standardization (ISO): Geneva, Switzerland, 2004. 
+
+54.  Hach Company. Nitrate, Method 8192: Cadmium Reduction Method, Low RANGE, Powder Pillows (DR/4000 Procedure). Avail -
+
+able online:  https://cdn.hach.com/7FYZVWYB/at/9ckkmgx68cknxh66s8qf/DR_4000_Nitrate_LR_Method_8192.pdf  (accessed on 16 March 2021). 
+
+55.  Hach Company. Ammonia, Method 8038: Nessler Method (DR/4000 Procedure). Available online:  https://cdn.hach.com/ 7FYZVWYB/at/qr953czgjgw72h8tgxkjwm/DR_4000_Nitrogen-Ammonia_Method_8038.pdf  (accessed on 16 March 2021). 
+
+56.  Hach Company. Phosphorus, Reactive (Orthophosphate), Method 8048: PhosVer3 (Ascorbic Acid) Method, AccuVac ® Ampuls (DR/4000 Procedure). Available online:  https://cdn.hach.com/7FYZVWYB/at/4jxnkrmcpv37q7twwmfpjx9f/DR_4000_Phospho -
+
+rus__Reactive_Orthophosphate_Method_8048.pdf  (accessed on 16 March 2021). 
+
+57.  Mishra, S.; Mishra, D.R. Normalized difference chlorophyll index: A novel model for remote estimation of chlorophyll-a concentration in turbid productive waters.  Remote Sens 
+
+. Environ 
+
+. 2012 , 117 , 394–406. [ CrossRef ]
+
+58.  Salls, W.B.; Schaeffer, B.A.; Pahlevan, N.; Coffer, M.M.; Seegers, B.N.; Werdell, P.J.; Ferriby, H.; Stumpf, R.P.; Binding, C.E.; Keith, D.J. Expanding the application of Sentinel-2 chlorophyll monitoring across United States lakes.  Remote Sens 
+
+. 2024 , 16 , 1977. [CrossRef ] [ PubMed ]
+
+59.  Drusch, M.; Del Bello, U.; Carlier, S.; Colin, O.; Fernandez, V.; Gascon, F.; Hoersch, B.; Isola, C.; Laberinti, P.; Martimort, P.; et al. Sentinel-2: ESA’s optical high-resolution mission for GMES operational services.  Remote Sens 
+
+. Environ 
+
+. 2012 , 120 , 25–36. [CrossRef ]
+
+60.  Gorelick, N.; Hancher, M.; Dixon, M.; Ilyushchenko, S.; Thau, D.; Moore, R. Google Earth Engine: Planetary-scale geospatial analysis for everyone.  Remote Sens 
+
+. Environ 
+
+. 2017 , 202 , 18–27. [ CrossRef ]
+
+61.  Kireev, I.A.  Hydrographic Studies of Lake Sevan 
+
+. Materials on the Investigation of Lake Sevan and Its Basin 
+
+, Part V ; Transcaucasian Sevan Committee: Leningrad, Russia, 1933. (In Russian) 
+
+62.  Legovich, N.A. About “bloom” of the water of Lake Sevan.  Proc 
+
+. Sevan Hydrobiol 
+
+. Stn 
+
+. 1979 , 17 , 51–74. (In Russian) 
+
+63.  Legovich, N.A.; Markosian, A.G.; Meshkova, T.M.; Smolei, A.I. Physico-chemical regime and bioproductive processes in Lake Sevan (Armenia) in transition from oligotrophy to eutrophy.  Verh 
+
+. Int 
+
+. Ver 
+
+. Theor 
+
+. Angew 
+
+. Limnol 
+
+. 1973 , 18 , 1835–1842. [ CrossRef ]
+
+64.  Meshkova, T.M. Eutrophication of Lake Sevan.  Biol 
+
+. J
+
+. Arm 
+
+. 1976 , 29 , 14–22. (In Russian) 
+
+65.  Parparov, A.S. Primary production and chlorophyll-a content in the phytoplankton of Lake Sevan.  Proc 
+
+. Sevan Hydrobiol 
+
+. Stn 
+
+.
+
+1979 , 17 , 89–99. (In Russian) 
+
+66.  Armenian Legal Information System (ARLIS).  RA Government Resolution No 
+
+. 75-N Dated 27 
+
+.01 
+
+.2011 
+
+: Ecological Norms Recommended for the Surface Waters of the Republic of Armenia ; ARLIS: Yerevan, Armenia, 2011. Available online:  https://www.arlis.am/docu -
+
+mentview.aspx?docid=154714  (accessed on 31 October 2026). (In Armenian) 
+
+67.  Redfield, A.C. The biological control of chemical factors in the environment.  Am 
+
+. Sci 
+
+. 1958 , 46 , 205–221. Available online: 
+
+http://jstor.org/stable/27827150  (accessed on 14 November 2026). 
+
+68.  Robarts, R.D.; Zohary, T. Temperature effects on photosynthetic capacity, respiration, and growth rates of bloom-forming cyanobacteria.  N
+
+. Z
+
+. J
+
+. Mar 
+
+. Freshw 
+
+. Res 
+
+. 1987 , 21 , 391–399. [ CrossRef ]
+
+69.  Paerl, H.W.; Barnard, M.A. Mitigating the global expansion of harmful cyanobacterial blooms: Moving targets in a human- and climatically-altered world.  Harmful Algae  2020 , 96 , 101845. [ CrossRef ] [ PubMed ]
+
+70.  Civitta Armenia; Sweco a.s.; JINJ Ltd.  Assessment of the Consequences 
+
+/Impact of Raising the Level of Water in Lake Sevan ; EU4Sevan Project: Yerevan, Armenia, 2024. Available online:  https://ecoportal.am/en/sevan/download/document/da9ee548-214b-4423-926e-bb6d082ad6a9  (accessed on 24 October 2026). 
+
+Disclaimer/Publisher’s Note: The statements, opinions and data contained in all publications are solely those of the individual author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury to people or property resulting from any ideas, methods, instructions or products referred to in the content.

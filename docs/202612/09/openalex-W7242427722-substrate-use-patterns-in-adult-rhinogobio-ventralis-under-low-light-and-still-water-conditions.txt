@@ -1,0 +1,746 @@
+Title: Substrate Use Patterns in Adult Rhinogobio ventralis Under Low Light and Still Water Conditions
+
+URL Source: https://www.mdpi.com/2410-3888/11/12/718/pdf
+
+Final URL: https://mdpi-res.com/d_attachment/fishes/fishes-11-00718/article_deploy/fishes-11-00718.pdf?version=1796293510
+
+Published Time: Thu, 03 Dec 2026 10:25:10 GMT
+
+Number of Pages: 15
+
+Markdown Content:
+Academic Editor: Bror Jonsson   
+
+> Received: 17 September 2026
+> Revised: 22 November 2026
+> Accepted: 25 November 2026
+> Published: 3 December 2026
+> Copyright: © 2026 by the authors. Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license .
+
+Article 
+
+# Substrate Use Patterns in Adult  Rhinogobio ventralis  Under Low Light and Still Water Conditions 
+
+Lixiong Yu 1 , † , Longwang Li 1 , 2 , † , Weiwei Dong 3 , Yuliang Yuan 4 , Hengbin Zhang 5 , Zhiyuan Xiang 1 , Ziming Gao 1 ,Shengqiao Li 1 , Yanfu Que 3 , * and Shijian Fu 2 , * 
+
+> 1
+
+Yangtze River Fisheries Research Institute, Chinese Academy of Fishery Science, National Agricultural Science Observing and Experimental Station of Chongqing, Wuhan 430233, China  
+
+> 2
+
+Laboratory of Evolutionary Physiology and Behavior, Chongqing Key Laboratory of Conservation and Utilization of Freshwater Fishes, Animal Biology Key Laboratory of Chongqing Education Commission of China, Chongqing Normal University, Chongqing 401331, China  
+
+> 3
+
+Institute of Hydroecology, Ministry of Water Resources and Chinese Academy of Sciences, Wuhan 430079, China  
+
+> 4
+
+Department of Water Ecology and Environment, China Institute of Water Resources and Hydropower Research, Beijing 100038, China  
+
+> 5
+
+China Communications Yangtze River (Chongqing) Water Engineering Co., Ltd., Chongqing 408000, China 
+
+* Correspondence: yfque@mail.ihe.ac.cn (Y.Q.); shijianfu9@cqnu.edu.cn (S.F.)  
+
+> †
+
+These authors contributed equally to this work. 
+
+Abstract 
+
+Cascade hydropower development in the upper Yangtze River has substantially altered riverbed structure and substrate composition, potentially affecting the availability of habi -
+
+tats for benthic fishes. However, quantitative information on substrate use by  Rhinogobio ventralis  remains limited. In this study, we combined field habitat surveys with laboratory experiments to characterize substrate-use patterns in adult  R
+
+. ventralis . Six representative substrate types were identified through surveys of typical habitats in the Hejiang section of the Yangtze River and evaluated in a controlled experimental tank. Twelve adult fish (six females and six males) were tested individually under nocturnal, still-water condi -
+
+tions, and video recordings were used to quantify residence time on each substrate type. Individual substrate-use proportions were calculated from residence times. Descriptive statistics showed that medium gravel had the highest mean use proportion (20.0%  ± 4.1%, mean  ± SD), followed by fine sand (19.6%  ± 5.5%), small gravel (17.0%  ± 2.8%), large gravel (17.0%  ± 3.9%), coarse sand (15.2%  ± 4.7%), and cobbles (11.2%  ± 6.4%). Relative to the expected proportion under equal substrate availability (16.67%), medium gravel and fine sand had higher mean use proportions, whereas coarse sand and cobbles had lower proportions. The ILR analysis further revealed relatively lower use of cobbles compared with the other five substrate types and relatively higher use of medium gravel compared with fine sand, coarse sand, and small gravel. The relative use of cobbles also showed considerable individual variation. Descriptive differences between sexes were apparent: females showed relatively high mean use proportions of medium gravel and fine sand, whereas males showed relatively high mean use proportions of fine sand, large gravel, and medium gravel. However, Friedman tests detected no statistically significant differences in substrate-use proportions among the six substrate types in either females ( χ2 = 9.976, df = 5, Holm-adjusted  p = 0.152) or males ( χ2 = 8.952, df = 5, Holm-adjusted  p = 0.152). These findings provide baseline descriptive information on substrate-use patterns and individual variation in adult  R
+
+. ventralis , which may serve as a reference for future research on the habitat requirements and conservation of this species in the upper Yangtze River. 
+
+Fishes 2026 , 11 , 718 https://doi.org/10.3390/fishes11120718 Fishes 2026 , 11 , 718 2 of 15 
+
+Keywords:  Rhinogobio ventralis ; substrate use; habitat restoration; isometric log-ratio trans -
+
+formation; upper Yangtze River 
+
+Key Contribution:  (1) Characterized substrate-use patterns in adult male and female  R
+
+.
+
+ventralis  under nocturnal, still water conditions across six representative substrate types. (2) Quantified substrate use proportions and found no statistically significant overall devia -
+
+tion from equal proportional use among the six substrate types, although medium gravel had the highest mean use proportion and cobbles the lowest. (3) Applied isometric log-ratio (ILR) analysis to characterize individual variation in relative substrate use composition, revealing descriptive patterns of relatively lower use of cobbles and higher use of medium gravel. Descriptive differences between sexes were also observed, providing baseline in -
+
+formation for future research on habitat requirements, conservation, and restoration for  R
+
+.
+
+ventralis  in the upper Yangtze River. 
+
+# 1.  Introduction 
+
+Riverbed substrate is a key physical component of riverine habitats and plays an im -
+
+portant role in shaping the spatial distribution, foraging, reproduction, and survival of fish [ 1–4]. For fishes, substrate not only provides the physical habitat they directly occupy but also influences the distribution of food resources, availability of refuges, and habitat heterogeneity through its particle size, surface structure, and interstitial spaces [ 5,6]. How -
+
+ever, hydropower development, river regulation, and dredging have substantially altered sediment transport and riverbed structure, thereby reducing the spatial heterogeneity of natural sand gravel habitats and potentially limiting the availability of suitable substrates for habitat use, foraging, and reproduction [ 7–9]. Substrate characteristics and the physi -
+
+cal complexity they generate are important determinants of fish spatial distribution and habitat use [ 5,10 ]. Complex substrate environments can provide refuge spaces and en -
+
+hance foraging opportunities by creating interstitial spaces that harbor prey and other food resources [ 11 ,12 ]. Fish distribution, density, and habitat-use patterns can vary markedly across substrate types and particle-size classes, while substrate particle size and interstitial structure can further regulate food-resource availability, refuge space, and spawning-site suitability [ 13 –16 ]. Therefore, identifying substrate preferences and key particle size ranges for target fish species is essential for assessing habitat requirements and informing riverbed habitat restoration and management. 
+
+However, fish substrate selection is not governed solely by substrate physical character -
+
+istics but can also be influenced by other environmental cues [ 17 ]. In addition to substrate type and particle structure, fish may use visual, hydrodynamic, temperature, and other environmental cues to guide spatial orientation and habitat selection [ 18 –20 ]. Among these cues, visual information can influence fish perception of environmental structure and spatial habitat use, and substrate color has been identified as an important cue for spawning-site selection in schizothoracine fishes on the Qinghai–Tibet Plateau [ 21 ]. Hydrodynamic con -
+
+ditions may also regulate fish habitat use, as variations in flow velocity can alter local flow fields, substrate stability, and resource distribution, thereby influencing the use of differ -
+
+ent substrate patches by fish [ 22 ]. Previous studies on fish substrate selection have been conducted under a range of experimental conditions [ 17 ]. Substrate-choice experiments on  Gymnocypris przewalskii  were conducted during daytime, whereas related studies on 
+
+Leptobotia elongata  were conducted under flowing-water conditions. Studies on  G
+
+. przewalskii 
+
+have shown that females preferred only sandy gravel substrates, whereas males exhibited preferences for multiple substrate types [ 23 ]. Flume experiments on  L
+
+. elongata  revealed    
+
+> https://doi.org/10.3390/fishes11120718 Fishes 2026 ,11 , 718 3 of 15
+
+similar substrate preferences between males and females for larger particles (20–40 mm), whereas sex-related differences emerged at smaller particle sizes (2.5–10 mm) [ 24 ]. 
+
+Rhinogobio ventralis  is an endemic benthic fish species of the upper Yangtze River [ 25 ]. Its habitat use and other ecological activities are associated with riverine environmental conditions and riverbed substrate characteristics [ 26 ]. As a nationally protected species in China, the availability of wild and experimental individuals of  R
+
+. ventralis  is limited, which has constrained ecological investigations requiring controlled experiments and detailed behavioral assessments [ 27 ]. Cascade hydropower development and associated riverine habitat alterations have modified riverbed structure and substrate composition in the upper Yangtze River [ 28 ,29 ]. However, species-specific substrate particle-size preferences in 
+
+R
+
+. ventralis  remain insufficiently understood. Based on observations of related benthic species such as  G
+
+. przewalskii  and  L
+
+. elongata , which exhibit non-random use of different substrate types, we hypothesized that adult  R
+
+. ventralis  would also exhibit selective use of certain substrate types rather than using all substrate types equally. Specifically, we expected that residence time would differ among substrate types, reflecting differences in substrate use preference. Furthermore, because  R
+
+. ventralis  typically inhabits bottom layers with low ambient light, we expected that such substrate selection patterns would remain detectable under controlled low-light and still-water conditions. To test this hypothesis, we conducted field surveys to characterize natural substrate composition and laboratory experiments to quantify residence time across six representative substrate types. Residence times were converted into within-individual proportions of substrate use and analyzed using an isometric log-ratio (ILR) transformation to characterize relative substrate use composition and individual variation, assuming equal availability of all six substrate types. 
+
+# 2.  Materials and Method 
+
+2
+
+.1
+
+. Field Habitat Survey 
+
+Habitat characteristics were surveyed at three sampling sites in the Hejiang section of the upper Yangtze River (Figure  1), and the geographic coordinates of each site were recorded. The survey method was based on reference [ 24 ]; at each survey site, riverbed sub -
+
+strate types and particle-size distributions were recorded in habitats occupied by  R
+
+. ventralis .These data were used to characterize natural substrate conditions and inform the selection of representative substrate types for subsequent laboratory experiments. Representative habitats of  R
+
+. ventralis  were selected as survey sites based on river geomorphic features, including shallow bars, riffles, and deep pools, together with the distribution records of  R
+
+.
+
+ventralis  obtained in the present study. Riverbed substrates in representative habitats were classified, and particle-size distributions were quantified to characterize substrate compo -
+
+sition and the relative distribution of different substrate types under natural conditions. Substrate types were classified according to the “Standards for Sediment Particle Analysis in Rivers” [ 30 ]. Based on the field survey results, six representative substrate types were se -
+
+lected for the subsequent laboratory substrate-choice experiments: fine sand (0.2–0.5 mm), coarse sand (0.5–0.85 mm), small gravel (0.85–2 mm), medium gravel (2–4 mm), large gravel (4–6 mm), and cobbles (>6 mm). Cobbles ranged from 30 to 150 mm in particle size. For consistency with the particle-size classification used for sand and gravel substrates, all particles larger than 6 mm were grouped into a single category (>6 mm).    
+
+> https://doi.org/10.3390/fishes11120718 Fishes 2026 ,11 , 718 4 of 15
+
+Figure 1.  Geographic location map of the typical habitat of  Rhinogobio ventralis  in the Hejiang section of the upper Yangtze River. Site 1: Daqiao town; Site 2: Baisha town; Site 3: Rongshan town. 
+
+2
+
+.2
+
+. Experimental Fish 
+
+A total of 12 adult  R
+
+. ventralis  (Figure  2; body mass, 65.92  ± 16.01 g; body length, 16.05  ± 1.72 cm; Mean  ± SD) were obtained from the Water Ecology and Biological Re -
+
+sources Research Experimental Base, Institute of Hydroecology, Ministry of Water Resources, on 20 July 2026 (Animal Welfare and Ethics Approval No. YFI2026094). The experimen -
+
+tal fish were transported from the breeding base to the laboratory in transport vehicles equipped with oxygenation systems and temporarily held in two 2000 L recirculating tanks    
+
+> https://doi.org/10.3390/fishes11120718 Fishes 2026 ,11 , 718 5 of 15
+
+disinfected with potassium permanganate. The tanks were filled with tap water that had been continuously aerated for 7 days prior to use to remove residual chlorine. The water had a pH of approximately 6.8, an ammonium concentration below 0.3 ppm, and a nitrite concentration below 0.05 ppm. Water temperature was maintained at 20  ± 1 °C using a thermostatic control system, dissolved oxygen was maintained above 7.0 mg/L, and approx -
+
+imately 20% of the total water volume was exchanged daily. To minimize light exposure, shading cloth was used to reduce ambient illumination. Experimental fish were fed to apparent satiation once daily with the same commercial diet (submerged feed; Tongwei Group, China) until 48 h before the experiment. Uneaten feed and feces were removed by siphoning 30 min after feeding to minimize the accumulation of ammonia nitrogen and maintain suitable water quality.  
+
+> Figure 2. Rhinogobio ventralis .
+
+2
+
+.3
+
+. Experimental Tank 
+
+The experimental tank consisted of a cylindrical acrylic tank ( ⊘ = 70 cm, depth = 50 cm, Figure  3). The tank bottom was equally divided into six sector-shaped compartments (60° each) for substrate placement. An infrared camera (DS2CD2T87SWDV2-L, Hikvision, Hangzhou, China) was positioned 2.0 m above the center of the tank to continuously record the fish’s substrate selection behavior. Based on preliminary field surveys, six substrate size classes were defined for this experiment to represent the particle size range observed in the habitats of  R
+
+. ventralis . Each compartment was randomly assigned one substrate type, which was evenly spread to a depth of 5 cm. The water in the tank was replaced 1 h before the experiment. The drainage outlet was then opened to drain the water until the substrate surface was fully exposed. After drainage, the inlet was opened and water was added until a water depth of 20 cm was reached. Neither drainage nor refilling caused visible displacement of the substrates. Tap water was aerated for 7 days before use to remove residual chlorine. Water temperature was maintained at 20  ± 1 °C using a thermostatic control system, with a pH of approximately 6.8, an ammonium concentration below 0.3 ppm, and a nitrite concentration below 0.05 ppm.     
+
+> https://doi.org/10.3390/fishes11120718 Fishes 2026 ,11 , 718 6 of 15
+> Figure 3. Schematic of the test device. ( a) Schematic diagram of the test device; ( b) substrate types.
+
+2
+
+.4
+
+. Experimental Methods 
+
+The experiment comprised separate female and male groups, with six fish tested per sex ( n = 6 per sex; 12 fish in total). Sex was determined based on external morphological characteristics. Females had relatively soft, swollen abdomens and round, slightly pro -
+
+truding genital openings, whereas males had relatively slender bodies and small nuptial tubercles on the snout and pectoral fins that were rough to the touch [ 31 ]. At the beginning of the experiment, one substrate type was randomly assigned to each compartment of the experimental tank. The substrate layout remained unchanged throughout the experiment; substrate types were neither reassigned nor rotated among compartments between trials. At the beginning of each trial, one healthy, active, and previously untested fish was randomly selected from the holding tank and transferred to the experimental tank using a dip net. The fish was acclimated for 1 h in a cylindrical mesh cage positioned at the center of the tank, directly above the substrate. During acclimation, the fish could contact the substrate beneath the cage, although its movement was restricted. After 1 h, the cage was gently lifted vertically, and the trial began immediately, allowing the fish to move freely throughout the tank. Care was taken to minimize disturbance and prevent injury during cage removal. Fish behavior was continuously recorded using an infrared camera (DS2CD2T87SWDV2-L, Hikvision, Hangzhou, China). Each trial lasted 30 min, with six trials conducted per sex. To minimize light exposure, trials were conducted between 20:00 and 03:00. Light intensity was measured using a lux meter (MITIRTP198; Wenzhou, China), and experiments were conducted under low-light conditions (approximately 0.5 lx) to minimize potential visual influences on substrate use. After each trial, the fish’s wet body mass, total length, and body length were measured. Each fish was then transferred to a separate holding tank. A new, previously untested fish was used for each subsequent trial, ensuring that no individual was tested more than once. Morphological measurements of the experimental fish are summarized in Appendix  A.1 .
+
+2
+
+.5
+
+. Video Tracking 
+
+The positions of male and female  R
+
+. ventralis  were determined from infrared video recordings using SwisTrack (version 4.0.0; the Distributed Intelligent Systems and Algo -
+
+rithms Laboratory [DISAL] and the LPMVision Group, EPFL, Lausanne, Switzerland). The experimental tank was divided into six compartments, each containing a different substrate type. The infrared camera acquired raw video at 25 fps/s, and positional data (tracking reference: fish’s head) were recorded at one sample per second. Residence time for a given substrate type was defined as the cumulative duration for which the fish’s head was located within the corresponding compartment during the 30 min trial, measured from the time    
+
+> https://doi.org/10.3390/fishes11120718 Fishes 2026 ,11 , 718 7 of 15
+
+the fish entered the compartment until it left. The proportion of residence time for each substrate type was calculated as the time spent by the fish’s head in that compartment divided by the total residence time across all six compartments. 
+
+2
+
+.6
+
+. Statistical Analysis 
+
+All statistical analyses were conducted in R (version 4.3.3). Residence time was recorded for six substrate types: fine sand, coarse sand, small gravel, medium gravel, large gravel, and cobbles. Data were checked for missing values, non-numeric entries, negative values, duplicate fish–substrate records, and consistency in total observation time (1800 s per fish). Residence times were converted into within-individual substrate-use propor -
+
+tions, assuming equal availability of all six substrate types (1/6 each). Descriptive statistics, including the mean, standard deviation, median, first and third quartiles, and minimum and maximum values, were calculated for each substrate type across all individuals and separately for females and males. Because the six substrate-use proportions summed to one for each fish, substrate use was also treated as compositional data. Following the log-ratio approach of Aebischer et al. (1993) [ 32 ], the six-part compositions were transformed into five orthonormal isometric log-ratio (ILR) coordinates using a sequential binary partition. The ILR coordinates were used descriptively to characterize relative differences in substrate-use composition among individuals. No inferential statistical tests were performed on the ILR coordinates. Within each sex, differences in substrate-use proportions among the six substrate types were evaluated using the non-parametric Friedman test, with individual fish treated as matched observational units. The  p-values from the two sex-specific Fried -
+
+man tests were adjusted using Holm’s method. Pairwise comparisons were not performed because neither omnibus test was statistically significant after adjustment. Substrate-use patterns were visualized using boxplots overlaid with individual observations. Because females and males were tested on different dates, sex was potentially confounded with testing date. Therefore, sex-related differences were interpreted descriptively and were not considered evidence of causal sex effects. Statistical significance was set at  p < 0.05. 
+
+# 3.  Results 
+
+3
+
+.1
+
+. Individual Substrate-Use Patterns of R 
+
+. ventralis Across Substrate Types 
+
+Descriptive analysis of substrate use by the 12 adult  R
+
+. ventralis  showed variation in the relative use of the six substrate types (Figure  4). Across all individuals, medium gravel had the highest mean use proportion (20.0%), followed by fine sand (19.6%), small and large gravel (both 17.0%), coarse sand (15.2%), and cobbles (11.2%). Relative to the expected proportion under equal availability (16.7%), medium gravel and fine sand had higher mean use proportions, whereas coarse sand and cobbles had lower proportions; small and large gravel were close to the expected value. Appendix  A.2 .
+
+3
+
+.2
+
+. Substrate-Use Patterns of Female and Male R 
+
+. ventralis 
+
+Female and male  R
+
+. ventralis  exhibited some descriptive differences in their substrate-use patterns (Figure  5). Female fish showed relatively high mean use proportions of medium gravel (21.7%) and fine sand (20.0%), whereas cobbles (12.8%) and coarse sand (13.9%) had lower mean use proportions. In male fish, fine sand had the highest mean use proportion (19.3%), followed by large gravel (18.4%) and medium gravel (18.3%), while cobbles had the lowest mean use proportion (9.61%). The dashed horizontal line indicates the expected proportion under equal substrate availability (16.67%). However, Friedman tests detected no statistically significant differences in substrate-use proportions among the six substrate types in either females ( χ2 = 9.976, df = 5, Holm-adjusted  p = 0.152) or males (χ2 = 8.952, df = 5, Holm-adjusted  p = 0.152).    
+
+> https://doi.org/10.3390/fishes11120718 Fishes 2026 ,11 , 718 8 of 15
+
+Figure 4.  Mean substrate use proportions with 95% confidence intervals. Note: Black circles: Individ -
+
+ual fish observations; Red diamonds: Mean substrate-use proportions; Red dashed line: Expected proportion under equal substrate availability (16.67%). 
+
+Figure 5.  Substrate use proportions of female and male fish across six substrate types. Note: Black dots: individual fish observations(six individual fish per sex). 
+
+3
+
+.3
+
+. Individual Variation in Substrate-Use Composition Based on ILR Coordinates 
+
+Residence times were converted into within-individual substrate-use proportions and analyzed using an isometric log-ratio (ILR) transformation of the six-part composition, assuming equal availability of all substrate types (1/6 each). The analysis included 12 fish (six females and six males). In the ILR coordinate plots (Figure  6), the dashed horizontal    
+
+> https://doi.org/10.3390/fishes11120718 Fishes 2026 ,11 , 718 9 of 15
+
+line at zero represents equal geometric mean use proportions between the two groups of substrate types in each balance. Among the five ILR coordinates, ILR5, which contrasts cobbles with the geometric mean of the other five substrate types, had the most negative median ( −0.320) and the greatest dispersion (SD = 0.993), with three markedly negative individual values. This pattern indicates relatively lower use of cobbles compared with the other five substrate types collectively. In contrast, ILR3, which contrasts medium gravel with the geometric mean of fine sand, coarse sand, and small gravel, had a positive median (0.180), indicating relatively greater use of medium gravel within this contrast. ILR1, contrasting fine sand with coarse sand, also had a positive median (0.176), suggesting relatively greater use of fine sand. ILR2, contrasting the geometric mean of fine sand and coarse sand with small gravel, had a median slightly below zero ( −0.0646), whereas ILR4, contrasting large gravel with the geometric mean of the first four substrate types, was centred close to zero (median =  −0.0353). Overall, the ILR analysis descriptively indicated relatively lower use of cobbles and relatively higher use of medium gravel and fine sand within their respective compositional contrasts, while the other contrasts showed smaller deviations from zero.  
+
+> Figure 6. Distributions of the five isometric log-ratio (ILR) coordinates representing orthogonal contrasts among the six substrate types: ILR1, fine sand versus coarse sand; ILR2, the geometric mean of fine sand and coarse sand versus small gravel; ILR3, medium gravel versus the geometric mean of fine sand, coarse sand, and small gravel; ILR4, large gravel versus the geometric mean of fine sand, coarse sand, small gravel, and medium gravel; and ILR5, cobbles versus the geometric mean of the other five substrate types. Positive ILR values indicate a higher geometric mean use proportion of the first group relative to the second group, whereas negative values indicate the opposite. Each point represents an individual fish, and the dashed horizontal line indicates zero.
+
+# 4.  Discussion 
+
+4
+
+.1
+
+. Substrate Use Patterns and Sex-Related Differences 
+
+Riverbed substrate is a key component of fish habitat and contributes to water quality regulation and aquatic ecosystem stability [ 33 ]. Substrate characteristics can influence fish species richness, abundance, and habitat use [ 34 –37 ]. Characterizing substrate use can therefore improve our understanding of fish–habitat relationships and inform future habitat restoration and conservation research [ 38 ,39 ]. Our results only partially supported our initial hypothesis. In the present study, mean substrate-use proportions varied descriptively    
+
+> https://doi.org/10.3390/fishes11120718 Fishes 2026 ,11 , 718 10 of 15
+
+among the six substrate types (Figure  4). Medium gravel had the highest mean use propor -
+
+tion (20.0%), followed by fine sand (19.6%), small and large gravel (both 17.0%), coarse sand (15.2%), and cobbles (11.2%). Relative to the expected proportion under equal sub -
+
+strate availability (16.67%), medium gravel and fine sand had higher mean use proportions, whereas coarse sand and cobbles had lower proportions. However, these differences are descriptive and do not provide statistical evidence of substrate preference or avoidance. Consequently, although the descriptive patterns were broadly consistent with our expecta -
+
+tion of selective substrate use, the absence of statistically significant differences means that this hypothesis was not statistically supported under the experimental conditions. 
+
+The ILR analysis further characterized relative variation in substrate-use composition among individuals (Figure  6). ILR5, which contrasts cobbles with the geometric mean of the other five substrate types, had the most negative median ( −0.320) and the greatest dispersion (SD = 0.993), indicating relatively lower use of cobbles within this compositional contrast. Three individuals (F2, F11, and F12) showed markedly negative ILR5 values, highlighting substantial individual variation in the relative use of cobbles. In contrast, ILR3, which contrasts medium gravel with the geometric mean of fine sand, coarse sand, and small gravel, had a positive median (0.180), indicating relatively greater use of medium gravel within this contrast. ILR1 also had a positive median (0.176), suggesting relatively greater use of fine sand than coarse sand. ILR2 had a slightly negative median ( −0.0646), indicating a relatively lower geometric mean use proportion of fine and coarse sand compared with small gravel, whereas ILR4 was centred close to zero (median =  −0.0353), suggesting a relatively small difference between large gravel and the geometric mean of the first four sub -
+
+strate types. These patterns were broadly consistent with the descriptive differences in mean substrate-use proportions. However, ILR coordinates represent relative contrasts within a composition rather than independent measures of absolute substrate preference [ 32 ]. Because no inferential tests were performed on the ILR coordinates, their medians and dispersion should be interpreted as descriptive indicators of individual variation in relative substrate use rather than evidence of statistically significant substrate selection [ 32 ]. 
+
+Some descriptive differences in substrate-use patterns were also apparent between female and male fish (Figure  5). Females showed relatively high mean use proportions of medium gravel (21.7%) and fine sand (20.0%), whereas males showed relatively high mean use proportions of fine sand (19.3%), large gravel (18.4%), and medium gravel (18.3%). Both groups had their lowest mean use proportions for cobbles. However, Friedman tests detected no statistically significant differences in substrate-use proportions among the six substrate types within either females ( χ2 = 9.976, df = 5, Holm-adjusted  p = 0.152) or males ( χ2 = 8.952, df = 5, Holm-adjusted  p = 0.152). These results do not provide statistical evidence of differences among substrate types within either sex. Furthermore, because females and males were tested on different dates, the observed descriptive differences cannot be attributed specifically to sex. The small sample size (six individuals per sex) also limited the ability to evaluate potential sex-related differences in substrate-use pat -
+
+terns. Previous studies have reported sex-related differences in substrate use in other fish species. For example, sex-related differences in substrate selection have been reported in 
+
+G
+
+. przewalskii  [23 ]. In  L
+
+. elongata , males and females showed similar use of larger substrate particles (20–40 mm), whereas their use of smaller particles (2.5–10 mm) differed [ 24 ]. These findings suggest that substrate-use patterns may vary between sexes in some fish species, although the present study cannot establish whether such differences occur in  R
+
+.
+
+ventralis . Given the separate experimental dates and limited sample size, further studies with balanced sex-specific sampling and concurrent experimental trials are needed to clarify potential sex-related differences in substrate use.    
+
+> https://doi.org/10.3390/fishes11120718 Fishes 2026 ,11 , 718 11 of 15
+
+4
+
+.2
+
+. Environmental Influences and Methodological Limitations 
+
+An additional limitation concerns the measurement and interpretation of residence time. Fish positions were classified frame by frame using SwisTrack, with the fish’s head serving as the reference point. This method may not accurately reflect the position of the entire fish, particularly when individuals are located near the boundaries between substrate compartments. Moreover, residence time measures how long fish occupy a given compartment but cannot distinguish between prolonged occupancy and brief passage through it. The video tracking and scoring procedures were not independently validated against a separate reference method; therefore, errors in position classification may have occurred. Residence time patterns were consequently interpreted as indicators of the temporal distribution of fish across substrate patches rather than as direct evidence of active substrate selection. Future studies should validate video-based position classification using an independent reference method and incorporate complementary behavioral measures to distinguish transient movements from sustained occupancy. Some experimental fish in this study exhibited almost continuous circling behaviour along the tank wall. For instance, male 2 changed sectors 927 times within 30 min. Such wall-following circling produces frequent sector transitions, which may introduce certain interference to the behavioural statistics in the present study. 
+
+Environmental conditions may also influence substrate use. Natural diel light cycles can affect fish distribution and habitat use [ 40 ], and substrate color may provide visual information [ 21 ]. The present experiments were conducted under low light conditions (~0.5 lx) to reduce potential visual influences, particularly those associated with substrate color. However, because light conditions were not experimentally varied, the extent to which visual information contributed to the observed substrate-use patterns remains un -
+
+clear. The experiments were also conducted in still water, and the potential effects of current velocity and other hydrodynamic conditions on substrate use were not evaluated. Although substrate characteristics and environmental conditions may be associated with fish habitat use [ 5,21 ,40 ], the present study cannot isolate their individual effects or estab -
+
+lish causal relationships between these factors and the observed substrate-use patterns. Proposed explanations involving predator protection, energetic benefits, tactile stimulation, or substrate stability were not directly tested and should therefore be regarded as hypothe -
+
+ses requiring further investigation, rather than as established mechanisms explaining the observed patterns. 
+
+4
+
+.3
+
+. Ecological Implications and Future Research Directions 
+
+The implications of these findings for habitat assessment and restoration should like -
+
+wise be treated cautiously. The relatively high mean use proportion of medium gravel identifies it as a candidate for further experimental investigation and field surveys but does not establish it as a preferred substrate. Field studies could examine whether the distribution of medium gravel is associated with habitat use by  R
+
+. ventralis , while exper -
+
+iments under more realistic hydrodynamic conditions could test whether the observed patterns persist. The present study provides no evidence that increasing medium-gravel coverage would improve habitat quality, reduce predation risk or energy expenditure, or increase survival or reproductive success. Accordingly, proposals to modify riverbed substrate composition or use medium gravel in restoration should be regarded as provi -
+
+sional hypotheses for testing rather than recommendations for immediate management application. This study was conducted in a controlled laboratory environment under still water conditions and could not fully reproduce the hydrodynamic variability, mixed-size substrate distributions, geomorphological complexity, or biotic interactions characteristic of natural rivers [ 22 ]. The sample comprised only 12 adult fish, limiting the extent to which    
+
+> https://doi.org/10.3390/fishes11120718 Fishes 2026 ,11 , 718 12 of 15
+
+the findings can be generalized to larger populations [ 41 ]. In addition, substrate patches remained in fixed positions throughout the experiments and were not re-randomized or rotated among trials. Consequently, each substrate type was consistently associated with a particular tank location, and substrate effects could not be fully separated from potential location effects. Because this confounding was not independently assessed, the observed differences in substrate use cannot be attributed solely to substrate type. These limitations constrain the interpretation of the observed patterns and their generalizability to natural river environments. Future studies should use larger samples, randomize or counterbalance substrate positions among trials, and examine fish behavior under different hydrodynamic and lighting conditions. More detailed behavioral tracking and in situ field observations would help distinguish brief passage from sustained occupancy and establish whether the observed patterns are repeatable. Further work should also consider mixed-size substrate distributions and different reproductive stages and use appropriate statistical models to test the interaction between sex and substrate type. Validation under realistic hydraulic conditions and in the field will be necessary before the potential relevance of these findings to habitat suitability assessment and ecological restoration in hydropower-affected reaches of the upper Yangtze River can be determined. 
+
+# 5.  Conclusions 
+
+The present study examined substrate use by adult  R
+
+. ventralis  in a cylindrical acrylic tank under low-light and still-water conditions. Residence time and substrate-use propor -
+
+tions varied descriptively among substrate types and individuals. The descriptive analysis showed relatively high mean use proportions for medium gravel and fine sand, whereas the ILR analysis indicated relatively lower use of cobbles within the corresponding compo -
+
+sitional contrast. However, Friedman tests detected no statistically significant differences in substrate-use proportions among the six substrate types within either females or males. These findings provide preliminary information on substrate-use patterns and individual variation in adult  R
+
+. ventralis  under controlled laboratory conditions and may inform future research on habitat assessment and restoration in the upper Yangtze River. 
+
+Although medium gravel had the highest mean use proportion, this descriptive result does not establish it as a preferred substrate or demonstrate that modifying substrate composition would improve habitat quality. Similarly, the observed relative differences in substrate use should not be interpreted as evidence of statistically significant substrate selection. Accordingly, the findings should not be used as direct recommendations for substrate selection or restoration design. Future studies should examine substrate use under more realistic hydraulic conditions, account for potential effects of substrate position and other environmental variables, and validate laboratory observations through field surveys. Investigating substrate composition in conjunction with hydraulic conditions and habitat structure may further improve our understanding of habitat use by  R
+
+. ventralis  and other benthic fishes. Any application of these findings to habitat restoration or management should remain tentative until validated through further experiments and field studies.      
+
+> Supplementary Materials: The following supporting information can be downloaded at: https:
+> //www.mdpi.com/article/10.3390/fishes11120718/s1 , Table S1: Morphological characteristics of Rhinogobio ventralis. Table S2: Residence time of Rhinogobio ventralis among different substrate types. File S1: The supplementary materials were uploaded during the revision, including the R code for data analysis, Table S2 prior to the name change, and the raw data on residence time.
+> https://doi.org/10.3390/fishes11120718 Fishes 2026 ,11 , 718 13 of 15
+
+Author Contributions:  Conceptualization: L.Y., Y.Q., S.F.; Data curation: L.L., Y.Q.; Formal analysis: L.Y., L.L., Y.Y., H.Z., S.L.; Funding acquisition: L.Y., Z.X., Y.Q., S.F.; Investigation: L.L.; Methodology: L.Y.; Project administration: W.D., Z.X.; Resources: W.D., Y.Q.; Software: H.Z.; Supervision: L.Y., Y.Q., S.F.; Validation: Z.G.; Visualization: H.Z., Z.G., S.L.; Writing—original draft: L.L., L.Y., S.F.; Writing—review & editing: L.Y., Y.Q., S.F. All authors have read and agreed to the published version of the manuscript. 
+
+Funding:  This research was funded by the National Key R&D Program of China (2023YFC3205903); Central Public-interest Scientific Institution Basal Research Fund, CAFS (NO. 2026JC05, 2024XT1002, 2026SJXT03, NO: 2027TD106); the National Natural Science Foundation of China (32202942, 52509101); Natural Science Foundation of Hubei Province, China (2024AFB292); The Hubei Province Youth Science and Technology Talent Training Project (2025DJA107). 
+
+Institutional Review Board Statement:  The study was conducted in accordance with the Declaration of Helsinki and approved by the Welfare and Ethics Committee of Yangtze River Fisheries Research Institute, Chinese Academy of Fishery Sciences (Protocol code: YFI2026094; date: 20 March 2026). 
+
+Data Availability Statement:  The original data and the R analysis code (including the ILR calcula -
+
+tions) used in this study are provided as Supplementary Materials accompanying this article. Further inquiries can be directed to the corresponding author. 
+
+Acknowledgments:  The authors thank Xicheng Mu, Yuxiao Yang, and Junyu Shen for their assistance in substrate investigation in the Hejiang reaches of the upper Yangtze River. 
+
+Conflicts of Interest:  Author Hengbin Zhang was employed by the China Communications Yangtze River (Chongqing) Water Engineering Co., Ltd. The remaining authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as potential conflicts of interest. 
+
+# Appendix  A
+
+Appendix  A
+
+.1
+
+Table A1.  Morphological characteristics of  Rhinogobio ventralis .
+
+Date  Sampie NO. (ID)  Sex  Full Length (cm)  Body Length (cm)  Body Weight (g) 
+
+23 July  1 ♀ 22.1  17.5  80 
+
+26 July  2 ♀ 18.6  14.7  73 
+
+29 July  3 ♀ 16.4  13.7  50 
+
+1 August  4 ♀ 21.5  18.3  94 
+
+4 August  5 ♀ 20.3  16.4  64 
+
+7 August  6 ♀ 19.6  15.7  69 
+
+10 August  1 ♂ 17.9  14.3  47 
+
+13 August  2 ♂ 18.4  15.5  58 
+
+16 August  3 ♂ 20.4  16.4  60 
+
+19 August  4 ♂ 21.6  17.8  88 
+
+22 August  5 ♂ 21.7  18.9  66 
+
+25 August  6 ♂ 18.8  16.7  42 
+
+Appendix  A
+
+.2
+
+Table A2.  Residence time of  Rhinogobio ventralis  among different substrate types.                                       
+
+> Date Sampie NO. (ID) Sex Fine Sand (0.2–0.5 mm)
+> Coarse Sand (0.5–0.85 mm)
+> Small Gravel (0.85–2 mm)
+> Medium Gravel (2–4 mm)
+> Large Gravel (4–6 mm)
+> Cobbles (>6 mm)
+> 23 July 1♀535 102 312 332 186 333
+> 26 July 2♀446 157 350 412 404 31
+> 29 July 3♀420 247 222 405 302 204
+> 1 August 4♀269 296 348 414 270 203
+> https://doi.org/10.3390/fishes11120718 Fishes 2026 ,11 , 718 14 of 15
+
+Table A2.  Cont 
+
+.                                                                   
+
+> Date Sampie NO. (ID) Sex Fine Sand (0.2–0.5 mm)
+> Coarse Sand (0.5–0.85 mm)
+> Small Gravel (0.85–2 mm)
+> Medium Gravel (2–4 mm)
+> Large Gravel (4–6 mm)
+> Cobbles (>6 mm)
+> 4 August 5♀165 342 247 412 317 317
+> 7 August 6♀328 361 252 364 201 294
+> 10 August 1♂233 396 267 310 274 320
+> 13 August 2♂360 324 383 240 306 187
+> 16 August 3♂357 274 337 293 297 242
+> 19 August 4♂352 239 351 288 337 233
+> 22 August 5♂372 230 318 505 354 21
+> 25 August 6♂406 322 281 337 419 35
+
+Note: Unit of residence time(s). 
+
+# References 
+
+1.  Opdam, P. Metapopulation theory and habitat fragmentation: A review of holarctic breeding bird studies.  Landsc 
+
+. Ecol 
+
+. 1991 , 5,93–106. [ CrossRef ]
+
+2.  McAdam, S.O.; Walters, C.J.; Nistor, C. Linkages between white sturgeon recruitment and altered bed substrates in the Nechako River, Canada.  Trans 
+
+. Am 
+
+. Fish 
+
+. Soc 
+
+. 2005 , 134 , 1448–1456. [ CrossRef ]
+
+3.  McDonald, R.; Nelson, J.; Paragamian, V.; Barton, G. Modeling the effect of flow and sediment transport on white sturgeon spawning habitat in the Kootenai River, Idaho.  J
+
+. Hydraul 
+
+. Eng 
+
+. 2010 , 136 , 1077–1092. [ CrossRef ]
+
+4.  Du, H.; Wei, Q.W.; Zhang, H.; Wang, C.Y.; Wu, J.M.; Shen, L. Changes of Bottom Substrate Characteristics in Spawning Ground of Chinese Sturgeon Downstream the Gezhouba Dam from Impounding of Three Gorges Reservoir.  Acta Ecol 
+
+. Sin 
+
+. 2015 , 35 ,3124–3131. (In Chinese) [ CrossRef ]
+
+5.  Barriga, J.P.; Espinós, N.A.; Chiarello-Sosa, J.M.; Battini, M.A. The importance of substrate size and interstitial space in the habitat selection by the stream-dwelling catfish  Hatcheria macraei  (Actinopterygii, Trichomycteridae).  Hydrobiologia  2013 , 705 , 191–206. [CrossRef ]
+
+6.  Way, C.M.; Burky, A.J.; Bingham, C.R.; Miller, A.C. Substrate roughness, velocity refuges, and macroinvertebrate abundance on artificial substrates in the Lower Mississippi River.  J
+
+. N
+
+. Am 
+
+. Benthol 
+
+. Soc 
+
+. 1995 , 14 , 510–518. [ CrossRef ]
+
+7.  Wu, J.; Huang, J.; Han, X.; Xie, Z.; Gao, X. Three-Gorges Dam—Experiment in Habitat Fragmentation?  Science  2003 , 300 , 1239–1240. [CrossRef ] [ PubMed ]
+
+8.  Vörösmarty, C.J.; McIntyre, P.B.; Gessner, M.O.; Dudgeon, D.; Prusevich, A.; Green, P.; Glidden, S.; Bunn, S.E.; Sullivan, C.A.; Liermann, C.R.; et al. Global threats to human water security and river biodiversity.  Nature  2010 , 467 , 555–561. [ CrossRef ][PubMed ]
+
+9.  Cumberlidge, N.; Ng, P.K.L.; Yeo, D.C.J.; Magalhães, C.; Campos, M.R.; Alvarez, F.; Naruse, T.; Daniels, S.R.; Esser, L.J.; Attipoe, F.Y.K.; et al. Freshwater crabs and the biodiversity crisis: Importance, threats, status, and conservation challenges.  Biol 
+
+. Conserv 
+
+.
+
+2009 , 142 , 1665–1673. [ CrossRef ]
+
+10.  Kume, M.; Terashima, Y.; Wada, T.; Yamashita, Y. Longitudinal distribution and habitat use of young Japanese eel  Anguilla japonica 
+
+in a small river flowing through paddy areas.  J
+
+. Appl 
+
+. Ichthyol 
+
+. 2019 , 35 , 876–883. [ CrossRef ]
+
+11.  Gorman, O.T.; Karr, J.R. Habitat structure and stream fish communities.  Ecology  1978 , 59 , 507–515. [ CrossRef ] [ PubMed ]
+
+12.  Connell, S.D.; Jones, G.P. The influence of habitat complexity on postrecruitment processes in a temperate reef fish population.  J
+
+.
+
+Exp 
+
+. Mar 
+
+. Biol 
+
+. Ecol 
+
+. 1991 , 151 , 271–294. [ CrossRef ]
+
+13.  Tuya, F.; Wernberg, T.; Thomsen, M.S. Habitat structure affect abundances of labrid fishes across temperate reefs in south-western Australia.  Environ 
+
+. Biol 
+
+. Fishes  2009 , 86 , 311–319. [ CrossRef ]
+
+14.  Francour, P. Fish assemblages of  Posidonia oceanica  beds at Port-Cros (France, NW Mediterranean): Assessment of composition and long-term fluctuations by visual census.  Mar 
+
+. Ecol 
+
+. 1997 , 18 , 157–173. [ CrossRef ]
+
+15.  Zhang, P.M.; Du, H.; Luo, J.; Wu, J.P.; Xiao, X.P.; Leng, X.Q.; Wei, Q.W. Bottom Substrate Preference of Captive Dabry’s Sturgeon Broodstock in a Simulated Spawning Environment.  J
+
+. Hydroecology  2022 , 43 , 103–109. (In Chinese) 
+
+16.  Jowett, I.G. Models of the abundance of large brown trout in New Zealand rivers.  N
+
+. Am 
+
+. J
+
+. Fish 
+
+. Manag 
+
+. 1992 , 12 , 417–432. [CrossRef ]
+
+17.  Sechnick, C.W.; Carline, R.F.; Stein, R.A.; Rankin, E.T. Habitat Selection by Smallmouth Bass in Response to Physical Characteristics of a Simulated Stream.  Trans 
+
+. Am 
+
+. Fish 
+
+. Soc 
+
+. 2011 , 115 , 314–321. 
+
+18.  Tétard, S.; Maire, A.; Lemaire, M.; De Oliveira, E.; Martin, P.; Courret, D. Behaviour of Atlantic salmon smolts approaching a bypass under light and dark conditions: Importance of fish development.  Ecol 
+
+. Eng 
+
+. 2019 , 131 , 39–52. [ CrossRef ]
+
+19.  Shalgimbaeva, G.M.; Mugue, N.S.; Isbekov, K.B.; Volkov, A.A.; Mikodina, E.V. Ural (Zhayik) River spawning grounds of the sturgeon (Acipenseridae) in the Republic of Kazakhstan: Modern situation.  J
+
+. Ichthyol 
+
+. 2022 , 62 , 1439–1453. [ CrossRef ]   
+
+> https://doi.org/10.3390/fishes11120718 Fishes 2026 ,11 , 718 15 of 15
+
+20.  Xu, J.; Sang, W.; Dai, H.; Lin, C.; Ke, S.; Mao, J.; Wang, G.; Shi, X. A detailed analysis of the effect of different environmental factors on fish phototactic behavior: Directional fish guiding and expelling technique.  Animals  2022 , 12 , 240. [ CrossRef ] [ PubMed ]
+
+21.  Li, W.; Guo, W.; Liu, H.; Qiao, Q.; Zhao, K.; Ai, D.; Liu, C.; Zhao, W. Spawning grounds of Schizothoracinae fish on the Tibetan Plateau.  Environ 
+
+. Biol 
+
+. Fishes  2024 , 107 , 1263–1276. [ CrossRef ]
+
+22.  Hou, Y.; Yang, Z.; An, R.; Cai, L.; Chen, X.; Zhao, X.; Zou, X. Water flow and substrate preferences of  Schizothorax wangchiachii 
+
+(Fang, 1936).  Ecol 
+
+. Eng 
+
+. 2019 , 138 , 1–7. [ CrossRef ]
+
+23.  Shi, X.T.; Lu, J.Y.; Ke, S.F.; Li, D.Q.; Ji, H.Y.; Jiao, Y.L.; Wang, Y.Y.; Qi, H.F.; Gao, S.H.; Tu, Z.Y. Differences in Habitat Substrate Preferences between Male and Female Individuals and Groups of  Gymnocypris przewalskii  during Their Breeding and Migration Period.  Acta Hydrobiol 
+
+. Sin 
+
+. 2024 , 48 , 1780–1788. (In Chinese) 
+
+24.  Yu, L.X.; Wang, M.; Li, J.X.; Zhu, F.Y.; Yuan, Y.L.; Tian, H.W.; Liu, M.D.; Dong, W.W.; Yang, J.; Ke, S.F.; et al. Differences in Habitat Substrate Preference Selection Among Sexes and Populations of  Leptobotia elongata . Fishes  2026 , 11 , 137. [ CrossRef ]
+
+25.  Xiong, F.; Liu, H.Y.; Duan, X.B.; Liu, S.P.; Chen, D.Q. Population size and resource utilization assessment of the endemic species 
+
+Rhinogobio ventralis  in the upper Yangtze River.  Biodivers 
+
+. Sci 
+
+. 2016 , 24 , 304–312. 
+
+26.  Liu, F.; Wang, J.; Liu, H. Seasonal variations in food resource partitioning among four sympatric gudgeon species in the upper Yangtze River.  Ecol 
+
+. Evol 
+
+. 2019 , 9, 7227–7236. [ CrossRef ] [ PubMed ]
+
+27.  National Forestry and Grassland Administration; Ministry of Agriculture and Rural Affairs. List of National Key Protected Wild Animals of China (revised on February 1, 2021).  Chin 
+
+. J
+
+. Wildl 
+
+. 2021 , 42 , 605–640. 
+
+28.  Cao, W.X. Water ecological restoration in the cascade development of hydropower in the upper reaches of the Yangtze River. 
+
+Technol 
+
+. Econ 
+
+. Chang 
+
+. 2019 , 3, 5–10. (In Chinese) 
+
+29.  Liu, W.C. Evolutionary Characteristics of Riverbed Topography and Substrate in the Chinese Sturgeon Spawning Ground Downstream of the Gezhouba Dam. Master’s Thesis, Shanghai Ocean University, 2023. (In Chinese) 
+
+30.  SL 42–2010 ; Technical Standard for Determination of Sediment Particle Size in Open Channels. China Water & Power Press: Beijing, China, 2010. (In Chinese) 
+
+31.  Qu, H.; Guo, W.; Yang, Y.; Liu, Y.; Guan, M.; Li, S.; Liu, X.; Hu, M. Reproductive Biology of  Rhinogobio ventralis  in the Mainstream of the Yangtze River.  Prog 
+
+. Fish 
+
+. Sci 
+
+. 2016 , 37 , 1–7. 
+
+32.  Aebischer, N.J.; Robertson, P.A.; Kenward, R.E. Compositional Analysis of Habitat Use from Animal Radio-Tracking Data.  Ecology 
+
+1993 , 74 , 1313–1325. [ CrossRef ]
+
+33.  Bai, Y.Q.; Lin, C.Y.; Huang, X.L.; Chen, L.; Shi, X.T. Investigation and preliminary laboratory study on substrate preference of 
+
+Schizothorax lantsangensis . River Res 
+
+. Appl 
+
+. 2022 , 38 , 131–137. [ CrossRef ]
+
+34.  Danhoff, B.M.; Huckins, C.J. Modelling submerged fluvial substrates with structure-from-motion photogrammetry.  River Res 
+
+.
+
+Appl 
+
+. 2020 , 36 , 128–137. [ CrossRef ]
+
+35.  Giakoumi, S.; Kokkoris, G.D. Effects of habitat and substrate complexity on shallow sublittoral fish assemblages in the Cyclades Archipelago, North-eastern Mediterranean Sea.  Mediterr 
+
+. Mar 
+
+. Sci 
+
+. 2013 , 14 , 58–68. [ CrossRef ]
+
+36.  Holbrook, S.J.; Forrester, G.E.; Schmitt, R.J. Spatial patterns in abundance of a damselfish reflect availability of suitable habitat. 
+
+Oecologia  2000 , 122 , 109–120. [ CrossRef ] [ PubMed ]
+
+37.  Jenkins, G.P.; Wheatley, M.J. The influence of habitat structure on nearshore fish assemblages in a southern Australian embayment: Comparison of shallow seagrass, reef-algal and unvegetated sand habitats, with emphasis on their importance to recruitment.  J
+
+.
+
+Exp 
+
+. Mar 
+
+. Biol 
+
+. Ecol 
+
+. 1998 , 221 , 147–172. [ CrossRef ]
+
+38.  Feng, X.B.; Zhu, Y.J.; Li, X.; He, Y.F.; Zhao, J.H.; Yang, D.G. Habitat suitability index model and minimum habitat area estimation of young  Procypris rabaudi  (Tchang): A simulation experiment in laboratory.  Chin 
+
+. J
+
+. Appl 
+
+. Ecol 
+
+. 2013 , 24 , 227–234. (In Chinese) 
+
+39.  He, D.R.; Shi, Y.M. Attractive effect of fish reef model on black porgy ( Sparus macrocephalus ).  J
+
+. Xiamen Univ 
+
+. (Nat 
+
+. Sci 
+
+.)  1995 , 34 ,653–658. (In Chinese) 
+
+40.  Baghel, K.K.; Pati, A.K. Pheromones as time cues for circadian rhythms in fish.  Biol 
+
+. Rhythm Res 
+
+. 2015 , 46 , 659–669. [ CrossRef ]
+
+41.  Armstrong, J.D.; Kemp, P.S.; Kennedy, G.J.A.; Ladle, M.; Milner, N.J. Habitat requirements of Atlantic salmon and brown trout in rivers and streams.  Fish 
+
+. Res 
+
+. 2003 , 62 , 143–170. [ CrossRef ]
+
+Disclaimer/Publisher’s Note: The statements, opinions and data contained in all publications are solely those of the individual author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury to people or property resulting from any ideas, methods, instructions or products referred to in the content.

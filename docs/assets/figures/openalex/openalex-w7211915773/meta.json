@@ -1,0 +1,94 @@
+{
+  "version": 2,
+  "extractor": "pymupdf-images",
+  "figures": [
+    {
+      "url": "assets/figures/openalex/openalex-w7211915773/fig-001.webp",
+      "caption": "",
+      "page": 3,
+      "index": 1,
+      "width": 1996,
+      "height": 1414
+    },
+    {
+      "url": "assets/figures/openalex/openalex-w7211915773/fig-002.webp",
+      "caption": "",
+      "page": 4,
+      "index": 2,
+      "width": 1772,
+      "height": 1760
+    },
+    {
+      "url": "assets/figures/openalex/openalex-w7211915773/fig-003.webp",
+      "caption": "",
+      "page": 7,
+      "index": 3,
+      "width": 1989,
+      "height": 741
+    },
+    {
+      "url": "assets/figures/openalex/openalex-w7211915773/fig-004.webp",
+      "caption": "",
+      "page": 9,
+      "index": 4,
+      "width": 1996,
+      "height": 1270
+    },
+    {
+      "url": "assets/figures/openalex/openalex-w7211915773/fig-005.webp",
+      "caption": "",
+      "page": 11,
+      "index": 5,
+      "width": 1240,
+      "height": 1055
+    },
+    {
+      "url": "assets/figures/openalex/openalex-w7211915773/fig-006.webp",
+      "caption": "",
+      "page": 12,
+      "index": 6,
+      "width": 1996,
+      "height": 1016
+    },
+    {
+      "url": "assets/figures/openalex/openalex-w7211915773/fig-007.webp",
+      "caption": "",
+      "page": 12,
+      "index": 7,
+      "width": 1868,
+      "height": 861
+    },
+    {
+      "url": "assets/figures/openalex/openalex-w7211915773/fig-008.webp",
+      "caption": "",
+      "page": 13,
+      "index": 8,
+      "width": 1953,
+      "height": 1373
+    },
+    {
+      "url": "assets/figures/openalex/openalex-w7211915773/fig-009.webp",
+      "caption": "",
+      "page": 13,
+      "index": 9,
+      "width": 1252,
+      "height": 958
+    },
+    {
+      "url": "assets/figures/openalex/openalex-w7211915773/fig-010.webp",
+      "caption": "",
+      "page": 14,
+      "index": 10,
+      "width": 1240,
+      "height": 1582
+    },
+    {
+      "url": "assets/figures/openalex/openalex-w7211915773/fig-011.webp",
+      "caption": "",
+      "page": 18,
+      "index": 11,
+      "width": 1996,
+      "height": 1414
+    }
+  ]
+}

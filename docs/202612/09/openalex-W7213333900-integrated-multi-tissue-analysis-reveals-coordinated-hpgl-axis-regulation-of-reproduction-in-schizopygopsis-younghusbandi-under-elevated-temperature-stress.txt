@@ -1,0 +1,1203 @@
+Title: s41598-026-80065-4_reference.pdf
+
+URL Source: https://www.nature.com/articles/s41598-026-80065-4_reference.pdf
+
+Published Time: Sun, 06 Dec 2026 09:03:52 GMT
+
+Number of Pages: 17
+
+Markdown Content:
+ARTICLE |  Article in Press 
+
+https://doi.org/10.1038/s41598-026-80065-4 
+
+This Article in Press is shared early to give you faster access to new research. It is citable and carries a permanent DOI. 
+
+The final edited version will replace it automatically. 
+
+Shuting Huang and Jinlin Wang contributed equally to this work. 
+
+Scientific Reports 
+
+Scientific Reports 
+
+# Integrated multi-tissue analysis reveals coordinated 
+
+# HPGL axis regulation of reproduction in  Schizopygopsis 
+
+# younghusbandi  under elevated temperature stress 
+
+# Shuting Huang · Jinlin Wang · Zhendong Qin · Ning Wang · Benhe Zeng 
+
+Received: 24 August 2026 / Accepted: 4 November 2026 
+
+© The Author(s) 2026 
+
+Abstract 
+
+Global warming-induced increases in water temperature in high-altitude aquatic ecosystems pose potential 
+
+threats to the reproductive adaptation of cold-water fishes. However, the effects of thermal variation on hypo -
+
+thalamus–pituitary–gonadal–liver (HPGL) axis regulation and reproductive adaptation mechanisms remain 
+
+unclear. In this study, the Tibetan endemic fish  S. younghusbandi  was exposed to four temperature conditions 
+
+(12, 16, 20, and 22  °C), and integrated histological analysis, hormone measurements, and multi-tissue tran -
+
+scriptomics were employed to investigate reproductive responses. The results showed that 16  °C promoted 
+
+HPGL axis activity, characterized by enhanced ovarian development, increased expression of GnRH, LHβ, 
+
+FSHβ, steroidogenesis-related genes, and hepatic VTG, thereby facilitating reproductive development. In con -
+
+trast, exposure to 20 and 22℃ induced oxidative stress, increased oocyte atresia, and reduced reproductive 
+
+hormone levels, including E2, LH, and FSH. Transcriptomic analysis revealed that elevated temperatures dis -
+
+rupted hepatic PPAR signaling, suppressed lipid transport-related gene expression, and impaired lipid metabolic 
+
+homeostasis, potentially affecting the nutrient supply required for ovarian development. Collectively,  S. youn -
+
+ghusbandi  exhibits a narrow reproductive thermal window, with 16  °C maintaining HPGL axis homeostasis, 
+
+whereas temperatures above 20  °C disrupt reproductive regulation through oxidative stress, lipid metabolic 
+
+dysregulation, and impaired steroidogenesis. These findings provide new insights into the reproductive adapta -
+
+tion mechanisms of Tibetan cold-water fishes under climate warming scenarios. 
+
+Keywords  Schizopygopsis younghusbandi  · thermal stress  · HPGL axis  · Tibetan plateau 
+
+# Introduction 
+
+Climate change has exerted particularly pronounced impacts on the Tibetan Plateau, where the warming rate 
+
+exceeds that of regions at similar latitudes, making it one of the most climate-sensitive areas in response to global 
+
+climate change 1. Continuous warming has resulted in permafrost degradation, glacier retreat, and alterations in Article in Press Scientific Reports 
+
+https://doi.org/10.1038/s41598-026-80065-4 the hydrological regimes of lakes and rivers, subsequently causing persistent increases in river water tempera -
+
+tures and gradually reducing suitable habitats for cold-water fishes 2. Previous studies have demonstrated that 
+
+climate change-driven potential suitable habitats of Tibetan Plateau cold-water fishes, including  Gymnocypris 
+
+chilianensis  and  Triplophysa hsutschouensis , have shown a continuous decreasing trend 3. Meanwhile, with ongo -
+
+ing climate warming and future environmental changes, some warm-water fish species may gradually expand 
+
+into high-altitude aquatic ecosystems, thereby intensifying interspecific competition and challenging the stabil -
+
+ity of Tibetan aquatic ecosystems 4. In addition to altering fish habitats, continued warming may expose fish to 
+
+environmental temperatures beyond their optimal thermal range, thereby affecting physiological homeostasis, 
+
+growth, gonadal development, and reproductive activities. Together 5–7, these ecological and physiological pres -
+
+sures may pose increasingly serious challenges to the survival of endemic cold-water fishes on the Tibetan Pla -
+
+teau 8. Previous studies on salmonid cold-water fishes have confirmed the existence of optimal thermal windows 
+
+for fish reproduction, indicating that temperature variations may regulate endocrine functions and promote or 
+
+delay gametogenesis and maturation, whereas temperatures exceeding the optimal range may adversely affect 
+
+reproductive processes 9. Numerous studies have demonstrated that water temperature is a key environmental 
+
+factor influencing fish growth, gonadal development, and reproductive activities 10 ,11 . Reproduction generally 
+
+occurs within a narrower thermal range than that required for adult survival, and successful reproduction depends 
+
+on a series of continuous processes from early development to sexual maturation and spawning, including sex 
+
+determination and gonadal differentiation, gametogenesis, gamete maturation and spawning 12 –15 . These develop -
+
+mental processes are regulated by the HPGL axis (Hypothalamus–Pituitary–Gonadal–Liver axis) but may be dis -
+
+rupted by elevated temperatures. As a central neuroendocrine regulatory network connecting the hypothalamus, 
+
+pituitary, gonads, and liver, the HPGL axis coordinates steroid hormone synthesis, vitellogenesis, and ovarian 
+
+development, and its homeostasis is essential for normal reproductive function in fish 16 –19 ,. Therefore, whether 
+
+thermal stress disrupts HPGL axis homeostasis and its underlying molecular response mechanisms represents 
+
+a critical scientific question for understanding reproductive adaptation mechanisms of cold-water fishes under 
+
+climate warming scenarios. 
+
+S. younghusbandi  is an endemic fish species primarily distributed in the Yarlung Tsangpo River system and 
+
+its tributaries, inhabiting high-altitude cold-water river ecosystems and playing an important role in maintaining 
+
+aquatic community structure and ecosystem stability. Previous studies have indicated that cold-water fishes of the 
+
+Schizothoracinae subfamily are experiencing habitat contraction and population declines due to multiple external 
+
+stressors, including climate change and biological invasions. Surveys conducted in four tributaries of the middle 
+
+Yarlung Tsangpo River during 2023–2024 revealed that  S. younghusbandi  populations have exhibited minia -
+
+turization and simplified age structures, suggesting potential population degradation. Recent studies have also 
+
+revealed distinct physiological characteristics of  S. younghusbandi  compared with freshwater fishes inhabiting 
+
+lower-altitude regions, including slow growth rates and delayed sexual maturation, which may limit population 
+
+recovery under environmental changes. To alleviate the progressive decline of  S. younghusbandi  populations, 
+
+artificial propagation and restocking programs have been continuously implemented to promote the recovery of 
+
+wild populations. 
+
+However, whether  S. younghusbandi  possesses a reproductive thermal window under elevated temperature 
+
+stress and how the HPGL axis responds systematically beyond its optimal temperature range remain largely 
+
+unknown. In this study, we used  S. younghusbandi  as a model species and integrated histological analyses, 
+
+physiological and biochemical assessments, and multi-tissue transcriptomic approaches to systematically evalu -
+
+ate the effects of thermal stress on HPGL axis endocrine regulation and reproductive development. The higher 
+
+temperature treatments (20 and 22  °C) were employed as controlled experimental conditions to investigate the 
+
+physiological limits and endocrine responses of the HPGL axis under elevated temperature stress, rather than as 
+
+direct quantitative projections of current or future river temperatures. This study aims to elucidate the reproduc -
+
+tive response mechanisms of Tibetan cold-water fishes to increasing temperatures and provide theoretical support Article in Press Scientific Reports 
+
+https://doi.org/10.1038/s41598-026-80065-4 for predicting the adaptive capacity and conservation strategies of plateau fish resources under future climate 
+
+warming scenarios. 
+
+# Materials and methods 
+
+Animals 
+
+We acquired  S. younghusbandi  (body weight 80–100  g) from Tibet Academy of Agriculture and Animal Hus -
+
+bandry Sciences (Lhasa, China). The fish were initially reared in aquaria for a two-week acclimation period at 
+
+12  °C under ad libitum feeding conditions. Subsequently, they were randomly allocated into four experimental 
+
+groups ( n = 30): a control group maintained at 12  °C, and three heat stress groups exposed to elevated tempera -
+
+tures of 16  °C, 20  °C, and 24  °C, respectively. Each temperature treatment consisted of three independent repli -
+
+cate tanks. The water temperature was gradually increased at a rate of 2  °C per hour until the target temperatures 
+
+were reached. The timing of the experimental exposure commenced immediately upon achieving the designated 
+
+temperatures. 
+
+Sample collection 
+
+After 2 months of exposure, growth performance was evaluated using the measured growth-related parameters 
+
+to assess the effects of different temperature treatments on  S. younghusbandi . Fish were then anesthetized by 
+
+immersion in tricaine methanesulfonate (MS-222) at a concentration of 100  mg/L. Once deep anesthesia was 
+
+achieved, blood samples were collected first, followed by opening of the abdominal cavity and collection of the 
+
+liver, hypothalamus, pituitary, and ovary tissues. A total of 18 fish were randomly sampled from each temperature 
+
+group. All animal experimental procedures were approved by the Animal Ethics Committee of the Tibet Academy 
+
+of Agriculture and Animal Husbandry Sciences (Lhasa, China). All experimental procedures were performed in 
+
+accordance with the relevant guidelines and regulations for the care and use of experimental animals. 
+
+ELISA measurement of hormones 
+
+Tissue samples from the ovary, liver, and pituitary were homogenized in pre-chilled phosphate-buffered saline 
+
+(PBS, pH 7.4). The homogenates were centrifuged at 3,000  rpm for 10  min, and the supernatants were collected 
+
+for analysis. Blood samples were centrifuged at 3,000  rpm for 10  min to obtain serum. Serum and tissue super -
+
+natants were analyzed using ELISA kits according to the manufacturer’s instructions. The hormones measured 
+
+included estradiol (E2), testosterone (T), progesterone (PROG), prolactin (PRL), insulin-like growth factor 1 
+
+(IGF-1), growth hormone (GH), luteinizing hormone (LH), and follicle-stimulating hormone (FSH). Briefly, 
+
+samples and standards were added to the microplates, followed by incubation, washing, enzyme conjugation, 
+
+chromogenic development, and reaction termination. Absorbance was measured at 450  nm using a microplate 
+
+reader. Hormone concentrations were calculated from the corresponding standard curves. All samples were mea -
+
+sured in triplicate. All ELISA kits were purchased from Aidi Biotechnology Co., Ltd. (Jiangsu, China). 
+
+Histopathological analysis 
+
+Collected ovary and liver samples were fixed in 4% paraformaldehyde. After fixation, tissue samples were dehy -
+
+drated through a graded ethanol series and subsequently embedded in paraffin. Serial sections with a thickness of 
+
+5 μm were prepared using a microtome. The sections were subjected to hematoxylin and eosin (H&E) staining 
+
+for histological examination. Article in Press Scientific Reports 
+
+https://doi.org/10.1038/s41598-026-80065-4 In addition, liver tissues were subjected to Oil Red O staining. Briefly, frozen liver tissues were sectioned at 
+
+a thickness of 10  μm. The sections were fixed with 10% neutral buffered formalin and stained with filtered Oil 
+
+Red O working solution for 15  min to visualize neutral lipid accumulation, followed by counterstaining with 
+
+hematoxylin to visualize nuclei. The stained sections were subsequently dehydrated and mounted. Finally, tissue 
+
+morphology and lipid deposition were observed and photographed using an optical microscope system (EVOS™ 
+
+Auto2, Thermo Fisher Scientific, USA). 
+
+Detection of ROS levels 
+
+Intracellular reactive oxygen species (ROS) levels in frozen tissue sections were detected using dihydroethidium 
+
+(DHE, S0063, Beyotime Biotechnology, Shanghai, China) staining. Briefly, tissue sections were rinsed with 
+
+distilled water, gently air-dried, and incubated with 5 μM DHE solution prepared in PBS for 30  min at 37  °C in 
+
+a humidified chamber protected from light. After incubation, the sections were washed three times with PBS for 
+
+5 min each on a shaker and counterstained with DAPI for 10  min at room temperature in the dark. The sections 
+
+were then washed three times with PBS for 5  min each and mounted using an antifade mounting medium(B0045, 
+
+Wuhan Borf Biotechnology Co., Ltd., Wuhan, China). Fluorescence images were captured using a fluorescence 
+
+microscope, and fluorescence intensity was quantified using ImageJ software to evaluate ROS levels. 
+
+Negative control sections were processed using the same staining procedure, except that DHE was omitted. 
+
+Representative DHE-stained images from the experimental groups and the negative controls for ovarian and liver 
+
+tissues are provided in Supplementary (Fig.  S1, 2 ). 
+
+Transcriptome sequencing 
+
+Three pooled samples were prepared for each tissue type (liver, hypothalamus, pituitary, and ovary), with each 
+
+sample consisting of tissues collected from three fish. Total RNA was extracted from these tissue samples and 
+
+submitted to Majorbio (Shanghai, China) for transcriptome sequencing. RNA integrity was examined by aga -
+
+rose gel electrophoresis. For library preparation, each sample was required to provide 1  μg of total RNA, with a 
+
+concentration of at least 30 ng/μL. Subsequently, mRNA was enriched from total RNA using magnetic mRNA 
+
+capture beads and purified. The purified mRNA was fragmented by heating and used as a template for reverse 
+
+transcription and double-stranded cDNA synthesis. The resulting double-stranded cDNA was subjected to end 
+
+repair, 3′-end adenylation, and ligation with bubble-shaped adapters. The sequencing libraries were subsequently 
+
+amplified by PCR, circularized using bridging primers, and sequenced on an Illumina sequencing platform. 
+
+GO and KEGG enrichment analysis 
+
+After quality control, the sequencing data were evaluated based on base composition and quality distribution. 
+
+Functional enrichment analysis of co-expressed differentially expressed genes (co-DEGs) was performed using 
+
+the Gene Ontology (GO) and Kyoto Encyclopedia of Genes and Genomes (KEGG) databases. Significantly 
+
+enriched pathways and functional terms were identified using a threshold of  p ≤ 0.05. 
+
+Protein–protein interaction (PPI) network construction of target genes 
+
+Protein–protein interaction (PPI) networks were constructed based on the STRING database  (h t  t  p  s  :  /  /  s  t  r  i  n  g  - d  b  .  o 
+
+rg) . Briefly, co-DEGs were mapped to the STRING database to retrieve known and predicted protein interaction 
+
+relationships. Interactions with a confidence score  > 0.4 were selected as the threshold for constructing the PPI 
+
+network. The network was subsequently visualized using Cytoscape software (version 3.10.4). Article in Press Scientific Reports 
+
+https://doi.org/10.1038/s41598-026-80065-4 Statistical analysis 
+
+All data were presented as the mean  ± standard error of the mean (SEM). Microsoft Excel 2023 was used for data 
+
+organization and tabulation. Statistical analyses were performed using SPSS software, with one-way analysis of 
+
+variance (one-way ANOVA) used to evaluate differences among the groups. GraphPad Prism 9.0 was used for 
+
+graphical presentation. Differences were considered statistically significant at  p < 0.05. 
+
+# Results 
+
+Growth performance and serum ELISA analysis 
+
+To investigate the effects of temperature on the growth performance of  S. younghusbandi , growth-related param -
+
+eters under different temperature conditions were analyzed. As shown in Fig.  1A–C, compared with the control 
+
+group (12  °C), fish exposed to 16  °C exhibited decreasing trends in body length and body weight, whereas ovar -
+
+ian weight and gonadosomatic index (GSI) significantly increased, showing an inverse relationship between 
+
+somatic growth and ovarian development. When the temperature increased to 20  °C, body length, body weight, 
+
+and ovarian weight all showed increasing trends. However, further elevation of temperature to 22  °C resulted in 
+
+no significant changes in these growth-related parameters compared with the control group. 
+
+To further characterize the neuroendocrine regulation associated with phenotypic changes, key reproduc -
+
+tive hormones and growth axis-related indicators in serum were measured using ELISA. The results showed 
+
+that (Fig.  1D–G), compared with the control group, the concentrations of estradiol (E2) and prolactin (PROG)            
+
+> Fig. 1 Effects of different temperature treatments on growth performance and serum hormone levels. (A) Body weight; (B)
+> Body length; (C) Ovary GSI; (D) Serum estradiol (E2) concentration; (E) Serum testosterone (T) concentration; (F) Serum
+> progesterone (PROG) concentration and (G) Serum insulin-like growth factor-1 (IGF-1) concentration. Statistical analysis
+> was performed using one-way ANOVA, * p<0.05, ** p<0.01,*** p<0.001, **** p<0.0001.
+
+Article in Press Scientific Reports 
+
+https://doi.org/10.1038/s41598-026-80065-4 exhibited slight decreases in the 16  °C group, whereas testosterone (T) and insulin-like growth factor-1 (IGF-1) 
+
+showed increasing trends. Notably, under elevated temperature conditions (20 and 22  °C), serum levels of E2, 
+
+PROG, and IGF-1 were significantly decreased and reached their lowest levels at 22  °C, showing significant dif -
+
+ferences compared with the control group (12  °C). 
+
+Histological observation of ovarian development 
+
+To investigate the effects of temperature on ovarian development in  S. younghusbandi , hematoxylin and eosin 
+
+(H&E) staining was performed to examine ovarian histological changes. The results showed that different tem -
+
+perature treatments altered the proportions of follicles at different developmental stages (Fig.  2A). Compared 
+
+with the control group, the proportions of primary follicles were reduced under 20 and 22  °C conditions, while 
+
+mature follicles accumulated excessively and the number of atretic follicles increased at 22  °C (Fig.  2B), indi -
+
+cating abnormal follicular development under elevated temperature conditions. In addition, ROS fluorescence 
+
+staining revealed increased ROS levels in ovarian cells under 20 and 22  °C treatments (Fig.  2C, D), suggesting 
+
+impaired oocyte quality under high-temperature exposure. 
+
+H&E staining demonstrated that different temperature treatments significantly affected ovarian tissue structure 
+
+and follicular development in  S. younghusbandi  (Fig.  2A). The follicular composition in the 16  °C group showed 
+
+no significant difference compared with the control group, whereas the proportions of follicles at different devel -
+
+opmental stages were markedly altered under 20 and 22  °C conditions (Fig.  2B). Specifically, ovarian develop -
+
+ment at 20  °C was mainly characterized by the accumulation of primary oocytes and cortical alveolar oocytes, 
+
+suggesting a developmental arrest of ovarian follicles at this temperature. With further temperature elevation to 
+
+22  °C, a significant accumulation of mature follicles and an increase in atretic follicles were observed, indicating 
+
+that elevated temperatures disrupted follicular development and promoted follicular atresia. 
+
+Further ROS fluorescence analysis showed that both ROS fluorescence intensity and the proportion of ROS-
+
+positive ovarian cells were significantly increased in the 20 and 22  °C groups compared with the control group, 
+
+whereas no significant difference was observed between the 16  °C group and the control group (Fig.  2C, D). 
+
+These findings suggest that temperatures beyond the optimal thermal range may induce ovarian oxidative stress 
+
+and reduce oocyte quality. 
+
+Hormone levels associated with follicular development in the ovary 
+
+ELISA analysis of ovarian tissues revealed that different temperature treatments significantly affected the levels 
+
+of endocrine hormones in the ovaries of  S. younghusbandi  (Fig.  3). With increasing temperature, ovarian estradiol 
+
+(E2) levels showed a decreasing trend at 20  °C and were significantly reduced in the 22  °C group compared with 
+
+the control group (Fig.  3A), indicating that elevated temperature exposure inhibited estrogen production. In con -
+
+trast, no significant differences in testosterone (T) levels were observed among different temperature treatments 
+
+(Fig.  3B), suggesting that androgen levels were relatively stable in response to temperature variations. 
+
+Analysis of hormones associated with growth and reproductive regulation showed that GH, LH, IGF-1 and 
+
+FSH exhibited similar temperature-dependent response patterns (Fig.  3E–H). Compared with the control group, 
+
+the levels of these hormones showed no significant changes in the 16  °C group, indicating that endocrine regula -
+
+tion remained relatively stable under this temperature condition. However, when the temperature increased to 20 
+
+and 22  °C, the levels of IGF-1, GH, LH, and FSH were significantly decreased, suggesting that sustained warm -
+
+ing may suppress related endocrine regulatory processes. The level of prolactin (PRL) showed an increasing trend 
+
+with elevated temperature and was significantly higher in both the 20 and 22  °C groups compared with the control 
+
+group (Fig.  3D), indicating that PRL may participate in adaptive responses under thermal stress. Progesterone 
+
+(PROG) levels exhibited a significant negative relationship with temperature and continuously declined with 
+
+increasing temperature (Fig.  3C). Article in Press Scientific Reports 
+
+https://doi.org/10.1038/s41598-026-80065-4 Collectively, ovarian hormone profiling demonstrated that increasing temperature markedly altered the endo -
+
+crine hormone pattern of  S. younghusbandi . The 16  °C treatment maintained a relatively stable endocrine state, 
+
+whereas temperatures above 20  °C resulted in decreased levels of E2, IGF-1, GH, LH, FSH, and PROG, indicat -
+
+ing substantial disruption of reproductive endocrine regulation beyond the optimal thermal range. 
+
+Fig. 2  Histological observations of ovaries under different temperature conditions. (A) H&E staining of ovarian sections. 
+
+The symbols “▲”, “#”, “*”, “↑”, and “+” indicate different developmental stages of oocytes, including primary oocytes 
+
+(PO), cortical alveolar oocytes (CO), vitellogenic oocytes (VO), mature oocytes (MO), and atretic follicles (AF), respec -
+
+tively.(B) Proportions of oocytes at different developmental stages in each temperature group.(C) ROS fluorescence inten -
+
+sity. (D) Quantification of ROS fluorescence intensity in ovarian tissues. Statistical analysis was performed using one-way 
+
+ANOVA. * p < 0.05, **  p < 0.01, ***  p < 0.001. Article in Press Scientific Reports 
+
+https://doi.org/10.1038/s41598-026-80065-4 Histological observations and hormone levels in the liver 
+
+H&E staining results (Fig.  4A) showed that hepatocytes in the control and 16  °C groups exhibited a normal 
+
+polygonal morphology, eosinophilic cytoplasm, and centrally located nuclei, with no obvious pathological altera -
+
+tions. No inflammatory cell infiltration, steatosis, or necrotic lesions were observed in liver tissues. In contrast, 
+
+hepatocytes in the 20  °C group exhibited distinct round vacuoles and altered nuclear morphology. More severe 
+
+vacuolar degeneration was observed in the 22  °C group, accompanied by nuclear condensation. In addition, focal 
+
+inflammatory cell infiltration was observed in both the 20 and 22  °C groups. ROS staining results showed that, 
+
+compared with the control group, hepatic ROS levels increased with increasing temperature and were signifi -
+
+cantly elevated in the 20 and 22  °C groups (Fig.  4B, C), indicating that elevated temperatures induced oxidative 
+
+damage in the liver. ELISA analysis of liver tissues demonstrated that different temperature treatments signifi -
+
+cantly affected hepatic hormone levels. With increasing temperature, hepatic E2 (Fig.  4D) and PROG (Fig.  4F) 
+
+concentrations were significantly decreased and were lower than those in the control group. Hepatic T levels 
+
+(Fig.  4E) were significantly increased in the 16 and 22  °C groups. IGF-1 levels (Fig.  4J) showed no significant 
+
+changes in the 16 and 20  °C groups but were significantly decreased in the 22  °C group. PRL concentrations 
+
+(Fig.  4G) exhibited an increasing trend with elevated temperature and were significantly higher in the 22  °C 
+
+group than in the 12  °C control group. GH (Fig.  4H) and LH (Fig.  4I) levels were significantly lower in the 20 
+
+and 22  °C groups compared with the control group, with the lowest levels observed in the 22  °C group, whereas 
+
+no significant difference was observed in the 16  °C group. No significant differences in FSH levels (Fig.  4K) were 
+
+detected among different temperature treatments. 
+
+Transcriptomic analysis of the liver 
+
+RNA-seq analysis identified 281, 1,495, and 903 differentially expressed genes (DEGs) in the 16, 20, and 22  °C 
+
+groups, respectively (Fig.  S3 A). GO and KEGG enrichment analyses were subsequently performed on the identi -
+
+fied DEGs. The top 15 commonly enriched GO terms and top 6 KEGG pathways among the three temperature 
+
+treatments were selected for further analysis. GO enrichment analysis revealed that DEGs were mainly enriched 
+
+in biological processes associated with metabolism (Fig.  5A). KEGG enrichment analysis further demonstrated             
+
+> Fig. 3 Ovarian hormone levels
+> in S. younghusbandi under dif -
+> ferent temperature conditions.
+> Reproductive hormones: (A)
+> estradiol (E2), (B) testoster -
+> one (T), and (C) progesterone
+> (PROG). Growth and repro -
+> ductive-axis-related hormones:
+> (D) prolactin (PRL), (E)
+> growth hormone (GH), (F)
+> luteinizing hormone (LH), (G)
+> insulin-like growth factor 1
+> (IGF-1) and (H) follicle-stimu -
+> lating hormone (FSH). Statisti -
+> cal analysis was performed
+> using one-way ANOVA.
+> *p<0.05, ** p<0.01,***
+> p<0.001, **** p<0.0001.
+
+Article in Press Scientific Reports 
+
+https://doi.org/10.1038/s41598-026-80065-4 that DEGs were significantly enriched in metabolic pathways, including the PPAR signaling pathway, fat diges -
+
+tion and absorption, fatty acid degradation, glutathione metabolism, glycine, serine and threonine metabolism, 
+
+and drug metabolism–other enzymes (Fig.  5B). These results indicated that elevated temperatures primarily 
+
+affected biological processes related to hepatic lipid metabolism, energy metabolism, and redox homeostasis. 
+
+Abnormal lipid metabolism in the liver is often accompanied by excessive intracellular lipid droplet accumula -
+
+tion. Consistently, Oil Red O staining revealed a significant increase in lipid droplets in the 20 and 22  °C groups 
+
+compared with the control group, whereas lipid droplet accumulation was reduced in the 16  °C group (Fig.  5C). 
+
+Fig. 4  Histological observations and hormone levels in the liver under different temperature conditions. (A) H&E staining 
+
+of liver tissues. (B) ROS fluorescence intensity. (C) Quantification of ROS fluorescence intensity in liver tissues. (D) Liver 
+
+estradiol (E2) concentration. (E) Liver testosterone (T) concentration. (F) Liver progesterone (PROG) concentration. (G) 
+
+Liver prolactin (PRL) concentration. (H) Liver growth hormone (GH) concentration. (I) Liver luteinizing hormone (LH) con -
+
+centration. (J) Liver insulin-like growth factor-1 (IGF-1) concentration. (K) Liver follicle-stimulating hormone (FSH) con -
+
+centration. Statistical analysis was performed using one-way ANOVA. * p < 0.05, **  p < 0.01,***  p < 0.001, **** p < 0.0001. Article in Press Scientific Reports 
+
+https://doi.org/10.1038/s41598-026-80065-4 Heatmap analysis was subsequently performed for genes involved in significantly enriched pathways. Most lipid 
+
+metabolism-related genes (Fig. S3B), including  ACSBG , ACOX3 , CYP27A1 , FATP2 , FABP1 , PLA2G , and  GOT2 ,
+
+exhibited overall downregulation under elevated temperature conditions (20 and 22  °C). Similarly, key genes 
+
+involved in fatty acid degradation pathways (Fig. S3C, D), including  GCDH , ACOX3 , ACSBG , ALDH7A1 , and 
+
+ECHS1 , showed decreased expression under high-temperature exposure. 
+
+Furthermore, most differentially expressed genes involved in glutathione metabolism, drug metabolism–other 
+
+enzymes, and glycine, serine, and threonine metabolism pathways also exhibited transcriptional alterations under 
+
+20  °C and 22  °C treatments (Fig.  S1 E–G), suggesting that elevated temperatures markedly affected hepatic redox 
+
+homeostasis, detoxification metabolism, and amino acid metabolism processes. 
+
+Gene transcription along the HPGL axis 
+
+Temperature elevation induced tissue-specific transcriptional responses along the HPGL axis. As shown in Fig.  6,
+
+the  GnRH  expression was upregulated at 16 and 20  °C, whereas it was downregulated at 22  °C in the hypothala -
+
+mus. Meanwhile, the expression of gonadotropin-releasing hormone receptor ( GNRHR ) in the pituitary showed a 
+
+decreasing trend under elevated temperature conditions. In the pituitary, the transcription levels of gonadotropin 
+
+subunit genes, including follicle-stimulating hormone beta ( FSHβ ), luteinizing hormone beta ( LHβ ), and gonado -
+
+tropin alpha ( GTHα ), exhibited an overall increasing trend, with the most pronounced upregulation observed at 
+
+16  °C. 
+
+ELISA analysis of pituitary hormones showed that FSH concentrations were significantly increased in the 
+
+16  °C group compared with the control group, whereas they were significantly decreased in the 20 and 22  °C 
+
+groups. LH levels showed an increasing trend at 16  °C but decreased under 20 and 22  °C conditions, with a sig -
+
+nificant reduction observed at 22  °C. Correspondingly, the transcription levels of ovarian gonadotropin receptors, 
+
+including  FSHR  and  LHR , were increased at 16  °C but decreased at 20  °C and 22  °C.  
+
+> Fig. 5 Transcriptomic analysis of
+> liver tissue in S. younghusbandi
+> under heat stress. (A) Gene Ontol -
+> ogy (GO) enrichment analysis of
+> the co-DEGs, showing the most
+> significantly enriched biological
+> processes. (B) Kyoto Encyclopedia
+> of Genes and Genomes (KEGG)
+> pathway enrichment analysis of the
+> co-DEGs, highlighting the most
+> significantly affected metabolic or
+> signaling pathways.(C) Representa -
+> tive images of Oil Red O staining.
+
+Article in Press Scientific Reports 
+
+https://doi.org/10.1038/s41598-026-80065-4 Analysis of ovarian steroidogenesis-related genes revealed that, compared with the control group,  CYP11A ,
+
+CYP17A1 , and  17β-HSD  showed slight upregulation at 16  °C but were downregulated at 20 and 22  °C. In con -
+
+trast,  3β-HSD  and  CYP19A1  exhibited consistent upregulation under elevated temperature treatments. In the 
+
+liver, genes involved in estrogen signaling and vitellogenin synthesis, including estrogen receptor alpha ( ERα )
+
+and vitellogenin ( VTG ), which contribute to oocyte development through transport into the circulation, were sig -
+
+nificantly upregulated at 16  °C but showed the opposite expression pattern at 22  °C. 
+
+Protein–protein interaction (PPI) network and functional enrichment analysis 
+
+To identify key genes potentially involved in the coordinated regulation of hepatic and ovarian responses to tem -
+
+perature stress, a protein–protein interaction (PPI) network analysis was performed using DEGs identified from 
+
+the liver and ovary. The constructed PPI network contained 129 interacting genes after removing duplicated and 
+
+unnamed DEGs (Table  S1 ). Several genes exhibited high connectivity within the network (Fig.  7A), including   
+
+> Fig. 7 Protein–protein interaction (PPI) net -
+> work and KEGG pathway enrichment analysis
+> of co-differentially expressed genes (co-DEGs)
+> between the liver and ovary. (A) PPI network
+> of co-DEGs. The node color intensity rep -
+> resents the connectivity degree, with higher
+> intensity indicating greater connectivity.
+> (B) KEGG pathway enrichment analysis of
+> co-DEGs.
+> Fig. 6 Integrated regulatory
+> landscape of the HPGL axis
+> illustrating inter-tissue interac -
+> tions among the hypothalamus,
+> pituitary, ovary, liver, and blood.
+
+Article in Press Scientific Reports 
+
+https://doi.org/10.1038/s41598-026-80065-4 STAT4 , NEK1 _4_5, IFIT5 , MOV10 , ZNFX1 , ARF4 , RNF213 , and  CMPK2 . These highly connected genes may 
+
+serve as potential regulatory nodes involved in responses to elevated temperature. Further analysis indicated that 
+
+these key genes were mainly associated with immune regulation, signal transduction, energy metabolism, and 
+
+lipid metabolism pathways. 
+
+To further elucidate the biological functions of these core genes, functional enrichment analysis was per -
+
+formed (Fig.  7B). The results showed that the identified genes were primarily enriched in pathways including 
+
+the JAK–STAT signaling pathway, RIG-I-like receptor signaling pathway, and growth hormone synthesis-related 
+
+pathways. 
+
+# Discussion 
+
+Our study investigated the effects of thermal stress on tissue responses and endocrine regulation of  S. young -
+
+husbandi  along the HPGL axis. The results demonstrated that different temperature treatments induced distinct 
+
+physiological responses, and the effects of elevated temperature on reproductive regulation were not simply 
+
+characterized by a linear inhibitory pattern. Exposure to 16  °C promoted coordinated activation of reproductive-
+
+related functions across multiple tissues of the HPGL axis, whereas 20 and 22  °C progressively disrupted endo -
+
+crine homeostasis within the HPGL axis, ultimately impairing reproductive performance. These findings indicate 
+
+that  S. younghusbandi  possesses a relatively narrow reproductive thermal window, with 16  °C representing a 
+
+temperature closer to its optimal reproductive condition, whereas temperatures above 20  °C may approach or 
+
+exceed its physiological tolerance threshold. 
+
+Histological analysis of ovarian tissues revealed increased numbers of atretic oocytes under 20 and 22 °C 
+
+conditions compared with the 12 and 16 °C groups. Meanwhile, ovarian oxidative stress levels were significantly 
+
+elevated, accompanied by marked reductions in growth- and reproductive-related hormones, including IGF-1, 
+
+GH, LH, FSH, and PROG. Previous studies have demonstrated that heat stress-induced oxidative damage can 
+
+impair estrogen synthesis efficiency by disrupting granulosa cell function, subsequently interfering with follicular 
+
+development and increasing the incidence of oocyte atresia 20 . This mechanism is consistent with our observation 
+
+that ovarian estradiol (E2) concentrations showed a decreasing trend at 20 °C and were significantly reduced at 
+
+22 °C. Therefore, elevated temperatures of 20 and 22 °C may suppress ovarian function and induce reproductive 
+
+impairment in  S. younghusbandi . Previous studies on embryonic development of  S. younghusbandi  have indi -
+
+cated that 12–16 °C represents a suitable developmental temperature range, whereas further increases in water 
+
+temperature reduce hatching success and increase developmental abnormalities 21 . Similarly, studies in sturgeon 
+
+species have shown that exposure to elevated temperatures (approximately 18 °C) can induce follicular atresia, 
+
+accompanied by reduced reproductive hormone levels and ovarian degeneration 22 ,23 .
+
+In the present study, liver tissues exposed to 20 and 22 °C exhibited obvious vacuolar degeneration, altered 
+
+nuclear morphology, and increased oxidative stress compared with the 12 and 16 °C groups. Previous studies 
+
+have demonstrated that thermal stress can induce hepatic damage in fish. For example, heat exposure caused 
+
+significant hepatic vacuolization, loss of cellular boundaries, and nuclear pyknosis in  Phoxinus lagowskii 24 . In 
+
+Aristichthys nobilis 25 , thermal stress resulted in cytoplasmic disintegration in liver tissues. Moreover, high-tem -
+
+perature exposure in  Megalobrama amblycephala  disrupted mitochondrial ultrastructure, contributing to heat-
+
+induced oxidative stress 26 . These findings suggest that thermal stress may induce hepatic tissue injury and lipid 
+
+metabolic disturbances in  S. younghusbandi .
+
+Thermal stress can significantly disrupt hepatic lipid metabolism-related pathways in fish, among which the 
+
+PPAR signaling pathway plays a critical role in regulating lipid homeostasis. Previous studies on heat stress in  S. 
+
+younghusbandi  have demonstrated that alterations in hepatic lipid metabolism are closely associated with ther -
+
+mal stress, involving changes in the PPAR signaling pathway and pantothenate and CoA biosynthesis pathways. 
+
+These metabolic disturbances may impair endoplasmic reticulum function and contribute to the activation of 
+
+endoplasmic reticulum (ER) stress 27 . Activation of the PPAR signaling pathway can regulate the expression of Article in Press Scientific Reports 
+
+https://doi.org/10.1038/s41598-026-80065-4 genes involved in fatty acid metabolism, including  acads , acadl , cpt1ab , and  ecil , thereby promoting fatty acid 
+
+β-oxidation and enhancing lipid catabolism. For example, activation of PPAR signaling has been reported to 
+
+improve lipid degradation capacity and reduce hepatic lipid accumulation in  Oreochromis niloticus 28 .In the pres -
+
+ent study, KEGG enrichment analysis revealed that all temperature treatment groups were significantly enriched 
+
+in the PPAR signaling pathway and other pathways closely associated with lipid metabolism and lipid transport. 
+
+Heatmap analysis further showed that lipid transport-related genes, including  fabp3 , acsbg , acox3 , acsl , apoa4 ,
+
+apoa2 , fabp1 , and  fabp7 , were markedly downregulated under 20 and 22 °C conditions. These results suggest that 
+
+elevated temperatures impaired intracellular lipid transport and lipid export capacity in hepatocytes, potentially 
+
+resulting in abnormal lipid accumulation in the liver. Consistently 29 –31 , Oil Red O staining further confirmed the 
+
+transcriptomic results, showing obvious intracellular lipid deposition in the 20 and 22 °C groups. 
+
+Interestingly, we observed that lipid staining intensity in the 16 °C group was lower than that in the 12 °C con -
+
+trol group. As the liver plays a central role in lipid synthesis and energy allocation, it is closely connected with 
+
+ovarian development through lipid metabolism during reproduction. During vitellogenesis in fish 32 ,33 , hepatic 
+
+lipids are transported to the ovary in the form of lipoproteins, providing essential energy and structural compo -
+
+nents for oocyte development 34 . Therefore, the reduced hepatic lipid accumulation observed in the 16 °C group 
+
+may reflect an energy allocation strategy under optimal thermal conditions, in which hepatic lipid resources are 
+
+preferentially redistributed toward reproductive tissues. This interpretation is consistent with our observation 
+
+that ovarian weight and GSI were significantly increased in the 16 °C group, despite lower body length and body 
+
+weight compared with the control group.Previous studies have suggested that warming-induced changes in repro -
+
+ductive investment may involve a trade-off between somatic growth and reproduction, where increased reproduc -
+
+tive allocation can lead to smaller maturation size and reduced somatic growth rates 35 . Similarly, in another alpine 
+
+schizothoracine fish,  Gymnocypris selincuoensis 36 , growth performance was significantly and positively cor -
+
+related with the duration of the growth season and temperature-related environmental variables. Together, these 
+
+findings indicate that  S. younghusbandi  possesses a relatively narrow thermal window for growth and reproduc -
+
+tive development, and that moderate warming within this range may promote reproductive investment, whereas 
+
+temperatures exceeding this threshold disrupt metabolic homeostasis and impair reproductive performance. 
+
+The HPGL axis highlights the critical role of the liver in reproductive regulation by synthesizing vitellogenin 
+
+(VTG), lipoproteins, cholesterol, and other essential substrates that provide the material basis for ovarian ste -
+
+roidogenesis and oocyte development 37 ,38 . Therefore, disruption of hepatic lipid metabolism may further impair 
+
+ovarian development and reproductive performance. In the present study, we investigated the effects of thermal 
+
+stress on endocrine regulation and disruption in  S. younghusbandi , providing an integrated view of molecular 
+
+alterations along the HPGL axis (Fig.  6). In response to elevated temperatures, hepatic  VTG  transcription was 
+
+upregulated at 16 and 20 °C but downregulated at 22 °C. Transcriptomic functional analysis further indicated 
+
+that high temperatures impaired lipid metabolism and transport pathways, which may reduce the availability of 
+
+essential resources required for ovarian development. These findings suggest that HPGL axis disruption under 
+
+thermal stress may be associated with impaired hepatic metabolic supply and transport capacity. However, the 
+
+underlying molecular mechanisms require further investigation through lipidomic analysis and functional valida -
+
+tion of key transport proteins. 
+
+Different temperature conditions induced distinct molecular responses across the HPGL axis of  S. younghus -
+
+bandi . At the level of neuroendocrine regulation, hypothalamic  GnRH  transcription was downregulated at 22 
+
+°C compared with the control group, suggesting that severe thermal stress may suppress upstream gonadotropin 
+
+signaling. The secretion of FSH and LH is primarily regulated by GnRH stimulation 39 . In this study, transcription 
+
+levels of gonadotropin-related genes, including  lhβ  and  FSHβ , were increased compared with the control group, 
+
+with the strongest upregulation observed at 16 °C. However, ELISA analysis of pituitary tissues showed that the 
+
+actual levels of FSH and LH were significantly reduced under 20 and 22 °C conditions. This discrepancy between 
+
+transcriptional activation and hormone production suggests that thermal stress may induce a compensatory tran -
+
+scriptional response within the HPGL axis, while prolonged exposure to elevated temperatures ultimately impairs 
+
+endocrine output.The reduction in E2 levels observed in ovarian and serum samples, particularly under 20 and 22 Article in Press Scientific Reports 
+
+https://doi.org/10.1038/s41598-026-80065-4 °C conditions, was consistent with these endocrine alterations. Decreased estrogen availability may subsequently 
+
+reduce hepatic vitellogenin synthesis and transport, thereby affecting oocyte growth, survival, and developmental 
+
+quality 40 . Sex steroid hormones play essential roles in regulating gametogenesis, vitellogenesis, oocyte matura -
+
+tion, and reproductive behaviors 41 . In the present study, ovarian steroidogenesis-related genes, including  CYP11A ,
+
+CYP17A1 , and  3βHSD , were generally downregulated under 20 and 22 °C conditions, indicating that elevated 
+
+temperatures disrupted steroid biosynthesis and contributed to reduced E2 production. Similar findings have been 
+
+reported in  Salmo salar 9, where high-temperature exposure impaired gonadal steroidogenesis and hepatic vitel -
+
+logenin production. In contrast, most reproductive-related genes exhibited an overall increasing trend at 16 °C, 
+
+suggesting that this temperature condition may support HPGL axis activity and maintain reproductive function. 
+
+PPI network analysis identified ZNFX1 and CMPK2 as hub genes, suggesting that they may play impor -
+
+tant roles in the molecular regulatory network triggered by heat stress. Functional enrichment analysis further 
+
+revealed that these hub genes were primarily enriched in the JAK–STAT signaling pathway and the RIG-I-like 
+
+receptor signaling pathway. The JAK–STAT pathway is a highly conserved signaling cascade that regulates 
+
+cytokine-mediated signal transduction, immune responses, and inflammatory processes in eukaryotes 42 ,43 . The 
+
+RIG-I-like receptor signaling pathway not only mediates antiviral innate immunity 44 .Their enrichment suggests 
+
+that heat stress may activate innate immune signaling and promote immune remodeling in the liver and ovary. 
+
+Collectively, these findings indicate that heat stress may reshape immune- and endocrine-related signaling net -
+
+works through the coordinated regulation of hub genes and their associated pathways, thereby facilitating the 
+
+adaptive responses of the liver and ovary in  S. younghusbandi . Consistently, previous studies in teleost fishes 
+
+have demonstrated that climate warming can induce immune stress under multiple environmental pressures and 
+
+compromise immune capacity 45 ,46 .
+
+Collectively, our results demonstrate that the reproductive inhibitory effects of thermal stress in  S. younghus -
+
+bandi  are not simply linear. At 16  °C, fish exhibited an optimal physiological response characterized by enhanced 
+
+reproductive investment, including improved allocation of lipid resources toward reproductive tissues, activation 
+
+of VTG and steroidogenesis-related enzymes, and increased GSI. In contrast, exposure to 20 and 22  °C signifi -
+
+cantly disrupted HPGL axis homeostasis, resulting in impaired hepatic lipid metabolism and transport, reduced 
+
+expression of ovarian steroidogenic enzymes, decreased E2 levels, and increased oocyte atresia. Therefore,  S. 
+
+younghusbandi  possesses a relatively narrow reproductive thermal window, with 16  °C representing a suitable 
+
+temperature for reproductive development, whereas temperatures  ≥ 20  °C exert significant inhibitory effects on 
+
+reproductive function. 
+
+Previous studies have shown that water temperature in the Lhasa River is largely driven by regional air tem -
+
+perature variations, and that long-term warming trends across the Tibetan Plateau are expected to increase river 
+
+temperatures 47 ,48 . Although short-term thermal changes may be relatively gradual, cumulative warming effects 
+
+may progressively reduce the suitable thermal habitat of cold-water fishes and impose persistent constraints on 
+
+their growth and reproductive performance, ultimately narrowing their reproductive thermal window. To compre -
+
+hensively evaluate the impacts of thermal stress on reproductive adaptation in  S. younghusbandi , future studies 
+
+should incorporate reproductive performance indicators, including fertilization success, embryonic development, 
+
+and hatching success. 
+
+# Conclusion 
+
+This study revealed the regulatory mechanisms underlying temperature-induced alterations in the HPGL axis and 
+
+reproductive function of  S. younghusbandi . The results demonstrated a non-linear thermal response pattern, in 
+
+which 16  °C promoted HPGL axis activation, enhanced steroid hormone synthesis, increased  VTG  expression, 
+
+and facilitated ovarian development. In contrast, exposure to 20 and 22  °C induced oxidative stress, disrupted lipid 
+
+metabolism and reproductive endocrine regulation, and resulted in increased oocyte atresia and impaired repro -
+
+ductive performance. Collectively, our findings indicate that persistent warming may constrain the reproductive Article in Press Scientific Reports 
+
+https://doi.org/10.1038/s41598-026-80065-4 capacity of cold-water fish by disrupting HPGL axis homeostasis and hepatic–ovarian metabolic coordination, 
+
+providing new insights into reproductive risks faced by alpine fish species under climate warming scenarios. 
+
+Supplementary Information  The online version contains supplementary material available at  https://doi.org/10.1038/ 
+
+s41598-026-80065-4 .
+
+Author contributions  Author contributionsShuting Huang and Benhe Zeng conceived the study. Shuting Huang performed 
+
+the experiments, analyzed the data, and wrote the main manuscript text. Jinlin Wang contributed to experimental design, 
+
+data interpretation, and figure preparation. Ning Wang contributed to experimental procedures and manuscript revision. 
+
+Zhendong Qin supervised the project and critically revised the manuscript. All authors reviewed and approved the final 
+
+manuscript. 
+
+Funding  This work was supported by Talent Resource Development Projects of Xizang Autonomous Region (XZNKY-
+
+2026ZF005); Science and Technology Projects of Linzhi City (LZZX2026-06); Tibet Autonomous Region Base and Talent 
+
+Program (XZ202502JD0017); 
+
+Data availability  The datasets are not publicly available at this stage because they are still being organized and may be used 
+
+in ongoing and related research. However, the datasets are available from the corresponding author on reasonable request. 
+
+Competing interests  The authors declare no competing interests. 
+
+Open Access  This article is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 Interna -
+
+tional License, which permits any non-commercial use, sharing, distribution and reproduction in any medium or format, as 
+
+long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, 
+
+and indicate if you modified the licensed material. You do not have permission under this licence to share adapted material 
+
+derived from this article or parts of it. The images or other third party material in this article are included in the article’s Cre -
+
+ative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article’s 
+
+Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you 
+
+will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit  h t  t  p  :  /  /  c  r  e  a  t  i  v  e  c  o  m  m  o 
+
+n s  .  o  r g /  l  i  c  e  n  s  e  s  /  b  y  - n  c  - n  d  /  4  .  0  / .
+
+# References 
+
+1.  Liu, X. & Chen, B. Climatic warming in the Tibetan Plateau during recent decades.  Int. J. Climatol.  20  (14), 1729–1742 
+
+(2000). 
+
+2.  Knouft, J. H. & Ficklin, D. L. The potential impacts of climate change on biodiversity in flowing freshwater systems. 
+
+Annu. Rev. Ecol. Evol. System.  48 , 111  – 133 (2017). 
+
+3.  Chen, Z. et al. Understanding the effects of climate change on the distributional range of plateau fish: a case study of 
+
+species endemic to the Hexi River System in the Qinghai–Tibetan Plateau.  Diversity  14  (10), 877 (2022). 
+
+4.  Buisson, L. et al. Toward a loss of functional diversity in stream fish assemblages under climate change.  Glob. Change 
+
+Biol.  19  (2), 387–400 (2013). 
+
+5.  Little, A. G., Loughland, I. & Seebacher, F. What do warming waters mean for fish physiology and fisheries?  J. Fish Biol. 
+
+97  (2), 328–340 (2020). 
+
+6.  Zhu, T. et al. Growth and thermal tolerance of a Tibet fish Schizopygopsis younghusbandi juveniles acclimated to three 
+
+temperature levels.  J. Appl. Ichthyol.  35  (6), 1281–1285 (2019). 
+
+7.  Nie, M. et al. Physiological responses to thermal stress in the liver of Gymnocypris eckloni Revealed by Multi-Omics. 
+
+Animals  15  (22), 3272 (2025). 
+
+8.  Miranda, L. A. et al. Effects of global warming on fish reproductive endocrine axis, with special emphasis in pejerrey 
+
+Odontesthes bonariensis.  Gen. Comp. Endocrinol.  192 , 45–54 (2013). 
+
+9.  Pankhurst, N. W. & King, H. R. Temperature and salmonid reproduction: implications for aquaculture.  J. Fish Biol.  76 
+
+(1), 69–85 (2010). 
+
+10.  Mylonas, C. C., Fostier, A. & Zanuy, S. Broodstock management and hormonal manipulations of fish reproduction.  Gen. 
+
+Comp. Endocrinol.  165  (3), 516–534 (2010). 
+
+11.  Bromage, N., Porter, M. & Randall, C. The environmental regulation of maturation in farmed finfish with special reference 
+
+to the role of photoperiod and melatonin.  Aquaculture  197  (1), 63–98 (2001). 
+
+12.  Mckenzie, D. J. et al. Intraspecific variation in tolerance of warming in fishes.  J. Fish Biol.  98  (6), 1536–1555 (2021). Article in Press Scientific Reports 
+
+https://doi.org/10.1038/s41598-026-80065-4 13.  Pankhurst, N. W. & Munday, P. L. Effects of climate change on fish reproduction and early life history stages.  Mar. 
+
+Freshw. Res.  62  (9), 1015–1026 (2011). 
+
+14.  Lema, S. C. et al. Fish reproduction in a warming world: vulnerable points in hormone regulation from sex determination 
+
+to spawning.  Philos. Trans. R. Soc. B: Biol. Sci.  379 , 1898 (2024). 
+
+15.  Rideout, R. M., Burton, M. P. M. & Rose, G. A. Observations on mass atresia and skipped spawning in northern Atlantic 
+
+cod, from Smith Sound, Newfoundland.  J. Fish Biol.  57  (6), 1429–1440 (2000). 
+
+16.  Mohd, I. et al. Hormonal manipulation for enhanced spawning in aquaculture: advances, challenges, and future horizons. 
+
+Front. Mar. Sci.  13 , 2026 (2026). 
+
+17.  Hachfi, L. et al. Impact of Endocrine Disrupting Chemicals [EDCs] on Hypothalamic-Pituitary-Gonad-Liver [HPGL] 
+
+axis in fish.  World J. Fish. Mar. Sci.  4, 14–30 (2012). 
+
+18.  Gillies, K. et al. A computational model of the rainbow trout Hypothalamus-Pituitary-Ovary-Liver axis.  PLoS Comput. 
+
+Biol.  12  (4), e1004874 (2016). 
+
+19.  Fang, Z. et al. Steroidogenic effects of salinity change on the Hypothalamus–Pituitary–Gonad (HPG) axis of male chinese 
+
+sea bass (Lateolabrax maculatus).  Int. J. Mol. Sci.  23  (18), 10905 (2022). 
+
+20.  Zhu, Z. et al. Advances in the effects of heat stress on ovarian granulosa cells: unveiling novel ferroptosis pathways.  Vet. 
+
+Sci.  11  (10), 464 (2024). 
+
+21.  Zeng, B-H. et al. Suitable water temperature for incubating  Schizothorax waltoni  Eggs.  J. Hydroecol.  44  (2), 96–103 
+
+(2023). 
+
+22.  Dettlaff, T. A. & Davydova, S. I. Differential sensitivity of cells of follicular epithelium and oocytes in the stellate 
+
+sturgeon to unfavorable conditions, and correlating influence of triiodothyronine.  Gen. Comp. Endocrinol.  39  (2), 236– 
+
+243 (1979). 
+
+23.  Linares-Casenave, J., Van Eenennaam, J. P. & Doroshov, S. I. Ultrastructural and histological observations on temperature-
+
+induced follicular ovarian atresia in the white sturgeon.  J. Appl. Ichthyol.  18  (4–6), 382–390 (2002). 
+
+24.  Mu, W. et al. Behavioral, hematological, histological, physiological regulation and gene expression in response to heat 
+
+stress in Amur Minnow (Phoxinus lagowskii).  Fishes  10  (7), 335 (2025). 
+
+25.  Han, Y. et al. Histopathological changes in gills, liver, and kidney tissues of bighead carp (Aristichthys nobilis) due to the 
+
+effects of acute high-temperature stress.  Israeli J. Aquac.- Bamidgeh  2017 , 69 (2017). 
+
+26.  Liu, B. et al. The effect of hyperthermia on liver histology, oxidative stress and disease resistance of the Wuchang bream, 
+
+Megalobrama amblycephala.  Fish Shellfish Immunol.  52 , 317–324 (2016). 
+
+27.  Chen, Z. et al. Acute heat stress induces liver injury in Schizopygopsis younghusbandi associated with ER stress and lipid 
+
+metabolic imbalance.  Aquaculture  625 , 744209 (2026). 
+
+28.  Yu, L. et al. Acetylferulic paeonol ester: a new feed additive reduces lipid accumulation in the liver of Nile tilapia 
+
+(Oreochromis niloticus) by modulating lipid and glucose metabolism.  Aquaculture  561 , 738671 (2022). 
+
+29.  Londraville, R. L. Intracellular fatty acid-binding proteins: putting lower vertebrates in perspective.  Braz. J. Med. Biol. 
+
+Res.  29  (6), 707–720 (1996). 
+
+30.  Quinlivan, V. H. & Farber, S. A. Lipid uptake, metabolism, and transport in the Larval Zebrafish.  Front. Endocrinol.  8,
+
+2017 (2017). 
+
+31.  Sirwi, A. & Hussain, M. M. Lipid transfer proteins in the assembly of apoB-containing lipoproteins.  J. Lipid Res.  59  (7), 
+
+1094–1102 (2018). 
+
+32.  Tramunt, B. et al. Roles of estrogens in the healthy and diseased oviparous vertebrate liver.  Metabolites  11  (8), 502 
+
+(2021). 
+
+33.  Johnson, R. B. Lipid deposition in oocytes of teleost fish during secondary oocyte growth.  Rev. Fish. Sci.  17  (1), 78–89 
+
+(2009). 
+
+34.  Hiramatsu, N. et al. Ovarian yolk formation in fishes: molecular mechanisms underlying formation of lipid droplets and 
+
+vitellogenin-derived yolk proteins.  Gen. Comp. Endocrinol.  221 , 9–15 (2015). 
+
+35.  Niu, J. et al. Decades of warming alters maturation and reproductive investment in fish.  Ecosphere  14  (1), e4381 (2023). 
+
+36.  Tao, J. et al. Relationships between climate and growth of Gymnocypris selincuoensis in the Tibetan Plateau.  Ecol. Evol. 
+
+5 (8), 1693–1701 (2015). 
+
+37.  Hara, A., Hiramatsu, N. & Fujita, T. Vitellogenesis and choriogenesis in fishes.  Fish. Sci.  82  (2), 187–202 (2016). 
+
+38.  Reading, B. & Sullivan, C. The Reproductive organs and processes: vitellogenesis in fishes.  Encyclopedia Fish. Physiol. 
+
+1, 635–646 (2011). 
+
+39.  Dufour, S. et al. Neuroendocrine control by dopamine of teleost reproduction.  J. Fish Biol.  76  (1), 129–160 (2010). 
+
+40.  Alix, M., Kjesbu, O. S. & Anderson, K. C. From gametogenesis to spawning: how climate-driven warming affects teleost 
+
+reproductive biology.  J. Fish Biol.  97  (3), 607–632 (2020). 
+
+41.  Pankhurst, P. M. & Pankhurst, N. W. Plasma steroid levels and follicular development in the female staghorn damselfish 
+
+Amblyglyphidodon curacao.  Fish Physiol. Biochem.  28  (1), 357–358 (2003). 
+
+42.  Zhang, Y-B. & Gui, J-F. Molecular regulation of interferon antiviral response in fish.  Dev. Comp. Immunol.  38  (2), 
+
+193–202 (2012). Article in Press Scientific Reports 
+
+https://doi.org/10.1038/s41598-026-80065-4 43.  Liu, X. et al. Time-dependent hepatic immune-metabolic reprogramming in Channa argus under thermal stress: an 
+
+integrated transcriptomic, biochemical and histological analysis.  Microb. Pathog.  217 , 108562 (2026). 
+
+44.  Philip, A. M. & Vijayan, M. M. Stress-immune-growth interactions: cortisol modulates suppressors of cytokine signaling 
+
+and JAK/STAT pathway in rainbow trout liver.  PLOS ONE . 10  (6), e0129299 (2015). 
+
+45.  Franke, A., Beemelmanns, A. & Miest, J. J. Are fish immunocompetent enough to face climate change?  Biol. Lett.  20  (2), 
+
+20230346 (2024). 
+
+46.  Yang, C. et al. Exposure to heat stress causes downregulation of immune response genes and weakens the disease 
+
+resistance of Micropterus salmoides.  Comp. Biochem. Physiol. Part. D Genomics Proteom.  43 , 101011 (2022). 
+
+47.  Wan, W. et al. Lake surface water temperature change over the tibetan plateau from 2001 to 2015: a sensitive indicator 
+
+of the warming climate.  Geophys. Res. Lett.  45  (20), 11177–11186 (2018). 
+
+48.  Wei, X. et al. Analysis of the water temperature characteristics in the lower Lhasa River and the Impact Factors.  Yellow 
+
+River . 38 , 99–103 (2016). 
+
+Publisher’s note  Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional 
+
+affiliations. 
+
+# Authors and Affiliations 
+
+# Shuting Huang 1 · Jinlin Wang 1 · Zhendong Qin 2 · Ning Wang 1 · Benhe Zeng 1
+
+Benhe Zeng 
+
+zengbh@xzaas.cn  
+
+> 1
+
+Institute of Fisheries Science, Xizang Academy of Agricultural and Animal Husbandry Sciences, Lhasa 
+
+850000, China  
+
+> 2
+
+Guangdong Provincial Water Environment and Aquatic Products Security Engineering Technology Research 
+
+Center, Guangzhou Key Laboratory of Aquatic Animal Diseases and Waterfowl Breeding, College of Animal 
+
+Sciences and Technology, Zhongkai University of Agriculture and Engineering, Guangzhou 510222, Guangdong 
+
+Province, China

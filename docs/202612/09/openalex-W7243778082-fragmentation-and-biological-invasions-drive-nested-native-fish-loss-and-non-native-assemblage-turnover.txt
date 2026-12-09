@@ -1,0 +1,1510 @@
+Title: s41598-026-82747-5_reference.pdf
+
+URL Source: https://www.nature.com/articles/s41598-026-82747-5_reference.pdf
+
+Published Time: Sat, 05 Dec 2026 19:22:18 GMT
+
+Number of Pages: 19
+
+Markdown Content:
+ARTICLE |  Article in Press 
+
+> https://doi.org/10.1038/s41598-026-82747-5
+
+This Article in Press is shared early to give you faster access to new research. It is citable and carries a permanent DOI. 
+
+The final edited version will replace it automatically. 
+
+> Scientific Reports
+
+Scientific Reports 
+
+# Fragmentation and biological invasions drive nested 
+
+# native fish loss and non-native assemblage turnover 
+
+# Gavioli Anna · Phillip J. Haubrock · Rudy Benetti · Giuseppe Castaldelli 
+
+Received: 12 October 2026 / Accepted: 24 November 2026 
+
+© The Author(s) 2026 
+
+Abstract 
+
+European river restoration efforts cost billions of euros each year, yet they often fail to achieve their biodi -
+
+versity goals due to multiple interacting stressors and the ‘shifting baseline syndrome’. Overcoming these 
+
+obstacles requires century-scale perspectives on community change, a scale of evidence that is, however, rare 
+
+for freshwater fish. To this end, this study reconstructs nearly a century (1930–2020  s) of fish community 
+
+dynamics across the upstream, midstream and downstream reaches of a large Alpine river system, disentangling 
+
+the relative contributions of hydropower-driven fragmentation, human pressure, river flow, and biological inva -
+
+sion. Generalized Linear Mixed Models, temporal beta-diversity partitioning, and distance-based Redundancy 
+
+Analysis reveal a historical shift from native to non-native-dominated fish communities occurring across all 
+
+river reaches, with non-native species peaking at 55% of the lowland community alpha diversity by the 2020s. 
+
+Native assemblages contracted into nested subsets of their historical fauna while non-native taxa accumulated 
+
+through successive replacement along all river reaches. Longitudinal fragmentation was the dominant driver of 
+
+change in native beta diversity, explaining nearly four times more variance than biological invasion (59.8% vs. 
+
+15.0% of constrained variance). Mean annual river flow, by contrast, had no significant direct effect suggest -
+
+ing that managing mean flow alone is likely insufficient to recover native riverine fish diversity. An effective 
+
+management strategy must be integrated and basin-scale, combining strategic barrier mitigation and invasive 
+
+species management. 
+
+Keywords  River restoration  · Habitat fragmentation  · Invasive freshwater fish  · Fish biodiversity loss  · Beta 
+
+diversity partitioning 
+
+# Introduction 
+
+Despite covering less than 1% of Earth’s surface, freshwater rivers support over 10% of all animal species, over 
+
+one-third of all vertebrates (> 18,000 species; 1,2, and nearly half of global fish diversity 3. Although humans have 
+
+modified rivers for millennia, contemporary anthropogenic pressures are more varied and severe than histori -
+
+cally recognized 4, making rivers among the world’s most threatened ecosystems 5. The ongoing deterioration of 
+
+these habitats is driven by multiple, complex, and synergistically or antagonistically interacting stressors 6. Key Article in Press Scientific Reports 
+
+https://doi.org/10.1038/s41598-026-82747-5 stressors include climatic extremes 7, eutrophication 8, hydrological alteration 9, chemical pollution 10 , habitat frag -
+
+mentation 11 , overexploitation 2, biological invasions 12 , and emerging pathogens 13 . These anthropogenic pressures 
+
+reached an unprecedented inflection point during the post-1950 period, defined as “Great Acceleration” 14 , when 
+
+socioeconomic growth and Earth-system change intensified together and sharply amplified impacts on rivers. 
+
+Recently 15 , found that, globally, dams and flow regulation take away the ability of ~ 70% of rivers longer than 
+
+1,000 km to flow freely, with North America and Europe showing the highest degree of river fragmentation 16 ,17 .
+
+The construction of dams and related flow alteration directly affect habitat connectivity and thus, aquatic com -
+
+munities. Fish, for instance, frequently experience habitat loss and communities therefore become increasingly 
+
+dominated by generalistic or lentic-adapted non-native species over migratory and rheophilic native species 18 –20 .
+
+By blocking migratory behaviour and shrinking access to spawning habitats, the effects of dams have become 
+
+particularly evident in long distance migratory fish species like sturgeons 21 , eels 22 , and salmonids 23 , which have 
+
+suffered recruitment failure, functional extinction in parts of their range, and exponential population declines 24 .
+
+Moreover, stressors in riverine ecosystems rarely act in isolation, and their interactions can amplify their 
+
+combined effects 5,25 . Understanding how these intertwined stressors interact over long timescales is crucial for 
+
+preserving and managing rivers and their hosted biodiversity 26 ,27  because cumulative anthropogenic stressors in 
+
+rivers have already notably reduced species diversity and community stability 28 . For instance, in European and 
+
+North American rivers, compositional shifts in riverine fish communities of ~ 30% per-decade have been reported 
+
+between 1957 and 2019. Moreover, the loss of native species was often masked by the introduction and estab -
+
+lishment of non-native species, ultimately exacerbating existing stressors and driving biotic homogenization 29 .
+
+Concurrently, non-native species introductions are equally important determinants of river degradation and bio -
+
+diversity loss 30 , particularly once those species spread and become invasive ( sensu 31 . For example, the most 
+
+consistent impacts of non-native fish introduction are competition, predation, habitat change, pathogen spread, 
+
+community homogenization, and food-web disruption 32 –36 . Beyond ecological degradation, non-native species 
+
+can severely destabilize socio-economic and management systems as, in Europe between 1960 and 2020 alone, 
+
+non-native species have incurred > US$140.20 billion in management and damage costs 37 , with non-native fishes 
+
+having contributed > US$5 billion 38 .
+
+The effects of these stressors commonly extend beyond biodiversity loss to community reorganization along 
+
+river continua via nestedness and turnover beta diversity components 39 –41 . Moreover, nestedness and turnover 
+
+capture fundamentally different processes with distinct ecological meaning. Nestedness reflects ordered loss of 
+
+sensitive or specialist species, signalling progressive simplification, reduced functional redundancy and the pro -
+
+gressive erosion of native communities under intensifying stressors 42 . Turnover, by contrast, indicates species 
+
+replacement (commonly by tolerant or non-native taxa) leading to biotic homogenization and novel community 
+
+configurations 29 . Distinguishing the two processes can be essential for deciding whether management should 
+
+prioritise connectivity restoration, flow rehabilitation, or the control of biological invasions. 
+
+However, long-term studies investigating how interactions between multiple stressors change these disas -
+
+sembly pathways over time and across trophic levels remain nearly absent 43 . As a consequence, understanding 
+
+of freshwater biodiversity change is fundamentally constrained by unknown historical baseline conditions and 
+
+a persistent lack of systematic data before the mid-20th century 44 . Without such historical baselines, researchers 
+
+struggle to separate the legacy effects of past anthropogenic pressures from recent environmental changes 29 , so 
+
+even substantial restoration investment often fails to meet native biodiversity targets 45 . The absence of robust 
+
+historical baselines undermines both the setting of conservation targets and the evaluation of restoration out -
+
+comes, because contemporary communities are often already heavily altered 46 . Without knowledge of pre-impact 
+
+assemblages, managers risk anchoring goals to shifted baselines, underestimating cumulative biodiversity loss 
+
+and potentially accepting degraded or novel ecosystems as the new reference state, meaning that restoration 
+
+investments may fail to recover native diversity if success is measured only against recent, already-impacted 
+
+conditions. Article in Press Scientific Reports 
+
+https://doi.org/10.1038/s41598-026-82747-5 Addressing this historical mismatch between historical reference conditions and modern scenarios requires 
+
+long-term empirical evaluations across entire river catchments. Fish, in this context, are ideal indicator species 
+
+for assessing freshwater habitat alteration due to their complex life histories, migratory requirements, and long 
+
+lifespans integrate ecological processes across broad spatial and temporal scales 47 ,48 . Reconstructing histori -
+
+cal fish assemblages supplies the missing reference conditions needed to quantify true long-term change and to 
+
+separate legacy effects of past pressures from more recent stressors. Because fish integrate ecological processes 
+
+across broad spatial and temporal scales, these reconstructions reveal the magnitude and nature of community 
+
+disassembly (nested loss versus turnover) that would otherwise remain invisible. Such baselines are therefore 
+
+indispensable for setting realistic recovery targets, assessing whether interventions restore native diversity or 
+
+merely stabilise novel communities, and avoiding the progressive lowering of conservation ambition. Our under -
+
+standing of how fish communities change in the long term under historical and modern anthropogenic pressures 
+
+is still limited. To address this knowledge gap, a time series of fish assemblages in an Alpine river and co-varying 
+
+stressors along the full longitudinal gradient covering nearly a century (1930–2020 s) was collected to (1) inves -
+
+tigate how hydromorphological alteration, human pressure and biological invasions interact to drive long-term 
+
+fish community disassembly in river networks and to (2) investigate whether historical mean flow structure native 
+
+richness or fragmentation and non-native establishment override that signal. It is hypothesized that native com -
+
+munities contract through nested species loss, whereas non-native assemblages expand through turnover, and that 
+
+mean annual flow is a weaker predictor of these trajectories than fragmentation and invasion intensity 49 ,50 . If so, 
+
+environmental flow restoration alone will not recover native alpha and beta diversity unless habitat connectivity 
+
+and biological pressure are mitigated together. 
+
+# Materials and methods 
+
+Study area 
+
+This study investigated how hydromorphological alteration, human pressure and biological invasions interact and 
+
+drive long-term fish community change in Alpine river networks. To this end, native and non-native fish assem -
+
+blages were reconstructed, together with co-occurring hydrological, fragmentation and demographic stressors, 
+
+along the longitudinal gradient of the Adige River (Northeastern Italy) over almost a century (1930–2020 s). 
+
+The Adige River drains a basin of 12,100 km 2 and 91% of its basin flows through the Alpine landscape in the 
+
+Trentino Alto Adige region, while the remaining 9% flows through the lowlands of the Po Plain area before dis -
+
+charging in the Northern Adriatic Sea 46 ,49 ; Fig.  1). With a length of 409 km, it is the second-longest river in the 
+
+country (following the river Po), whereas its drainage basin is the third largest, following those of Po and Tiber. 
+
+The long-term average discharge is 202 m³/s, measured at Boara Pisani, the downstream-most gauging station 49 .
+
+Reflecting the topographic gradient, the land cover across the 9,700 km 2 mountains area is dominated by forests 
+
+(56%), pastures and meadows (18%) and bare rocks (9%), whereas lower elevations are heavily human modified 
+
+and dominated by agriculture and urban areas 50 . The upper basin is characterized by a typical Alpine climate, 
+
+with cold, dry winters during which snow accumulates, followed by snowmelt in spring, and humid summers and 
+
+autumns. This climate forces a distinct nival-glacial hydrological regime, with streamflow peaking in early sum -
+
+mer due to snowmelt, and a secondary peak in autumn following storms. In the lower basin, the climate is milder 
+
+and subcontinental 51 . The study area focused on the portion of the river from the Trentino-Alto Adige border to 
+
+the Adriatic mouth (Fig.  1). 
+
+Fish community data 
+
+To reconstruct the long-term dynamics of the Adige River fish community over the past century, a historical and 
+
+contemporary dataset spanning five distinct periods was compiled: the 1930s, the early 1980s, 1990s, 2000s, Article in Press Scientific Reports 
+
+https://doi.org/10.1038/s41598-026-82747-5 and 2020s. The fish assemblages were referred to three longitudinal reaches of the river (upstream, midstream, 
+
+downstream) defined by altitude and fish zonation. The boundaries were kept constant across periods (Fig.  1). 
+
+Historical data on fish assemblage for the 1930s were extracted from 52 , a survey published under the patronage 
+
+of the Italian Ministry of Forestry and Agriculture. This work provided semi-quantitative fish abundance in the 
+
+three river reaches, through professional fishermen reports and author’s expert knowledge. It was conceived as 
+
+a summary of an earlier monograph 53  and compiles fish observation from the early 1930s until shortly before its 
+
+publication. The early-1980s assemblage derives from 54 , who combined researchers and professional fishermen’s 
+
+survey collected in 1980–1981 to provide semi-quantitative fish abundance in the three river reaches. Data from 
+
+the 1990s onward were obtained from official fish inventories managed by the Veneto Region under the standard -
+
+ized monitoring tools mandated by Regional Law n. 50/1986. Samplings provided semi-quantitative abundance 
+
+data for fish species and were carried out in 1989–1990 (1990s), 2003–2004 (2000s) and 2019–2020 (2020s), 
+
+including approximately three sampling sites per reach, almost the same across periods (Supplementary Table 1). 
+
+Sampling methods and effort were unrecorded or differed across sources over the nearly a century study win -
+
+dow, abundances could not be compared directly. To reduce (though likely not fully eliminate) discrepancies aris -
+
+ing from differences in sampling effort, detection probability and recording practices among historical sources, 
+
+all records were therefore converted into categorical semi-quantitative abundance classes ranging from 0 to 5 (0: 
+
+absent, 1: rare, 2: scarce, 3: present, 4: abundant, 5: dominant; following 55 . For each species and time period, 
+
+abundance classes were averaged across all sampling sites within a given river reach (or catchment sector). These     
+
+> Fig. 1 Map of the Adige River watershed (Northern Italy), showing elevation, major cities, and the river network generated
+> using QGIS software (v3.44; https://www.qgis.org ). The Adige River reach evaluated in this study is highlighted in color and
+> partitioned into three reaches (Upstream in blue, midstream in pink and downstream in orange) with coordinates projected
+> in WGS 84 / UTM Zone 32 N (EPSG:32632).
+
+Article in Press Scientific Reports 
+
+https://doi.org/10.1038/s41598-026-82747-5 mean abundance classes were then used as ordinal indices of relative abundance, acknowledging that they reflect 
+
+relative rather than absolute densities and remain subject to residual biases linked to historical data quality 57 . For 
+
+the post-1980 inventories, the class assigned to each reach and period is the average across its sampling sites, 
+
+which limits the influence of any single atypical site. Conducting the analysis at this aggregated river reach level, 
+
+rather than individual sampling points, ensured spatial consistency across time and mitigated potential confound -
+
+ing effects caused by localized shifts in sampling site location across decades. Community assemblages were then 
+
+evaluated across three distinct longitudinal river reaches: upstream, midstream, and downstream. All scientific 
+
+nomenclature was validated and updated using the  World Register of Marine Species 55 .
+
+Species were classified as native or non-native according to 56 , relative to the Adige Basin, and in accordance 
+
+with invasion biology standards 31 , a species was considered non-native if its presence resulted from human-medi -
+
+ated introduction, regardless of time since establishment. Hybrid specimens or uncertain species were excluded 
+
+from this study. 
+
+Environmental and anthropogenic data 
+
+Five environmental and anthropogenic variables available for every period and reach of fish assemblage descrip -
+
+tion were selected as direct proxies for hydromorphological alteration, climate shifting, catchment urbanization, 
+
+and biotic pressure (‘annual river flow’, ‘warm season river flow’, ‘total number of hydroelectric facilities’, 
+
+‘human population count’ and ‘degree of biological invasion’; Table  1). 
+
+The selection of these variables was driven by data availability for the nearly century-long study window, 
+
+because standardized monitoring of physicochemical parameters was only implemented after 2000, following 
+
+the adoption of the European Water Framework Directive 57 . Furthermore, comprehensive global and regional 
+
+datasets capturing human footprint and land use changes only became available from the late 1980s onwards, 
+
+coinciding with the expansion of satellite remote sensing and historical environmental databases (e.g 58 . and were 
+
+therefore not available across the entire study period. 
+
+To capture hydrological availability while avoiding single-year flow anomalies, the ‘annual river flow’ was 
+
+calculated as the mean annual flow across a three-year window comprising the final year of fish sampling and the 
+
+two previous ones. 
+
+For the 1930s, continuous daily flow records covering the exact years of fish observation were unavailable, 
+
+whereas the fish data in 52  encompass observations from the early 1930s until shortly before publication. We 
+
+therefore centred the three-year hydrological window on the publication year of 51 (1935–1937). This choice maxi -
+
+mises temporal overlap with the period over which the fish observations were made, while acknowledging that 
+
+the precise sampling years within that window are not documented. The resulting mean annual and warm-season 
+
+flows should be interpreted as representative of the prevailing hydrological conditions of the mid-1930s rather 
+
+than of any single year. Furthermore, to assess hydrological stress during critical biological periods, the ‘warm 
+
+season river flow’ was calculated using the same three-year window but restricted exclusively to the warm season 
+
+months (from April to September). This period aligns with the peak of biological activity in a typical cold Alpine 
+
+River as Adige River, making aquatic communities sensitive to discharge alteration 59 ,60 . For the 1930s and 1980s, 
+
+flow data across upstream, midstream, and downstream reaches were retrieved from archival records of the Water 
+
+Magistrate of Venice. For the 1990s, 2000s and 2020s, upstream flow data were provided by the Autonomous 
+
+Province of Trento, whereas midstream and downstream data were obtained from the Hydrographic Service of 
+
+Veneto Region. Spatially, upstream flow was monitored at the Trento gauging station, whereas the midstream and 
+
+downstream flows were both represented by the shared gauging station at Boara Pisani. Within the midstream 
+
+reach, only a few minor, seasonal inflows are present, which are largely offset by agricultural water abstractions, 
+
+resulting in consistent flow across these two lower reaches. The data were already checked for method homo -
+
+geneity by 61 –64 . The total number of hydroelectric facilities (i.e. dams and weirs) within each river reach was 
+
+quantified to capture hydropower pressure and to provide a direct proxy for the loss of longitudinal connectiv -
+
+ity, longitudinal fragmentation, and the alteration of downstream sediment transport 15 . They were identified via Article in Press Scientific Reports 
+
+https://doi.org/10.1038/s41598-026-82747-5 historical archives and satellite imagery 65 , and the commissioning year of each was used to assign its presence 
+
+to each period and reach. The ‘human population counts’ variable was calculated from the Italian Institute of 
+
+Statistics 66 , summed over the municipalities affecting each reach, using the census in the publication year of each 
+
+source. This variable was used as a proxy for the overall anthropogenic pressure for each year and river reaches 
+
+of fish community data, accounting for diffuse anthropogenic pressures on the aquatic ecosystem, including urban 
+
+runoff, habitat modification, and water pollution associated with demographic growth along the river basin 67 .
+
+Finally, the ‘degree of biological invasion’ was quantified as the percentage of non-native fish species present 
+
+within the total fish community for each river reach and period. Unlike the absolute number of non-native species, 
+
+this metric describes the relative weight of non-native species within a community better capturing community 
+
+saturation and non-native dominance and serves as a direct proxy for biological pressure 68 ,69 .                                                 
+
+> Variable
+> category
+> Proxy River reaches Main
+> data
+> source
+> Upstream Midstream Downstream
+> Hydrol -
+> ogy
+> Annual
+> river
+> mean
+> flow
+> (m³/s)
+> 222.31 ±29.5 227.31 ±58.75 227.31 ±58.75 Ranzi
+> et al.,
+> (2025)
+> and
+> Alvisi
+> et al.,
+> (2006)
+> Warm
+> season
+> (April-
+> Sep -
+> tem -
+> ber)
+> river
+> mean
+> flow
+> (m³/s)
+> 286.17 ±54.60 262.50 ±93.37 262.50 ±93.37 Ranzi
+> et al.,
+> 2025
+> and
+> Alvisi
+> et al.,
+> (2006)
+> Frag -
+> menta -
+> tion
+> pressure
+> Total
+> num -
+> ber of
+> hydro -
+> electric
+> facili -
+> ties
+> 6.2 ±1.79 1.2 ±1.1 0±0Google
+> Earth
+> Engine
+> Anthro -
+> pogenic
+> impact
+> Human
+> popu -
+> lation
+> count
+> 1,209,059 ±206,734.57 1,403,601.4 ±237,386.53 1,403,601.4 ±237,386.53 Italian
+> Insti -
+> tute of
+> Sta -
+> tistics
+> (ISTAT,
+> 2025)
+> Bio -
+> logical
+> invasions
+> Per -
+> cent -
+> age of
+> non-
+> native
+> species
+> in the
+> com -
+> munity
+> (%)
+> 20.49 ±11 25.56 ±11.07 33.72 ±18 Fish
+> inven -
+> tories
+> (Sup -
+> ple -
+> men -
+> tary
+> Table
+> 1)
+
+Table 1  Model codes and 
+
+proxy descriptions of the 
+
+environmental and anthro -
+
+pogenic features across 
+
+the Adige River reaches 
+
+(Upstream, Midstream and 
+
+Downstream). Values rep -
+
+resent the mean  ± standard 
+
+deviation across the study 
+
+period (1930–2020  s). Article in Press Scientific Reports 
+
+https://doi.org/10.1038/s41598-026-82747-5 Fish diversity metrics and statistical analysis 
+
+First, potential correlations among the environmental and anthropogenic predictors were explored. For this, the 
+
+Spearman rank correlation was calculated using the corrplot R package 70 . To avoid variance inflation, variables 
+
+exhibiting high collinearity (defined as  rs > 0.7,  p < 0.05) were not included together in the same model structure. 
+
+Due to high collinearity within the river discharge variables (r s > 0.8), warm season river flow was excluded, 
+
+and annual river flow was retained as the representative driver. To enable direct comparison of effect sizes across 
+
+variables with different physical units, all continuous predictors were Z-score standardized (mean = 0, SD = 1) 
+
+prior to all analyses 71 .
+
+To evaluate temporal fish community shifts in each river reach, ( i) alpha diversity (i.e. species richness; 72  was 
+
+computed, and ( ii ) total beta diversity (i.e. the change in species composition among sites or time periods; 73  was 
+
+partitioned into its turnover and nestedness components using presence-absence data in the betapart R package 74 .
+
+Turnover reflects replacement of species, while nestedness occurs when species loss or gain causes species-poor 
+
+sites to resemble a strict subset of species-rich sites 73 . Then, the mechanisms driving historical fish community 
+
+shifts across the five study periods (1930s, 1980s, 1990s, 2000s, 2020s) and three longitudinal reaches (upstream, 
+
+midstream, downstream) were investigated. The main drivers of fish alpha diversity (measured as number of 
+
+species per river reach per period) were identified using Generalized Linear Mixed Models (GLMMs) using the 
+
+glmmTMB R package 75  with negative binomial error distribution to account for overdispersion in species count 
+
+data 76 . Native and non-native alpha diversity were calculated and modelled separately as a function of key envi -
+
+ronmental and anthropogenic predictors. Given the restricted number of observations, the model structure was 
+
+kept deliberately simple without interaction terms to preserve degrees of freedom and prevent model overparam -
+
+eterization 76 . Continuous temporal autocorrelation structures were not fitted because the periods are separated by 
+
+long intervals (≥ 10 years) and the data are too sparse to estimate them; the period of observation was included as 
+
+a random effect. Finally, the best-supported candidate models were selected using Akaike Information Criterion 
+
+corrected for small sample sizes, selecting models with Δ < 2 as equally plausible (AICc 77 ). 
+
+Finally, to identify variation in fish community composition as a function of anthropogenic and environmental 
+
+pressures, a Distance-Based Redundancy Analysis (dbRDA) using the vegan R package 71  was performed. To 
+
+capture distinct ecological responses, three separate models for the total community, native assemblages, and 
+
+non-native species were fitted. Species abundance data were Hellinger-transformed prior to analysis to reduce the 
+
+influence of zero-inflation and to down-weight joint absences 71 . Multicollinearity among predictors was assessed 
+
+using Variance Inflation Factors (VIF), with a threshold of 5 76 . The statistical significance of the global dbRDA 
+
+model was evaluated using an ANOVA with 999 permutations, with the total proportion of community variation 
+
+explained by environmental constraints reported as the adjusted coefficient of determination (R 2adj ). To assess the 
+
+unique explanatory power of individual predictors, an additional marginal permutation test (999 permutations) 
+
+was conducted to isolate the partial contribution of each specific variable while controlling for all other model 
+
+covariates. 
+
+All statistical analyses were performed in R Studio 78  and plots were generated using the ggplot2 R package 79 .
+
+# Results 
+
+Environmental and anthropogenic pressures 
+
+Environmental and anthropogenic pressures varied in space and time among the three river reaches (Table  1;
+
+Supplementary Fig.  1). Hydropower pressure intensified during the mid-20th century, particularly in the upstream 
+
+river reach, where dam construction and hydrological fragmentation peaked in 1980 before stabilizing in later 
+
+decades. Conversely, human pressure and invasion degree increased continuously over the last century. While 
+
+these two stressors were low across all reaches in the 1930s, they grew exponentially over time, reaching their Article in Press Scientific Reports 
+
+https://doi.org/10.1038/s41598-026-82747-5 maximum values in 2020 within the downstream river reach. Mean annual flow maintained its natural longitudi -
+
+nal accumulation gradient (increasing consistently from upstream to downstream reaches across all periods) but 
+
+showed an overall progressive decadal decline along the historical timeline alongside interannual fluctuations 
+
+(Supplementary Fig.  1). 
+
+Alpha diversity dynamics 
+
+A total of 49 fish species were recorded in the Adige River over the last century, among them 31 native and 18 
+
+non-native species (Supplementary Table 2). A spatiotemporal analysis revealed a steep increase of non-native 
+
+species across the river over the study period (Fig.  2A-C), with non-native taxa exceeding 50% of the total spe -
+
+cies richness downstream (Fig.  2C) and nearly 30% upstream by the 2020s (Fig.  2A). 
+
+According to AICc model selection (Table  2), native and non-native alpha diversity was driven by different 
+
+drivers along the Adige River. For native alpha diversity, the best-supported model included the relative share of 
+
+non-native species in the community (Akaike weight  = 0.510, ΔAICc  = 0.00; Table  2A). Invasion intensity had a 
+
+significant negative effect on native alpha diversity (β = −0.271,  p < 0.05; Table  2A; Fig.  3A), while a model with 
+
+human population pressure was also competitive (ΔAICc  = 1.33, weight  = 0.263; Table  2A; Fig.  3B) and likewise 
+
+indicated a negative effect on native alpha diversity (β = −0.253,  p < 0.05; Fig.  3A). Models that included only the 
+
+longitudinal position of the reach, or that substituted hydropower barriers or mean annual flow for invasion inten -
+
+sity and human pressure, received substantially less support (ΔAICc  > 2.00; Table  2A). Non-native alpha diver -
+
+sity was instead best explained by human population pressure (weight  = 0.457, ΔAICc  = 0.00; Table  2B; Fig.  3C). 
+
+A model based on mean annual flow ranked second and was equally plausible (ΔAICc  = 1.01, weight  = 0.276; 
+
+Table  2B; Fig.  3D). All remaining candidate models had ΔAICc  > 2.00 (Table  2B). 
+
+Beta diversity dynamics 
+
+The partitioning of temporal beta diversity revealed that different ecological mechanisms were responsible for 
+
+the historical restructuring of native and non-native fish assemblages (Fig.  4). Native beta diversity was driven 
+
+almost exclusively by the nestedness component across all river reaches and periods (Fig.  4A–C), with the high -
+
+est values of nestedness reached in the direct comparison of 1930s and 2020 (Fig.  4A–C). The unique exception, 
+
+where the turnover component prevailed, occurred between 2000s and 2020s in the upstream and midstream  
+
+> Fig. 2 Proportional species richness of native (green) and non-native (orange) fish communities across five periods (1930s,
+> 1980s, 1990s, 2000s, and 2020s) in upstream ( A), midstream ( B), and downstream ( C) reaches of Adige River.
+
+Article in Press Scientific Reports 
+
+https://doi.org/10.1038/s41598-026-82747-5 reaches. In contrast, the beta diversity of non-native assemblages was dominated by species turnover (Fig.  4D– 
+
+F), reflecting continuous, sequential waves of exotic species establishment and substitution over time. Excep -
+
+tions were restricted to early temporal transitions in the midstream and downstream reaches (1930–1980  s) and 
+
+the post-1980 period in the upstream reach (1980–2020  s), where nestedness temporarily prevailed during initial 
+
+colonization phases (Fig.  4E, F). Between the 1930s and 2020s, non-native assemblages underwent complete 
+
+taxonomic replacement (Fig.  4, D–F), contributing to a historical shift in the fish community. 
+
+Drivers of community composition 
+
+Environmental and anthropogenic pressures drove structuring of fish beta diversity, explaining 61.8%, 54.1%, 
+
+and 50.4% of total variance across the whole, native, and non-native assemblages, respectively (Fig.  5). The first 
+
+dbRDA axis (36.9% – 49.3% variance explained) separated river reaches for all fish assemblages across a longi -
+
+tudinal gradient (Fig.  5A, C, E). Meanwhile, the second axis of the dbRDA (13.6% – 19.1% variance explained) 
+
+indicated a temporal gradient dominated by the degree of biological invasions or human pressure (Fig.  5A, C, 
+
+E). Non-native communities showed a greater similarity between midstream and downstream river reaches in 
+
+recent decades (Fig.  5C). The number of hydroelectric facilities was the strongest driver of composition in native, 
+
+non-native, and whole-community models ( p < 0.05), accounting for the largest share of constrained variance in 
+
+each case (59.8%, 38.8% and 46.7%, respectively; Fig.  5B, D, F). The second-ranked predictor differed among 
+
+assemblages. Invasion intensity was secondary for native communities (15.0% of constrained variance; Fig.  5B). 
+
+Human population pressure was secondary for non-native assemblages (16.0%,  p < 0.05) and for the total com -
+
+munity (14.6%,  p < 0.05; Fig.  5D, F). Mean annual flow was the weakest predictor in all three models (Fig.  5B, 
+
+D, F). 
+
+Table 2  Akaike Information Criterion (AIC) model selection table (df  = degrees of freedom; logLik  = loglikelihood; 
+
+ΔAICc  = AICc difference from the top model; w  = Akaike weight) of Generalized Linear Mixed Models (GLMMs) predicting 
+
+(A) native and (B) non-native fish alpha diversity along the Adige River. Models are ranked by corrected for small sample 
+
+sizes (AICc). Predictor variables include river reach (REACH), invasive species degree (INVS), population counts (ANTH), 
+
+hydropower pressure (HYDRO), and mean annual flow (FLOW). All models include a random intercept for period.                                                                                            
+
+> A) Ecological driver of native species alpha diversity Fixed effects df logLik AICc ΔAICc w
+> Biological invasion pressure REACH+INVS 5-39.18 95.0 00.510
+> Anthropogenic pressure REACH+ANTH 5-39.85 96.4 1.33 0.263
+> Spatial baseline REACH 4-42.76 97.5 2.48 0.147
+> Fragmentation impact REACH+HYDRO 5-41.79 100.2 5.21 0.038
+> Hydrological impact REACH+FLOW 5-42.33 101.3 6.30 0.022
+> Cumulative anthropogenic-hydropower pressure REACH+ANTH+HYDRO 6-39.64 101.8 6.74 0.018
+> Combined hydromorphological alteration REACH+HYDRO+FLOW 6-41.34 105.2 10.15 0.003
+> B) Ecological driver of non-native species alpha
+> diversity
+> Fixed effects df logLik AICc ΔAICc w
+> Anthropogenic pressure REACH+ANTH 5-28.25 73.2 0.00 0.457
+> Hydrological impact REACH+FLOW 5-28.75 74.2 1.01 0.276
+> Spatial baseline REACH 4-32.22 76.4 3.28 0.089
+> Fragmentation impact REACH+HYDRO 5-30.61 77.9 5.14 0.043
+> Cumulative anthropogenic-hydropower pressure REACH+ANTH+HYDRO 6-28.23 79.0 6.20 0.025
+> Combined hydromorphological alteration REACH+HYDRO+FLOW 6-28.37 79.2 6.08 0.022
+
+Article in Press Scientific Reports 
+
+https://doi.org/10.1038/s41598-026-82747-5 Discussion 
+
+River restoration routinely assumes that relaxing the most visible stressor, usually river flow, will restore native 
+
+communities, yet that assumption collapses if co-occurring pressures override hydrology or interact with it. 
+
+Whether those pressures act additively or synergistically then determines whether single-stressor mitigation can 
+
+promote recovery, or whether the dominant constraints must be treated together (Gieswein et al., 2017). However, 
+
+the choice between single-stressor and multi-stressor management is rarely informed by pre-1950 baselines. Such 
+
+baselines would show which pressures were already present, and which emerged later, as communities started 
+
+to change. This would help identify the stressors most associated with the observed decline in communities and 
+
+define restoration targets. However, data on freshwater communities before and during the mid-twentieth-centu -
+
+ries’ ‘Great Acceleration’ remain scarce, resulting in the timing and peak of degradation being poorly resolved 44 .
+
+The resulting shifting baseline syndrome leads managers to treat already impoverished assemblages as reference 
+
+conditions 80 ,81 , even as climate change and biological invasions move contemporary communities further from          
+
+> Fig. 3 Anthropogenic and biological drivers of native ( A,B) and non-native ( C,D) fish alpha diversity predicted by the best
+> Generalized Linear Mixed Models (GLMMs) for each distinct river reach along the longitudinal gradient (blue =upstream,
+> pink =midstream; orange =downstream). Shaded areas denote the 95% confidence intervals. Predictors on the x-axes were
+> z-score standardized prior to model fitting.
+
+Article in Press Scientific Reports 
+
+https://doi.org/10.1038/s41598-026-82747-5 pre-industrial states 44 . The century-long Adige record shows what that hidden trajectory can look like: native 
+
+assemblages contracted into nested subsets of their historical fauna, while non-native taxa accumulated through 
+
+successive replacement. Mean annual flow, widely treated as a primary control on riverine fish structure, was 
+
+consistently weaker than longitudinal fragmentation, invasion intensity, and local human pressure. This does not 
+
+imply that hydrology is not important, since dams and hydropower operations may alter flow dynamics (e.g. peak 
+
+flows, timing of high flows, sub-daily fluctuations), which mean annual flow alone can not capture. In this set -
+
+ting, restoring discharge without reconnecting the channel and reducing biological pressure is therefore unlikely 
+
+to reverse native loss.         
+
+> Fig. 4 Turnover (orange) and nestedness (purple) components of native ( A,B,C), non-native ( D,E,F) and whole fish
+> communities ( G,H,I) in the three reaches of Adige River (upstream, midstream and downstream) across the Adige River
+> reaches (rows: upstream, midstream, and downstream). The x-axis displays discrete historical intervals over the entire study
+> period (1930–2020 s).
+
+Article in Press Scientific Reports 
+
+https://doi.org/10.1038/s41598-026-82747-5 Alpha diversity and its drivers 
+
+Native fish species richness declined in all three river reaches between the 1930s and 2020s. Model selection 
+
+indicated that this loss was associated with non-native species pressure and human population count. Because 
+
+continuous socioeconomic time series (e.g. GDP  per capita , land use) were unavailable for the full study period, 
+
+human population count was used as a proxy for broader anthropogenic intensification, including changes in 
+
+living standards and associated pressures on the river. Invasion intensity and human population pressure are 
+
+closely linked. Globally, population density and urban extent are positively associated with non-native fish rich -
+
+ness 82 . Similar patterns have been documented in urbanising catchments, where the richness of native species has 
+
+declined alongside the expansion of urban areas, while non-native species have expanded to occupy the avail -
+
+able niches 83 . Human activities promote non-native richness through increased propagule pressure, especially in 
+
+densely populated areas where introductions are more frequent 84 . Recreational fishing further contributes to this 
+
+pattern through intentional stocking and translocation of sport fishes. In addition, anthropogenic disturbances 
+
+associated with urbanization and agriculture create environmental conditions that favour generalist and tolerant 
+
+non-native species 85 –88 . These conditions allow non-native fishes to outcompete native species and become domi -
+
+nant in human-altered freshwaters. 
+
+While recent land-cover analyses in the Adige River basin have indicated broad spatial stability alongside 
+
+improvements or stability in general water quality over the past few decades 50 ,89 , this macro-level stability may 
+
+mask local environmental degradation 49 . showed that intensification of agricultural land use, rather than land-
+
+cover change alone, has driven environmental degradation of the Adige, including increased nutrient and chemical 
+
+leaching from fertilizer applications used in agriculture. Ongoing human pressures may cause subtle environmen -
+
+tal alterations that are not detected by general water-quality monitoring. One potential source is agrochemical              
+
+> Fig. 5 Distance-Based Redundancy Analysis (dbRDA) plots for native ( A,B), non-native ( C,D) and whole fish community
+> (E,F) composition with environmental and anthropogenic pressures (hydropower pressure, anthropogenic pressure, biologi -
+> cal invasion degree, and annual river flow) across the study period (1930–2020 s) in the Adige River reaches (blue =upstream;
+> pink =midstream; orange =downstream). Horizontal bars ( B,D,F) show relative explanatory power expressed as the per -
+> centage of total constrained variance uniquely accounted for by each variable for native (green), non-native (orange) and
+> overall community (blue).
+
+Article in Press Scientific Reports 
+
+https://doi.org/10.1038/s41598-026-82747-5 runoff from viticulture, the dominant crop in the upper and middle basin. Viticulture can involve substantial use 
+
+of fungicides and insecticides, which may reach surface waters under certain environmental conditions. Although 
+
+spray drift and soil leaching could also contribute, runoff following heavy rainfall might produce short-lived 
+
+peaks in agrochemical concentrations. Such events can be difficult to detect through routine monitoring and could 
+
+adversely affect aquatic communities 90 ,91 . However, as agrochemical concentrations were not measured in the 
+
+present study, this explanation should be regarded as a hypothesis requiring further investigation. 
+
+Nevertheless, habitat degradation interacts synergistically with non-native species introduction. Mechanisms 
+
+by which non-native species reduce native richness, including competition and predation, are well known and 
+
+documented in Italian and European watercourses 36 ,69 ,92 .
+
+Non-native alpha diversity was regulated by environmental and anthropogenic drivers, suggesting that non-
+
+native species establishment is facilitated by human habitat alterations and lower river flow. Reduced discharge, 
+
+combined with channelisation, likely disadvantages specialised, flow-dependent native rheophiles (e.g.  Salmo 
+
+marmoratus , Protochondrostoma genei ) while favouring slow-water non-native generalists such as wels catfish 
+
+(Silurus glanis ). This is consistent with the broader stocking history of the basin, since introductions to the Adige 
+
+accelerate after 2000 through both authorised and unauthorised stocking for recreational fishing, a pattern also 
+
+documented in other Eastern Alpine rivers 93 , although stocking in European rivers generally, including Italian 
+
+Alpine systems, dates back to the early twentieth century 94 . In Adige River, only one non-native species was 
+
+reported for the upstream reach in 1936, the common carp, likely from upland aquaculture for food production 95 .
+
+Beta diversity and its drivers 
+
+Partitioning of beta diversity revealed different temporal trends for native and non-native communities over the 
+
+century-long study period. This suggests profound restructuring of the fish community in the Adige River and 
+
+the existence of different community restructuring mechanisms. The nestedness component was the main driver 
+
+of native beta diversity over time and space. This confirms that current native assemblages are diminished and 
+
+impoverished subsets of historical communities. Habitat fragmentation and non-native species pressure appear 
+
+central to this pattern, progressively eliminating native populations and leaving only resilient relic assemblages. 
+
+Dam-driven fragmentation disrupted longitudinal connectivity, widely recognized as the primary factor sus -
+
+taining riverine fish diversity and metacommunity dynamics 96 ,97 . Instream barriers block dispersal routes, alter 
+
+hydrological and habitat conditions, and limit species exchange between local assemblages 97 . Hydropower oper -
+
+ation can also lead to rapid and large fluctuations in water level and discharge (i.e. hydropeaking) and alter the 
+
+magnitude and timing of high flows. These flow changes can disrupt cues for spawning and migration, strand or 
+
+displace eggs and larvae, and reduce early survival, thereby affecting fish reproduction independently of mean 
+
+flow 98 . In the case of the Adige River, fragmentation drove long-term community differentiation relative to the 
+
+historical baseline. This result was primarily caused by the loss of long-migratory native species such as the 
+
+common sturgeon ( Acipenser sturio ), the Adriatic sturgeon ( Acipenser naccarii ), the European eel ( Anguilla 
+
+anguilla ), and the twaite shad ( Alosa fallax ), which were historically found throughout the river. Effect on mid -
+
+dle-range migratory species, however, could not be traced, having resulted in local assemblages consisting solely 
+
+of native resident species. 
+
+In contrast, non-native beta diversity was dominated by high species turnover, suggesting the ongoing replace -
+
+ment of non-native species throughout the study period. This pattern is more plausibly explained by the functional 
+
+traits of introduced species, combined with their staggered sequence of introduction and shifting anthropogenic 
+
+pressures over the century, than by fragmentation alone 32 . In Adige River, non-native species are mostly non-
+
+migratory species or perform only short range movements, consistent with the general tendency of non-native 
+
+species to be less migratory than natives 98 . Fragmentation may therefore have compounded this turnover by 
+
+isolating non-native populations within each of the three river reaches, preventing the kind of cross-reach mixing 
+
+that could otherwise stabilize their composition. This may not apply to rivers invaded by long distance migra -
+
+tory species, such as the sea lamprey in North America 99 . More recently, however, non-native communities Article in Press Scientific Reports 
+
+https://doi.org/10.1038/s41598-026-82747-5 have become increasingly similar across the midstream and downstream reaches of the river, likely reflecting an 
+
+interplay of several factors that are difficult to disentangle, including downstream drift during the increasingly 
+
+extreme floods of the past two decades. Such events may have transported specimens from Alpine sub-basins and 
+
+lakes into the upper reaches of the Adige and subsequently farther downstream. At the total community level, 
+
+species turnover prevailed, reflecting a complete replacement of native species by non-native ones. 
+
+Methodological considerations and study limitations 
+
+Reconstructing century-scale ecological baselines requires the management of heterogeneous historical data 
+
+sources, which are often complex and varied 100 . To overcome discrepancies between early catch records (1930s) 
+
+and later standardised electrofishing (≥ 1980s), raw fish data were converted into semi-quantitative abundance 
+
+classes 54 . While categorical harmonization restricts analyses to relative abundance rather than absolute density 
+
+or biomass, long-term historical baselines remain essential for conservation planning. Without 1930s reference 
+
+conditions, contemporary management risks falling victim to ‘shifting baseline syndrome’ 81 , misinterpreting 
+
+modern, already degraded assemblages as natural baseline states. Consequently, “reference” communities used in 
+
+standard freshwater ecological assessments are becoming increasingly compromised, given that emerging com -
+
+munities shaped by climate change and biological invasions have already shifted far away from pre-industrial 
+
+baselines 29 .
+
+A key limitation of our long-term analytical framework concerns the resolution of available hydrological data. 
+
+Reconstructing a century-long baseline necessitated relying on mean annual flow metrics, as continuous sub-
+
+daily hydrological series spanning back to the 1930s were unavailable. The models could therefore not capture 
+
+fine flow dynamics, such as the magnitude, frequency and timing of peak flows, sub-daily flow fluctuations result -
+
+ing from hydropeaking or seasonal water abstractions and releases which could play a critical role in shaping lat -
+
+eral floodplain connectivity and driving the physical degradation of sensitive spawning habitats 101 . Consequently, 
+
+fine-scale flow data covering the full study period might reveal a stronger contribution to community structure 
+
+than annual averages imply. Furthermore, the patterns reported here should be interpreted cautiously and tested 
+
+further as more long-term and detailed data become available. Notably, this is not a limitation exclusive to the 
+
+Adige, but rather a longstanding issue in river ecology where past conditions have often had to be reconstructed 
+
+based on incomplete and limited records. This also highlights the need to conduct high-frequency hydrological 
+
+monitoring with data openly accessible in standardized public repositories. Nevertheless, this study demonstrates 
+
+the value of reconstructed data and makes a compelling case for the immediate implementation of high-resolution 
+
+flow monitoring and other pressure measurements, alongside biota monitoring, to enable future changes in biota 
+
+to be linked to measured, rather than reconstructed, drivers. 
+
+Implications for river management 
+
+Developing effective river management strategies requires moving beyond single-variable environmental flow 
+
+targets, as dam-induced fragmentation and underlying physical habitat templates routinely override the ecologi -
+
+cal benefits of flow management alone 102 . Our findings suggest that managing or restoring mean flow alone is 
+
+insufficient to recover native fish diversity in highly altered alpine river basins. Although flow restoration may 
+
+improve habitat conditions, it cannot overcome the effects of longitudinal fragmentation or mitigate the impacts 
+
+of non-native species. In fact, if stressors act synergistically, mitigating only one may fail to promote recovery, 
+
+whereas if effects are additive, prioritizing the dominant stressor can yield meaningful results 102 . Consequently, 
+
+effective restoration requires an integrated, basin-scale strategy that addresses hydrological, structural, and bio -
+
+logical stressors simultaneously. Mitigating the interruption of longitudinal connectivity is therefore essential to 
+
+any restoration programme for native fish communities. Flow management that restores natural dynamics and 
+
+mitigates hydropeaking (e.g. limiting ramping rates, or timing releases to the spawning and migration periods) 
+
+may provide additional benefits and should be evaluated alongside connectivity and invasion control 103 . The Article in Press Scientific Reports 
+
+https://doi.org/10.1038/s41598-026-82747-5 removal of obsolete barriers or the installation of highly efficient fish-passage structures can enhance disper -
+
+sal and recolonization processes for native species. However, connectivity restoration also involves a critical 
+
+trade-off between restoring native species access to habitat and limiting the spread of non-native species, as the 
+
+reconnection of fragmented habitats may facilitate the upstream expansion of non-native species into river reach 
+
+occupied by native taxa 104 . Concomitantly, barrier removal should be planned within a risk-based framework 
+
+that considers invasion dynamics 105 . Accordingly, prevention and control of non-native species should remain 
+
+a primary management priority, as human activities are a major driver of global patterns of fish invasions and 
+
+continued economic growth and human mobility are expected to further increase invasion risks 37 . Strengthening 
+
+regulations against illegal fish stocking, improving surveillance and early-detection programs, and implementing 
+
+targeted control actions for dominant invasive species are therefore essential components of river management. 
+
+# Conclusions 
+
+Over the past century, the Adige River has shifted from a natural river with conserved native fish communities 
+
+to a human modified river with a higher proportion of non-native species. Our results indicate that fragmentation 
+
+and anthropogenic pressures, among which non-native species invasion being the most relevant, have played a 
+
+central role in driving this change. However, the analysis was unable to address potentially significant issues due 
+
+to a lack of detail in long data series. These issues include the loss of marginal habitats and acute pollution from 
+
+plant protection products, which may occur at certain times and have consequent effects on macrozoobenthos 
+
+and fry that are as yet unverified but potentially harmful. Nevertheless, these findings underline that restoring 
+
+the river and its native fish community will require integrated basin-scale management that combines strategic 
+
+barrier mitigation, invasive species control and prevention, and the recovery of habitat quality and lateral con -
+
+nectivity. Given that fragmentation, flow regulation, and biological invasions affect all Alpine catchments, the 
+
+Adige River may serve as a key case study for managing multi-stressor dynamics in European river systems, and 
+
+as an example of how historical data can be used to evaluate biota change and guide the monitoring that other 
+
+rivers urgently need.       
+
+> Acknowledgements We would like to thank Leonardo Latella and Andrea Tenca (Museo di Storia Naturale di Verona)
+> for their help in retrieving past bibliographic references and to Damiano Bonfante for his cooperation in evaluating data on
+> the present fish community. We are also grateful to Prof. Roberto Ranzi and Dr. Davide Tognin for their helpful email cor -
+> respondence.
+> Author contributions AG: Writing–original draft, Conceptualization, Visualization, Methodology, Investigation, Formal
+> analysis. P JH: Writing–review & editing, Visualization. RB: Data curation, Validation, Writing–original draft. GC: Writ -
+> ing–original draft, Conceptualization, Supervision, Resources, Funding acquisition.
+> Funding This work was supported by the European Commission under the project LIFE RESTORE (LIFE24 -NAT-IT-LIF
+> E-RESTORE/101216004) for Adriatic sturgeon Acipenser naccarii conservation.
+> Data availability All data supporting the findings of this study are included within the article and its supplementary infor -
+> mation. Any additional data are available from the authors upon reasonable request.
+
+Declarations   
+
+> Competing interests The authors declare no competing interests.
+> Open Access This article is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 Interna -
+> tional License, which permits any non-commercial use, sharing, distribution and reproduction in any medium or format, as
+> long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence,
+> and indicate if you modified the licensed material. You do not have permission under this licence to share adapted material
+> derived from this article or parts of it. The images or other third party material in this article are included in the article’s
+
+Article in Press Scientific Reports 
+
+https://doi.org/10.1038/s41598-026-82747-5 Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the 
+
+article’s Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted 
+
+use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit  h t  t  p  :  /  /  c  r  e  a  t  i  v 
+
+e c  o  m  m  o  n  s  .  o  r g /  l  i  c  e  n  s  e  s  /  b  y  - n  c  - n  d  /  4  .  0  / .
+
+# References 
+
+1.  Dudgeon, D. Prospects for sustaining freshwater biodiversity in the 21st century: linking ecosystem structure and 
+
+function.  Curr. Opin. Environ. Sustain. 2, 422–430 (2010). 
+
+2.  Dudgeon, D. et al. Freshwater biodiversity: importance, threats, status and conservation challenges.  81 , 163–182 
+
+(2006). 
+
+3.  Strayer, D. L. & Dudgeon, D. Freshwater biodiversity conservation: recent progress and future challenges.  J. North. 
+
+Am. Benthol Soc. 29 , 344–358 (2010). 
+
+4.  Gibling, M. R. River Systems and the Anthropocene: A Late Pleistocene and Holocene Timeline for Human Influ -
+
+ence.  Quaternary 1, 21 (2018). 
+
+5.  Reid, A. J. et al. Emerging threats and persistent conservation challenges for freshwater biodiversity.  Biol. Rev. 94 ,
+
+849–873 (2019). 
+
+6.  Dudgeon, D. Multiple threats imperil freshwater biodiversity in the Anthropocene.  Curr. Biol. 29 , R960–R967 
+
+(2019). 
+
+7.  Van Vliet, M. T. H. et al. Global river water quality under climate change and hydroclimatic extremes.  Nat. Rev. 
+
+Earth Environ. 4, 687–702 (2023). 
+
+8.  Viaroli, P. et al. Space and time variations of watershed N and P budgets and their relationships with reactive N and 
+
+P loadings in a heavily impacted river basin (Po river, Northern Italy).  Sci. Total Environ. 639 , 1574–1587 (2018). 
+
+9.  Paredes, D. et al. Impacts of land use and hydrological alterations on water quality and fish assemblage structure in 
+
+headwater Pampean streams (Argentina).  Aquat. Sci. 84 , 6 (2022). 
+
+10.  Pinheiro, J. P. S., Windsor, F. M., Wilson, R. W. & Tyler, C. R. Global variation in freshwater physico-chemistry 
+
+and its influence on chemical toxicity in aquatic wildlife.  Biol. Rev. 96 , 1528–1546 (2021). 
+
+11.  Brauer, C. J. & Beheregaray, L. B. Recent and rapid anthropogenic habitat fragmentation increases extinction risk 
+
+for freshwater biodiversity.  Evol. Appl. 13 , 2857–2869 (2020). 
+
+12.  Haubrock, P. J. et al. The impacts of biological invasions.  Biol. Rev. 101 , 1255–1310 (2026). 
+
+13.  Xie, Y. et al. Insight into impact of sewage discharge on microbial dynamics and pathogenicity in river ecosystem. 
+
+Sci. Rep. 12 , 6894 (2022). 
+
+14.  Steffen, W. et al. Trajectories of the Earth System in the Anthropocene.  Proc. Natl. Acad. Sci. 115 , 8252–8259 
+
+(2018). 
+
+15.  Grill, G. et al. Mapping the world’s free-flowing rivers.  Nature 569 , 215–221 (2019). 
+
+16.  Barbarossa, V. et al. Threats of global warming to the world’s freshwater fishes.  Nat. Commun. 12 , 1–10 (2021). 
+
+17.  Birnie-Gauvin, K., Tummers, J. S., Lucas, M. C. & Aarestrup, K. Adaptive management in the context of barriers 
+
+in European freshwater ecosystems.  J. Environ. Manage. 204 , 436–441 (2017). 
+
+18.  Cooper, A. R. et al. Assessment of dam effects on streams and fish assemblages of the conterminous USA.  Sci. Total 
+
+Environ. 586 , 879–889 (2017). 
+
+19.  Harper, M. et al. How do changes in flow magnitude due to hydropower operations affect fish abundance and bio -
+
+mass in temperate regions? A systematic review.  Environ. Evid. 11 , 3 (2022). 
+
+20.  Xiao, H. et al. Change in diversity patterns of fish by cascade dams: comprehensive dataset of eDNA and traditional 
+
+evidence from the Jinsha River.  J. Environ. Manage. 413 , 130369 (2026). 
+
+21.  Cooke, S. J. et al. Water resource development and sturgeon (Acipenseridae): state of the science and research gaps 
+
+related to fish passage, entrainment, impingement and behavioural guidance.  Rev. Fish. Biol. Fish. 30 , 219–244 (2020). 
+
+22.  Podda, C., Palmas, F., Pusceddu, A. & Sabatini, A. When the Eel Meets Dams: Larger Dams’ Long-Term Impacts 
+
+on Anguilla anguilla (L., 1758).  Front. Environ. Sci. 10 , 876369 (2022). 
+
+23.  Norrgård, J. R., Nyqvist, D., Greenberg, L. & Bergman, E. Downstream migration of landlocked Atlantic salmon 
+
+smolt in a regulated river—Effects of multiple passage at dams with programmed spill.  River Res. Appl. 40 , 821–833 
+
+(2024). 
+
+24.  Huang, Z. & Li, H. Dams trigger exponential population declines of migratory fish.  Sci. Adv. 10 , eadi6580 (2024). 
+
+25.  Lemm, J. U. et al. Multiple stressors determine river ecological status at the European scale: Towards an integrated 
+
+understanding of river status deterioration.  Glob Change Biol. 27 , 1962–1975 (2021). 
+
+26.  Birk, S. et al. Impacts of multiple stressors on freshwater biota across spatial scales and ecosystems.  Nat. Ecol. 
+
+Evol. 4, 1060–1068 (2020). Article in Press Scientific Reports 
+
+https://doi.org/10.1038/s41598-026-82747-5 27.  Jackson, M. C., Loewen, C. J. G., Vinebrooke, R. D. & Chimimba, C. T. Net effects of multiple stressors in fresh -
+
+water ecosystems: a meta-analysis.  Glob Change Biol. 22 , 180–189 (2016). 
+
+28.  Kaijser, W. et al. Meta-analysis-derived estimates of stressor–response associations for riverine organism groups. 
+
+Nat. Ecol. Evol. 9, 2304–2321 (2025). 
+
+29.  Danet, A., Giam, X., Olden, J. D. & Comte, L. Past and recent anthropogenic pressures drive rapid changes in riv -
+
+erine fish communities.  Nat. Ecol. Evol. 8, 442–453 (2024). 
+
+30.  Gallardo, B., Clavero, M., Sánchez, M. I. & Vilà, M. Global ecological impacts of invasive species in aquatic eco -
+
+systems.  Glob Change Biol. 22 , 151–163 (2016). 
+
+31.  Soto, I. et al. Taming the terminological tempest in invasion science.  Biol. Rev. 99 , 1357–1390 (2024). 
+
+32.  Haubrock, P. J., Pilotto, F., Innocenti, G., Cianfanelli, S. & Haase, P. Two centuries for an almost complete com -
+
+munity turnover from native to non-native species in a riverine ecosystem.  Glob Change Biol. 27 , 606–623 (2021). 
+
+33.  Haubrock, P. J. et al. A Global Account of Established Non-Native Fish Species.  Glob Change Biol. 31 , e70451 
+
+(2025). 
+
+34.  Haubrock, P. J., Soto, I., Cuthbert, R. N., Kurtul, I. & Briski, E. Analysing factors underlying the reporting of estab -
+
+lished non-native species.  Sci Rep 15 , (2025). 
+
+35.  Kourantidou, M. et al. Invasive alien species as simultaneous benefits and burdens: trends, stakeholder perceptions 
+
+and management.  Biol. Invasions . 24 , 1905–1926 (2022). 
+
+36.  Vilizzi, L. et al. A global-scale screening of non-native aquatic organisms to identify potentially invasive species 
+
+under current and future climate conditions.  Sci Total Environ 788 , (2021). 
+
+37.  Haubrock, P. J. et al. Economic costs of invasive alien species across Europe.  NeoBiota 67 , 153–190 (2021). 
+
+38.  Haubrock, P. J. et al. Knowledge gaps in economic costs of invasive alien fish worldwide.  Sci. Total Environ. 803 ,
+
+149875 (2022). 
+
+39.  Erős, T. et al. eDNA metabarcoding reveals the role of habitat specialization and spatial and environmental vari -
+
+ability in shaping diversity patterns of fish metacommunities.  PLOS ONE . 19 , e0296310 (2024). 
+
+40.  Feng, K., Takács, P., Czeglédi, I. & Erős, T. Patterns and drivers in the functional diversity decomposition of 
+
+invaded stream fish communities.  Divers Distrib 30 , (2024). 
+
+41.  Magurran, A. E. et al. Divergent biodiversity change within ecosystems.  Proc. Natl. Acad. Sci. 115 , 1843–1847 
+
+(2018). 
+
+42.  Ulrich, W. & Almeida-Neto, M. On the meanings of nestedness: back to the basics.  Ecography 35 , 865–871 (2012). 
+
+43.  Zhang, H. et al. Multiple stressors drive multitrophic biodiversity and ecological network dynamics in a shrinking 
+
+sandy lake.  Commun. Earth Environ. 5, 527 (2024). 
+
+44.  Haase, P. et al. The recovery of European freshwater biodiversity has come to a halt.  Nature 620 , 582–588 (2023). 
+
+45.  Szałkiewicz, E., Jusik, S. & Grygoruk, M. Status of and Perspectives on River Restoration in Europe: 310,000 
+
+Euros per Hectare of Restored River.  Sustainability 10 , 129 (2018). 
+
+46.  Jones, L. P., Turvey, S. T., Massimino, D. & Papworth, S. K. Investigating the implications of shifting baseline 
+
+syndrome on conservation.  People Nat. 2, 1131–1144 (2020). 
+
+47.  Pont, D. et al. Assessing river biotic condition at a continental scale: a European approach using functional metrics 
+
+and fish assemblages.  J. Appl. Ecol. 43 , 70–80 (2006). 
+
+48.  Schmutz, S. & Jungwirth, M. Fish as indicators of large river connectivity: the Danube and its tributaries.  River 
+
+Syst. 11 , 329–348 (1999). 
+
+49.  Diamantini, E. et al. Driver detection of water quality trends in three large European river basins.  Sci. Total Envi -
+
+ron. 612 , 49–62 (2018). 
+
+50.  Gaglio, M., Aschonitis, V., Castaldelli, G. & Fano, E. A. Land use intensification rather than land cover change 
+
+affects regulating services in the mountainous Adige river basin (Italy).  Ecosyst. Serv. 45 , 101158 (2020). 
+
+51.  Lemus-Canovas, M., Crespi, A., Maines, E., Terzi, S. & Pittore, M. More intense heatwaves under drier conditions: 
+
+a compound event analysis in the Adige River basin (Eastern Italian Alps).  Hydrol. Earth Syst. Sci. 29 , 6781–6809 (2025). 
+
+52.  Pomini, F. P. Osservazioni sull’ittiofauna delle acque dolci del Veneto e indagini riguardanti la pesca. (1937). 
+
+53.  Ford, E. Ministero dell’ Agricoltura e delle Foreste: Direzione-Generale dell’ Agricoltura La pesca nei mari e nelle 
+
+acque interne d’ Italia: notiziario tecnico e legislativo e repertorio della industria e del commercio dei prodotti pescherecci. 
+
+Nature 130 , 258–259 (1932). 
+
+54.  Oppi, E. & Beltrame, G. La distribuzione della fauna ittica nel tratto veronese del fiume Adige. (1981). 
+
+55.  WoRMS Editorial Board. World Register of Marine Species.  https://www.marinespecies.orgat  VLIZ. Accessed 
+
+yyyy-mm-dd. VLIZ (2026).  https://doi.org/10.14284/170 
+
+56.  AIIAD. Principi guida riguardanti le immissioni di fauna ittica nelle acque interne italiane. (2021). 
+
+57.  European Commission. Directive 2000/60/EC of the European Parliament and of the Council of 23 October 2000 
+
+establishing a framework for Community action in the field of water policy. (2000). 
+
+58.  Venter, O. et al. Sixteen years of change in the global terrestrial human footprint and implications for biodiversity 
+
+conservation.  Nat. Commun. 7, 12558 (2016). Article in Press Scientific Reports 
+
+https://doi.org/10.1038/s41598-026-82747-5 59.  Gabbud, C., Robinson, C. T. & Lane, S. N. Summer is in winter: Disturbance-driven shifts in macroinvertebrate 
+
+communities following hydroelectric power exploitation.  Sci. Total Environ. 650 , 2164–2180 (2019). 
+
+60.  Giulivo, M. et al. Assessing the effects of hydrological and chemical stressors on macroinvertebrate community in 
+
+an Alpine river: The Adige River as a case study.  River Res. Appl. 35 , 78–87 (2019). 
+
+61.  Alvisi, F. et al. Climate vs. anthropogenic changes in North Adriatic shelf sediments influenced by freshwater run -
+
+off.  Clim. Res. 31 , 167–179 (2006). 
+
+62.  Ranzi, R., Eccel, E., Colosio, P. & Michailidi, E. M. A Multi-Century Meteo‐Hydrological Analysis in the Italian 
+
+Alps: Daily Streamflow (1862–2022) at Different Time Scales.  Hydrol. Process. 39 , e70305 (2025). 
+
+63.  Zolezzi, G., Bellin, A., Bruno, M. C., Maiolini, B. & Siviglia, A. Assessing hydrological alterations at multiple 
+
+temporal scales: Adige River, Italy.  Water Resour. Res. 45 , 2008WR007266 (2009). 
+
+64.  Zolezzi, G., Siviglia, A., Toffolon, M. & Maiolini, B. Thermopeaking in Alpine streams: event characterization and 
+
+time scales.  Ecohydrology 4, 564–576 (2011). 
+
+65.  Gorelick, N. et al. Google Earth Engine: Planetary-scale geospatial analysis for everyone.  Remote Sens. Envi -
+
+ron. 202 , 18–27 (2017). 
+
+66.  ISTAT. Popolazione residente e dinamica demografica. (2025). 
+
+67.  Grizzetti, B. et al. Human pressures and ecological status of European rivers.  Sci. Rep. 7, 205 (2017). 
+
+68.  Gavioli, A. et al. How does invasion degree shape alpha and beta diversity of freshwater fish at a regional scale? 
+
+Ecol Evol 12 , (2022). 
+
+69.  Milardi, M. et al. The role of species introduction in modifying the functional diversity of native communities.  Sci. 
+
+Total Environ. 699 , 134364 (2020). 
+
+70.  Taiyun, W. & Simko, V. R package ‘corrplot’: Visualization of a Correlation Matrix. (2021). 
+
+71.  Oksanen, J. et al. vegan: Community Ecology Package. R package version 2.8-0, (2026).  h t  t  p  s  :  /  /  v  e  g  a  n  d  e  v  s  .  g  i  t  h  u  b 
+
+. i  o  /  v  e  g  a  n  / 
+
+72.  Whittaker, R. H. Evolution and Measurement of Species Diversity.  21 , 213–251 (1972). 
+
+73.  Baselga, A. Partitioning the turnover and nestedness components of beta diversity.  Glob Ecol. Biogeogr. 19 , 134– 
+
+143 (2010). 
+
+74.  Baselga, A. et al. Package ‘ betapart ’. (2017). 
+
+75.  Brooks, M. et al. glmmTMB: Generalized Linear Mixed Models using Template Model Builder. 1.1.14 (2017). 
+
+https://doi.org/10.32614/CRAN.package.glmmTMB 
+
+76.  Zuur, A. F., Ieno, E. N., Walker, N. J., Saveliev, A. A. & Smitt, G. M. Mixed Effects Models and Extensions in Ecol -
+
+ogy with R.  New. York: Springer . https://doi.org/10.1007/978-0-387-87458-6  (2009). 
+
+77.  Model Selection and Multimodel Inference . (Springer New York, New York, NY, (2004).  h t  t  p  s  :  /  /  d  o  i  .  o  r g /  1  0  .  1  0  0  7  /  b 
+
+9 7  6  3  6 
+
+78.  R Studio Team.  RStudio: Integrated Development for R  (RStudio, Inc., 2024). 
+
+79.  Wickham, H.  ggplot2: Elegant Graphics for Data Analysis  (pringer-Verlag New York, 2016). 
+
+80.  Pauly, D. Anecdotes and the shifting baseline syndrome of fisheries.  Trends Ecol. Evol. 10 , 430 (1995). 
+
+81.  Soga, M. & Gaston, K. J. Shifting baseline syndrome: causes, consequences, and implications.  Front. Ecol. Envi -
+
+ron. 16 , 222–230 (2018). 
+
+82.  Su, G. et al. Human impacts on global freshwater fish biodiversity.  Science 371 , 835–838 (2021). 
+
+83.  Pandit, S. N. et al. Long-term evaluation of the impact of urbanization on native and non-native fish assemblages. 
+
+Aquat. Invasions . 19 , 345–360 (2024). 
+
+84.  Xu, M. et al. Ecological similarity governs non-native fish establishment while human pressure and native diversity 
+
+shape invasion richness.  Sci. Adv. 11 , eadw4347 (2025). 
+
+85.  Davis, A. J. S. & Darling, J. A. Recreational freshwater fishing drives non-native aquatic species richness patterns 
+
+at a continental scale.  Divers. Distrib. 23 , 692–702 (2017). 
+
+86.  Gavioli, A. et al. Global Warming and Fish Diversity Changes in the Po River (Northern Italy).  Environments 11 ,
+
+226 (2024). 
+
+87.  Milardi, M. et al. Natural and anthropogenic factors drive large-scale freshwater fish invasions.  Sci Rep 12 , (2022). 
+
+88.  Tóth, R., Czeglédi, I., Kern, B. & Erős, T. Land use effects in riverscapes: Diversity and environmental drivers of 
+
+stream fish communities in protected, agricultural and urban landscapes.  Ecol. Indic. 101 , 742–748 (2019). 
+
+89.  Chiogna, G. et al. A review of hydrological and chemical stressors in the Adige catchment and its ecological status. 
+
+Sci. Total Environ. 540 , 429–443 (2016). 
+
+90.  Fernández, D., Voss, K., Bundschuh, M., Zubrod, J. P. & Schäfer, R. B. Effects of fungicides on decomposer com -
+
+munities and litter decomposition in vineyard streams.  Sci. Total Environ. 533 , 40–48 (2015). 
+
+91.  Fernández-Fernández, V., Ramil, M., Cela, R. & Rodríguez, I. Occurrence and risk assessment of pesticides and 
+
+pharmaceuticals in viticulture impacted watersheds from Northwest Spain.  Chemosphere 341 , 140098 (2023). 
+
+92.  Soto, I. et al. Over 1200 Non-Native Species Are Established in the Iberian Peninsula.  Divers. Distrib. 31 , e70071 
+
+(2025). Article in Press Scientific Reports 
+
+https://doi.org/10.1038/s41598-026-82747-5 93.  Niedrist, G. H., Hilpold, A. & Kranebitter, P. Unveiling the rise of non-native fishes in eastern alpine mountain riv -
+
+ers: Population trends and implications.  J. Fish. Biol. 103 , 1085–1094 (2023). 
+
+94.  Novak, B. et al. Threshold responses of freshwater fish community size spectra to invasive species.  Ecosphere 15 ,
+
+(2024). 
+
+95.  Savini, D. et al. The top 27 animal alien species introduced into Europe for aquaculture and related activities: The 
+
+top 27 animal alien species introduced into Europe.  J. Appl. Ichthyol. 26 , 1–7 (2010). 
+
+96.  Baldan, D. et al. The effects of longitudinal fragmentation on riverine beta diversity are modulated by fragmentation 
+
+intensity.  Sci. Total Environ. 903 , 166703 (2023). 
+
+97.  Díaz, G. et al. The longest fragment drives fish beta diversity in fragmented river networks: Implications for river 
+
+management and conservation.  Sci. Total Environ. 766 , 144323 (2021). 
+
+98.  Bartoň, D. et al. Effects of hydropeaking on the attached eggs of a rheophilic cyprinid species.  Ecohydrology 14 ,
+
+e2280 (2021). 
+
+99.  Hansen, M. J. et al. Population ecology of the sea lamprey (Petromyzon marinus) as an invasive species in the 
+
+Laurentian Great Lakes and an imperiled species in Europe.  Rev. Fish. Biol. Fish. 26 , 509–535 (2016). 
+
+100.  McClenachan, L., Ferretti, F. & Baum, J. K. From archives to conservation: why historical data are needed to set 
+
+baselines for marine animals and ecosystems.  Conserv. Lett. 5, 349–359 (2012). 
+
+101.  Casas-Mulet, R., Alfredsen, K., Brabrand, Å. & Saltveit, S. J. Hydropower operations in groundwater‐influenced 
+
+rivers: implications for Atlantic salmon,  Salmo salar , early life stage development and survival.  Fish. Manag Ecol. 23 ,
+
+144–151 (2016). 
+
+102.  Gieswein, A., Hering, D. & Feld, C. K. Additive effects prevail: The response of biota to multiple stressors in an 
+
+intensively monitored watershed.  Sci. Total Environ. 593–594 , 27–35 (2017). 
+
+103.  Palmer, M. & Ruhi, A. Linkages between flow regime, biota, and ecosystem processes: Implications for river res -
+
+toration.  Science 365 , eaaw2087 (2019). 
+
+104.  Gavioli, A. et al. Exotic species, rather than low flow, negatively affect native fish in the Oglio River, Northern Italy. 
+
+River Res. Appl.  1–11.  https://doi.org/10.1002/rra.3324  (2018). 
+
+105.  Dolan, E. J., Soto, I., Dick, J. T. A., He, F. & Cuthbert, R. N. Riverine Barrier Removals Could Proliferate Biologi -
+
+cal Invasions.  Glob Change Biol. 31 , e70093 (2025). 
+
+Publisher’s Note  Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional 
+
+affiliations. 
+
+# Authors and Affiliations 
+
+# Gavioli Anna 1 · Phillip J. Haubrock 2,3  · Rudy Benetti 1 · Giuseppe Castaldelli 1
+
+Gavioli Anna 
+
+gvlnna@unife.it  
+
+> 1
+
+Department of Environmental and Prevention Sciences, University of Ferrara, Ferrara, Italy  
+
+> 2
+
+Faculty of Fisheries and Protection of Waters, South Bohemian Research Centre of Aquaculture and Biodiversity of 
+
+Hydrocenoses, University of South Bohemia in České Budějovice, Zátiší 728/II, Vodňany 389 01, Czech Republic  
+
+> 3
+
+Department of Mathematics and Natural Sciences, Gulf University for Science and Technology, P.O. Box 7207, 
+
+Hawally 32093, Kuwait

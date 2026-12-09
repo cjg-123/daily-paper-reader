@@ -1,0 +1,1304 @@
+Title: Advances in Fish Monitoring: Sensing Technologies, Quantitative Analysis, and an Integrated Framework
+
+URL Source: https://www.mdpi.com/2410-3888/11/12/710/pdf
+
+Final URL: https://mdpi-res.com/d_attachment/fishes/fishes-11-00710/article_deploy/fishes-11-00710.pdf?version=1796184950
+
+Published Time: Wed, 02 Dec 2026 04:15:50 GMT
+
+Number of Pages: 26
+
+Markdown Content:
+Received: 28 October 2026   
+
+> Revised: 24 November 2026
+> Accepted: 28 November 2026
+> Published: 2 December 2026
+> Copyright: © 2026 by the authors. Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license .
+
+Review 
+
+# Advances in Fish Monitoring: Sensing Technologies, Quantitative Analysis, and an Integrated Framework 
+
+Ximin Yuan 1 , 2 , Le Liu 1 , 2 , Fuchang Tian 1 , 2 , * , Fang Peng 1 , 2 and Jian Jiao 1 , 2   
+
+> 1State Key Laboratory of Hydraulic Engineering Intelligent Construction and Operation, Tianjin University, Tianjin 300350, China
+> 2School of Civil Engineering, Tianjin University, Tianjin 300350, China
+> *Correspondence: tianfuchang@tju.edu.cn
+
+Abstract 
+
+Reliable fish monitoring is essential for aquatic ecosystem assessment, fish-resource conser -
+
+vation, and aquaculture management. This structured narrative review examines optical imaging, hydroacoustic sensing, electronic tagging, and multimodal observation across natural waters and aquaculture systems. It compares their applications in species identifi -
+
+cation, abundance and spatial distribution estimation, body size and biomass estimation, and activity analysis, with particular attention to observation coverage, statistical units, calibration, and validation. The synthesis shows that these technologies provide comple -
+
+mentary but non-interchangeable observations, with differences in spatial and temporal coverage, target identification, and measurement capabilities. To connect heterogeneous sensor records with quantitative monitoring outcomes, we propose a four-layer framework comprising sensing, analysis, quantification, and interpretation. The framework empha -
+
+sizes the effects of sampling design, measurement uncertainty, and indicator-conversion procedures on the reliability of monitoring results. Future research should prioritize repre -
+
+sentative sampling, cross-technology validation, uncertainty assessment, and standardized indicators to improve the comparability of fish monitoring across species, environments, and observation periods. 
+
+Keywords:  fish monitoring; optical imaging; hydroacoustic sensing; electronic tagging; multimodal observation; fish schools; abundance estimation; biomass estimation 
+
+Key Contribution:  This review makes three contributions. First, it compares optical imag -
+
+ing, hydroacoustic sensing, electronic tagging, and multimodal observation across four fish-monitoring tasks, identifying their respective capabilities and applicability conditions. Second, it examines how differences in observation units, spatial coverage, and temporal res -
+
+olution affect the derivation and comparability of monitoring indicators. Third, it proposes a four-layer framework comprising sensing, analysis, quantification, and interpretation, which links heterogeneous sensor observations to quantitative monitoring outcomes and highlights the roles of calibration, uncertainty assessment, and independent validation. 
+
+# 1.  Introduction 
+
+Fish are integral components of aquatic ecosystems and important resources for fish -
+
+eries production and food supply. Habitat degradation, anthropogenic disturbance, and fishing pressure have increased the need to assess fish populations and their changes over time. An International Union for Conservation of Nature (IUCN) assessment found that approximately 26% of the 14,628 freshwater fish species assessed worldwide are threatened       
+
+> Fishes 2026 ,11 , 710 https://doi.org/10.3390/fishes11120710 Fishes 2026 ,11 , 710 2 of 26
+
+with extinction [ 1]. The Food and Agriculture Organization of the United Nations reported that 62.4% of assessed marine fish stocks were within biologically sustainable levels in 2023, while global aquaculture production of aquatic animals reached 103 million tonnes in 2024 [ 2]. These conservation and production concerns require reliable information on fish species composition, abundance, spatial distribution, body size, and activity. 
+
+Fish monitoring serves different purposes across natural waters and aquaculture systems. Surveys in rivers, lakes, reservoirs, and coastal waters aim to characterize fish communities, identify distribution patterns and aggregation areas, and estimate abun -
+
+dance. In rivers, monitoring may also quantify fish passage, direction, and timing, whereas surveys in lakes and reservoirs need to account for variation among habitats and water layers [ 3–6]. In aquaculture ponds, cages, and land-based systems, monitoring focuses more on stock abundance, growth, biomass, and feeding activity to support production management [ 7–9]. These different settings require monitoring methods that can accom -
+
+modate variation in environmental conditions, observation coverage, and the spatial and temporal scales of assessment. 
+
+Four complementary technological pathways are used to obtain fish monitoring infor -
+
+mation: optical imaging, hydroacoustic sensing, electronic tagging, and multimodal obser -
+
+vation. Optical imaging captures fish appearance and movement, supporting species identi -
+
+fication, individual recognition, geometric measurement, and behavior analysis [ 10 –13 ]. Hy -
+
+droacoustic systems detect fish and fish aggregations through acoustic echoes, providing in -
+
+formation on target distribution and abundance over defined observation ranges [ 5,6,14 ,15 ]. Electronic tagging links detection records to tagged individuals, enabling analyses of move -
+
+ment, residence time, and activity over extended periods [ 7,16 ]. Multimodal observation combines complementary data sources, including imagery, acoustic records, and envi -
+
+ronmental measurements, to address monitoring tasks that cannot be fully resolved by a single sensing method [ 17 –21 ]. Although these technologies have been reviewed individ -
+
+ually, their outputs differ in observation units, spatial coverage, temporal resolution, and detection characteristics. 
+
+Previous reviews have addressed non-intrusive biomass estimation [ 9], computer vision and artificial intelligence for fish recognition and management [ 10 ], fish tracking, counting, and behavior analysis [ 11 ], stereo vision in aquaculture [ 12 ], deep-learning-based fish detection [ 13 ], and multimodal methods in aquaculture [ 17 ,18 ]. Other reviews have examined feeding behavior [ 22 ] and quantitative methods for fish-school behavior [ 23 ]. These studies provide important foundations for understanding individual technologies and applications. However, a broader synthesis is needed to explain how observations from different sensing pathways can be transformed into comparable monitoring indicators. Optical imagery may provide species identity and individual body measurements within a limited field of view, whereas hydroacoustic surveys estimate fish distribution and abun -
+
+dance over sampled water volumes. Electronic tagging primarily provides information on marked individuals rather than the entire population. Combining these records therefore requires explicit consideration of sampling coverage, observation periods, statistical units, calibration, and validation. The associated uncertainties may propagate through detection, localization, measurement, and indicator conversion, affecting estimates of abundance, body mass, and biomass. 
+
+This review compares optical imaging, hydroacoustic sensing, electronic tagging, and multimodal observation in natural waters and aquaculture systems, focusing on four moni -
+
+toring tasks: species identification, abundance and spatial distribution estimation, body size and biomass estimation, and activity analysis. It addresses three questions: (1) How do dif -
+
+ferent sensing technologies meet individual-level and group-level monitoring requirements under different environmental and deployment conditions? (2) How can observations    
+
+> https://doi.org/10.3390/fishes11120710 Fishes 2026 ,11 , 710 3 of 26
+
+with different statistical units, spatial coverage, and temporal resolution be coordinated to support integrated monitoring? (3) How do measurement errors, indicator-conversion procedures, and sampling variability affect the reliability and comparability of monitor -
+
+ing results? To address these questions, we develop a four-layer framework comprising sensing, analysis, quantification, and interpretation. Building on fit-for-purpose method selection [ 4], the framework emphasizes how heterogeneous sensor records are converted into quantitative indicators through target information extraction, calibration, statistical-unit definition, and validation. It also links the interpretation of monitoring results to the iden -
+
+tification of uncertainty and the refinement of observation design. We further synthesize the limitations of current technologies and identify priorities for improving monitoring coverage, measurement reliability, and comparability across species, environments, and observation periods. 
+
+# 2.  Literature Search and Review Methodology 
+
+2
+
+.1
+
+. Review Scope and Research Questions 
+
+The review covers four sensing pathways and four monitoring tasks across natural waters and aquaculture systems, as defined in the Introduction. The synthesis focuses on their observation characteristics, analytical requirements, quantitative outputs, and applicability under different environmental and deployment conditions. 
+
+2
+
+.2
+
+. Literature Sources and Search Strategy 
+
+The literature base was developed from an existing structured collection, a coverage-oriented database search, and subsequent targeted literature identification. The initial collection comprised 115 DOI-verified publications assembled during earlier review work and was reassessed against the scope of the present study. 
+
+A separate search of the Web of Science (WoS) Core Collection was conducted on 24 September 2026 using the Topic (TS) field, retrieving 1206 records. The search combined four concept groups covering aquaculture systems, fish-related terms, sensing technologies, and monitoring tasks. Synonyms within each group were combined using OR, with the groups connected by AND. Search refinements included publication year (2018–2026), document type (Article and Review Article), and English language. The complete search expression is provided in Supplementary Table S1. 
+
+This search was intended to assess research coverage and identify potential gaps, rather than to provide a comprehensive retrieval of all fish-monitoring studies. In particular, the re -
+
+quired aquaculture-related search terms limited its coverage of natural-water research. The 1206 records were therefore treated separately from the existing 115-publication collection and were not used as its sequential screening pool. 
+
+One additional study on long-term fish re-identification was identified through targeted searching, expanding the candidate collection to 116 publications. Of these, 54 underwent detailed evidence assessment and 62 were not included in that assessment. The latter comprised 42 reserve records for coverage checking and 20 publications outside the review scope. The detailed assessment retained 46 domain-specific publications. Eight additional records were used for coverage checking but were not counted as retained publications. Two supporting reports were also included, resulting in a historical evidence bibliography of 48 sources. Subsequent topic-specific searches, citation-based identification, and literature additions during peer-review revision contributed to the final bibliography of 81 references. These counts represent distinct stages of literature development, not a single sequential screening process. Their relationship is summarized in Supplementary Table S1.    
+
+> https://doi.org/10.3390/fishes11120710 Fishes 2026 ,11 , 710 4 of 26
+
+2
+
+.3
+
+. Literature Selection and Eligibility Criteria 
+
+Publications were selected according to their relevance to the four sensing pathways and their contribution to fish monitoring in natural waters or aquaculture systems. Eligible studies addressed at least one monitoring task and provided evidence on sensing principles, equipment, deployment, data processing, measurement, validation, or practical application. Studies unrelated to fish monitoring, lacking relevant methodological information, or duplicating existing evidence without distinct contributions were excluded from the detailed technical synthesis. 
+
+Original research articles provided evidence on methods, deployment configurations, field applications, and quantitative performance. Review articles informed the synthesis of technological developments and research trends, while methodological studies and authoritative reports supported discussions of calibration, uncertainty, and monitoring requirements. Relevant conference papers were also considered when they contributed distinct technical evidence. Duplicate records were checked using DOI, title, and author information, with overlapping conference and journal publications assessed to avoid double-counting independent evidence. 
+
+2
+
+.4
+
+. Data Extraction and Comparative Synthesis 
+
+For each selected publication, information was extracted on five dimensions: (i) study characteristics, including target species, ecosystem, and observation setting; (ii) sensing configurations, including equipment, deployment, and sampling coverage; (iii) analytical methods, including preprocessing, calibration, detection, classification, tracking, localiza -
+
+tion, and measurement; (iv) monitoring outputs, validation procedures, sample sizes, and reported performance metrics; and (v) limitations and applicability conditions, including environmental constraints, detectability, representativeness, and uncertainty. 
+
+The evidence was synthesized across the four sensing pathways and four monitoring tasks, with comparisons focusing on sensing principles, observation units, spatial and temporal coverage, calibration, analytical methods, and validation. Quantitative results were interpreted in the context of their study conditions, datasets, and evaluation metrics; values obtained using different protocols were not treated as directly interchangeable. Unreported information was not inferred. The synthesis further examined uncertainty arising from data acquisition, target identification, localization, measurement, and conversion into population-level indicators, providing the basis for the comparative analysis, four-layer framework, and research priorities. 
+
+# 3.  Monitoring Targets and Information Requirements 
+
+3
+
+.1
+
+. Monitoring Scope and Application Settings 
+
+Fish monitoring involves repeated or continuous observations of individuals and groups to characterize species composition, abundance, body size, spatial distribution, and activity. Individual-level monitoring focuses on species identity, body dimensions, movement trajecto -
+
+ries, and behavioral changes, whereas group-level monitoring addresses species composition, abundance, spatial distribution, biomass, and schooling activity [ 9–11 ,16 ]. These levels require different observation units and sampling designs, particularly when individual measurements are used to infer population-level characteristics. 
+
+In rivers, lakes, reservoirs, and coastal waters, fish distribution varies with habitat, depth, species-specific preferences, and observation period. River surveys commonly examine fish passage, migration direction, and timing, whereas lake and reservoir surveys also need to characterize horizontal and vertical distribution [ 3,5,6]. Seasonal thermal stratification can produce distinct thermal habitats, including the epilimnion, metalimnion, and hypolimnion. Cold-water species, such as salmonids, may occupy deeper, cooler layers    
+
+> https://doi.org/10.3390/fishes11120710 Fishes 2026 ,11 , 710 5 of 26
+
+during summer stratification, while warm-water species may favor warmer upper layers or littoral habitats. These patterns depend on species-specific thermal and oxygen tolerances, food availability, and seasonal mixing; temperature therefore does not necessarily decrease continuously with depth [ 24 ,25 ]. In aquaculture ponds, cages, and land-based systems, monitoring instead focuses on repeated assessment of a defined stock, particularly growth, body-size distribution, biomass, and feeding activity [ 7–9,22 ]. Observation design in both settings must account for species, environmental conditions, sampling depth, and the spatial and temporal scales of the intended assessment. 
+
+3
+
+.2
+
+. Key Characteristics of Underwater Fish Monitoring 
+
+Fish monitoring is affected by environmental conditions, target movement, and the spa -
+
+tial and temporal scales of observation. These factors influence sensor detectability, effective coverage, and the reliability of subsequent identification and measurement. Table  1 sum -
+
+marizes the principal environmental and observational constraints and their implications for sensor deployment and data acquisition.  
+
+> Table 1. Key characteristics of fish monitoring environments and observation requirements.
+
+Key Characteristic  Manifestation  Most Affected Sensor Modalities 
+
+Observation Requirements 
+
+Underwater visibility and illumination 
+
+Light absorption and scattering by suspended particles reduce image contrast and obscure diagnostic fish features. 
+
+Optical cameras, including stereo cameras 
+
+Record illumination and either turbidity (NTU) or Secchi depth (m). Determine the effective detection and identification distance under actual viewing conditions. 
+
+Acoustic propagation and boundary effects 
+
+Sound attenuation, surface and bottom reflections, and fish orientation affect echo detection and target strength. 
+
+Scientific echosounders and imaging sonar 
+
+Report operating frequency, beam geometry, and effective range. Identify near-surface and near-bottom acoustic dead zones. 
+
+Fish movement and occlusion 
+
+Fish may enter or leave the observation volume, overlap, or become temporarily obscured, causing missed detections, interrupted trajectories, and repeated counts [ 11 ,26 ,27 ]. 
+
+Optical cameras and imaging sonar 
+
+Select sampling frequency and viewing geometry appropriate to fish movement. Evaluate missed detections, identity switches, and repeated crossings. 
+
+Intermittent detection of tagged fish 
+
+Fish may pass through receiver coverage without detection; noise and receiver spacing affect detection probability and positioning accuracy [ 7,16 ,28 ]. 
+
+Acoustic tags and receiver arrays 
+
+Evaluate detection probability across relevant distances and depths. Report receiver spacing, coverage, and tag transmission intervals.     
+
+> https://doi.org/10.3390/fishes11120710 Fishes 2026 ,11 , 710 6 of 26
+> Table 1. Cont
+> .
+
+Key Characteristic  Manifestation  Most Affected Sensor Modalities 
+
+Observation Requirements 
+
+Spatial and temporal variation in fish distribution 
+
+Habitat use and vertical distribution vary with temperature, dissolved oxygen, thermal stratification, and seasonal changes [ 3–6,24 ,25 ]. 
+
+Optical cameras, hydroacoustic sensors and electronic tags 
+
+Repeat observations across relevant habitats, depths, and seasons. Associate fish records with environmental measurements and sampling coverage. 
+
+Individual- and group-level observations 
+
+Cameras record visible individuals, tags repeatedly sample selected fish, and sonar surveys sample targets within an insonified volume or swath [ 4,9,12 ,15 ,16 ]. 
+
+Optical cameras, hydroacoustic sensors and electronic tags 
+
+Define the statistical unit of each observation. Match individual measurements and sample composition to abundance estimates from corresponding areas, depths, and periods. 
+
+Water conditions influence optical and acoustic observations through different physical mechanisms. Light absorption and scattering reduce image contrast, whereas acoustic prop -
+
+agation is affected by frequency-dependent attenuation, geometric spreading, boundary reflections, and target orientation [ 15 ,29 ]. Turbidity describes the scattering properties of water, while visibility refers to the effective distance over which fish can be detected or identified; the two are related but not interchangeable. Fish movement, changes in orienta -
+
+tion, and temporary occlusion can further cause missed detections, interrupted trajectories, or repeated records. Consequently, monitoring results should be interpreted in relation to observation depth, effective coverage, sampling period, and environmental conditions rather than treated as direct measures of population change. 
+
+3
+
+.3
+
+. Information Requirements for Monitoring Tasks 
+
+The information required for fish monitoring depends on the intended output and ob -
+
+servation scale. Species identification requires diagnostic morphological features, whereas abundance and distribution estimation depend on target detection, defined sampling units, and effective spatial coverage. Body size and biomass estimation require calibrated geo -
+
+metric measurements and appropriate size–mass relationships. Activity analysis relies on temporally associated positions, movements, and relevant environmental or event records. Table  2 summarizes the data requirements and conditions for deriving these indicators. 
+
+Population-level estimates require more than observations of individual fish. Sample composition describes the species and size classes represented in the observed sample, whereas population composition also depends on sampling coverage and representativeness. Similarly, individual body measurements cannot be directly extrapolated to group biomass without appropriate abundance estimates and size–mass relationships. Continuous or repeated observations provide trajectories and activity patterns, which can be interpreted alongside environmental variables and recorded events. These distinctions determine the sampling units and analytical procedures required for each monitoring task.     
+
+> https://doi.org/10.3390/fishes11120710 Fishes 2026 ,11 , 710 7 of 26
+> Table 2. Core information requirements for fish monitoring tasks.
+
+Monitoring Task  Target Outputs  Key Data Requirements  Conditions for Deriving Outputs 
+
+Species identification and composition analysis 
+
+Individual species identity; species composition and relative proportions within the sampled population. 
+
+Diagnostic morphological features, including body shape, coloration, body patterns, and fin characteristics; observation location, habitat, and time. 
+
+Use validated taxonomic references or classification methods. Evaluate classification against verified species labels and ensure sampling coverage represents the intended spatial and temporal scope [ 3,4,10 ]. 
+
+Abundance and spatial distribution estimation 
+
+Passage counts, local abundance, density, and spatial distribution. 
+
+Target detection records, individual associations where required, spatial positions, and effective observation area or volume. 
+
+Define counting units and sampling extent. Account for missed detections, repeated records, and effective coverage. Relate local counts to spatial sampling information [ 4–6,11 ,14 ]. 
+
+Body size and biomass estimation 
+
+Body length, maximum dorsoventral body depth, individual body mass, and group biomass. 
+
+Standardized anatomical landmarks for body length and maximum dorsoventral body depth, body orientation, image scale or geometric calibration, species-specific length–weight relationships, and population abundance. 
+
+Apply consistent anatomical landmarks and measurement definitions for body length and maximum dorsoventral body depth, together with appropriate geometric calibration. Use suitable length–weight relationships and representative samples of species and size classes [ 9,12 ,30 ]. 
+
+Activity analysis 
+
+Movement trajectories, temporal activity patterns (including diel patterns where supported), aggregation, dispersal, and feeding activity. 
+
+Time-stamped positions, repeated movement records, spatial relationships among individuals, environmental variables, and relevant event records. 
+
+Use sampling intervals appropriate to activity dynamics. Maintain target association over time and align behavioral observations with environmental conditions and recorded events [ 7,11 ,16 ,22 ,23 ]. 
+
+# 4.  Conceptual Framework and Technological Pathways for Fish Monitoring 
+
+4
+
+.1
+
+. A Conceptual Framework for Fish Monitoring 
+
+Fish monitoring integrates observations from sensors with different detection charac -
+
+teristics, spatial coverage, and temporal resolution. Optical images, hydroacoustic echoes, and electronic tag records provide complementary information, but their outputs cannot be directly combined without accounting for differences in observation conditions and statisti -
+
+cal units [ 14 ,16 ,31 ]. To address this issue, we propose a four-layer framework comprising sensing, analysis, quantification, and interpretation (Figure  1). Unlike approaches focused primarily on selecting fit-for-purpose monitoring methods [ 4], this framework emphasizes    
+
+> https://doi.org/10.3390/fishes11120710 Fishes 2026 ,11 , 710 8 of 26
+
+the transformation of heterogeneous sensor records into quantitative indicators and the requirements for their integration and validation.   
+
+> Figure 1. Integrated four-layer framework for fish monitoring. The framework links sensor acquisition (sensing), target information extraction and spatiotemporal alignment (analysis), the derivation of monitoring indicators (quantification), and the evaluation and application of monitoring results (interpretation). Environmental records, including water temperature, dissolved oxygen, depth, and flow velocity, provide contextual information for analysis and interpretation. Sensor calibration is performed during data acquisition, while uncertainty is tracked through analysis, indicator estimation, and validation. A sampling feedback mechanism based on predefined quality thresholds links monitoring outcomes to adjustments in site coverage, record verification, and estimate validation.
+
+The sensing layer defines how fish and environmental conditions are observed, includ -
+
+ing sensor calibration, deployment geometry, sampling frequency, and effective coverage. The analysis layer extracts target information through detection, species identification, identity association, tracking, and spatial–temporal alignment [ 11 ,13 ,15 ,16 ,32 ]. The quan -
+
+tification layer converts these outputs into species composition, abundance and distribution, body size and biomass, and activity indicators [ 3,5,6,9,11 ,12 ,30 ]. This conversion requires explicit statistical units and appropriate relationships between individual observations and group-level estimates. The interpretation layer evaluates the resulting indicators against environmental conditions, sampling design, independent reference data, and associated uncertainty [ 3,4,7,8]. 
+
+The framework therefore emphasizes three requirements for integrated monitoring: matching spatial coverage and observation periods across data sources, defining the statisti -
+
+cal unit of each indicator, and tracing uncertainty from sensor acquisition through analysis and estimation to validation. For example, optical measurements can provide individual species and body-size information [ 12 ,30 ], while acoustic surveys estimate abundance over sampled water volumes [ 5,6,14 ]. Combining these observations for biomass estimation requires spatial and temporal correspondence, representative size measurements, and ap -
+
+propriate size–mass relationships [ 9]. Species-specific abundance or biomass estimates can be derived from combined optical and acoustic observations only when the visual and acoustic samples are sufficiently matched in spatial coverage and observation period, and the optical sample is representative of the corresponding acoustic sampling volume. Where these conditions are not met, species proportions derived from limited visual observations should not be directly extrapolated to the entire acoustic survey volume. The resulting    
+
+> https://doi.org/10.3390/fishes11120710 Fishes 2026 ,11 , 710 9 of 26
+
+estimates should be evaluated against independent observations, with inadequate coverage or excessive uncertainty prompting adjustments to sensor deployment or sampling design. 
+
+4
+
+.2
+
+. Technological Pathways for Fish Monitoring 
+
+Advances in underwater fish monitoring reflect improvements in both observation capabilities and information processing methods. Research has progressed from target detection and localized measurement to continuous tracking, spatial analysis, and joint interpretation of information from multiple sources. Table  3 presents representative stud -
+
+ies illustrating methodological advances across these technological pathways and their contributions to monitoring outcomes.  
+
+> Table 3. Representative studies and methodological syntheses illustrating advances in fish monitoring across four sensing pathways.
+
+Technological Pathway and Representative Study 
+
+Data or Observation Configuration  Main Methods  Quantitative Findings and Contributions 
+
+Optical imaging: long-term individual identification [ 32 ]
+
+Images of 30 pearl gentian groupers collected across nine sessions over more than five months 
+
+Masked autoencoder pretraining and individual re-identification 
+
+Achieved 91.6% mean average precision and 92.3% Rank-1 accuracy on the experimental dataset, demonstrating re-identification across observation periods. 
+
+Optical imaging: three-dimensional tracking [ 33 ]
+
+Stereo video and recordings from a 7 h hypoxia experiment 
+
+Target tracking, local stereo matching, and point cloud computation 
+
+Mean absolute localization errors were below 2 cm horizontally and vertically and below 5 cm in depth. 
+
+Optical imaging: body-size and density estimation [ 34 ]
+
+Monocular underwater images; validation with round goby ( n = 100) and lake trout ( n = 34); AUV survey along a 10.7-km Lake Michigan transect 
+
+FishScale geometric calibration, distortion correction, and length–weight conversion 
+
+Round goby length estimation achieved R 2 =0.9867 and RMSE = 2.18 mm. The field survey included 914 images and 2158 detected fish. 
+
+Hydroacoustic sensing: cage fish abundance estimation [ 14 ]
+
+Continuous forward-looking imaging-sonar records in fish cages 
+
+Acoustic target detection and neural-network-based count estimation 
+
+The improved YOLOv8 detector achieved an mAP50 of 73.02%, a 3.81-percentage-point improvement over the original YOLOv8. The BP neural network achieved 84.63% mean accuracy in estimating the quantity of 80 oval damselfish. 
+
+Hydroacoustic sensing: spatial–temporal FMCW fish counting [ 35 ]
+
+FMCW echo records collected from a fish-cage experiment; 240 real-data samples, divided into training, validation, and test sets (8:1:1) 
+
+Spatial-feature extraction and long short-term memory network 
+
+On the real-data test set (n = 24), the LSTM-based method achieved an MAE of 0.2985 fish, an RMSE of 0.6105 fish, and an R 2 of 0.9607. Limited sonar coverage remained a constraint on whole-cage abundance estimation.     
+
+> https://doi.org/10.3390/fishes11120710 Fishes 2026 ,11 , 710 10 of 26
+> Table 3. Cont
+> .
+
+Technological Pathway and Representative Study 
+
+Data or Observation Configuration  Main Methods  Quantitative Findings and Contributions 
+
+Hydroacoustic sensing: reservoir fish distribution [ 5]
+
+Hydroacoustic survey combined with biological sampling in Yuwanghe Reservoir 
+
+Spatial density and biomass estimation across reservoir sections and depth layers 
+
+Biological sampling recorded 1892 fish. Mean estimated density was 318.7  ± 256.1 individuals/1000 m 2 , with biomass of approximately 984.8 g/1000 m 2 .
+
+Hydroacoustic sensing: mobile riverine fish-passage surveys [ 6]
+
+Mobile adaptive-resolution imaging sonar (ARIS) surveys in the Fraser River 
+
+Acoustic fish identification, swimming-speed reconstruction, and passage estimation 
+
+Estimated daily passage was 133,000 and 225,000 fish on two survey dates, with corresponding 95% confidence intervals of 120,000–148,000 and 204,000–248,000. 
+
+Hydroacoustic sensing: fish-shoal classification [ 36 ]
+
+Split-beam and multibeam echosounders combined with SCUBA observations; 98 shoals representing four target species 
+
+Acoustic-feature extraction and comparison of three classification models 
+
+Demonstrated the value of combining acoustic and independent visual observations for species-level fish-shoal classification. 
+
+Hydroacoustic sensing: broadband species discrimination [ 37 ]
+
+Dual-channel broadband acoustic data (45–170 kHz), ROV video, and three target taxa 
+
+Frequency-response analysis and statistical classification of single-target and volume-backscattering spectra 
+
+Broadband spectra supported species discrimination; volume-backscattering spectra achieved approximately 6% higher classification success than single-target spectra. 
+
+Electronic tagging: acoustic positioning [ 28 ]
+
+Review of acoustic transmitter positioning studies using fixed receiver arrays 
+
+VPS/YAPS positioning, receiver-array design, and positioning-error assessment 
+
+Synthesized positioning methods and identified receiver geometry, synchronization, and detection conditions as major determinants of localization performance. 
+
+Electronic tagging: long-term effects across tagging types [ 38 ]
+
+Review of electronic-tag types, deployment methods, and long-term biological effects 
+
+Synthesis of tag retention, post-tagging effects, animal welfare, and data-recovery limitations 
+
+Synthesized tagging approaches and biological applications, highlighting differences between recovered archival records and remotely transmitted satellite data, as well as limitations associated with tag retention and data recovery. 
+
+Electronic tagging: PIT-based fish-passage detection [ 39 ]
+
+Eight juvenile brown trout monitored over 23 days; 884 recorded passages through multiplexed PIT antennas 
+
+Antenna-based detection with continuous video validation 
+
+Overall detection efficiency was 96.7%, with 99.8% for upstream and 93.7% for downstream movements; video correction recovered all observed passages.     
+
+> https://doi.org/10.3390/fishes11120710 Fishes 2026 ,11 , 710 11 of 26
+> Table 3. Cont
+> .
+
+Technological Pathway and Representative Study 
+
+Data or Observation Configuration  Main Methods  Quantitative Findings and Contributions 
+
+Multimodal observation: autonomous pelagic observatory [ 40 ]
+
+Two drifting FADs monitored using underwater cameras, echosounders, multibeam and omnidirectional sonar, and SCUBA surveys 
+
+Cross-modal observation of fish-community composition and spatial distribution 
+
+Diver surveys recorded more than 600 fish from 11 species at one FAD and more than 13,000 fish from 15 species at another, illustrating differences in observation coverage among modalities. 
+
+Multimodal observation: activity and feeding comparison [ 7]
+
+One-month sea-cage study; 15 acoustically tagged European seabass, with usable records from 14 individuals, and AI-based camera observations across three feeding trials 
+
+Comparison of tag-derived activity and video-derived swimming speed using persistent peaks and periodicity analysis 
+
+The modalities showed agreement for selected activity patterns but complementary information for food-anticipatory behaviour. 
+
+4.2.1.  Optical Imaging 
+
+Optical imaging provides direct visual information on fish appearance, species charac -
+
+teristics, body dimensions, and movement. Observation approaches include diver-based visual census and stationary, baited, towed, or autonomous camera systems. Diver surveys use belt transects, stationary point counts, or timed swims to assess species composition and abundance, but are constrained by observer effects, survey duration, visibility, and safe diving depth [ 41 ]. Camera systems enable repeated and long-term observations, although their effective coverage and species-identification capability depend on viewing geometry, illumination, image quality, and deployment duration. Artificial illumination may alter the distribution and detectability of pelagic organisms, including fish, with attraction or avoidance responses depending on species, light spectrum, irradiance, and exposure condi -
+
+tions [ 42 ]. Such responses can change local organism abundance and distribution around monitoring equipment, potentially biasing observations of natural occurrence and behaviour. Field studies around drifting fish aggregating devices (FADs) illustrate these differences: diver surveys recorded more species and individuals than camera-based observations, reflecting differences in observation range and sampling coverage [ 40 ]. Optical monitoring has also been extended to natural-water quantitative surveys, where calibrated underwater images have been used to estimate fish size and density along AUV transects [ 34 ]. 
+
+Automated image analysis has progressed from manual interpretation to image en -
+
+hancement, target detection, segmentation, species classification, individual re-identification, and multi-object tracking [ 10 ,13 ,31 ]. Image enhancement methods, such as color correction and contrast adjustment, improve the visibility of diagnostic features, whereas image restora -
+
+tion methods aim to recover information degraded by scattering, blur, or noise [ 29 ,43 –47 ]. Detection and segmentation identify fish locations and body contours, supporting subse -
+
+quent classification and measurement [ 48 –50 ]. Species classification assigns taxonomic identity based on diagnostic morphological and visual features extracted from images and evaluated using trained classification models or verified taxonomic references. Individual re-identification associates observations of the same fish across images or sampling occa -
+
+sions, whereas multi-object tracking links target positions across successive frames. Recent re-identification methods use local and global appearance features to address similar indi -
+
+viduals, occlusion, and temporal appearance changes [ 27 ,32 ,51 –55 ]. These tasks support different monitoring objectives and should not be treated as interchangeable. Long-term    
+
+> https://doi.org/10.3390/fishes11120710 Fishes 2026 ,11 , 710 12 of 26
+
+individual identification, automated counting, and geometric measurement have conse -
+
+quently developed as distinct but complementary applications of optical analysis [ 32 ,50 ,56 ]. 
+
+Optical imaging also supports non-contact measurement of body dimensions and biomass-related indicators. Stereo vision reconstructs three-dimensional fish geometry from calibrated camera pairs and corresponding image features [ 12 ,30 ]. Three-dimensional tracking and pose-estimation methods have further extended optical monitoring by char -
+
+acterizing fish positions, trajectories, and spatial relationships under underwater condi -
+
+tions [ 33 ,57 –59 ]. Building on geometric reconstruction, NeRF-supervised stereo matching, binocular vision, and three-dimensional surface reconstruction have also been applied to estimate fish body dimensions, individual mass, and biomass in underwater monitoring and aquaculture settings [ 60 –65 ]. Monocular methods can provide quantitative measurements when camera-to-target distance and image scale are established. FishScale, for example, accounts for lens distortion, underwater magnification, and body curvature to derive fish length, abundance, and biomass density from near-nadir images, using calibration images and species-specific length–weight relationships [ 34 ]. Measurement reliability nevertheless depends on image quality, fish orientation, camera calibration, working distance, and the suitability of the applied size–mass relationship; refraction at the air–water interface also requires consideration in above-water imaging configurations [ 66 ]. Fixed-camera systems further support long-term estimates of fish occurrence and density [ 3] and the detection of visible health abnormalities, including wounds, sea lice, and skin lesions [ 67 ,68 ]. Despite these capabilities, optical observations remain limited by visibility, illumination, occlusion, and incomplete spatial coverage. Individual measurements therefore require representative sampling and appropriate scaling before they can support population-level estimates. 
+
+4.2.2.  Hydroacoustic Sensing 
+
+Hydroacoustic sensing detects fish through acoustic backscatter and supports obser -
+
+vations over spatial scales that are difficult to cover using optical systems alone. Vertical echosounders, split-beam systems, imaging sonars, and multibeam sonars differ in beam geometry, operating frequency, and sampling volume. Vertical echosounders character -
+
+ize fish distribution in the water column and support abundance and biomass estimation through echo counting and echo integration. Split-beam systems additionally provide target-position information within the acoustic beam, enabling single-target detection and target-strength (TS) estimation. Forward-looking imaging and omnidirectional sonars provide complementary horizontal observations of fish distribution and aggregation. Multi -
+
+beam systems further resolve three-dimensional school geometry; for example, Guillard et al. [ 69 ] used a 455-kHz system with 60 beams to characterize juvenile fish schools in a lake. Omnidirectional sonar has also been used to examine school size, aggregation, and inter-school distances around vessels and fish aggregating devices (FADs) [ 70 ]. Horizontal and omnidirectional sonar configurations provide complementary observations of fish schools around survey vessels and fish aggregating devices, while portable multibeam systems such as the Mesotech M3 have also been used alongside split-beam echosounders in mobile river surveys for bathymetric mapping and fish detection [ 70 ,71 ]. These configurations serve different measurement objectives and should not be treated as interchangeable. 
+
+Hydroacoustic monitoring has been applied to abundance estimation and fish-distribution surveys across aquaculture and natural waters. Fixed-station and mobile surveys have supported fish distribution assessment in reservoirs and analyses of migrat -
+
+ing fish passage [ 5,6], while coupled split-beam and multibeam observations, supported by SCUBA surveys, have been used to classify fish shoals [ 36 ]. Mobile acoustic surveys have also been used to combine bathymetric mapping with the assessment of fish-predator density and distribution in riverine environments [ 71 ]. Automated processing has further    
+
+> https://doi.org/10.3390/fishes11120710 Fishes 2026 ,11 , 710 13 of 26
+
+extended acoustic analysis from echogram interpretation to target detection and counting. In aquaculture cages, forward-looking ARIS imaging sonar combined with an improved YOLOv8 detector and a back-propagation neural network achieved a mean fish-quantity estimation accuracy of 84.63% in experiments involving 80 oval damselfish [ 14 ]. A sepa -
+
+rate frequency-modulated continuous-wave (FMCW) approach combined echo amplitude, range, and Doppler features in a spatial sensing matrix with temporal information extracted by an LSTM network. In field tests using cage-derived echoes, it achieved an MAE of 0.2985, an RMSE of 0.6105, and an R 2 of 0.9607 [ 35 ]. These approaches address target overlap and intermittent echo detection, although their estimates remain constrained by effective sonar coverage and the representativeness of sampled areas. 
+
+Broadband and wideband split-beam echosounders provide frequency-resolved backscatter over continuous bandwidths, improving range resolution and enabling analy -
+
+sis of target frequency responses. Two complementary metrics are frequency-dependent target strength, TS(f), for individual targets, and volume backscattering strength, Sv(f), for ensembles of targets. Broadband spectra have supported discrimination among acous -
+
+tically distinct biological aggregations, although classification performance depends on bandwidth, Fourier-transform window size, and data-averaging procedures [ 37 ]. Quan -
+
+titative processing procedures further describe the conversion of raw broadband signals into calibrated TS(f) and Sv(f), providing a basis for reproducible analysis and comparison among processing pipelines [ 72 ]. These developments extend conventional multifrequency analysis, but species identification still requires biological verification and cannot be inferred from frequency response alone. 
+
+Reliable abundance and biomass estimation requires appropriate conversion between acoustic backscatter and fish characteristics. For individual targets, TS is commonly related to fish length using species- and frequency-dependent relationships, often expressed as TS = 20 log10( L) +  b20, where ( L) is fish length expressed in the unit used to derive the empirical relationship, and ( b20 ) is the corresponding intercept. Both the reference frequency and length unit must be specified when applying the relationship to abundance or biomass estimation. For echo-integration surveys, mean backscattering cross-section and an appropriate TS–length relationship are required to convert integrated backscatter into numerical density; species composition and size distributions are then needed for biomass estimation. These conversions are affected by fish orientation, anatomy, and depth. A model-based analysis of 25 adult walleye pollock showed that length, tilt, and depth can all influence TS, while their relative contributions depend on the biological factor and comparison metric [ 73 ]. Pressure-related swimbladder compression may also alter acoustic scattering, but the response depends on swimbladder structure and species-specific physiology. An in-situ broadband study of Atlantic cod linked measured lengths to individual acoustic tracks and estimated b20 =  −65.6 dB; despite tilt compensation, the mean within-track TS standard deviation remained 5.55 dB, illustrating the variability that can persist in broadband measurements [ 74 ]. 
+
+Despite these advances, hydroacoustic estimates remain sensitive to observation ge -
+
+ometry and survey conditions. Near-surface and near-bottom exclusion zones can leave portions of the water column unsampled, depending on transducer characteristics, deploy -
+
+ment geometry, and boundary interference. Surface bubbles, background noise, signal attenuation, and target overlap can reduce target detectability. Underwater radiated noise from vessel engines and propulsion systems may induce fish to change swimming direction, depth, or schooling behaviour before entering the effective observation area [ 15 ]. Such responses vary with species, vessel characteristics, noise levels, and survey conditions, and may bias acoustic abundance estimates. In shallow river environments, low grazing angles, high reverberation, acoustic clutter, and strong second-bottom returns can further    
+
+> https://doi.org/10.3390/fishes11120710 Fishes 2026 ,11 , 710 14 of 26
+
+complicate fish detection and bathymetric mapping [ 71 ]. Reliable surveys therefore require transducer calibration, explicit treatment of excluded observation zones, suitable sampling design, and independent biological observations for species identification and validation. Horizontal imaging sonar, vertical echosounders, and optical or biological surveys should be integrated according to their respective observation volumes and measurement objectives. 
+
+4.2.3.  Electronic Tagging 
+
+Electronic tagging enables individual fish to be monitored through unique identifiers and, depending on tag type, records of movement, location, depth, temperature, and activity. Common approaches include acoustic and radio telemetry, passive integrated transponder (PIT) tags, archival data-storage tags (DSTs), and pop-up satellite archival tags (PSATs). Acoustic and radio transmitters provide remotely detectable signals through receiver systems, whereas PIT tags are recorded when fish pass within the effective reading range of an antenna. DSTs store sensor measurements internally and generally require tag recovery to retrieve the complete dataset. PSATs, in contrast, detach from the fish after a programmed period or under specified conditions and transmit stored information through satellite communication. These technologies differ in detection range, temporal continuity, data retrieval, and deployment requirements; their selection depends on fish size, habitat, monitoring duration, and the spatial and biological information required [ 16 ,28 ,38 ]. 
+
+Acoustic telemetry has developed from active tracking with portable hydrophones to passive monitoring through fixed receiver arrays. Active tracking allows researchers to follow individual fish using mobile receivers, whereas passive systems record detections over extended periods to investigate migration, habitat use, residence time, and movement between monitoring areas. Where receiver detection ranges overlap, positioning systems can provide finer-scale locations. Systems such as the Vemco Positioning System (VPS) and Yet Another Positioning Solver (YAPS) use time-of-arrival (TOA), time-difference-of-arrival (TDOA), or related likelihood-based approaches to estimate transmitter locations from detections recorded by multiple receivers. Their performance depends on receiver coordinates, array geometry, clock synchronization, detection conditions, and positioning algorithms. Accurate positioning therefore requires precisely measured receiver locations, suitable array geometry, synchronized clocks, and independent assessment of positioning error [ 28 ]. PIT antenna arrays provide an alternative for monitoring fish passage at defined locations. A 23-day semi-natural stream-channel experiment with eight juvenile brown trout recorded 884 passages through two multiplexed antennas. Overall detection efficiency was 96.7%, but it differed between upstream (99.8%) and downstream movements (93.7%). Video validation identified missed detections associated with tag orientation, swimming speed, individual behaviour, and environmental conditions, demonstrating that antenna-based passage records require detection-efficiency assessment [ 39 ]. 
+
+Additional sensors have expanded tagging from movement detection to the monitoring of individual biological and environmental states. Acoustic transmitters and archival tags can incorporate pressure or depth, temperature, and acceleration sensors, providing information on vertical movements, thermal habitat use, and activity patterns [ 16 ,38 ]. DSTs store measurements internally and generally require tag recovery for complete data retrieval, whereas PSATs release from the fish and transmit selected stored records through satellite communication. Acceleration records can characterize changes in swimming activity and, when supported by appropriate calibration and validation, help infer specific behavioural or energetic states. Comparisons between camera observations and acoustic tag records provide another means of relating visible behaviour to identified individuals. For example, acoustic tag detections have been compared with camera observations to examine feeding    
+
+> https://doi.org/10.3390/fishes11120710 Fishes 2026 ,11 , 710 15 of 26
+
+behaviour and the extent to which different observation methods capture the feeding process [ 7]. 
+
+Despite these advantages, electronic tagging provides information primarily about tagged individuals rather than the entire fish population. Acoustic telemetry coverage is constrained by receiver placement, variable detection range, environmental noise, and deployment duration, while fine-scale positioning requires suitable array geometry and synchronization. PIT systems record passage only within antenna reading zones, and archival tags generally depend on tag recovery for complete data retrieval. Biological and procedural effects must also be considered. Tag size, attachment method, implantation procedures, and tag burden can influence survival, behaviour, growth, and movement. Matley et al. [ 38 ] reviewed longer-term biological effects and emphasized tag retention, animal welfare, and potential biases in data interpretation. Heim et al. [ 75 ] further demon -
+
+strated that differences between surgeons and tagging conditions could affect post-surgical survival and subsequent migration performance in Atlantic salmon smolts. These effects may influence the representativeness of tracked individuals and should be considered when interpreting movement and survival estimates. Tag burden should also be evaluated relative to fish body mass and morphology, as a fixed tag mass may impose different proportional burdens across species and size classes [ 38 ]. Tagging protocols and sample selection should therefore account for species- and size-dependent differences in tag suitability, retention, and post-tagging responses to reduce potential selection bias in monitored populations. Accordingly, tagging studies should report tagged-fish characteristics, implantation or at -
+
+tachment procedures, receiver coverage, detection performance, and relevant validation information. Population-level conclusions should be supported by complementary acoustic or optical surveys. 
+
+4.2.4.  Multimodal Observation 
+
+Multimodal observation combines complementary information from different sensing systems to address monitoring tasks that cannot be adequately resolved using a single modal -
+
+ity. In fish monitoring, commonly combined sources include optical images, acoustic echoes, electronic tag records, and environmental measurements. Previous reviews have examined sensor combinations and data-fusion methods in aquaculture monitoring [ 17 ,18 ]. However, multimodal monitoring encompasses different levels of integration, ranging from the coordi -
+
+nated deployment of multiple sensors to cross-modal data association and algorithm-level feature fusion. These approaches differ in their analytical requirements: simultaneous data acquisition does not necessarily establish correspondence among observations, while effective fusion requires appropriate temporal, spatial, or target-level alignment. 
+
+Field studies demonstrate the complementary roles of optical and hydroacoustic obser -
+
+vations in natural waters. Brehmer et al. [ 40 ] developed an autonomous pelagic observatory around drifting fish aggregating devices (FADs), combining underwater cameras and video with echosounders, multibeam sonar, and omnidirectional or scanning sonar. Acoustic sys -
+
+tems characterized fish distribution, aggregation, and spatial dynamics over relatively large observation ranges, whereas optical observations supported species identification at shorter distances. Diver surveys provided additional biological observations for evaluating the fish communities recorded by the instrumented systems. Similarly, David et al. [ 36 ] combined split-beam and multibeam echosounders with two SCUBA-diving observation methods to classify fish shoals, using diver-derived species information to support the interpretation of acoustic features. These studies illustrate how broad-scale acoustic detection can be complemented by closer-range visual identification, although differences in observation range and sampled water volumes must be considered when associating records across modalities. At the individual level, Chen et al. [ 7] compared acoustic-tag-derived activity    
+
+> https://doi.org/10.3390/fishes11120710 Fishes 2026 ,11 , 710 16 of 26
+
+with camera-derived swimming speed in European seabass, demonstrating that the two modalities can provide both consistent and complementary information for examining feeding-related activity. 
+
+At the data-processing level, multimodal methods combine features or model out -
+
+puts to improve specific monitoring tasks. Audiovisual approaches integrate image-based movement information and acoustic features for fish behaviour recognition [ 20 ]. Cross-modal feature enhancement and adaptive attention have been applied to feeding-intensity recognition, allowing the model to adjust the contribution of each modality according to its information content and reliability [ 19 ]. Neuromorphic vision and conventional RGB im -
+
+agery have also been combined through dual-stream feature extraction and cross-attention for aquaculture cage-scene segmentation [ 21 ]. These approaches address different analyti -
+
+cal objectives, including behaviour recognition, feeding-intensity classification, and scene segmentation. Their performance depends on the complementarity and quality of input modalities, as well as appropriately aligned training and validation data. 
+
+Multimodal integration nevertheless introduces additional requirements for data syn -
+
+chronization, spatial registration, target association, and sensor calibration. Optical cameras and acoustic systems may observe different spatial volumes and have substantially different detection ranges, while electronic tags provide records only for marked individuals within receiver coverage. Environmental measurements may also differ in location and sampling interval from fish observations. Consequently, integrated analyses require explicit temporal alignment, spatial correspondence, and consistent definitions of target identity and statis -
+
+tical units. Missing observations, sensor failure, differences in sampling frequency, and modality-specific uncertainty can further affect the reliability of combined outputs. Multi -
+
+modal systems should therefore be designed according to monitoring objectives, required spatial and temporal coverage, and operational constraints rather than simply increasing the number of sensors. When appropriately coordinated, complementary observations can strengthen species identification, fish-school characterization, activity analysis, and validation of quantitative monitoring indicators. 
+
+Long-term deployment also involves engineering constraints beyond sensing accuracy. Biofouling on optical windows and acoustic transducers can progressively affect observation quality, while limited underwater communication bandwidth and power budgets constrain continuous data transmission and processing. Onboard edge computing can reduce com -
+
+munication demands and support timely monitoring decisions, but processing latency and available computational resources remain important considerations, particularly for real-time aquaculture applications. 
+
+Taken together, the four sensing pathways differ in their observation coverage, tempo -
+
+ral resolution, statistical units, and calibration and validation requirements (Table  3 and Figure  2). Optical imaging provides detailed visual information within a defined field of view or survey transect, supporting species identification and geometric measurements of visible individuals. Hydroacoustic sensing covers insonified water volumes or acoustic swaths and is particularly useful for detecting fish aggregations and estimating abundance, although species identification and biomass conversion may require biological sampling and appropriate target-strength relationships. Electronic tagging provides temporally resolved records of marked individuals, but its spatial coverage depends on receiver deployment or tag-recovery and reporting mechanisms, and tagged individuals may not represent the entire population. Multimodal observation can combine these complementary capabilities, provided that records are matched in space, time, and target identity.    
+
+> https://doi.org/10.3390/fishes11120710 Fishes 2026 ,11 , 710 17 of 26
+
+Figure 2.  Representative observation data, information-processing workflows, and monitoring outputs across four sensing pathways. ( a) optical imaging, illustrating underwater fish imagery, detection and keypoint localization, and comparisons between measured and predicted individual body mass (kg); ( b) hydroacoustic sensing, showing imaging-sonar coverage, acoustic target detection, and cage fish abundance estimation, with four test observations ( n = 4) and a correlation coefficient of R = 0.827; ( c) electronic tagging combined with camera-based observations, illustrating tag-derived activity, video-derived swimming speed, and temporal alignment with feeding events in a one-month sea-cage study involving 15 tagged fish, of which 14 provided usable records; and ( d) multimodal observation, showing synchronized video and hydrophone signals, cross-modal feature enhancement and adaptive fusion, and feeding-intensity classification results on a test set of 2800 clips. Panels are adapted from Wang et al. [ 64 ] (Figures 3, 13, and 15a), Zhu et al. [ 14 ] (Figures 6, 7, 12, and 17), Chen et al. [ 7] (Figures 1, 2, and 7), and Li et al. [ 19 ] (Figures 1, 4, and 6c), respectively. All source articles are distributed under the Creative Commons Attribution (CC BY 4.0) license; the panels have been adapted and rearranged. 
+
+Accordingly, calibration and validation must be tailored to the observation unit and intended indicator: geometric references for optical measurements, acoustic calibration and biological sampling for hydroacoustic estimates, detection and positioning assessments for telemetry, and cross-modal registration and independent reference data for integrated systems. Performance metrics reported under different study designs and conditions, such as image-classification accuracy, acoustic counting error, positioning error, and tag-detection probability, should therefore be interpreted within their respective measurement contexts rather than compared as a common measure of accuracy.    
+
+> https://doi.org/10.3390/fishes11120710 Fishes 2026 ,11 , 710 18 of 26
+
+# 5.  Key Challenges and Future Directions in Underwater Fish Monitoring 
+
+Underwater fish monitoring encompasses technological pathways spanning target identification, continuous tracking, and abundance and body size estimation. Applying these capabilities to sustained resource surveys and management requires balancing ob -
+
+servation coverage with information detail, tracing error propagation across processing stages, and establishing consistent indicator definitions and validation references for com -
+
+parisons across locations and time. Figure  3 summarizes the key observation challenges, their implications for monitoring results, and research priorities for large-scale observation, close-range measurement, and monitoring across space and time. 
+
+Figure 3.  Observation challenges, effects on monitoring results, and research priorities for fish moni -
+
+toring. The upper row illustrates challenges in large-scale observation, including habitat and depth variation, thermal stratification, fish movement, and limited visibility, which may lead to sampling bias and unresolved species composition. The middle row addresses close-range measurement, distinguishing tracking-continuity errors from geometric measurement errors and illustrating how calibration and endpoint errors propagate through length, individual body mass, and group biomass estimation. The lower row highlights challenges in monitoring across space and time, including changes in sites, seasons, environmental conditions, and water-column depth, and their effects on indicator comparability and the distinction between monitoring uncertainty, ecological process varia -
+
+tion, and spatial sampling variance. The corresponding research priorities emphasize representative sampling, track verification, measurement standardization, uncertainty analysis, variance partitioning, independent validation, and cross-condition assessment. 
+
+5
+
+.1
+
+. Spatial Coverage and Species Identification in Large-Scale Observation 
+
+Fish distribution varies across habitats, water depths, species, and observation periods, making spatial representativeness a major challenge in large-scale monitoring [ 3,5]. In lakes and reservoirs, seasonal thermal stratification can further influence vertical habitat use, while seasonal mixing may alter fish distribution across water layers [ 24 ,25 ]. Fixed cameras and acoustic instruments provide continuous observations within specific fields of    
+
+> https://doi.org/10.3390/fishes11120710 Fishes 2026 ,11 , 710 19 of 26
+
+view or insonified volumes, whereas mobile surveys extend coverage through transects and cross-sections. However, fish movement, species-specific habitat preferences, and spatial differences in detectability can cause local observations to differ from the distribution of the wider population [ 3,5,15 ]. Monitoring designs therefore need to coordinate sampling locations, depths, and observation periods to characterize relevant habitats and reduce biases associated with incomplete spatial coverage [ 4,15 ]. Where repeated counts are available and population closure and other model assumptions are reasonably satisfied, N-mixture models can estimate population abundance while accounting for imperfect detection. Distance-sampling models use detection functions to account for declining detectability with distance and require suitable distance-based survey designs [ 15 ]. Both approaches require explicit consideration of their sampling assumptions. 
+
+A related challenge is linking large-scale target detections to species composition. Imag -
+
+ing sonar can detect and count targets within its effective observation range [ 14 ], whereas underwater imagery provides morphological and textural information for species identifi -
+
+cation [ 10 ,31 ]. However, acoustic detections alone may not provide sufficient information for reliable species-level classification. Without corresponding biological identification and spatial–temporal association between acoustic and visual records, total target counts cannot readily be converted into species-specific abundance estimates [ 15 ]. Multisource surveys can establish overlapping spatial and temporal coverage, allowing acoustic records to be associated with imagery and field-based species identification [ 18 ,36 ]. Quantitative descrip -
+
+tions of fish-school aggregation, spatial organization, and movement provide additional information on group-level dynamics [ 23 ], but these indicators should remain distinct from taxonomic composition and abundance estimates. Future studies should evaluate whether species information obtained from limited reference areas can be reliably transferred to other locations, depths, and observation periods. 
+
+5
+
+.2
+
+. Occlusion and Error Propagation in Close-Range Measurement 
+
+Close-range imagery provides detailed information for individual identification, contin -
+
+uous tracking, and geometric measurement. However, occlusion, target crossings, changes in body orientation, and variations in image quality can introduce errors at different stages of the monitoring process. Missed detections and incorrect identity associations affect tra -
+
+jectory continuity and counting, whereas calibration errors, inaccurate anatomical keypoint localization, and incomplete body contours affect geometric measurements and subse -
+
+quent estimates of body mass and biomass. These errors may accumulate or interact as observations are processed into higher-level monitoring indicators. Maintaining individual identity continuity is particularly challenging in dense fish aggregations. Target detection, instance segmentation, and individual re-identification provide the localization, separation, and identity matching required for continuous tracking [ 11 ,13 ,26 ,32 ,48 ]. When fish cross paths, become temporarily occluded, leave the field of view, or reappear with changed body orientation, tracks may be interrupted or identities switched, resulting in missed detections, duplicate records, and incorrect passage counts [ 26 ]. A discontinuous recorded trajectory does not necessarily indicate an actual interruption in fish movement, as it may also result from observation gaps or failures in target association. Annotation review tools such as FishART support the verification and correction of fish classes, bounding boxes, and track identities, helping establish reference data for continuous tracking [ 76 ]. Other tools provide complementary capabilities: VIAME supports marine image and video annotation, fish detection, classification, and tracking [ 77 ], whereas idtracker.ai focuses on maintain -
+
+ing individual identities in videos of unmarked animal groups, including laboratory fish populations [ 78 ]. Future studies should jointly evaluate detection, identity association, trajectory continuity, and final counts within the same continuous recordings, using manu -   
+
+> https://doi.org/10.3390/fishes11120710 Fishes 2026 ,11 , 710 20 of 26
+
+ally verified trajectories and passage events as references under predefined counting rules. Reporting identity switches, track fragmentation, missed detections, and duplicate counts alongside final abundance estimates would help identify how errors at different stages affect monitoring results. 
+
+Error propagation from geometric measurements to individual body mass and group biomass estimates also needs to be quantified. Stereo-based measurement methods rely on camera calibration, image correspondence, anatomical keypoint localization, or recon -
+
+structed point-cloud geometry to estimate fish body dimensions [ 30 ,55 ]. Keypoint-based stereo measurement and point-cloud normalization approaches address different sources of uncertainty associated with geometric reconstruction, body orientation, and body bend -
+
+ing [ 30 ,55 ]. Measured body length is commonly converted into individual body mass through a species-specific length–weight relationship: 
+
+𝑊  = 𝑎 𝐿 𝑏  (1) 
+
+where ( W) is individual body mass, ( L) is body length, ( a) is a species- and dataset-specific scaling coefficient, and ( b) is the allometric exponent. Both parameters should be estimated from appropriate reference samples for the target species and population. Uncertainty in body-length measurements and in the estimated length–weight parameters therefore affects individual body-mass estimates. At the group level, biomass is estimated by combining fish abundance with mean individual body mass: 
+
+𝐵  = 𝑁 𝑊  (2) 
+
+where ( B) is total biomass, ( N) is fish abundance, and  (𝑊 ) is mean individual body mass. Uncertainty in the final estimate consequently depends on both abundance estimation and individual mass estimation, as well as their possible correlation. For the length–weight model, the input variables may include measured body length and the estimated param -
+
+eters (a) and (b), whereas group-level biomass estimation additionally depends on fish abundance and mean individual body mass. For a measurand ( Q) expressed as a function of multiple input variables, the combined standard uncertainty can be approximated using the first-order law of propagation of uncertainty [ 79 ]: 
+
+𝑢 2
+
+> 𝑐
+
+(𝑄 ) = ∑
+
+> 𝑖
+
+( 𝜕 𝑓 
+
+𝜕 𝑥 𝑖 
+
+)
+
+> 2
+
+𝑢 2(𝑥 𝑖 ) + 2∑
+
+> 𝑖 <𝑗
+
+𝜕 𝑓 
+
+𝜕 𝑥 𝑖 
+
+𝜕 𝑓 
+
+𝜕 𝑥 𝑗 
+
+𝑢 (𝑥 𝑖 , 𝑥 𝑗 ) (3) 
+
+where ( Q = f (x1 ,x2 ,…, xn )) is the output quantity,  xi represents an input variable,  u(xi ) is its standard uncertainty, and  u(xi ,xj ) denotes the covariance between two input variables. This expression accounts for both individual input uncertainties and their correlations. Future studies should standardize anatomical measurement landmarks and body-size definitions, and evaluate camera calibration, body-dimension extraction, body-mass estimation, and aggregation to group biomass as connected stages. 
+
+Hydroacoustic biomass estimation is subject to a similar nonlinear error-propagation process. Target strength (TS), expressed in decibels relative to 1 m 2 , is converted into linear backscattering cross-section according to  (σbs  = 10 TS /10 ). Consequently, a positive TS deviation of 1–2 dB corresponds to an increase of approximately 26–59% in the estimated linear backscattering cross-section, whereas an equivalent negative deviation produces a decrease of approximately 21–37%. These changes can substantially affect abundance and biomass estimates, although the final impact also depends on target-strength assumptions, species composition, fish size distribution, and sampling coverage. This sensitivity high -
+
+lights the importance of acoustic calibration, appropriate species- and length-specific TS relationships, and uncertainty assessment throughout the conversion process. Validation against direct measurements or independent surveys, together with uncertainty assessment    
+
+> https://doi.org/10.3390/fishes11120710 Fishes 2026 ,11 , 710 21 of 26
+
+at each stage, would help identify dominant error sources and their contributions to final monitoring indicators. The first-order approximation is generally appropriate when the measurement model is sufficiently smooth and input uncertainties are relatively small. For strongly nonlinear models or non-Gaussian input distributions, numerical approaches such as Monte Carlo uncertainty propagation may be more appropriate. 
+
+5
+
+.3
+
+. Method Adaptability and Result Comparability Across Space and Time 
+
+Monitoring methods produce different observation units: counts from individual images or video frames, passage counts at fixed cross-sections, acoustic target counts within insonified volumes, and detections of tagged individuals are not directly interchangeable [ 6,
+
+14 ,16 ,48 ]. Repeated detections of the same fish across successive images or receiver records should not be treated as independent individuals, while acoustic target counts cannot be interpreted as species-specific abundance without appropriate identification and sampling information. Cross-site and cross-period comparisons should therefore report indicator definitions, effective coverage, sampling duration, and procedures for handling repeated records. Where direct comparison is intended, sampling designs and calculation procedures should be harmonized; otherwise, results should be interpreted according to their respective observation units and spatial coverage. 
+
+Importantly, observation and measurement uncertainty should be distinguished from ecological process and spatial sampling variance. The former arises from sensor noise, calibration drift, detection and tracking errors, localization uncertainty, and uncertainty in measurement-to-indicator conversions. The latter reflects biological and spatial variability, including fish patchiness, diel vertical migration, seasonal distribution changes, and incom -
+
+plete spatial coverage. Hierarchical state-space models can help distinguish observation processes from underlying population dynamics [ 80 ]. Geostatistical approaches account for spatial autocorrelation and support the estimation of survey precision and spatial sampling variance under different survey designs [ 81 ]. Separating these components is essential for determining whether observed changes reflect actual population dynamics or limitations of the monitoring process. 
+
+Validation should extend from individual processing steps to final monitoring indica -
+
+tors. Algorithm-level performance metrics alone do not establish the accuracy of population-level estimates. Counts within a camera field of view or at a survey cross-section can be checked against manually verified records or independent visual observations, whereas abundance estimates for an entire water body require representative independent sampling or survey data. Body-size and body-mass estimates should be compared with direct mea -
+
+surements or appropriate reference measurements [ 30 ,64 ]. Behavioural assessments should be based on verifiable continuous records and interpreted alongside relevant environmen -
+
+tal and event information [ 7,33 ]. For integrated monitoring systems, validation should additionally establish whether observations from different modalities correspond to the same targets, locations, and observation periods. Evaluating uncertainty across processing stages and comparing final indicators with independent reference data can help distinguish actual population changes from variations introduced by monitoring procedures. 
+
+Monitoring methods also need to be evaluated under changing environmental and op -
+
+erational conditions. Light, turbidity, and fish orientation affect the visual features available for image analysis [ 26 ,29 ,30 ,45 ]. Water depth, acoustic propagation conditions, and trans -
+
+ducer configuration affect hydroacoustic coverage, whereas receiver placement and array configuration influence detection and positioning performance in tagging systems [ 14 ,16 ]. Seasonal changes in fish distribution, species composition, body size, and aggregation patterns may further affect sampling representativeness and analytical performance [ 3,4]. Long-term monitoring should therefore document equipment configurations, calibration    
+
+> https://doi.org/10.3390/fishes11120710 Fishes 2026 ,11 , 710 22 of 26
+
+procedures, sampling locations, observation periods, and indicator-calculation methods. When equipment or survey protocols change, overlapping observations or independent reference measurements can be used to assess differences between monitoring periods. Consistent statistical definitions, appropriate recalibration, and validation under different environmental conditions are necessary to support reliable comparisons across locations, seasons, and water bodies. 
+
+# 6.  Conclusions 
+
+This review examined advances in optical imaging, hydroacoustic sensing, electronic tagging, and multimodal observation for fish monitoring in natural waters and aquaculture systems. The four pathways provide complementary information at different observation scales: optical imaging supports visual identification and geometric measurement, hydroa -
+
+coustic sensing enables the detection and spatial assessment of fish aggregations, electronic tagging provides temporally resolved records of tagged individuals, and multimodal ob -
+
+servation combines information from different sensing sources. Their outputs, however, represent different observation units and are not directly interchangeable. The proposed four-layer framework, comprising sensing, analysis, quantification, and interpretation, or -
+
+ganizes the transformation of heterogeneous sensor records into monitoring indicators and emphasizes the roles of calibration, sampling design, statistical-unit definition, and validation in this process. 
+
+Reliable fish monitoring requires improvements in spatial representativeness, target identification, measurement accuracy, and result comparability. Large-scale surveys need to account for species-specific habitat use, seasonal variation, and vertical distribution to ensure that local observations adequately represent the target population. Close-range monitoring requires maintaining individual identity and trajectory continuity, while quantifying uncer -
+
+tainty from geometric measurement through individual body-mass and group-biomass estimation. Comparisons across technologies, locations, and observation periods further require consistent indicator definitions, appropriate calibration, and validation against independent observations. Future research should strengthen the integration of optical, hydroacoustic, tagging, and environmental data; improve the transferability of monitoring methods across species and habitats; and establish more consistent measurement and vali -
+
+dation procedures. Linking fish distribution and activity to environmental processes and management events will further support the interpretation of monitoring results and their application to fish-resource conservation, aquatic ecosystem assessment, and sustainable aquaculture management.           
+
+> Supplementary Materials: The following supporting information can be downloaded at: https: //www.mdpi.com/article/10.3390/fishes11120710/s1 , Table S1: Literature search strategy, historical evidence assessment, and development of the final reference collection.
+> Author Contributions: Methodology, X.Y.; writing—original draft preparation, L.L.; writing—review and editing, X.Y., L.L. and F.T.; supervision, F.T.; data curation, F.P.; data curation, J.J. All authors have read and agreed to the published version of the manuscript.
+> Funding: This work was supported by the Tianjin Science and Technology Program Project, China under Grant No. 25ZXZSSS00440.
+> Institutional Review Board Statement: Not applicable. This review is based on published literature and involved no original experiments involving humans or animals.
+> Informed Consent Statement: Not applicable.
+> Data Availability Statement: No new data were created or analyzed in this study. Data sharing is not applicable to this article.
+> https://doi.org/10.3390/fishes11120710 Fishes 2026 ,11 , 710 23 of 26
+
+Conflicts of Interest:  The authors declare no conflicts of interest. 
+
+# References 
+
+1.  Sayer, C.A.; Fernando, E.; Jimenez, R.R.; Macfarlane, N.B.W.; Rapacciuolo, G.; Böhm, M.; Brooks, T.M.; Contreras-MacBeath, T.; Cox, N.A.; Harrison, I.; et al. One-quarter of freshwater fauna threatened with extinction.  Nature  2025 , 638 , 138–145. [ CrossRef ][PubMed ]
+
+2.  Food and Agriculture Organization of the United Nations (FAO).  The State of World Fisheries and Aquaculture 2026 ; Food and Agriculture Organization of the United Nations (FAO): Rome, Italy, 2026. [ CrossRef ]
+
+3.  Catalán, I.A.; Álvarez-Ellacuría, A.; Lisani, J.-L.; Sánchez, J.; Grau, A.; Casas, B.; Palmer, M. AI-powered underwater imaging reveals multiscale occurrence and volume-based abundance patterns in coastal fishes.  Ecol 
+
+. Indic 
+
+. 2026 , 186 , 114901. [ CrossRef ]
+
+4.  Hammerl, C.; Möllmann, C.; Oesterwind, D. Identifying fit-for purpose methods for monitoring fish communities.  Front 
+
+. Mar 
+
+.
+
+Sci 
+
+. 2024 , 10 , 1322367. [ CrossRef ]
+
+5.  Luo, B.; Zhou, X.; Zhang, C.; Bao, J.; Mei, F.; Lian, Y.; Zhang, D.; Hu, S.; Guo, L.; Duan, M. Hydroacoustic survey on fish spatial distribution in the early impoundment stage of Yuwanghe Reservoir in southwest China.  Front 
+
+. Mar 
+
+. Sci 
+
+. 2023 , 10 , 1119411. [CrossRef ]
+
+6.  Xie, Y.; Hornsby, R.L.; Hanot, W.H.; Bartel-Sawatzky, M.; Nelitz, J.L. Identifying fish and estimating abundance and swim velocities of migrating Pacific salmon using adaptive resolution imaging sonar in mobile surveys.  ICES J 
+
+. Mar 
+
+. Sci 
+
+. 2024 , 81 , 1295–1306. [CrossRef ]
+
+7.  Chen, I.-H.; Georgopoulou, D.G.; Ebbesson, L.O.E.; Voskakis, D.; Munthe-Kaas, A.Z.; Papandroulakis, N. Acoustic tags versus camera—A case study on feeding behaviour of European seabass in sea cages.  Front 
+
+. Mar 
+
+. Sci 
+
+. 2025 , 11 , 1497336. [ CrossRef ]
+
+8.  Folkedal, O.; Macaulay, G.; Fosseidengen, J.; Mikkelsen, G.; Myrland, J.; Søvegjarto, B.; Klepaker, T.; Fernö, A.; Dempster, T.; Oppedal, F.; et al. Deployment of hydroacoustic feeding control in salmon sea-cages; biological and technical considerations. 
+
+Aquaculture  2022 , 561 , 738700. [ CrossRef ]
+
+9.  Li, D.; Hao, Y.; Duan, Y. Nonintrusive methods for biomass estimation in aquaculture with emphasis on fish: A review.  Rev 
+
+.
+
+Aquac 
+
+. 2020 , 12 , 1390–1411. [ CrossRef ]
+
+10.  Barbedo, J.G.A. A review on the use of computer vision and artificial intelligence for fish recognition, monitoring, and management. 
+
+Fishes  2022 , 7, 335. [ CrossRef ]
+
+11.  Cui, M.; Liu, X.; Liu, H.; Zhao, J.; Li, D.; Wang, W. Fish tracking, counting, and behaviour analysis in digital aquaculture: A comprehensive survey.  Rev 
+
+. Aquac 
+
+. 2025 , 17 , e13001. [ CrossRef ]
+
+12.  Li, D.; Yu, J.; Du, Z.; Xu, W.; Wang, G.; Zhao, S.; Liu, Y.; Muhammad, A. Advances in the application of stereo vision in aquaculture with emphasis on fish: A review.  Rev 
+
+. Aquac 
+
+. 2024 , 16 , 1718–1740. [ CrossRef ]
+
+13.  Liu, H.; Ma, X.; Yu, Y.; Wang, L.; Hao, L. Application of deep learning-based object detection techniques in fish aquaculture: A review.  J
+
+. Mar 
+
+. Sci 
+
+. Eng 
+
+. 2023 , 11 , 867. [ CrossRef ]
+
+14.  Zhu, G.; Li, M.; Hu, J.; Xu, L.; Sun, J.; Li, D.; Dong, C.; Huang, X.; Hu, Y. An experimental study on estimating the quantity of fish in cages based on image sonar.  J
+
+. Mar 
+
+. Sci 
+
+. Eng 
+
+. 2024 , 12 , 1047. [ CrossRef ]
+
+15.  Ridgway, J.L.; Madsen, J.A.; Fischer, J.R.; Calfee, R.D.; Acre, M.R.; Kazyak, D.C. Side-scan sonar as a tool for measuring fish populations: Current state of the science and future directions.  Fisheries  2024 , 49 , 454–462. [ CrossRef ]
+
+16.  Jacoby, D.M.P.; Piper, A.T. What acoustic telemetry can and cannot tell us about fish biology.  J
+
+. Fish Biol 
+
+. 2025 , 106 , 1260–1284. [CrossRef ] [ PubMed ]
+
+17.  Li, W.; Du, Z.; Xu, X.; Bai, Z.; Han, J.; Cui, M.; Li, D. A review of aquaculture: From single modality analysis to multimodality fusion.  Comput 
+
+. Electron 
+
+. Agric 
+
+. 2024 , 226 , 109367. [ CrossRef ]
+
+18.  Zhang, Q.; Wang, S.; Zhang, T.; Ren, G.; Zhang, L.; Wang, Y.; Zheng, B.; Li, J.; Zheng, H. Toward smart aquaculture: A review of multimodal methods, datasets, and applications from the modality perspective.  Comput 
+
+. Electron 
+
+. Agric 
+
+. 2026 , 240 , 111227. [CrossRef ]
+
+19.  Li, J.; Wei, Y.; Ma, W.; Wang, T. Cross-modal complementarity learning for fish feeding intensity recognition via audio–visual fusion.  Animals  2025 , 15 , 2245. [ CrossRef ] [ PubMed ]
+
+20.  Yang, Y.; Yu, H.; Zhang, X.; Zhang, P.; Tu, W.; Gu, L. Fish behavior recognition based on an audio-visual multimodal interactive fusion network.  Aquac 
+
+. Eng 
+
+. 2024 , 107 , 102471. [ CrossRef ]
+
+21.  Ma, F.; Liu, X.; Xu, Z. A multimodal vision-based fish environment and growth monitoring in an aquaculture cage.  J
+
+. Mar 
+
+. Sci 
+
+.
+
+Eng 
+
+. 2025 , 13 , 1700. [ CrossRef ]
+
+22.  Xiao, Y.; Huang, L.; Zhang, S.; Bi, C.; You, X.; He, S.; Guan, J. Feeding behavior quantification and recognition for intelligent fish farming application: A review.  Appl 
+
+. Anim 
+
+. Behav 
+
+. Sci 
+
+. 2025 , 285 , 106588. [ CrossRef ]
+
+23.  Wei, Y.; Ji, L.; An, D. Review on quantitative methods of fish school behaviors.  Rev 
+
+. Aquac 
+
+. 2025 , 17 , e70023. [ CrossRef ]   
+
+> https://doi.org/10.3390/fishes11120710 Fishes 2026 ,11 , 710 24 of 26
+
+24.  Beauchamp, D.A.; Parrish, D.; Whaley, R.A. Coldwater fish in large standing waters. In  Standard Methods for Sampling North American Freshwater Fishes ; Bonar, S.A., Hubert, W.A., Willis, D.W., Eds.; American Fisheries Society: Nashville, TN, USA, 2009; Volume Chapter 7, pp. 97–117. [ CrossRef ]
+
+25.  Xu, L.; Feiner, Z.S.; Frater, P.; Hansen, G.J.A.; Ladwig, R.; Paukert, C.P.; Verhoeven, M.; Wszola, L.; Jensen, O.P. Asymmetric impacts of climate change on thermal habitat suitability for inland lake fishes.  Nat 
+
+. Commun 
+
+. 2024 , 15 , 10273. [ CrossRef ][PubMed ]
+
+26.  Li, Y.; Tian, Y.; Quan, J.; Sui, J. Angle-aware multi-object fish tracking with unique forward orientation estimation.  Aquac 
+
+. Eng 
+
+.
+
+2026 , 112 , 102658. [ CrossRef ]
+
+27.  Liang, X.; Wu, J.; Xie, Y.; Chen, M.; Cheng, S.; Sha, Y.; Wu, P.; Zheng, S.; Yu, H. Overcoming body occlusion challenges: A novel underwater fish individual recognition based on local and global feature fusion.  Aquac 
+
+. Int 
+
+. 2025 , 33 , 512. [ CrossRef ]
+
+28.  Lennox, R.J.; Aarestrup, K.; Alós, J.; Arlinghaus, R.; Aspillaga, E.; Bertram, M.G.; Birnie-Gauvin, K.; Brodin, T.; Cooke, S.J.; Dahlmo, L.S.; et al. Positioning aquatic animals with acoustic transmitters.  Methods Ecol 
+
+. Evol 
+
+. 2023 , 14 , 2514–2530. [ CrossRef ]
+
+29.  Shuang, X.; Zhang, J.; Tian, Y. Algorithms for improving the quality of underwater optical images: A comprehensive review. 
+
+Signal Process 
+
+. 2024 , 219 , 109408. [ CrossRef ]
+
+30.  Zhang, H.; Guo, Y.; Xie, Y.; Zheng, Z. An integrated method for non-intrusive underwater fish measurement based on keypoint detection and stereo vision.  Aquac 
+
+. Int 
+
+. 2025 , 33 , 605. [ CrossRef ]
+
+31.  Rout, D.K.; Kapoor, M.; Subudhi, B.N.; Thangaraj, V.; Jakhetiya, V.; Bansal, A. Underwater visual surveillance: A comprehensive survey.  Ocean Eng 
+
+. 2024 , 309 , 118367. [ CrossRef ]
+
+32.  Wang, C.; Tian, Y.; Quan, J.; Li, Y.; Yuan, K.; Feng, Z. FishMAE: A Masked Autoencoder based framework for long-term fish re-identification.  Aquac 
+
+. Eng 
+
+. 2026 , 114 , 102746. [ CrossRef ]
+
+33.  Li, Y.; Tan, H.; Deng, Y.; Zhou, D.; Zhu, M. A two-stage 3D multi-fish tracking model using patch-based underwater stereo matching.  Biosyst 
+
+. Eng 
+
+. 2025 , 250 , 144–157. [ CrossRef ]
+
+34.  Esselman, P.C.; Moradi, S.; Geisz, J.; Roussi, C. A transferable approach for quantifying benthic fish sizes and densities in annotated underwater images.  Methods Ecol 
+
+. Evol 
+
+. 2025 , 16 , 145–159. [ CrossRef ]
+
+35.  Wu, Z.; Zheng, X.; Zhu, Y.; Wu, L.; Li, C.; Tu, Q.; Yuan, F. A fish-counting method using fusion of spatial sensing and temporal information.  Remote Sens 
+
+. 2024 , 16 , 4584. [ CrossRef ]
+
+36.  David, V.; Mouget, A.; Thiriet, P.; Minart, C.; Perrot, Y.; Le Goff, L.; Bianchimani, O.; Basthard-Bogain, S.; Estaque, T.; Richaume, J.; et al. Species identification of fish shoals using coupled split-beam and multibeam echosounders and two scuba-diving observational methods.  J
+
+. Mar 
+
+. Syst 
+
+. 2024 , 241 , 103905. [ CrossRef ]
+
+37.  Benoit-Bird, K.J.; Waluk, C.M. Exploring the promise of broadband fisheries echosounders for species discrimination with quantitative assessment of data processing effects.  J
+
+. Acoust 
+
+. Soc 
+
+. Am 
+
+. 2020 , 147 , 411–427. [ CrossRef ] [ PubMed ]
+
+38.  Matley, J.K.; Klinard, N.V.; Jaine, F.R.A.; Lennox, R.J.; Koopman, N.; Reubens, J.T.; Harcourt, R.G.; Cooke, S.J.; Huveneers, C. Long-term effects of tagging fishes with electronic tracking devices.  Fish Fish 
+
+. 2024 , 25 , 1009–1025. [ CrossRef ]
+
+39.  Aymes, J.C.; Rives, J. Detection efficiency of multiplexed Passive Integrated Transponder antennas is influenced by environmental conditions and fish swimming behaviour.  Ecol 
+
+. Freshw 
+
+. Fish  2009 , 18 , 507–513. [ CrossRef ]
+
+40.  Brehmer, P.; Sancho, G.; Trygonis, V.; Itano, D.; Dalen, J.; Fuchs, A.; Faraj, A.; Taquet, M. Towards an autonomous pelagic observatory: Experiences from monitoring fish communities around drifting FADs.  Thalass 
+
+. Int 
+
+. J
+
+. Mar 
+
+. Sci 
+
+. 2019 , 35 , 177–189. [CrossRef ]
+
+41.  Caldwell, Z.R.; Zgliczynski, B.J.; Williams, G.J.; Sandin, S.A. Reef fish survey techniques: Assessing the potential for standardizing methodologies.  PLoS ONE  2016 , 11 , e0153066. [ CrossRef ] [ PubMed ]
+
+42.  Geoffroy, M.; Langbehn, T.; Priou, P.; Varpe, Ø.; Johnsen, G.; Le Bris, A.; Fisher, J.A.D.; Daase, M.; McKee, D.; Cohen, J.; et al. Pelagic organisms avoid white, blue, and red artificial light from scientific instruments.  Sci 
+
+. Rep 
+
+. 2021 , 11 , 14941. [ CrossRef ][PubMed ]
+
+43.  Guan, F.; Zhang, Y.; Xu, Q.; Guo, T. Underwater image enhancement via RGB color-cast correction and Lab space luminance-chrominance enhancement.  J
+
+. Mar 
+
+. Sci 
+
+. Eng 
+
+. 2026 , 14 , 310. [ CrossRef ]
+
+44.  Lai, Y.L.; Ang, T.F.; Bhatti, U.A.; Ku, C.S.; Han, Q.; Por, L.Y. Color correction methods for underwater image enhancement: A systematic literature review.  PLoS ONE  2025 , 20 , e0317306. [ CrossRef ] [ PubMed ]
+
+45.  Li, B.; Chen, Z.; Lu, L.; Qi, P.; Zhang, L.; Ma, Q.; Hu, H.; Zhai, J.; Li, X. Cascaded frameworks in underwater optical image restoration.  Inf 
+
+. Fusion  2025 , 117 , 102809. [ CrossRef ]
+
+46.  Li, Y.; Zhou, D.; Tan, H.; Zhu, M. Underwater near-infrared image reconstruction for nighttime fish hypoxia monitoring.  Comput 
+
+.
+
+Electron 
+
+. Agric 
+
+. 2026 , 240 , 111209. [ CrossRef ]
+
+47.  Wang, Y.; Liu, P.; Wu, T.; Feng, Z.; Liu, Y.; Qian, J. Moderate absorption and low scattering: Near-infrared illumination for clear imaging through highly turbid water.  Laser Photonics Rev 
+
+. 2025 , 19 , 2402067. [ CrossRef ]
+
+48.  Li, D.; Yang, Y.; Zhao, S.; Ding, J. Segmentation of underwater fish in complex aquaculture environments using enhanced soft attention mechanism.  Environ 
+
+. Model 
+
+. Softw 
+
+. 2024 , 181 , 106170. [ CrossRef ]   
+
+> https://doi.org/10.3390/fishes11120710 Fishes 2026 ,11 , 710 25 of 26
+
+49.  Zhang, L.; Qiu, Y.; Fan, J.; Li, S.; Hu, Q.; Xing, B.; Xu, J. Underwater fish detection and counting using image segmentation.  Aquac 
+
+.
+
+Int 
+
+. 2024 , 32 , 4799–4817. [ CrossRef ]
+
+50.  Liu, H.; Ma, X.; Li, H. Deep neural network with local–global context aggregation and self-distillation for fish counting in deep-sea aquaculture.  IEEE Sens 
+
+. J
+
+. 2025 , 25 , 16411–16424. [ CrossRef ]
+
+51.  Ziaei, M.M.; Urban, J.; Cisar, P. Image-based individual fish identification as a substitute for invasive methods: State-of-the-art and research gaps.  Rev 
+
+. Aquac 
+
+. 2025 , 17 , e70078. [ CrossRef ]
+
+52.  Gao, C.; Wu, J.; Yu, H.; Yin, J.; Guo, S. FIRN: A novel fish individual recognition method with accurate detection and attention mechanism.  Electronics  2022 , 11 , 3459. [ CrossRef ]
+
+53.  Liu, L.; Wu, J.; Zheng, T.; Zhao, H.; Kong, H.; Qu, B.; Yu, H. Fish recognition in the underwater environment using an improved ArcFace loss for precision aquaculture.  Fishes  2023 , 8, 591. [ CrossRef ]
+
+54.  Zhang, Q.; Shi, Z.; Sun, N.; Wang, Y.; Zhang, L.; Wang, B.; Xun, X.; Zheng, B.; Zheng, H. FishFaceID: A deep learning-based non-invasive system for aquaculture organism individual identification.  Aquaculture  2025 , 613 , 743375. [ CrossRef ]
+
+55.  Zhao, Y.; Chen, M.; Feng, G.; Zhai, W.; Xiao, P.; Huang, Y. Fine-grained fish individual recognition in underwater environments using global detail enhancement and keypoint region fusion.  Fishes  2025 , 10 , 102. [ CrossRef ]
+
+56.  Li, H.; Ma, X.; Liu, H. Cross-modal feature fusion Mask R-CNN and point cloud normalization segmentation transformation for fish length estimation.  Aquac 
+
+. Int 
+
+. 2024 , 32 , 9201–9224. [ CrossRef ]
+
+57.  Føre, M.; O’bRien, E.M.; Kelasidi, E. Deep learning methods for 3D tracking of fish in challenging underwater conditions for future perception in autonomous underwater vehicles.  Front 
+
+. Robot 
+
+. AI  2025 , 12 , 1628213. [ CrossRef ] [ PubMed ]
+
+58.  Koh, M.E.; Fong, M.W.K.; Ng, E.Y.K. Aqua3DNet: Real-time 3D pose estimation of livestock in aquaculture by monocular machine vision.  Aquac 
+
+. Eng 
+
+. 2023 , 103 , 102367. [ CrossRef ]
+
+59.  Saad, A.; Jakobsen, S.; Bondø, M.; Mulelid, M.; Kelasidi, E. StereoYolo+DeepSORT: A framework to track fish from underwater stereo camera in situ. In  Sixteenth International Conference on Machine Vision 
+
+(ICMV 2023 
+
+) (Proceedings of SPIE 
+
+, Vol 
+
+. 13072 
+
+, Article 1307213 
+
+); Osten, W., Ed.; SPIE: Bellingham, WA, USA, 2024. [ CrossRef ]
+
+60.  Wang, G.; Li, X.; Yu, J.; Xu, W.; Akhter, M.; Ji, S.; Hao, Y.; Li, D. Stereo matching and 3D reconstruction with NeRF supervision for accurate weight estimation in free-swimming fish.  Comput 
+
+. Electron 
+
+. Agric 
+
+. 2024 , 225 , 109255. [ CrossRef ]
+
+61.  Feng, G.; Pan, B.; Chen, M. Non-contact tilapia mass estimation method based on underwater binocular vision.  Appl 
+
+. Sci 
+
+. 2024 ,
+
+14 , 4009. [ CrossRef ]
+
+62.  Gao, Z.; Jiang, W.; Man, X.; Zheng, R.; Ma, X. A method for estimating fish biomass based on underwater binocular vision. In 
+
+2024 36th Chinese Control and Decision Conference 
+
+(CCDC 
+
+); IEEE: New York, NY, USA, 2024; pp. 2656–2660. [ CrossRef ]
+
+63.  Wang, G.; Yu, J.; Liu, S.; Xu, W.; Li, X.; Hao, Y.; Li, D. Automatic fish weight estimation and 3D surface reconstruction with a lightweight instance segmentation model.  Expert Syst 
+
+. Appl 
+
+. 2025 , 288 , 128275. [ CrossRef ]
+
+64.  Wang, J.; Cheng, Z.; Lin, M.; Yang, R.; Huang, Q. FishKP-YOLOv11: An automatic estimation model for fish size and mass in complex underwater environments.  Animals  2025 , 15 , 2862. [ CrossRef ] [ PubMed ]
+
+65.  Zhang, T.; Yang, Y.; Liu, Y.; Liu, C.; Zhao, R.; Li, D.; Shi, C. Fully automatic system for fish biomass estimation based on deep neural network.  Ecol 
+
+. Inform 
+
+. 2024 , 79 , 102399. [ CrossRef ]
+
+66.  Deng, Y.; Tan, H.; Zhou, D.; Li, Y.; Zhu, M. An automatic body length estimating method for Micropterus salmoides using local water surface stereo vision.  Biosyst 
+
+. Eng 
+
+. 2023 , 235 , 166–179. [ CrossRef ]
+
+67.  Gupta, A.; Bringsdal, E.; Knausgård, K.M.; Goodwin, M. Accurate wound and lice detection in atlantic salmon fish using a convolutional neural network.  Fishes  2022 , 7, 345. [ CrossRef ]
+
+68.  Ziaei, M.M.; Orioles, M.; Schmidt, J.G.; Koliada, I.; Urban, J.; Cisar, P. Can non-invasive methods be used for early detection of fish skin pathology? A red mark syndrome study.  Aquac 
+
+. Eng 
+
+. 2026 , 114 , 102708. [ CrossRef ]
+
+69.  Guillard, J.; Brehmer, P.; Colon, M.; Guennégan, Y. Three dimensional characteristics of young–of–year pelagic fish schools in lake. 
+
+Aquat 
+
+. Living Resour 
+
+. 2006 , 19 , 115–122. [ CrossRef ]
+
+70.  Trygonis, V.; Georgakarakos, S.; Dagorn, L.; Brehmer, P. Spatiotemporal distribution of fish schools around drifting fish aggregating devices.  Fish 
+
+. Res 
+
+. 2016 , 177 , 39–49. [ CrossRef ]
+
+71.  Cutter, G.R., Jr.; Manugian, S.C.; Renfree, J.; Smith, J.; Michel, C.; Huff, D.; Sessions, T.S.; Elliot, B.E.; Stierhoff, K.; Mau, S.; et al. Mobile Acoustic Sampling to Map Bathymetry and Quantify the Densities and Distributions of Salmonid Smolt Predators in the San Joaquin River. NOAA Technical Memorandum NMFS-SWFSC-575. 2017. Available online:  https://repository.li -
+
+brary.noaa.gov/view/noaa/14199/noaa_14199_DS1.pdf  (accessed on 23 November 2026). 
+
+72.  Andersen, L.N.; Chu, D.; Handegard, N.O.; Heimvoll, H.; Korneliussen, R.; Macaulay, G.J.; Ona, E.; Patel, R.; Pedersen, G. Quantitative processing of broadband data as implemented in a scientific split-beam echosounder.  Methods Ecol 
+
+. Evol 
+
+. 2024 , 15 ,317–328. [ CrossRef ]
+
+73.  Hazen, E.L.; Horne, J.K. A method for evaluating the effects of biological factors on fish target strength.  ICES J 
+
+. Mar 
+
+. Sci 
+
+. 2003 , 60 ,555–562. [ CrossRef ]   
+
+> https://doi.org/10.3390/fishes11120710 Fishes 2026 ,11 , 710 26 of 26
+
+74.  Dunning, J.; Jansen, T.; Fenwick, A.J.; Fernandes, P.G. A new in-situ method to estimate fish target strength reveals high variability in broadband measurements.  Fish 
+
+. Res 
+
+. 2023 , 261 , 106611. [ CrossRef ]
+
+75.  Heim, K.C.; Withers, J.; Castro-Santos, T. Tagger effects in aquatic telemetry: Short-term and delayed effects of surgery in Atlantic Salmon smolts.  North Am 
+
+. J
+
+. Fish 
+
+. Manag 
+
+. 2023 , 44 , 262–275. [ CrossRef ]
+
+76.  Ebu, I.A.; Nabi, M.M.; Shah, C.; Prior, J.; Grossi, M.D.; Wallace, F.; Rowell, T.; Caillouet, R.; Campbell, M.; Ball, J.E.; et al. FishART: A platform for enhancing underwater fish detection and classification. In  Ocean sensing and monitoring XVII 
+
+(Proceedings of SPIE 
+
+,
+
+Vol 
+
+. 13482 
+
+, Article 134820D 
+
+); Hou, W., Mullen, L.J., Jackson, J., Eds.; SPIE: Bellingham, WA, USA, 2025. [ CrossRef ]
+
+77.  Prior, J.H.; Campbell, M.D.; Dawkins, M.; Mickle, P.F.; Moorhead, R.J.; Alaba, S.Y.; Shah, C.; Salisbury, J.R.; Rademacher, K.R.; Felts, A.P.; et al. Estimating precision and accuracy of automated video post-processing: A step towards implementation of AI/ML for optics-based fish sampling.  Front 
+
+. Mar 
+
+. Sci 
+
+. 2023 , 10 , 1150651. [ CrossRef ]
+
+78.  Romero-Ferrero, F.; Bergomi, M.G.; Hinz, R.C.; Heras, F.J.H.; de Polavieja, G.G. idtracker.ai: Tracking all individuals in small or large collectives of unmarked animals.  Nat 
+
+. Methods  2019 , 16 , 179–182. [ CrossRef ] [ PubMed ]
+
+79.  Joint Committee for Guides in Metrology (JCGM). Evaluation of Measurement Data—Guide to the Expression of Uncertainty in Measurement (JCGM 100:2008). 2008. Available online:  https://www.bipm.org/en/doi/10.59161/JCGM100-2008E  (accessed on 23 November 2026). 
+
+80.  Aeberhard, W.H.; Flemming, J.M.; Nielsen, A. Review of state-space models for fisheries science.  Annu 
+
+. Rev 
+
+. Stat 
+
+. Its Appl 
+
+. 2018 , 5,215–235. [ CrossRef ]
+
+81.  Petitgas, P. Geostatistics in fisheries survey design and stock assessment: Models, variances and applications.  Fish Fish 
+
+. 2001 , 2,231–249. [ CrossRef ]
+
+Disclaimer/Publisher’s Note: The statements, opinions and data contained in all publications are solely those of the individual author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury to people or property resulting from any ideas, methods, instructions or products referred to in the content.

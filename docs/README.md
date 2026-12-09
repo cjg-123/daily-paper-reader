@@ -48,17 +48,17 @@
 <section class="dpr-home-dashboard-card dpr-home-report-card">
   <div class="dpr-home-dashboard-header">
     <div>
-      <span class="dpr-home-dashboard-kicker">2026-11-10 ~ 2026-12-09</span>
+      <span class="dpr-home-dashboard-kicker">2026-12-09</span>
       <h3 class="dpr-home-dashboard-title">今日汇总</h3>
     </div>
-    <strong class="dpr-home-dashboard-count">共 11 篇</strong>
+    <strong class="dpr-home-dashboard-count">共 14 篇</strong>
   </div>
   <dl class="dpr-home-dashboard-stats">
     <div class="dpr-home-dashboard-stat"><dt>累计更新</dt><dd>1 次</dd></div>
     <div class="dpr-home-dashboard-stat"><dt>精读</dt><dd>0</dd></div>
-    <div class="dpr-home-dashboard-stat"><dt>速读</dt><dd>11</dd></div>
+    <div class="dpr-home-dashboard-stat"><dt>速读</dt><dd>14</dd></div>
   </dl>
-  <p class="dpr-home-dashboard-body">最近更新：2026-12-09 02:54:42 UTC<br>状态：成功</p>
+  <p class="dpr-home-dashboard-body">最近更新：2026-12-09 04:20:25 UTC<br>状态：成功</p>
 </section>
 <section class="dpr-home-dashboard-card dpr-home-brief-card">
   <div class="dpr-home-dashboard-header">
@@ -69,7 +69,7 @@
     <strong class="dpr-home-dashboard-count">AI</strong>
   </div>
   <div class="dpr-home-dashboard-body">
-<p>本期速读11篇、精读0篇，重点关注湖泊水位、河湖连通性与鱼类栖息地及水质治理。最值得看两篇9分研究：东洞庭湖水位变化影响湖泊鱼类产卵栖息地适宜性，河流连通性变化也牵动鱼类栖息地适宜性。普通读者可先读这两篇，并留意水质治理不能只减外源，像异龙湖还需重视内源负荷。</p>
+<p>今日速读14篇水环境论文，重点关注大坝下游鱼类群落、农业轮作下的营养盐路径与水库藻毒素预测。最值得看的是向家坝下游水动力对鱼类群落营养动态的调控（8.0分），以及叶绿素a对微囊藻毒素预测偏弱这一提醒。普通读者可优先读前两篇，理解水文过程如何影响水质与生态，再据此关注本地水源监测。</p>
   </div>
 </section>
 <section class="dpr-home-dashboard-card dpr-home-deep-card">
@@ -91,12 +91,12 @@
       <span class="dpr-home-dashboard-kicker">今日累计</span>
       <h3 class="dpr-home-dashboard-title">速读推荐</h3>
     </div>
-    <strong class="dpr-home-dashboard-count">11 篇</strong>
+    <strong class="dpr-home-dashboard-count">14 篇</strong>
   </div>
   <div class="dpr-home-dashboard-body">
-<ul class="dpr-home-dashboard-paper-list"><li><span class="dpr-home-dashboard-paper-title" title="Water level of East Dongting Lake affects the spawning habitat suitability of lacustrine fish">Water level of East Dongting Lake affects the spawning habitat suitability of lacustrine fish</span></li><li><span class="dpr-home-dashboard-paper-title" title="Research Advances in Effects of River Connectivity Variations on Fish Habitat Suitability">Research Advances in Effects of River Connectivity Variations on Fish Habitat Suitability</span></li><li><span class="dpr-home-dashboard-paper-title" title="Why does water quality improvement fail to persist after external nutrient loading reduction? Evidence of internal loading dominance from Yilong Lake">Why does water quality improvement fail to persist after external nutrient loading reduction? Evidence of internal loading dominance from Yilong Lake</span></li></ul>
+<ul class="dpr-home-dashboard-paper-list"><li><span class="dpr-home-dashboard-paper-title" title="Hydrodynamic regulation and trophic dynamics of fish communities downstream of Xiangjiaba Dam, Lower Jinsha River">Hydrodynamic regulation and trophic dynamics of fish communities downstream of Xiangjiaba Dam, Lower Jinsha River</span></li><li><span class="dpr-home-dashboard-paper-title" title="Hydrologic Pathways Control Surface and Groundwater Nutrient Delivery Under Agricultural Fallow and Crop Rotation in the Fuxian Lake Watershed">Hydrologic Pathways Control Surface and Groundwater Nutrient Delivery Under Agricultural Fallow and Crop Rotation in the Fuxian Lake Watershed</span></li><li><span class="dpr-home-dashboard-paper-title" title="Chlorophyll-a Is a Weak Predictor of Microcystin in Three North-Central U.S. Reservoirs (Mississinewa, Salamonie, and Shafer Lakes, Indiana): A 2024 Spatiotemporal Water-Quality Assessment">Chlorophyll-a Is a Weak Predictor of Microcystin in Three North-Central U.S. Reservoirs (Mississinewa, Salamonie, and Shafer Lakes, Indiana): A 2024 Spatiotemporal Water-Quality Assessment</span></li></ul>
   </div>
-  <div class="dpr-home-dashboard-tags"><span class="dpr-home-dashboard-tag">fish-habitat <strong>5</strong></span><span class="dpr-home-dashboard-tag">hydropeaking <strong>3</strong></span><span class="dpr-home-dashboard-tag">reservoir-wq <strong>3</strong></span></div>
+  <div class="dpr-home-dashboard-tags"><span class="dpr-home-dashboard-tag">reservoir-wq <strong>7</strong></span><span class="dpr-home-dashboard-tag">fish-habitat <strong>6</strong></span><span class="dpr-home-dashboard-tag">hydropeaking <strong>1</strong></span></div>
 </section>
 </div>
 

@@ -1,0 +1,3525 @@
+Title: Bioenergetics modeling informs conservation of a ‘ghost fish’ in a hydrodynamically structured tidal ecosystem
+
+URL Source: https://www.int-res.com/articles/esr2026/61/esr01553.pdf
+
+Number of Pages: 22
+
+Markdown Content:
+Endangered Species Research 
+
+Volume 61:esr01553 
+
+Published December 3, 2026 
+
+> https://doi.org/10.3354/esr01553
+> © R.H., S.S., C.E.B., A.P.S. and outside the USA, The U.S. Govern -
+> ment 2026
+> Publisher: Inter-Research · www.int-res.com
+
+# Bioenergetics modeling informs conservation 
+
+# of a ‘ghost fish’ in a hydrodynamically 
+
+# structured tidal ecosystem 
+
+# Matthew J.  Young 1,*, #, Rosemary Hartman 2, #, Brock M. Huntsman 1,
+
+# Steven Sadro 3, Brian Mahardja 4, Christina E. Burdi 2, William E. Smith 5,
+
+# Adrianne P. Smits 3, Matthew L. Nobriga 5
+
+> 1
+
+US Geological Survey, California Water Science Center, Sacramento, CA 95819, USA 
+
+> 2
+
+California Department of Water Resources, West Sacramento, CA 95691, USA 
+
+> 3
+
+Environmental Science and Policy, University of California Davis, Davis, CA 95618, USA 
+
+> 4
+
+US Bureau of Reclamation, Sacramento, CA 95814, USA 
+
+> 5
+
+US Fish and Wildlife Service, Sacramento, CA 95814, USA  
+
+> *
+
+Corresponding author: mjyoung@usgs.gov 
+
+> #
+
+These authors contributed equally to this work 
+
+ABSTRACT: For pelagic fishes, habitat suitability can reflect abiotic conditions (temperature, tur -
+
+bidity, salinity, etc.) and food supply, which are often shaped by hydrodynamic processes. When 
+
+species are rare, it becomes increasingly difficult to assess contemporary habitat use and quantify 
+
+how conservation actions influence habitat suitability. For delta smelt  Hypomesus transpacificus ,
+
+an  endangered  fish endemic to the upper San Francisco Bay and Sacramento–San Joaquin Delta 
+
+estuary (California, USA), this conundrum is pronounced. To better understand drivers of delta 
+
+smelt habitat suitability, we used a bioenergetics model to evaluate spatial and temporal differ -
+
+ences in potential juvenile growth rate in an artificial channel previously identified as an area of 
+
+high delta smelt catch. We identified elevated potential growth rate where tidal hydrodynamics 
+
+create a peak in turbidity and support preferred prey. Potential growth rates in the northern section 
+
+of the channel (characterized by high summer temperatures and minimal tidal exchange with 
+
+downstream regions) and the southern section (characterized by lower prey densities) were lower 
+
+than at the turbidity peak in the middle of the channel. This spatial pattern persisted across both 
+
+hot and cool summers, providing a buffer against interannual temperature variation. In this artifi -
+
+cial channel, management actions that would increase food availability are unlikely to improve 
+
+delta smelt growth in the summer due to thermal constraints. These results highlight the impor -
+
+tance of tidal hydrodynamics in driving local differences in habitat suitability for pelagic fish and 
+
+provide a template for evaluating habitat restoration efficacy when a target species is too rare to 
+
+sample quantitatively. 
+
+KEY WORDS : Hypomesus transpacificus  · Delta smelt · Bioenergetics · Sacramento-San Joaquin 
+
+Delta · Habitat suitability 
+
+1. INTRODUCTION 
+
+In endangered species management, identifying 
+
+areas of high-value habitat is essential to species pro -
+
+tection and recovery and is a central component of 
+
+conservation legislation (e.g. US Endangered Species 
+
+Act of 1973, Pub. L. No. 93-205, 87 Stat. 884, 16 USC 
+
+§§ 1531–1544). For species endemic to narrow geo -
+
+graphic ranges or otherwise limited habitats, protect -
+
+ing remaining habitat may be the difference between 
+
+recovery and extinction. Identifying and restoring 
+
+habitat that can facilitate persistence for these taxa is 
+
+therefore important. However, when species become 
+
+very rare, they become increasingly difficult to direct -
+
+ly observe and monitor ( Martin et al. 2022 ). This com -
+
+plicates efforts to assess the capacity of a habitat to Endang Species Res 61:esr01553, 2026 
+
+support the species of interest, identify the benefit 
+
+that habitat provides, and thus inform habitat-driven 
+
+conservation and management. 
+
+Identifying the most important habitat areas can be 
+
+difficult for rare fish species, since physical catch of 
+
+the target species is often needed to parameterize 
+
+tools used to identify high-value habitat (e.g. species 
+
+distribution models). However, habitat value can be 
+
+inferred if an understanding of diet, physiological tol -
+
+erances, and other habitat affinities exists ( Cianfrani 
+
+et al. 2010 , Bever et al. 2016 ). Bioenergetics models, 
+
+which estimate energy allocation for metabolism, 
+
+growth, and reproduction based on food and environ -
+
+mental conditions, can thus be used to quantify fine-
+
+scale differences in relative habitat suitability ( Arend 
+
+et al. 2011 , Troia & Perkin 2022 , Smith & Nobriga 
+
+2023 ). Bioenergetics models incorporate the physical 
+
+and biological parameters that influence individual 
+
+distribution and growth to provide a quantitative 
+
+description of habitat quality by predicting functional 
+
+responses (e.g. specific growth, consumption) of indi -
+
+viduals. Understanding these functional responses is 
+
+an important step towards assessing season- or life 
+
+stage-specific limiting factors, and thus the potential 
+
+for tangible population benefits. 
+
+The delta smelt  Hypomesus transpacificus , a fish 
+
+species endemic to the San Francisco Bay and 
+
+Sacramento– San Joaquin Delta (Bay-Delta) estuary, 
+
+California (USA), has become an ecological sentinel 
+
+and a controversial symbol. Listed on the International 
+
+Union for Conservation of Nature Red List (Nature -
+
+Serve 2014), the species is ecologically sensitive to 
+
+changes in flow, salinity, and food web dynamics, and 
+
+politically central to debates over how California’s 
+
+water conveyance systems are allocated and managed 
+
+(Moyle et al. 2018 , Scoville 2019 ). Despite its listing as 
+
+a threatened species under both US and California en -
+
+dangered species legislations in 1993, delta smelt 
+
+abundance continued to decline ( Hobbs et al. 2017 ,
+
+Stompe et al. 2023 ), prompting substantive changes in 
+
+water supply operations and placing its habitat needs 
+
+at the center of scientific inquiry, regulatory action, 
+
+and frequent legal intervention ( Moyle et al. 2018 ). 
+
+Releases of tens of thousands of captive-bred individ -
+
+uals starting in 2021 have not alleviated low abun -
+
+dance, which continues to make direct observation 
+
+difficult and complicates assessment of delta smelt re -
+
+sponses to management interventions. In this way, the 
+
+delta smelt has become a ‘ghost fish’ that is studied for 
+
+its importance to management of the estuary mainly 
+
+through its absence. Although observations of these 
+
+‘ghosts’ are rare, evaluating the capacity of contem -
+
+porary Bay-Delta habitats to support delta smelt is not 
+
+only an issue of species conservation, but also a re -
+
+flection of broader challenges in managing estuaries 
+
+for environmental stewardship and human use. 
+
+Due to sustained historical monitoring of the Bay-
+
+Delta, habitat requirements of the delta smelt are 
+
+well-studied ( Sommer & Mejia 2013 , Bever et al. 2016 ,
+
+Hamilton & Murphy 2020 , Polansky et al. 2024 , Tillot -
+
+son et al. 2025 ). In general, delta smelt most 
+
+frequently occupy habitats with cool water tempera -
+
+tures ( <22 °C), low salinity ( <6 PSU), and at least mod -
+
+erate turbidity ( >12 nephelometric turbidity units, 
+
+NTU). Turbidity is related to successful feeding by 
+
+delta smelt and is also believed to reduce predation 
+
+risk ( Ferrari et al. 2014 , Tigan et al. 2020 ). They are 
+
+also found to be in better health in areas with ade -
+
+quate abundance of calanoid copepods – their pri -
+
+mary food source ( Slater & Baxter 2014 , Hamilton & 
+
+Murphy 2020 , Hammock et al. 2022 , Tillotson et al. 
+
+2025 ). Foraging constraints (e.g. turbidity, prey den -
+
+sity, temperature) vary spatially and temporally  (Smith 
+
+& Nobriga 2023 ), and food limitation has been fre -
+
+quently cited as one of the causes of the long-term 
+
+decline of delta smelt ( Sommer et al. 2007 , Hammock 
+
+et al. 2015 , Moyle et al. 2016 , Kimmerer & Rose 2018 ). 
+
+The summer rearing period is thought to be one of the 
+
+primary bottlenecks in the ability of delta smelt to 
+
+complete its life cycle due to a combination of high 
+
+temperatures, low turbidity, and limited food avail -
+
+ability in rearing habitats ( Bennett 2005 , Polansky et 
+
+al. 2021 , Smith & Nobriga 2023 ). 
+
+Most delta smelt are semi-anadromous ( Hobbs et al. 
+
+2019 ), meaning they spawn in freshwater and then 
+
+rear in the estuary’s low-salinity zone (0.5–6 PSU) 
+
+during the summer and fall (June–October;  Moyle et 
+
+al. 2016 , Lewis et al. 2021 ). However, a portion of the 
+
+population has historically resided in freshwater year-
+
+round ( Moyle et al. 2016 , Hobbs et al. 2019 ), particu -
+
+larly in the Sacramento River Deep Water Ship Chan -
+
+nel (SDWSC), a man-made channel of the Sacramento 
+
+River ( Fig. 1 ). From 2001 to 2025, 36 % of all delta 
+
+smelt caught by monitoring surveys between June 
+
+and October in the Bay-Delta were found in the 
+
+SDWSC, where catches approached 75 % or more in 
+
+some years ( Fig. 2A ). These catches reflected rearing 
+
+offspring and not spawning adults because they oc -
+
+curred after the species’ spawning season. In many 
+
+ways, the SDWSC was an unexpected refuge for delta 
+
+smelt, as the channel is frequently disturbed by ship 
+
+traffic and is devoid of the tidal marshes that once 
+
+dominated the estuary ( Cloern et al. 2021 ). Further, 
+
+water temperatures in the SDWSC reach levels 
+
+(>23 °C) in the summer and early fall that may limit 
+
+foraging and growth ( Smith & Nobriga 2023 ). 
+
+> 2Young et al.: Bioenergetics modeling for conservation
+
+However, the SDWSC has some hydrodynamically 
+
+structured attributes that mimic historical conditions 
+
+in the pelagic low-salinity habitats of the estuary. 
+
+Tidal asymmetries and exchange constraints that 
+
+arise from the ratio of the tidal excursion to the chan -
+
+nel length ( Stumpner et al. 2021 ) generate localized 
+
+mixing and retention features. These features organ -
+
+ize spatial gradients that influence key drivers of 
+
+delta smelt foraging and growth, including water tem -
+
+perature, turbidity, and zooplankton prey structure 
+
+(Feyrer et al. 2017 , Young et al. 2021 , Smits et al. 
+
+2023 ). This hydrodynamic context supports a local -
+
+ized turbidity maximum that is elevated relative to 
+
+much of the contemporary Sacramento–San Joaquin 
+
+Delta (Delta;  Feyrer et al. 2017 , Young et al. 2021 ,
+
+Brown et al. 2024 ), and is where most delta smelt 
+
+within the SDWSC have been caught ( Fig. 2B ). In ad -
+
+d ition, the SDWSC thermally stratifies regularly (al -
+
+beit temporarily;  Lenoch et al. 2021 , Mahardja et al. 
+
+2022 ), and it can have zooplankton densities that are 
+
+higher than in other regions ( Smits et al. 2023 ). To -
+
+gether, these features and their heterogeneity within 
+
+the ecosystem reflect the potential for localized or 
+
+ephemeral habitat ‘hot spots’ in which suitable tem -
+
+perature, turbidity, and prey availability overla p —
+
+hot spots that may be obscured or go unaccounted for 
+
+in the application of bioenergetics models at larger 
+
+spatial scales (e.g.  Smith & Nobriga 2023 ). 
+
+The SDWSC, with its hydrodynamically driven tur -
+
+bidity, temperature, and zooplankton gradients, pro -
+
+vides a means to assess not only factors related to 
+
+existing presumed high-quality habitat (e.g. features 
+
+such as turbidity and prey density), but also the 
+
+potential for management actions to improve habitat 
+
+quality. Stimulating lower trophic level productivity 
+
+has been identified as a possible action to alleviate 
+
+food limitation ( California Natural Resources Agency 
+
+2016 ), particularly for juveniles and sub-adults, and           
+
+> 3
+> Fig. 1. (A) Sacramento River Deep Water Ship Channel (SDWSC) water quality and meteorological stations used for analysis.
+> Hydrodynamic exchange (‘Exchange’) as a relative percentage is conceptualized in the color bar (purple = high exchange, yel -
+> low = low exchange). Solid horizontal lines indicate the extent of tidal excursion throughout 1 year, and dashed horizontal lines
+> indicate the 5 th and 95 th percentiles of conceptual constituent gradients as in Stumpner et al. (2021) . Descriptions of all sites can
+> be found in Table 1 . Inset: Location of the SDWSC within the upper San Francisco Bay and Sacramento–San Joaquin Delta
+> estuary and California. (B) Sampling locations for all zooplankton samples used for analysis ( Bashevkin et al. 2023b ). Descrip -
+> tions of zooplankton sources are provided in Section 2.4.1 and Text S. A1 in Supplement A at www.int-res.com/ articles/ suppl/
+> esr01553_supp.pdf . DOP: Directed Outflow Project; UC Davis: University of California, Davis; FMWT: Fall Midwater Trawl
+> Survey; STN: Summer Townet Survey. All basemap layers from deltamapr ( Bashevkin et al. 2024b )Endang Species Res 61:esr01553, 2026
+
+manipulation of local and advected productivity in 
+
+the SDWSC may be possible ( Loken et al. 2022 ). How -
+
+ever, it is unclear if food availability or other habitat 
+
+features (e.g. turbidity, temperature, predation, com -
+
+petition with other pelagic fish) are most limiting to 
+
+delta smelt in the SDWSC during the summer and fall, 
+
+particularly in the context of empirical ( Bashevkin et 
+
+al. 2022b , Mahardja et al. 2025 ) and predicted (Wag -
+
+ner et al . 2011 , Huntsman et al . 2024 ) long-term tem -
+
+perature increases in the Bay-Delta. Due to the sub -
+
+stantial information available on both delta smelt and 
+
+habitat conditions in the SDWSC, it is possible to use 
+
+bioenergetics modeling approaches to quantify hab -
+
+itat suitability and predict functional responses to 
+
+varying prey types and densities. 
+
+A bioenergetics model for delta smelt was first de -
+
+veloped by Rose et al. (2013) as part of an individual-
+
+based life cycle model. Smith & Nobriga (2023) statis -
+
+tically refit the bioenergetics sub-model to delta 
+
+smelt growth with added foraging constraints to de -
+
+velop a comprehensive modeling tool to evaluate for -
+
+aging habitat suitability at a daily time step across 
+
+broad spatial scales. To gain a more detailed under -
+
+standing of the few remaining ‘hot spots’ of delta     
+
+> 4
+> Fig. 2. (A) Percentage of summer and fall delta smelt Hypomesus transpacificus catch in the Sacramento River Deep Water
+> Ship Channel (SDWSC). Data came from an integrated data set of 10 of the largest and longest-running fish monitoring pro -
+> grams in the San Francisco Bay and Sacramento–San Joaquin Delta ( Bashevkin et al. 2024a ). (B) Average catch of delta smelt
+> by 0.05 decimal degree latitude bin from the 3 surveys that sample fish in the ship channel during June–October (Enhanced
+> Delta Smelt Monitoring Program, Fall Midwater Trawl Survey, and Summer Townet Survey; Bashevkin et al. 2024a ). Vertical
+> lines indicate location of stations shown in Fig. 1A Young et al.: Bioenergetics modeling for conservation
+
+smelt abundance in which reintroduction efforts 
+
+could focus, this model was used to assess sub-
+
+regional processes associated with localized habitat 
+
+features of the SDWSC. These local conditions are 
+
+driven by tidal exchange and mixing, but in the 
+
+model, they are represented by combinations of water 
+
+temperature, turbidity, and zooplankton prey den -
+
+sity. Thus, we evaluated how hydrodynamically struc -
+
+tured habitat conditions, expressed through these 
+
+intermediate variables, translate into juvenile delta 
+
+smelt bioenergetic growth potential. Specifically, we 
+
+ex plored 3 hypotheses related to delta smelt biology 
+
+and management in the SDWSC: 
+
+(1) Spatial hypothesis: Vertical and longitudinal 
+
+gradients within the SDWSC in water temperature, 
+
+turbidity, and zooplankton prey density produce spa -
+
+tially structured variation in juvenile delta smelt bio -
+
+energetic growth potential that is not discernable at 
+
+larger spatial scales. 
+
+(2)  Temporal  hypothesis:  The  SDWSC maintains 
+
+suitable combinations of water temperature, turbi -
+
+dity, and prey density across longitudinal gradients to 
+
+support positive juvenile delta smelt growth potential 
+
+across both anomalously warm and cool years. 
+
+(3) Food subsidy hypothesis: The idea that food 
+
+availability limits delta smelt success in the Bay-Delta 
+
+extends to the SDWSC, thus increasing food resources 
+
+(e.g. zooplankton subsidy) will improve growth con -
+
+ditions for delta smelt in the SDWSC. 
+
+By investigating these hypotheses, we provide in -
+
+sight into the relative importance of specific hydro -
+
+dynamically influenced habitat features (i.e. turbidity, 
+
+temperature, prey density) as constraints on delta 
+
+smelt growth, the potential for the SDWSC to sustai -
+
+nably provide habitat for juvenile delta smelt during 
+
+the energetically stressful summer and fall, and the 
+
+role of fine-scale spatial and temporal structure in 
+
+these ecosystem features in driving habitat suitability 
+
+for an endangered, conservation-reliant fish. 
+
+2. METHODS 
+
+2.1. Study area 
+
+The Bay-Delta in California is one of the largest 
+
+estuarine ecosystems on the Pacific Coast of North 
+
+America. The Bay-Delta ecosystem is composed of a 
+
+tidal river estuary formed by the Sacramento and 
+
+San Joaquin Rivers where they meet in an inverted 
+
+inland delta, then flow into the northern reaches of 
+
+San Francisco Bay and ultimately to the Pacific 
+
+Ocean. The Bay-Delta is a critical hub in California’s 
+
+water supply infrastructure and a key habitat for a 
+
+variety of endemic species ( Moyle et al. 2018 ). As 
+
+such, it has been subject to intensive water manage -
+
+ment, including damming of most major rivers 
+
+upstream, reducing peak flood flows, increasing 
+
+summer base flows, and exporting water for human 
+
+use beyond the watershed (Monsen et al . 2007 , Zim -
+
+merman et al . 2018 ). It has also undergone large-
+
+scale landscape modification, with diking and drain -
+
+ing of 98 % of the once-extensive tidal wetlands for 
+
+agriculture (from  ~19 0 000 ha in 1850 to  ~4000 ha in 
+
+2010; Robinson et al . 2014 ). The altered hydrology 
+
+and loss of wetlands contributed to decline of many 
+
+native species and has resulted in a wholesale 
+
+rearrangement of Bay-Delta food webs from pelagic 
+
+to littoral ( Brown et al. 2016a ), as well as a substantial 
+
+decline in turbidity ( Schoellhamer 2011 , Hestir et al. 
+
+2016 , Bever et al. 2018 ). Thus, remaining locales with 
+
+complex pelagic food web structure, elevated pela -
+
+gic prey densities, and elevated turbidities are of 
+
+high conservation interest ( Hobbs et al. 2017 ). 
+
+The upstream, freshwater tidal portion of the Bay-
+
+Delta is a complex landscape with numerous inter -
+
+connected channels. Many of these channels have 
+
+been extensively dredged to allow for large shipping 
+
+traffic, including the SDWSC. The SDWSC is long 
+
+(~42 km), geometrically simple (a central lane  ~11 m 
+
+deep with narrow benches  ~2 m deep), and is only 
+
+connected to other water bodies via the downstream 
+
+end. The upstream end is currently disconnected 
+
+from the Sacramento River by artificial channel gates 
+
+and accumulated sediment. Sample locations for this 
+
+study correspond to United States Coast Guard navi -
+
+gation markers located within the shipping lane 
+
+(channel markers, CMs), and each was selected based 
+
+on the spatial distribution of the underlying physical 
+
+processes that define hydrodynamic exchange in the 
+
+SDWSC (see  Stumpner et al. 2021 ; Fig. 1A ). 
+
+2.2. General approach 
+
+To evaluate each hypothesis, we used a combina -
+
+tion of empirical, modeled, and estimated values of 
+
+input habitat and other environmental data (i.e. water 
+
+temperature, turbidity, prey availability, day length) 
+
+to apply bioenergetics models similar to  Smith & 
+
+Nobriga (2023 ; see Section 2.3). We assessed these 
+
+hypotheses at a range of locations within the SDWSC 
+
+that reflect both known variability in constituent con -
+
+centrations (e.g. turbidity and zooplankton densities 
+
+observed by  Feyrer et al. 2017 ) and known variability 
+
+in hydrodynamic  processes  (Fig. 1 ). For Hypothesis 1 
+
+> 5Endang Species Res 61:esr01553, 2026
+
+(spatial hypothesis), we assessed delta smelt growth 
+
+potential (specific growth rates in gram fish growth 
+
+per gram fish weight per day, g  g–1  d–1 ) at 4 sites 
+
+(CM51, CM66, CM74, CM84;  Fig. 1 ) along the longi -
+
+tudinal axis of the SDWSC and at multiple depths for 
+
+a single summer (2023). For Hypothesis 2 (temporal 
+
+hypothesis), we assessed growth potential of delta 
+
+smelt at 6 stations (CM51, CM54, CM62, CM66, 
+
+CM72, CM84;  Fig. 1 ) using modeled water tempera -
+
+ture data for 30 yr (1995–2024). For Hypothesis 3 
+
+(food subsidy hypothesis), we assessed growth poten -
+
+tial at similar stations and for similar long-term water 
+
+quality records as used for Hypothesis 2 but included 
+
+a range of zooplankton subsidy scenarios. Data inputs 
+
+for each hypothesis are described in Section 2.4. 
+
+2.3. Bioenergetics model 
+
+We used a delta smelt-specific version of the fish 
+
+bioenergetics model (delta smelt bioenergetics model; 
+
+DSBM) originally developed by  Rose et al. (2013)  and 
+
+updated by  Smith & Nobriga (2023)  and an associated 
+
+multi-species functional response equation that dy -
+
+namically varies prey choice based on empirical zoo -
+
+plankton densities. The DSBM is an energy-balance 
+
+equation with the following form: growth rates = con -
+
+sumption rates – (respiration rates + egestion rates + 
+
+excretion rates + specific dynamic action). The model 
+
+of  Rose et al. (2013)  used the ‘Wisconsin model’ frame -
+
+work (Kitchell et al . 1977 ) to develop a fish bioener -
+
+getics model specific to delta smelt, which defines all 
+
+rates in the energy-balance equation as temperature-
+
+and mass-specific functions. We used the updated 
+
+temperature constraints developed by  Smith & No -
+
+briga (2023) , which lowered the temperature at which 
+
+consumption declines to 98% of the maximum on the 
+
+descending limb of the temperature-consumption 
+
+curve ( Rose et al. 2013  threshold: 23 °C,  Smith & No -
+
+briga 2023  threshold: 21.6 °C; see CTM parameter de -
+
+scribed in Table  S. C1 in Supplement C at  www.int-res. 
+
+com/ articles/ suppl/esr01553_supp.pdf ; for all sup -
+
+plements). The DSBM extended the model of  Rose et 
+
+al. (2013)  to include additional foraging constraints 
+
+based on turbidity and day length. Foraging increased 
+
+as turbidity increased from the minimum turbidity 
+
+(5  NTU) to the optimal turbidity range of 35–80 NTU 
+
+(as per  Smith & Nobriga 2023 ) based on studies by  Ha -
+
+senbein et al. (2016)  that demonstrated increased for -
+
+aging with higher turbidities. Very high turbidities 
+
+(>80 NTU) may reduce foraging in delta smelt ( Hasen -
+
+bein et al. 2016 ), but are rare in the system so declines 
+
+in feeding at high turbidity were not included in the 
+
+model. Day length was also added as a foraging con -
+
+straint because delta smelt are thought to forage only 
+
+during daylight hours ( Smith & Nobriga 2023 ). We ad -
+
+justed the DSBM by using 12 prey categories for rea -
+
+sons described in Section 2.4 below. Additional details 
+
+about the DSBM can be found in  Rose et al. (2013) ,
+
+Smith & Nobriga (2023) , and  Supplement C .
+
+2.4. Data inputs 
+
+2.4.1. Vertical and longitudinal variation 
+
+(Hypothesis  1 —  spatial) 
+
+Water temperature data came from sondes deployed 
+
+at multiple depths by the University of California at 
+
+Davis (UC Davis) and US Geological Survey (USGS) in 
+
+2023 at sites CM51, CM66, CM72, and CM84 ( Table  1). 
+
+Water temperature data were accessed via the USGS 
+
+Water Data for the Nation–National Water Informa -
+
+tion System database ( US Geological Survey 2025 ), or 
+
+UC Davis (CM51: USGS station number 11455338, 
+
+CM66: USGS station number 11455136, CM72: USGS 
+
+station number 11455095, and CM84: UC Davis). Data 
+
+are not currently publicly available for CM84 (contact 
+
+Steven Sadro, University of California Davis, for 
+
+further information). For water temperature, we re -
+
+moved data that were of questionable quality based on 
+
+the following criteria: (1) values outside a range of 1– 
+
+40 °C, as they are unrealistic for the system, (2) any day 
+
+missing more than 1 h of data, (3) any day with 18 or 
+
+more repeating values, (4) outliers (defined as values 
+
+outside 3 times above or below the interquartile range) 
+
+based on the seasonally decomposed data set, (5) 
+
+values where there was greater than a 2 °C change in 
+
+temperature within 10–15 min, and (6) values that ex -
+
+ceed 5 times the standard deviation within every 2 
+
+tidal cycles. Approximately 3% of the total values were 
+
+removed due to these criteria, and data were sub -
+
+sequently summarized into daily averages. When 
+
+daily average temperature data were not available, 
+
+missing data were imputed using linear interpolation 
+
+between data from before and after the missing day. 
+
+For sites CM51 and CM66, we reduced the tem -
+
+perature data used for bioenergetics simulations to 
+
+include only surface temperatures (depth = 1.5 m) 
+
+because temperature data were not available for 5 m 
+
+depths for all simulation days and we observed little 
+
+evidence of stratification at these sites when records 
+
+were available ( Fig. 3 ). This is consistent with other 
+
+ob servations of stratification in the Bay-Delta 
+
+(Mahardja et al. 2022 ). For sites CM74 and CM84, we 
+
+used data from 1.5 m depth as representative of sur -
+
+> 6
+
+Young et al.: Bioenergetics modeling for conservation 
+
+face temperatures and from 5 m depth as represen -
+
+tative of bottom temperatures. 
+
+We obtained turbidity data from the same 4 sites 
+
+as  temperature; however, turbidity at depth was not 
+
+recorded at all locations and therefore water column 
+
+turbidity was presumed constant. Turbidity data were 
+
+accessed via the USGS Water Data for the Nation– 
+
+National Water Information System database ( US 
+
+Geological Survey 2025 ), or UC Davis  (CM51, CM66, 
+
+CM72, and CM84 ). We followed similar data quality 
+
+steps as described for temperature where the 
+
+following data were removed: (1) zeros (replaced with 
+
+the minimum non-zero NTU value), (2) any day mis -
+
+sing more than 1 h of data, (3) any day with 18 or more 
+
+7
+
+Fig. 3. (A) Observed daily water temperature in 2023 for 4 stations (CM51, CM66, CM74, and CM84) at 1.5 m depth. The gold ho -
+
+rizontal broken line is the temperature at which the consumption effect declines to 0.98 for the descending limb of the curve  (or 
+
+TM, which is equal to 23°C ), the black horizontal broken line is for the ascending limb (T 0 = 20 °C), and the red horizontal broken 
+
+line is for the temperature at which consumption declines to its lowest level (T L = 27 °C). The T M was taken from  Rose et al. (2013) 
+
+to expand the range of temperatures that could support delta smelt growth in the delta smelt bioenergetics model fit to the Sac -
+
+ramento River Deep Water Ship Channel (SDWSC). (B) Differences in water temperature between depths of 1.5 and 5.0 m. For 
+
+boxplots, the box depicts the median and interquartile range, and the whiskers represent 150% of the interquartile range. 
+
+(C)  Turbidity (NTU) within the SDWSC. Gray rectangles in all panels indicate data that precede the bioenergetics model window 
+
+Table 1. Extent of water quality records used for delta smelt  Hypomesus transpacificus  bioenergetics modeling in the Sacramento 
+
+River Deep Water Ship Channel. Sites HTE (Hastings Tract East) and DIX (Dixon) are the California Irrigation Management 
+
+Information System stations used to access air temperature data for water temperature modeling. Depth of sonde is relative to 
+
+mean water elevation. NA: not applicable; dates are given as yr-mo-d. Hypotheses are defined in Section 1 
+
+Site  Region  Latitude  Longitude  Depth of sonde  Period of record  Hypothesis 
+
+(m) 
+
+CM51 a Lower  38.2373  –121.6739  1 2020-10-21 to 2024-12-31  1, 2, 3 
+
+CM54 a Lower  38.2561  –121.6666  1 2010-04-01 to 2021-04-07  2, 3 
+
+CM62 a Middle  38.3416  –121.6438  1 2014-04-12 to 2024-12-31  2, 3 
+
+CM66 a Middle  38.4048  –121.6160  1.5, 5  2022-8-15 to 2023-7-28  1
+
+38.4044  –121.6145  1 2017-10-18 to 2024-12-31  2, 3 
+
+CM72 a Top  38.47686  –121.5836  1 2018-07-11 to 2024-12-31  2, 3 
+
+CM74 a Top  38.5064  –121.585  1.5, 5  2022-8-15 to 2024-7-28  1
+
+CM84 b Top  38.5593  –121.568  1.5, 5  2022-8-20 to 2024-7-15  1, 2, 3 
+
+HTE c Air  38.2780  –121.7411  NA  2020-01-01 to 2024-12-31  2, 3 
+
+DIX c Air  38.4155  –121.7869  NA  1994-09-20 to 2021-02-23  2, 3 
+
+> a
+
+Data from  US Geological Survey (2025) 
+
+> b
+
+Data available from UC Davis upon request (Steven Sadro) 
+
+> c
+
+Data from  California Department of Water  Resources (2026b) Endang Species Res 61:esr01553, 2026 
+
+repeating values, and (4) outliers based on the sea -
+
+sonally decomposed data set. Approximately 5 % of 
+
+the total values were removed, and turbidity data were 
+
+then averaged for each day; missing daily average 
+
+values were then imputed using linear interpolation 
+
+between data from before and after the missing day. 
+
+Zooplankton data came from 4 sources: California 
+
+Department of Fish and Wildlife (CDFW) Summer 
+
+Townet Survey (STN;  Breining-Aday et al. 2025 ), 
+
+CDFW Fall Midwater Trawl Survey (FMWT;  Brein -
+
+ing-Aday et al. 2025 ), the Directed Outflow Project 
+
+(DOP;  Schultz & Kalmbach 2023 ), and a study by 
+
+researchers at UC Davis ( Smits et al. 2023 ). These 
+
+studies all sampled zooplankton with 150 micron 
+
+nets, and study design varied by survey ( Table 2 ;
+
+Text S. A1 in  Supplement  A). To combine these data 
+
+sets, we used methods piloted by  Bashevkin et al. 
+
+(2022a)  using the R package ‘zooper’ ( Bashevkin et 
+
+al. 2023b ). This package includes functions to stand -
+
+ardize taxonomic data from zooplankton trawls and 
+
+standardize levels of taxonomic resolution. Catch 
+
+per cubic meter was converted to milligrams of car -
+
+bon per unit volume by multiplying by taxon-specific 
+
+carbon weights ( Kayfetz et al. 2020 ). All prey density 
+
+samples were aggregated into 12 taxonomic groups 
+
+that have previously been identified as important to 
+
+delta smelt growth ( Table 2 ; described by  Smith & 
+
+Nobriga 2023 ) with the addition of  Sinocalanus 
+
+doerri , which  Smith & Nobriga (2023)  included in 
+
+‘other calanoids’ but were separated for our analysis 
+
+due to their high abundance in this region and pre -
+
+sumed importance in delta smelt diets in the 
+
+SDWSC. All 4 surveys were used to estimate surface 
+
+abundances, but only the DOP survey was available 
+
+to estimate bottom abundances. 
+
+We assigned each zooplankton sample collected 
+
+be tween 2011 and 2023 to the nearest channel marker 
+
+of interest (sites CM51, CM66, CM74, and CM84 to 
+
+evaluate Hypothesis 1) using a spatial join. We then 
+
+calculated the monthly mean biomass (across all 
+
+available years) of each zooplankton taxon listed in 
+
+Table 2 . This analysis assumes that interannual vari -
+
+ability in zooplankton density and community is min -
+
+imal, which previous studies have shown to be false 
+
+Delta-wide  (Bashevkin et al. 2023a ). However, this ap -
+
+proach was used to isolate the effect of hydrody -
+
+namics on delta smelt habitat quality. Furthermore, 
+
+2023 zooplankton data are not currently available for 
+
+all sites and depths (surface vs. bottom trawls); there -
+
+fore, taking means across years for zooplankton 
+
+records by depth and site was the only method we 
+
+could currently employ to include depth-specific 
+
+zooplankton biomass values. 
+
+We estimated the daylight length for all sites using 
+
+the photoperiod length function (‘daylength’) from 
+
+the ‘chillR’ photoperiod package ( Luedeling et al. 
+
+2024 ) in  R 4.5.2  (R Core Team 2025 ). We estimated day 
+
+length (i.e. daylight hours) for each site based on site 
+
+latitude for each day of the year. We used this same 
+
+day length calculation for all hypotheses. 
+
+2.4.2. Long-term habitat suitability (Hypothesis  2 — 
+
+temporal) and food subsidy (Hypothesis  3 —  food) 
+
+Water quality data inputs used to evaluate Hypo -
+
+theses 2 and 3 came from surface-only data collected 
+
+by long-term water quality sondes maintained by the 
+
+California Department of Water Resources (DWR), 
+
+USGS, or UC Davis and accessed via the California 
+
+Data Exchange Center (CDEC; California Department 
+
+of Water  Resources 2026a ), the USGS Water Data for 
+
+the Nation–National Water Information System data -
+
+base ( US Geological Survey 2025 ), or UC Davis. We 
+
+developed a generalized additive model trained on 
+
+empirical mean daily water temperature, mean daily                                         
+
+> 8
+> Table 2. Summary of surveys from which summer zooplankton community and density data were obtained ( Bashevkin et al. 2023c )
+> Survey Agency Sampling Frequency Number of Period of
+> method stations record
+> Summer Townet California Department Stepped Twice per month, 6 (fixed) 2011–2023
+> Survey (STN) of Fish and Wildlife oblique trawl June–August
+> Fall Midwater California Department Stepped Once per month, 5 (fixed) 2011–2023
+> Trawl (FMWT) of Fish and Wildlife oblique trawl September–December
+> Directed Outflow ICF/US Bureau of Surface and Twice per month (2017), 5–10 2017–2022
+> Project (DOP) Reclamation bottom trawls once per month (2018–2022) (random)
+> UC Davis University of Vertically Once per month 9 (fixed) 2012–2019
+> California Davis integrated tow (year-round) Young et al.: Bioenergetics modeling for conservation
+
+air temperature, and mean daily tidally filtered dis -
+
+charge data to predict daily water temperature for 
+
+an  extended time (1995–2024) for 6 stations found 
+
+throughout the SDWSC ( CM51: USGS station number 
+
+11455338, CM54: USGS station number 11455335, 
+
+CM62: USGS station number 11455142, CM66: USGS 
+
+station number 11455136, CM72: USGS station number 
+
+11455095, and CM84: UC Davis ). Air temperature data 
+
+were obtained from the nearest meteorological mon -
+
+itoring station operated by the California Irrigation 
+
+Management Information System (CIMIS,  California 
+
+Department of Water Resources 2026b ). Tidally fil -
+
+tered discharge was obtained from the USGS monitor -
+
+ing station located in the Sacramento River at Rio Vista 
+
+(USGS station number 11455420). We excluded calen -
+
+dar year 2009 from the long-term analysis due to air 
+
+temperature data quality issues. We fit generalized ad -
+
+ditive models using the ‘bam’ function with the ‘mgcv’ 
+
+package ( Wood 2025 ) in R (R Core  Team 2025 ) using 
+
+default settings for basis functions and smoothing 
+
+parameter estimation. Further details about water 
+
+temperature model development can be found in 
+
+Text  S. B1 in Supplement B. 
+
+Turbidity data came from the same stations used for 
+
+developing the water temperature model, although 
+
+the available period of record was not as long, begin -
+
+ning in 2010. Due to data gaps among sites, difficulty 
+
+developing an adequate predictive model of turbidity, 
+
+and hydrodynamic processes creating a relatively 
+
+consistent longitudinal turbidity pattern throughout 
+
+the SDWSC ( Smits et al. 2023 ), we calculated mean 
+
+daily turbidity for each day of the year within the 
+
+period of record, and these mean turbidity values 
+
+were applied to every year in the historical time series 
+
+(Text S. B2). 
+
+Zooplankton data used to evaluate Hypothesis 2 
+
+were a subset of the data used to evaluate Hypothesis 
+
+1 and only included the bottom trawl data from DOP. 
+
+The same zooplankton data were used as the baseline 
+
+for Hypothesis 3, prior to subsidy scenarios. We only 
+
+used mean monthly zooplankton biomass estimates 
+
+collected by bottom tows because depth was not a 
+
+treatment of interest for Hypotheses 2 and 3, and bot -
+
+tom trawls were consistently found to provide higher 
+
+zooplankton biomass compared to surface trawls 
+
+(with the exception of site CM84,  Fig. 4 ). Given that     
+
+> 9
+> Fig. 4. Prey taxa biomass per unit effort (BPUE) by month, depth (surface vs. bottom), and station along the Sacramento River Deep
+> Water Ship Channel (SDWSC). Values are means over years (2011–2023) by month, station, and taxa. Note differences in scale
+> among sites. Colored taxa ( Pseudodiaptomus juveniles and adults, and Sinocalanus doerr i) are considered the most important
+> delta smelt Hypomesus transpacificus prey items Endang Species Res 61:esr01553, 2026
+
+delta smelt can move freely throughout the water col -
+
+umn and zooplankton exhibit vertical movement, we 
+
+assumed fish had access to the more food-rich envi -
+
+ronments within the water column, as indicated by the 
+
+bottom trawls. 
+
+2.5. Model application 
+
+We used the previously described data inputs (i.e. 
+
+day length, temperature, turbidity, and zooplankton 
+
+prey biomass) to evaluate each hypothesis. Prior to 
+
+fitting the DSBM, we used a delta smelt-specific von 
+
+Bertalanffy (VB) growth model ( Smith & Nobriga 
+
+2023 ) to estimate a starting length (mm) for a delta 
+
+smelt. We used the ‘deltafish’ R package ( Bashevkin 
+
+et al . 2024a ) to estimate a starting size of observed 
+
+delta smelt catch collected by the US Fish and Wild -
+
+life Service Enhanced Delta Smelt Monitoring 
+
+(EDSM) program and the CDFW 20 mm survey 
+
+(Interagency Ecological Program et al. 2024 , United 
+
+States Fish and Wildlife Service et al. 2024 ). We took 
+
+the average length of a delta smelt captured between 
+
+15 May and 15 June every year by both surveys and 
+
+converted these starting lengths to weights (g) with a 
+
+length–weight conversion equation ( Kimmerer et al. 
+
+2005 ). We then used these starting masses to simulate 
+
+growth beginning June 1 in all scenarios and each 
+
+year included in the DSBM. 
+
+We evaluated the impacts of vertical and longitudi -
+
+nal hydrodynamic complexity on delta smelt growth 
+
+potential (Hypothesis 1) by simulating delta smelt 
+
+specific growth rate (g  g–1  d–1 ) using the DSBM fitted 
+
+with water quality and zooplankton biomass data 
+
+described in Section 2.4.1. We performed growth sim -
+
+ulations for each station (CM51, CM66, CM74, and 
+
+CM84) and vertical position (bottom vs. surface) for 
+
+the year 2023. 
+
+We evaluated Hypotheses 2 and 3 by using the 
+
+DSBM to predict delta smelt specific growth rates for 
+
+an expanded number of sites (CM51, CM54, CM62, 
+
+CM66, CM72, and CM84) and an extended time 
+
+period (1995–2024). We used water temperature, tur -
+
+bidity, day length, and zooplankton biomass data 
+
+described in Section 2.4.2 to estimate delta smelt 
+
+specific growth rates each year, for all sites. We 
+
+included a zooplankton biomass subsidy scenario 
+
+(Hypothesis 3) in growth simulations with the DSBM 
+
+by incrementally increasing zooplankton biomass of 
+
+each prey taxon by 5 %, starting with baseline con -
+
+ditions (0 %, Hypothesis 2) and ending with a 500 % 
+
+increase (i.e. 5× baseline conditions). Inter-annual 
+
+variability in zooplankton density can vary by an 
+
+order of magnitude (between 3 and 34 mg m –3 ,
+
+depending on the region of the channel and month of 
+
+the year,  see Fig . S. A1). However, we included a 
+
+500 % subsidy scenario as the upper value for food 
+
+subsidy because this is a significant increase in prey 
+
+availability and producing this level of increased bio -
+
+mass through management actions would require 
+
+substantial effort ( see Text S. A2 in Supplement A ). 
+
+We compared each of our modeled scenarios to 
+
+growth predicted by the delta smelt-specific VB 
+
+growth model ( Smith & Nobriga 2023 ). This model 
+
+estimated growth for the wild delta smelt population 
+
+from historical (1999–2005) length-at-age data, a
+
+time period when delta smelt were more abundant 
+
+and believed to represent the ‘optimal’ growth rates 
+
+for the species. 
+
+3. RESULTS 
+
+3.1. Vertical and longitudinal variation 
+
+(Hypothesis  1 —  spatial) 
+
+Distinct spatiotemporal patterns in water quality pa -
+
+rameters were observed between June and September 
+
+2023 in the SDWSC. Water temperatures within sites 
+
+varied little with depth and were more variable among 
+
+sites ( Fig. 3A ). We found the greatest differences in 
+
+water temperature between depths at the 2 northern-
+
+most sites, where bottom water temperatures in July 
+
+were on average 0.73 and 0.47 °C cooler than surface 
+
+temperatures at Stns CM84 and CM74, respectively 
+
+(Fig. 3B ). We did not have depth-specific turbidity 
+
+measurements, but longitudinal patterns indicated 
+
+that the middle 2 sites had the highest turbidity for the 
+
+majority of 2023 (CM66 and CM74,  Fig. 3C ). 
+
+Zooplankton biomasses were similarly variable by 
+
+longitudinal position and time and were found to vary 
+
+with depth. Total zooplankton biomass was highest at 
+
+the northern-most site (CM84), which was the only 
+
+site where biomass was higher in surface samples than 
+
+bottom trawl samples (Fig. 4). Most of the zoo -
+
+plankton biomass at the northern-most site consisted 
+
+of large cladocerans ( Daphnia  spp.), whereas southern 
+
+sites were dominated by calanoid copepods ( Fig.  4). 
+
+Bottom zooplankton biomass on average increased 
+
+with distance upstream for most months, where total 
+
+biomass per unit effort (BPUE) was lowest at site 
+
+CM51 (range across months = 1.8–12.4 mg C  m–3 )
+
+and highest at site CM84 (range across months = 
+
+20.0–336.7 mg C  m–3 , Fig. 4 ). 
+
+Predicted mass-specific growth rates (g  g–1  d–1 )
+
+from the DSBM indicated that delta smelt growth 
+
+> 10 Young et al.: Bioenergetics modeling for conservation
+
+potential was affected by site and day of year more 
+
+than vertical position within the water column 
+
+(Fig.  5). Predicted delta smelt growth in weight was 
+
+fastest at CM66 (the middle site). The monthly mean 
+
+(minimum, maximum) predicted specific growth 
+
+across all months from June to August at the bottom 
+
+depth was 0.056 g  g–1  d–1  (0.011, 0.117 g  g–1  d–1 ) and 
+
+at the surface was 0.050 g  g–1  d–1  (0.006, 0.109 g  g–1 
+
+d–1) for all month and vertical position comparisons, 
+
+with the exception that predicted specific growth in 
+
+August was higher for site CM51 (0.017 g  g–1  d–1 )
+
+than CM66 (0.011 g  g–1  d–1 ) from surface samples 
+
+(Fig. 5 ). The slowest growing delta smelt predicted 
+
+from the DSBM were from the northern-most site 
+
+(CM84), where weight decreased over the second half 
+
+of the time period modeled ( Fig. 5 ). The monthly 
+
+mean (minimum, maximum) predicted specific 
+
+growth across all months from June to August was 
+
+0.030 g  g–1  d–1  (–0.001, 0.078 g  g–1  d–1 ) at the bottom 
+
+depth and 0.028 g  g–1  d–1  (–0.001, 0.077  g g–1  d–1 ) at 
+
+the surface. These results support the hypothesis that 
+
+vertical and longitudinal gradients in the SDWSC 
+
+contribute to variation in growth potential. 
+
+3.2. Long-term habitat suitability 
+
+Hypothesis  2 —  temporal) 
+
+The model used to predict water temperatures at all 
+
+sites within the SDWSC showed adequate model per -
+
+formance (see Text S. B1, Figs. S. B1 & S. B2) and rec re -
+
+ated historical patterns in water temperature that are 
+
+consistent with those described for observed tem -
+
+peratures used to evaluate Hypothesis 1. Modeled 
+
+historical patterns in water temperature demon -
+
+strated similar longitudinal patterns where water tem -
+
+perature increased with distance from south to north 
+
+along the SDWSC ( Fig. 6 ; Fig.  S. B4 ). Water tempera -
+
+tures were consistently warmest at site CM84 and 
+
+coolest at sites CM51 and CM54 ( Fig. 6 ). Spatial pat -
+
+terns in turbidity averaged across all years of record 
+
+also demonstrated a similar pattern as described for 
+
+data in Hypothesis 1, where turbidity measurements 
+
+were generally lowest at the southernmost (CM51) 
+
+and northernmost (CM84) sites and highest at sites in 
+
+the middle of the SDWSC (CM66, CM62, CM72; 
+
+Fig.  6), although variability at CM84 was high earlier 
+
+in the  season. 
+
+The DSBM simulated from historical 
+
+conditions (Hypothesis 2) predicted 
+
+delta smelt specific growth rates to con -
+
+sistently be highest at site CM66 (inter -
+
+annual mean predicted specific growth 
+
+across June–August = 0.051 g g–1 
+
+d–1), with the slowest-growing fish con -
+
+sistently predicted at CM84 (0.029  g
+
+g–1 d–1 ). Predicted fish size followed 
+
+the same spatial pattern ( Fig.  7). Delta 
+
+smelt growth rates were predicted to be 
+
+slowest during August (61–92 d since 1 
+
+June) at all sites ( Fig.  8), where growth 
+
+rates predicted from the DSBM were 
+
+lower than the optimal growth rates 
+
+predicted from the VB model, which 
+
+represents optimal growth (DSBM 
+
+weight: VB weight  < 1.0). Predicted 
+
+growth rates had the lowest inter-
+
+annual variance at the northern-most 
+
+(CM84) and southern-most (CM51) 
+
+sites (Fig. 8). In the middle of the 
+
+SDWSC, where predicted growth was 
+
+highest, predicted growth was also 
+
+more variable year-to-year ( Fig. 9 ). Pre -
+
+dicted growth appeared to decline at 
+
+intermediate stations (CM62, CM66, 
+
+CM72) in more recent years (since 
+
+~2010), coincident with higher tem -
+
+peratures ( Fig. 9 ). These results support   
+
+> 11
+> Fig. 5. Predicted delta smelt Hypomesus transpacificus size (weight in grams)
+> from the delta smelt bioenergetics model and von Bertalanffy growth equation
+> based on temperature, turbidity, day length, and zooplankton biomass among
+> Sacramento River Deep Water Ship Channel stations (CM51, CM66, CM74,
+> CM84) and depth (bottom vs. surface). Analyses were based on information
+> from 2023, with the exception of zooplankton data, which were averaged ac -
+> ross all years of available data. Note that size was not predicted specific to
+> depth when using the von Bertalanffy growth equation
+
+Endang Species Res 61:esr01553, 2026 
+
+the hypothesis that habitats within the SDWSC sup -
+
+port positive delta smelt growth potential across a 
+
+range of year types, although the effect is more muted 
+
+in warmer years. 
+
+3.3. Food subsidy (Hypothesis  3 —  food) 
+
+Zooplankton subsidy scenarios (Hypothesis 3) had 
+
+positive but weak effects on predicted delta smelt 
+
+12 
+
+Fig. 6. (A) Predicted water temperature and (B) mean turbidity by day of year for each site in the Sacramento River Deep Water 
+
+Ship Channel (SDWSC). Thin lines represent individual years and thick lines represent the mean for each day of year overlaid for 
+
+visualization. Horizontal broken lines in (A) relate to the temperature at which the consumption effect declines to 0.98 for the de -
+
+scending limb of the curve (T M = 23 °C; gold), the ascending limb (T 0 = 20 °C; black), and the temperature at which consumption 
+
+declines to its lowest level (T L = 27 °C; red). The time period used for bioenergetics model inputs is noted, as is the starting point of 
+
+1 June represented in model outputs. Gray rectangles in all panels indicate data that are outside the bioenergetics model window 
+
+Fig. 7. Predicted weight (grams) from the delta smelt bioenergetics model for baseline long-term conditions (no subsidy) for 
+
+each year, station, and month. Colors represent daily water temperature averaged by month and scaled ([observation – mean] 
+
+/ standard deviation).  For boxplots , the box depicts the median and interquartile range, and the whiskers represent 150 % of the 
+
+interquartile range, dots are outliers Young et al.: Bioenergetics modeling for conservation  13 
+
+Fig. 8. Ratio of delta smelt  Hypomesus trans -
+
+pacificus  size (weight) predicted from the 
+
+delta smelt bioenergetics model (DSM 
+
+weight) relative to the predicted size from the 
+
+von Bertalanffy growth model (VB weight) for 
+
+each station. Each line represents a model fit 
+
+to a distinct year. The horizontal black line 
+
+represents the reference where above which 
+
+delta smelt growth was predicted to be higher 
+
+from the delta smelt bioenergetics model 
+
+than the von Bertalanffy model (ratio  > 1) 
+
+Fig. 9. (A) Mean summer predicted growth rate (g  g–1  d–1 ) by year at each channel marker. Lines are generalized additive model 
+
+smooths with  k = 3. (B) Mean daily temperature by year for each month at each channel marker. Lines are generalized additive 
+
+model smooths with  k = 3.  The gold horizontal broken line  is the temperature at which the consumption effect declines to 0.98 
+
+for the descending limb of the curve (T M = 23 °C), the black horizontal broken line is for the ascending limb (T 0 = 20 °C), and the 
+
+red horizontal broken line is for the temperature at which consumption declines to its lowest level (T L = 27 °C). See  Fig. 3  for 
+
+more details. Vertical gray bar represents 2009, which was excluded from long-term analysis (see Section 2) Endang Species Res 61:esr01553, 2026 
+
+growth rates for all scenarios, sites, and months. The 
+
+maximum increase in mean predicted incremental 
+
+growth rate relative to baseline related to doubling 
+
+prey availability ranged from 0.0002 g  g–1  d–1  at 
+
+CM84 (the lowest improvement) to 0.0009 g  g–1  d–1  at 
+
+CM54 (the highest improvement). Increasing the sub -
+
+sidy to 500 % did result in further increased growth, 
+
+although the growth increases were small (CM54: 
+
+0.0016 g  g–1  d–1 , CM84: 0.0004 g  g–1  d–1 ; Fig. 10 ). 
+
+Subsidy scenarios demonstrated slightly greater 
+
+growth benefits for delta smelt at southern sites 
+
+(CM51, CM54) compared to northern sites (CM72, 
+
+CM84,  Fig. 10 ). These results suggest that increased 
+
+food resources may improve growth conditions for 
+
+delta smelt in the SDWSC, although the impact is 
+
+small relative to other habitat features (i.e. turbidity 
+
+and temperature). 
+
+4. DISCUSSION 
+
+4.1. Overview 
+
+Conservation strategies for species experiencing 
+
+declines often rely on abundance thresholds to guide 
+
+recovery targets, and abundance is therefore a pre -
+
+ferred metric to evaluate success of individual conser -
+
+vation actions. However, for difficult to detect species 
+
+like delta smelt, abundance metrics are less infor -
+
+mative for conservation decision-making ( Mitchell et 
+
+al. 2026 ). By applying a bioenergetics model in a 
+
+hydrodynamically driven spatial context, we provide 
+
+insights into relative habitat suitability for delta smelt 
+
+growth, findings which can contribute to a framework 
+
+to inform decisions about the likelihood of persis -
+
+tence of this rare species. We found the predicted 
+
+growth for delta smelt within the 
+
+SDWSC was highly dependent on dif -
+
+ferences in habitat quality driven by 
+
+key physical and ecological aspects of 
+
+the ecosystem that are emergent out -
+
+comes of how tidal flows propagate in 
+
+the study area, with support for all 3 
+
+hypotheses. Driven by a hydrodynamic 
+
+gradient (tidal mixing of the water vol -
+
+ume in the SDWSC), a relatively re -
+
+stricted region had the highest capac -
+
+ity to support delta smelt growth by 
+
+maintaining a localized turbidity maxi -
+
+mum at suitable temperatures and prey 
+
+densities. The combination of turbi -
+
+dity, variable temperature, and ade -
+
+quate (sometimes even elevated) prey 
+
+densities results in a highly complex 
+
+pelagic environment that can plausibly 
+
+support delta smelt growth through a 
+
+limiting period of their life history (i.e. 
+
+summer and associated high tempera -
+
+tures) across large differences in an -
+
+nual meteorological conditions. These 
+
+results illustrate mechanisms underly -
+
+ing historical trends in this species’ 
+
+distribution and inform potential prior -
+
+ities for conservation actions. 
+
+4.2. Hydrodynamics set turbidity and 
+
+temperature template for delta smelt 
+
+In our study, differences in local-
+
+scale hydrodynamically influenced  fea -
+
+tures resulted in varying habitat suit -    
+
+> 14
+> Fig. 10. Predicted incremental growth rate (g d–1 )from the delta smelt bioener -
+> getics model for baseline long-term conditions (0 %) and 2 zooplankton subsidy
+> scenarios (100 and 500 % increase) for each year, station, and month. For box -
+> plots , the box depicts the median and interquartile range, and the whiskers
+> represent 150 % of the interquartile range, dots are outliers Young et al.: Bioenergetics modeling for conservation
+
+ability along the length of the SDWSC. The hydro -
+
+dynamics of the SDWSC are fundamentally driven by 
+
+the ratio of tidal excursion to channel length ( Stump -
+
+ner et al. 2021 ). Where tidal excursion is shorter than 
+
+the channel length, channels can develop localized 
+
+mixing zones reminiscent of salinity-driven dynamics 
+
+common to most estuaries with significant freshwater 
+
+inputs (also known as ‘estuarine turbidity maxima’; 
+
+Festa & Hansen 1978 , Schoellhamer 2000 ). Tidal mix -
+
+ing in the SDWSC delivers cooler water from the Sac -
+
+ramento River from the south end of the channel 
+
+twice per day and creates conditions that aggregate 
+
+suspended sediment and planktonic organisms in a 
+
+mixing zone near CM62–CM72 ( Fig. 1 ). This mixing 
+
+zone has higher turbidity, higher fish and inverte -
+
+brate biomass, and a lack of water column stratifica -
+
+tion, providing higher-quality habitat for delta smelt 
+
+(Feyrer et al. 2017 , Smits et al. 2023 ), and is where the 
+
+majority of delta smelt are caught (Fig. 2). The 
+
+SDWSC mixing zone represents a ‘Goldilocks habitat 
+
+effect’ (i.e. it has habitat that is ‘just right’;  Katz et 
+
+al.  2012 ) for delta smelt in which several important 
+
+habitat attributes are better aligned in the mixing 
+
+zone than they are in adjacent reaches of the channel. 
+
+Low growth rates were predicted in northern reaches, 
+
+as reduced tidal circulation resulted in greater strati -
+
+fication of the water column, higher surface tempera -
+
+tures, and lower turbidity, while the prey community 
+
+was dominated by Cladocera that are often too large 
+
+for juvenile delta smelt to effectively capture (Slater 
+
+et al . 2019 ). Low growth rates were also predicted 
+
+south of the turbidity maximum zone, where turbi -
+
+dity  and zooplankton densities were lower. The low 
+
+growth on either end of the SDWSC mixing zone rep -
+
+resents the breakdown of the ‘Goldilocks habitat 
+
+effect’. 
+
+Water temperature is a key determinant of habitat 
+
+suitability in the SDWSC, and its variability is gov -
+
+erned by the combined influence of atmospheric heat 
+
+fluxes (e.g. including air temperature), tidal ex -
+
+change with adjacent water bodies, and transient ver -
+
+tical stratification ( Vroom et al. 2017 , Lenoch et al. 
+
+2021 ). The northern extent of the SDWSC (i.e. CM84) 
+
+is generally the warmest due to minimal exchange 
+
+with the cooler Sacramento River and longer res -
+
+idence times, and warm temperatures are a major 
+
+constraint on habitat suitability there. Our results 
+
+suggest this would remain true even with increased 
+
+prey density, reflecting the fundamental physiologi -
+
+cal constraint of temperature. Temperatures at CM84 
+
+regularly exceed thresholds identified as causing 
+
+high mortality for delta smelt (25 °C;  Swanson et al. 
+
+2000 , Brown et al. 2016b , Davis et al. 2024 ), which, in 
+
+our model, is captured by an increasing inability of 
+
+delta smelt to grow as temperatures approach this 
+
+threshold ( Smith & Nobriga 2023 ). Even when not 
+
+pushed to the point of mortality, temperatures above 
+
+22 °C have been shown elsewhere to have non-lethal 
+
+negative effects on delta smelt, including increased 
+
+stress responses ( Komoroske et al. 2015 , 2021 ), lower 
+
+empirical growth rates (Lewis et al. 2021 ), and 
+
+changes to anti-predator behavior ( Davis et al. 2019 ). 
+
+When temperatures do not cause excessive stress, 
+
+other aspects of habitat, such as turbidity and prey 
+
+density, become more important. Elevated turbidity 
+
+in the middle of the SDWSC can affect delta smelt for -
+
+aging success, as feeding rates are higher at interme -
+
+diate turbidities ( Hasenbein et al. 2016 ). Turbidity is 
+
+also an important component of predator–prey dyna -
+
+mics faced by fish foraging in pelagic habitats ( Pangle 
+
+et al. 2012 , Ferrari et al. 2014 , Pasparakis et al. 2023 ). 
+
+In contrast to the predominantly large cladocerans in 
+
+the northern end of the SDWSC, the middle portion of 
+
+the SDWSC (CM62–CM74,  Fig. 5 ) had the highest 
+
+density of the smaller calanoid copepods important 
+
+for juvenile smelt diets (Slater et al . 2019 ). Not only 
+
+does the localized turbidity maximum near CM66 im -
+
+pact foraging success and reduce predation risk, it co-
+
+occurs with high prey densities and suitable tempera -
+
+tures, a combination resulting in the highest modeled 
+
+delta smelt growth rates in the SDWSC. Notably, the 
+
+turbidity maximum also supports elevated densities 
+
+of  other pelagic species, including Siberian prawn 
+
+Palaemon modestus  and threadfin shad  Dorosoma 
+
+petenense , suggesting the benefits extend to a broader 
+
+assemblage of species ( Feyrer et al. 2017 ). 
+
+The role of vertical habitat heterogeneity in driving 
+
+variation in predicted delta smelt growth was far out -
+
+weighed by longitudinal heterogeneity (differences 
+
+across sites), despite somewhat higher prey densities 
+
+toward the bottom of the water column, as well as 
+
+evidence of temperature stratification at northern 
+
+sites. Higher growth rates predicted for bottom 
+
+depths were generally insufficient to qualitatively 
+
+change habitat quality; predicted growth was still 
+
+lower than reference growth for both depths, particu -
+
+larly after mid-July as temperatures approached or 
+
+exceeded 23 °C. Thus, although predicted growth was 
+
+higher at the bottom, the benefits of stratification 
+
+hypothesized by  Mahardja et al. (2022)  may not be 
+
+sufficient to increase survival in the SDWSC. Instead, 
+
+we hypothesize that the ‘Goldilocks’ zone is where 
+
+suitability in temperature, turbidity, and prey density 
+
+overlaps, and that this overlap drove, and may con -
+
+tinue to drive, persistent use of the SDWSC by delta 
+
+smelt. 
+
+> 15 Endang Species Res 61:esr01553, 2026
+
+Although we emphasize hydrodynamics because 
+
+they impose a strong longitudinal template on ex -
+
+change, mixing, and retention in the SDWSC, meteo -
+
+rology, water supply, and biological interactions also 
+
+shape the habitat variables used in our bioenergetics 
+
+model. Water temperature reflects atmospheric heat 
+
+flux and wind-driven mixing in addition to tidal ex -
+
+change and residence time. Turbidity reflects conver -
+
+gent transport and retention but also sediment supply 
+
+and resuspension, including episodic riverine inputs 
+
+and local bed and margin resuspension. Zooplankton 
+
+density and composition likely reflect physical aggre -
+
+gation and advection as well as temperature-depen -
+
+dent production, phenology, and top-down control by 
+
+pelagic consumers. Thus, while hydrodynamics set 
+
+the template for spatial and temporal variability, there 
+
+are numerous avenues through which key drivers of 
+
+delta smelt bioenergetics may vary independently of 
+
+tidal forcing. 
+
+4.3. Conservation management applications 
+
+Delta smelt have undergone a decades-long decline 
+
+and are now detected only sporadically, often at den -
+
+sities below the detection limits of traditional mon -
+
+itoring programs (US Fish and Wildlife Service et al .
+
+2024 ). Despite extensive management interventions, 
+
+including freshwater flow manipulations, seasonal 
+
+reductions in water diversion, habitat restoration, and 
+
+hatchery supplementation, the species shows no 
+
+signs of demographic recovery ( Hobbs et al. 2017 ). 
+
+Extreme population declines make direct ecological 
+
+study of species difficult in the wild ( MacKenzie et al. 
+
+2005 , Allen & McMullin 2019 ), creating uncertainty 
+
+about the current status of the species and how to 
+
+define and measure conservation success. Many tools 
+
+used to measure success require direct observational 
+
+data and can be difficult to apply to rare species 
+
+(Stratmann et al. 2016 , Allen & McMullin 2019 , Jeliaz -
+
+kov et al. 2022 ). Bioenergetics models, which only 
+
+require an understanding of a species’ physiology and 
+
+environmental measurements, are one way to forecast 
+
+potential impacts of intended improvements to rare 
+
+species habitat. Similar bioenergetics models have 
+
+been used to identify quantity of foraging habitat 
+
+needed for waterfowl in order to meet population 
+
+recovery goals ( Dybala et al. 2017 ), identify impacts 
+
+of climate change on fish species around the globe 
+
+(Hartman & Jensen 2017 , Rose et al. 2024 ), and 
+
+develop spatially explicit indications of habitat suit -
+
+ability ( Arend et al. 2011 , Troia & Perkin 2022 , this 
+
+study). This detailed understanding can directly 
+
+guide future recovery efforts for delta smelt in several 
+
+ways, specifically by (1) identification of release loca -
+
+tions for captive-reared fish, (2) evaluation of habitat 
+
+restoration efforts, (3) evaluation of actions designed 
+
+to increase food supply, and (4) prediction of habitat 
+
+suitability in a changing climate. 
+
+Due to population declines, supplementation of 
+
+wild fish with individuals from a captive refugial pop -
+
+ulation has begun, with initial experimental releases 
+
+beginning in 2021, and over 30 0 000 captive-reared 
+
+delta smelt released in the first 4 yr ( SacPAS 2026 , La -
+
+Cava et al. 2024 ). Based on our results, the SDWSC 
+
+may be one of the most suitable places to release cap -
+
+tive-reared fish, if they can be released as close as pos -
+
+sible to the turbidity maximum, because this habitat 
+
+hot spot is fairly stable regardless of changes to fresh -
+
+water inflow and temperature regime ( Fig. 9 ). Other 
+
+habitat hot spots that have not yet been described may 
+
+also exist across the Bay-Delta, and our approach 
+
+could be expanded to identify these hot spots without 
+
+increasing fish sampling. However, it is unknown 
+
+whether hatchery-bred fish will respond to environ -
+
+mental conditions in the same way as the wild fish 
+
+upon which we parameterized this model. For exam -
+
+ple, hatchery-reared salmon have significantly differ -
+
+ent prey consumption rates ( Moss et al. 2009 ), physio -
+
+logical responses to stress ( Bordeleau et al. 2018 ), and 
+
+migration timing ( Hayes et al. 2013 ) compared to their 
+
+wild counterparts. While there are fewer data on dif -
+
+ferences between wild and hatchery-reared delta 
+
+smelt, hatchery-reared delta smelt have different mat -
+
+uration timing ( LaCava et al. 2023 ) and have a higher 
+
+thermal tolerance when compared to their wild coun -
+
+terparts ( Davis et al. 2024 ), so they may not be as tem -
+
+perature-limited as our model suggests. 
+
+Several tidal wetland restoration projects have been 
+
+constructed or are currently (as of 2026) in planning 
+
+phases near the SDWSC with the goal of improving 
+
+habitat for delta smelt ( Hartman et al. 2024 ). These 
+
+projects are designed to provide both physical habitat 
+
+for various native fishes and food subsidies to sur -
+
+rounding open water areas more typically occupied 
+
+by delta smelt. There are robust monitoring programs 
+
+in place evaluating the water quality, zooplankton, 
+
+and fish communities at these restoration sites. Bio -
+
+energetics models could be applied to these data to 
+
+evaluate the capacity of restoration to provide an 
+
+increase in growth of delta smelt and other fish. Pre -
+
+vious analyses of prey subsidies from tidal wetland 
+
+restoration concluded that effects would not extend 
+
+far beyond the entrance to the wetland ( Herbold et al. 
+
+2014 ), but this might be ameliorated if subsidies were 
+
+either structured around areas where food, rather 
+
+> 16 Young et al.: Bioenergetics modeling for conservation
+
+than temperature or other factors, are limiting growth 
+
+rates. Similarly, other habitat manipulations have 
+
+been considered, including augmenting the SDWSC 
+
+(Loken et al. 2022 ) or other pelagic habitats (Frant -
+
+zich et al . 2021 ) with nutrients or algal biomass to 
+
+facilitate zooplankton responses. Seasonally man -
+
+aged wetlands or floodplain habitats have also been 
+
+identified as sources of zooplankton subsidies, but 
+
+several hundred acres of managed wetlands would be 
+
+required to significantly increase the concentration 
+
+of zooplankton in the SDWSC ( Sturrock et al. 2022 ,
+
+Phillips et al. 2024 , 2026 ). 
+
+However, we found that simulated zooplankton en -
+
+hancement yielded minimal additional growth, sug -
+
+gesting that prey is not a dominant constraint on delta 
+
+smelt growth in the SDWSC. Effectively, prey subsidy 
+
+in the SDWSC expands the suitability zone but does 
+
+not change the fundamental constraints of tempera -
+
+ture and turbidity in the summer. Therefore, prey sub -
+
+sidy may only be an effective strategy in certain re -
+
+gions at certain times, such as in downstream habitats 
+
+where temperature is less limiting ( Smith & Nobriga 
+
+2023 ), or in combination with management actions 
+
+that also reduce water temperature. For example, 
+
+water from the cooler Sacramento River could be 
+
+routed into the northern end of the SDWSC by repair -
+
+ing and operating the upstream channel gates or in -
+
+stallation of other infrastructure (although there may 
+
+be unintended hydrodynamic consequences of such 
+
+actions). 
+
+Our analysis indicates that the turbidity maximum 
+
+of the SDWSC does have some capacity to buffer 
+
+against high temperatures from year to year and has 
+
+historically been a suitable growth environment for 
+
+delta smelt. However, this analysis is retrospective, 
+
+and climate change predictions indicate that water 
+
+temperatures may rise above the lethal limit for delta 
+
+smelt over 50 d per year by 2100 (Brown et al . 2013 ). 
+
+One upper end estimate indicates that August air 
+
+temperatures may increase by as much as 1 °C by 2050 
+
+(Huntsman et al . 2024 ), with implications for water 
+
+temperature in the SDWSC. The SDWSC is relatively 
+
+resilient to the warmest years in the recent record, but 
+
+application of climate change predictions to our 
+
+understanding of habitat suitability will likely be 
+
+important to predict whether this habitat hot spot per -
+
+sists into the future. Similarly, multiple studies have 
+
+documented long-term decreases in pelagic produc -
+
+tivity and turbidity in the broader Bay-Delta estuary 
+
+(Schoellhamer 2011 , Hammock et al. 2019 , Cloern et 
+
+al. 2021 ), and it is unclear what this implies for local -
+
+ized habitat hot spots. There was no long-term mon -
+
+itoring in the SDWSC before 2002, when delta smelt 
+
+were first discovered in the region ( Sommer et al. 
+
+2011 ), so we have no long-term record of how turbi -
+
+dity or zooplankton may have changed through time. 
+
+For successful application of our findings to manage -
+
+ment of delta smelt habitat, continued monitoring 
+
+and modeling are necessary to evaluate whether the 
+
+habitat benefits of the SDWSC (or similar habitats) 
+
+continue to persist, or if the SDWSC will likely be 
+
+affected by future changes to productivity, turbidity, 
+
+and temperature. 
+
+4.4. Habitat is more complex than 
+
+water quality and food 
+
+There is more to delta smelt habitat suitability in the 
+
+SDWSC than the 3 covariates highlighted in the bio -
+
+energetics model, including competition with other 
+
+pelagic fish, hybridization concerns, predation pres -
+
+sures, contaminant exposure, and aquatic vegetation. 
+
+Other pelagic fish (e.g. Mississippi silversides  Menidia 
+
+audens , threadfin shad, wakasagi  Hypomesus nippo -
+
+nensis ) and invertebrates (mostly Siberian prawns) 
+
+also occur in high abundances in the SDWSC ( Feyrer 
+
+et al. 2017 , Davis et al. 2022 ). They feed on many of the 
+
+same prey items as delta smelt, and may prey on delta 
+
+smelt larvae ( Schreier et al. 2016 ). Delta smelt can also 
+
+hybridize with the congeneric wakasagi ( Fisch et al. 
+
+2014 ), so occupying a region with high numbers of wa -
+
+kasagi may have detrimental impacts on reproductive 
+
+success. Striped bass  Morone saxatilis  and other non-
+
+native predatory fish (such as white catfish  Ameiurus 
+
+catus  and largemouth bass  Micropterus nigricans ) also 
+
+occur in the SDWSC, and may prey on delta smelt at 
+
+all life stages ( Grossman 2016 , Nobriga & Smith 2020 ,
+
+Brandl et al. 2021 ). A variety of contaminants are found 
+
+in the water, sediment, and zooplankton ( La et al. 
+
+2024 ), which could have sub-lethal effects, but the 
+
+degree to which this limits delta smelt growth and sur -
+
+vival is unknown. We also did not include any quanti -
+
+fication of littoral habitat, particularly submerged 
+
+aquatic vegetation, which can harbor invasive piscivo -
+
+rous fish (Conrad et al . 2016 , Hestir et al. 2016 ). 
+
+Furthermore, the findings of this study are limited 
+
+to evaluating habitat suitability for juvenile delta 
+
+smelt during summer, and there are uncertainties 
+
+about the role of the SDWSC in supporting both 
+
+individual persistence across life stages and demon -
+
+strating population-level benefits. Despite these cav -
+
+eats, our findings are consistent with our under -
+
+standing of delta smelt habitat preferences ( Nobriga 
+
+et al. 2008 , Feyrer et al. 2011 , Sommer & Mejia 2013 ), 
+
+population structure ( Hobbs et al. 2019 , Lewis et al. 
+
+> 17 Endang Species Res 61:esr01553, 2026
+
+2021 ), and recent sightings ( Fig. 2 ).  Smith & Nobriga 
+
+(2023)  predicted that delta smelt growth in the 
+
+northern part of the Delta would be comparatively 
+
+low due to the combination of warm water and 
+
+low  turbidity ( Fig. 11A ), but the current study pro -
+
+vides important local-scale nuance to their results 
+
+(Fig.  11B ). During years where the 2 studies have 
+
+concurrent predicted growth (2016–2020), the 
+
+SDWSC encompasses habitats that support growth 
+
+as high (CM66) and as low (CM84) as anywhere in 
+
+the upper estuary. Given that summer habitat suit -
+
+ability is considered a survival bottleneck for delta 
+
+smelt ( Bennett 2005 , Polansky et al. 2024 ), our find -
+
+ings indicate that understanding the factors influenc -
+
+ing individual persistence can be an important step 
+
+in inferring population-level benefits. 
+
+4.5. Conclusion 
+
+Conservation management for species with criti -
+
+cally low abundance benefits from approaches that 
+
+complement traditional population-based recovery 
+
+metrics. The bioenergetics framework applied here 
+
+for delta smelt effectively identified spatial hetero -
+
+geneity in habitat suitability (particularly water tem -
+
+perature, turbidity, and prey density) and demon -
+
+strates the deep understanding of delta smelt biology 
+
+and estuarine ecology that has accumulated over the 
+
+past 2 decades. While not a replacement for abun -
+
+dance metrics, assessments of habitat suitability 
+
+such as this provide a valuable framework for man -
+
+agement decision-making, especially in novel eco -
+
+systems or ecosystems under rapid environmental            
+
+> 18
+> Fig. 11. (A) Heatmaps depicting the ratio of predicted delta smelt Hypomesus transpacificus weight from the delta smelt bio -
+> energetics model (DSBM ) to the predicted weight from the von Bertalanffy growth model (VB) for multiple regions in the upper
+> San Francisco Bay and Sacramento–San Joaquin Delta estuary. Data from Smith & Nobriga (2023) . Regions on the y-axis repre -
+> sent locales within the San Francisco Bay–Delta ordered from upstream (top) to downstream (bottom) and are described by
+> Smith & Nobriga (2023) . (B) Heatmaps depicting the ratio of predicted delta smelt weight from the DSBM to the predicted
+> weight from the von Bertalanffy growth model (VB weight) for stations in the Sacramento River Deep Water Ship Channel
+> (SDWSC). Included years represent relatively wet years (2017 and 2019), relatively dry years (2020), and below-normal flow
+> years (2016 and 2018). Predicted SDWSC ratios from Smith & Nobriga (2023) are noted in bold and are included as the top row
+> in both panels for illustrative purposes
+
+Young et al.: Bioenergetics modeling for conservation 
+
+change, where historical baselines may no longer be 
+
+attainable, the mechanisms underlying persistence 
+
+are poorly understood, and organismal responses are 
+
+difficult to measure. In the Sacramento–San Joaquin 
+
+Delta, combining an understanding of existing hab -
+
+itat heterogeneity stemming from tidal hydrody -
+
+namics with marsh restoration, habitat augmenta -
+
+tion, and hatchery release activities may provide a 
+
+recipe for the persistence of an endemic species 
+
+throughout the Delta. 
+
+Acknowledgements . This project was supported by the Cali -
+
+fornia Department of Water Resources. Contributions by 
+
+S.S. and A.P.S. were supported by R21AC10519-00 from the 
+
+US Bureau of Reclamation. We thank staff from many 
+
+agencies for collection and curation of continuous and long-
+
+term data sets, including the US Geological Survey Califor -
+
+nia Water Science Center, the California Department of 
+
+Water Resources, US Fish and Wildlife Service, and the Cal -
+
+ifornia Department of Fish and Wildlife. We thank Michael 
+
+D. Porter, P. Stumpner, C. Ruhl, K. Hartman, and E. Jachens 
+
+for thoughtful discussion and feedback, as well as Andrew 
+
+Spanjer for helpful critique. Two anonymous reviewers 
+
+greatly improved the clarity of the paper. The views ex -
+
+pressed in this article are those of the authors and do not 
+
+necessarily represent the views of the US Fish and Wildlife 
+
+Service or Bureau of Reclamation. This journal article has 
+
+been peer reviewed and approved for publication consistent 
+
+with US Geological Survey Fundamental Science Practices 
+
+(https://pubs.usgs.gov/circ/1367/ ). Any use of trade, firm, 
+
+or product names is for descriptive purposes only and does 
+
+not imply endorsement by the US Government. 
+
+LITERATURE CITED 
+
+Allen  JL , McMullin  RT  (2019 ) Modeling algorithm influence 
+
+on the success of predicting new populations of rare spe -
+
+cies: ground-truthing models for the pale-belly frost 
+
+lichen ( Physconia subpallida ) in Ontario.  Biodivers Con -
+
+serv  28 : 1853 –1862 
+
+Arend  KK , Beletsky  D, DePinto  JV , Ludsin  SA  and others 
+
+(2011 ) Seasonal and interannual effects of hypoxia on fish 
+
+habitat quality in central Lake Erie.  Freshw Biol  56 :
+
+366 –383 
+
+Bashevkin  SM , Hartman  R, Thomas  M, Barros  A and others 
+
+(2022a ) Five decades (1972–2020) of zooplankton mon -
+
+itoring in the upper San Francisco Estuary.  PLOS ONE 
+
+17 : e0265402 
+
+Bashevkin  SM , Mahardja  B, Brown  LR  (2022b ) Warming in 
+
+the upper San Francisco Estuary: patterns of water tem -
+
+perature change from five decades of data.  Limnol 
+
+Oceanogr  67 :1065 –1080 
+
+Bashevkin  SM , Burdi  CE , Hartman  R, Barros  A (2023a ) Long-
+
+term trends in seasonality and abundance of three key 
+
+zooplankters in the upper San Francisco Estuary.  San 
+
+Franc Estuary Watershed Sci  21 : 1 
+
+Bashevkin  SM , Hartman  R, Thomas  M, Barros  A and others 
+
+(2023b ) zooper v.2.5.0. Interagency Ecological Program. 
+
+https: // github.com/InteragencyEcological Program/ 
+
+zooper 
+
+Bashevkin  SM , Hartman  R, Thomas  M, Barros  A and others 
+
+(2023c ) Interagency Ecological Program: zooplankton 
+
+abundance in the Upper San Francisco Estuary from 
+
+1972– 2021, an integration of 7 long-term monitoring 
+
+programs, ver 4.  Environmental Data Initiative . https:// 
+
+doi.org/10.6073/pasta/8b646dfbeb625e308212a39f1e46 
+
+f69b ( accessed 7 Feb 2026 )
+
+Bashevkin  SM , Nguyen  TX , Tham  EJ , Gaeta  JW , Mitchell  L,
+
+Khanna  S (2024a ) Fish abundance in the San Francisco 
+
+Estuary (1959–2024), an integration of 10 monitoring sur -
+
+veys.  Ver 2. Environmental Data Initiative. https:// doi. 
+
+org/ 10.6073/pasta/a29a6e674b0f8797e13fbc4b08b 92e5b 
+
+Bashevkin  SM , Barros  A, Hartman  R (2024b ) deltamapr: A 
+
+data package for spatial data relevant to the upper San 
+
+Francisco Estuary (Version 1.0.1).  https: // git hub. com/ 
+
+InteragencyEcologicalProgram/deltamapr 
+
+Bennett  WA  (2005 ) Critical assessment of the delta smelt 
+
+population of the San Francisco Estuary, California.  San 
+
+Franc Estuary Watershed Sci  3:1
+
+Bever  AJ , MacWilliams  ML , Herbold  B, Brown  LR , Feyrer  FV 
+
+(2016 ) Linking hydrodynamic complexity to delta smelt 
+
+(Hypomesus transpacificus ) distribution in the San Fran -
+
+cisco Estuary, USA.  San Franc Estuary Watershed Sci  14 :3 
+
+Bever  AJ , MacWilliams  ML , Fullerton  DK  (2018 ) Influence of 
+
+an observed decadal decline in wind speed on turbidity in 
+
+the San Francisco estuary.  Estuar Coasts  41 :1943 –1967 
+
+Bordeleau  X, Hatcher  BG , Denny  S, Fast  MD , Whoriskey 
+
+FG , Patterson  DA , Crossin  GT  (2018 ) Consequences of 
+
+captive breeding: fitness implications for wild-origin, 
+
+hatchery-spawned Atlantic salmon kelts upon their 
+
+return to the wild.  Biol Conserv  225 :144 –153 
+
+Brandl  S, Schreier  B, Conrad  JL , May  B, Baerwald  M (2021 )
+
+Enumerating predation on Chinook salmon, delta smelt 
+
+and other San Francisco Estuary fishes using genetics. 
+
+N Am J Fish Manage  41 :1053 –1065 
+
+Breining-Aday  SM , Slater  SB , Burdi  CE  (2025 ) Interagency 
+
+Ecological Program: zooplankton and water quality data 
+
+in the San Francisco Estuary collected by the Summer 
+
+Townet and Fall Midwater Trawl monitoring programs, 
+
+ver 4. Environmental Data Initiative 
+
+Brown LR, Bennett WA, Wagner RW, Morgan-King T and 
+
+others (2013) Implications for future survival of delta smelt 
+
+from four climate change scenarios for the Sacramento– 
+
+San Joaquin Delta, California. Estuar Coasts 36: 754–774 
+
+Brown  LR , Kimmerer  W, Conrad  JL , Lesmeister  S,
+
+Mueller–Solger  A (2016a ) Food webs of the Delta, Sui -
+
+sun Bay, and Suisun Marsh: an update on current under -
+
+standing and possibilities for management.  San Franc 
+
+Estuary Watershed Sci  14 : 4 
+
+Brown  LR , Komoroske  LM , Wagner  RW , Morgan-King  T,
+
+May  JT , Connon  RE , Fangue  NA  (2016b ) Coupled down -
+
+scaled climate models and ecophysiological metrics fore -
+
+cast habitat compression for an endangered estuarine 
+
+fish.  PLOS ONE  11 :e0146724 
+
+Brown  LR , Ayers  DE , Bergamaschi  BA , Burau  JR  and others 
+
+(2024 ) Physics to fis h —  understanding the factors that 
+
+create and sustain native fish habitat in the San Francisco 
+
+Estuary. US Geological Survey Open-File Report 
+
+2023–1087. USGS, Reston, VA 
+
+California Department of Water Resources  (2026a ) Califor -
+
+nia Data Exchange Center (CDEC).  https: //cdec. water. 
+
+ca.gov/  (accessed 4 May 2025) 
+
+California Department of Water Resources  (2026b ) Califor -
+
+nia Irrigation Management Information System (CIMIS). 
+
+https: //cimis.water.ca.gov/  (accessed 4 May 2025) 
+
+19 Endang Species Res 61:esr01553, 2026 
+
+California Natural Resources Agency  (2016 ) Delta smelt 
+
+resiliency strategy. California Natural Resources Agency. 
+
+https:// cawaterlibrary.net/document/delta-smelt-
+
+resiliency-strategy/ 
+
+Cianfrani  C, Le Lay  G, Hirzel  AH , Loy  A (2010 ) Do habitat 
+
+suitability models reliably predict the recovery areas of 
+
+threatened species?  J Appl Ecol  47 :421 –430 
+
+Cloern  JE , Safran  SM , Smith Vaughn  L, Robinson  A and 
+
+others  (2021 ) On the human appropriation of wetland pri -
+
+mary production.  Sci Total Environ  785 : 147097 
+
+Conrad JL, Bibian AJ, Weinersmith KL, De Carion D and 
+
+others (2016) Novel species interactions in a highly mod -
+
+ified estuary: association of largemouth bass with Brazilian 
+
+waterweed  Egeria densa . Trans Am Fish Soc 145: 249–263 
+
+Davis  BE , Hansen  MJ , Cocherell  DE , Nguyen  TX  and others 
+
+(2019 ) Consequences of temperature and temperature 
+
+variability on swimming activity, group structure, and 
+
+predation of endangered delta smelt.  Freshw Biol  64 :
+
+2156 –2175 
+
+Davis  BE , Adams  JB , Lewis  LS , Hobbs  JA  and others  (2022 )
+
+Wakasagi in the San Francisco Bay–Delta watershed: 
+
+comparative trends in distribution and life-history traits 
+
+with native delta smelt.  San Franc Estuary Watershed Sci 
+
+20 : 2 
+
+Davis  BE , Hammock  BG , Kwan  N, Pien  C and others  (2024 )
+
+Insights from a year of field deployments inform the 
+
+conservation of an endangered estuarine fish.  Conserv 
+
+Physiol  12 : coae088 
+
+Dybala  KE , Reiter  ME , Hickey  CM , Shuford  WD , Strum  KM ,
+
+Yarris  GS  (2017 ) A bioenergetics approach to setting con -
+
+servation objectives for non-breeding shorebirds in Cali -
+
+fornia’s Central Valley.  San Franc Estuary Watershed Sci 
+
+15 : 2 
+
+Ferrari  MCO , Ranaker  L, Weinersmith  KL , Young  MJ , Sih  A,
+
+Conrad  JL  (2014 ) Effects of turbidity and an invasive 
+
+waterweed on predation by introduced largemouth bass. 
+
+Environ Biol Fishes  97 :79 –90 
+
+Festa  JF , Hansen  DV  (1978 ) Turbidity maxima in partially 
+
+mixed estuaries: a two-dimensional numerical model. 
+
+Estuar Coast Mar Sci  7: 347 –359 
+
+Feyrer  F, Newman  K, Nobriga  M, Sommer  T (2011 ) Model -
+
+ing the effects of future outflow on the abiotic habitat of 
+
+an imperiled estuarine fish.  Estuar Coasts  34 :120 –128 
+
+Feyrer  F, Slater  SB , Portz  DE , Odom  D, Morgan-King  T,
+
+Brown  LR  (2017 ) Pelagic nekton abundance and distribu -
+
+tion in the northern Sacramento–San Joaquin Delta, Cal -
+
+ifornia.  Trans Am Fish Soc  146 : 128 –135 
+
+Fisch  KM , Mahardja  B, Burton  RS , May  B (2014 ) Hybridiza -
+
+tion between delta smelt and two other species within the 
+
+family Osmeridae in the San Francisco Bay-Delta.  Conserv 
+
+Genet  15 :489 –494 
+
+Frantzich J, Davis BE, MacWilliams M, Bever A, Sommer T 
+
+(2021) Use of a managed flow pulse as food web support  for 
+
+estuarine habitat. San Franc Estuary Watershed Sci  19:3 
+
+Grossman  GD  (2016 ) Predation on fishes in the Sacra -
+
+mento–San Joaquin Delta: current knowledge and future 
+
+directions.  San Franc Estuary Watershed Sci  14 : 8 
+
+Hamilton  SA , Murphy  DD  (2020 ) Use of affinity analysis to 
+
+guide habitat restoration and enhancement for the imper -
+
+iled delta smelt.  Endang Species Res  43 :103 –120 
+
+Hammock  BG , Hobbs  JA , Slater  SB , Acuña  S, Teh  SJ  (2015 )
+
+Contaminant and food limitation stress in an endangered 
+
+estuarine fish.  Sci Total Environ  532 : 316 –326 
+
+Hammock  BG , Moose  SP , Solis  SS , Goharian  E, Teh  SJ  (2019 )
+
+Hydrodynamic modeling coupled with long-term field 
+
+data provide evidence for suppression of phytoplankton 
+
+by invasive clams and freshwater exports in the San Fran -
+
+cisco Estuary.  Environ Manage  63 :703 –717 
+
+Hammock  BG , Hartman  R, Dahlgren  RA , Johnston  C and 
+
+others  (2022 ) Patterns and predictors of condition indices 
+
+in a critically endangered fish.  Hydrobiologia  849 :
+
+675 –695 
+
+Hartman  KJ , Jensen  OP  (2017 ) Anticipating climate change 
+
+impacts on Mongolian salmonids: bioenergetics models 
+
+for lenok and Baikal grayling.  Ecol Freshw Fish  26 :
+
+383 –396 
+
+Hartman  R, Young  MJ , Sherman  S, Ayers  D and others 
+
+(2024 ) Management of tidal wetland restoration and fish 
+
+in the Upper San Francisco Estuary: Where are we now 
+
+and how do we move forward? A summary of the 2023 
+
+Wetland Science Symposium. San Franc Estuary Water -
+
+shed Sci 22: 3 
+
+Hasenbein  M, Fangue  NA , Geist  J, Komoroske  LM , Truong 
+
+J, McPherson  R, Connon  RE  (2016 ) Assessments at mul -
+
+tiple levels of biological organization allow for an 
+
+integrative determination of physiological tolerances to 
+
+turbidity in an endangered fish species.  Conserv Physiol 
+
+4:cow004 
+
+Hayes  MC , Reisenbichler  RR , Rubin  SP , Drake  DC , Stenberg 
+
+KD , Young  SF  (2013 ) Effectiveness of an integrated 
+
+hatchery program: Can genetic-based performance dif -
+
+ferences between hatchery and wild Chinook salmon be 
+
+avoided?  Can J Fish Aquat Sci  70 :147 –158 
+
+Herbold  B, Baltz  DM , Brown  L, Grossinger  R and others 
+
+(2014 ) The role of tidal marsh restoration in fish manage -
+
+ment in the San Francisco Estuary.  San Franc Estuary 
+
+Watershed Sci  12 : 1 
+
+Hestir  EL , Schoellhamer  DH , Greenberg  J, Morgan-King  T,
+
+Ustin  SL  (2016 ) The effect of submerged aquatic vegeta -
+
+tion expansion on a declining turbidity trend in the 
+
+Sacramento–San Joaquin River Delta.  Estuar Coasts  39 :
+
+1100 –1112 
+
+Hobbs  J, Moyle  PB , Fangue  N, Connon  RE  (2017 ) Is extinc -
+
+tion inevitable for delta smelt and longfin smelt? An 
+
+opinion and recommendations for recovery.  San Franc 
+
+Estuary Watershed Sci  15 : 2 
+
+Hobbs  JA , Lewis  LS , Willmes  M, Denney  C, Bush  E (2019 )
+
+Complex life histories discovered in a critically endan -
+
+gered fish.  Sci Rep  9:16772 
+
+Huntsman B, Brown LR, Wulff M, Knowles N, Wagner RW, 
+
+Feyrer F (2024) Climate change scenarios for air and 
+
+water temperatures in the Upper San Francisco Estuary: 
+
+implications for thermal regimes and delta smelt. San 
+
+Franc Estuary Watershed Sci 22:2 
+
+Interagency Ecological Program (IEP),  Brennan C, Mora V, 
+
+Oceguera Zavala J, Jimenez JA  (2024 ) Interagency Ecologi -
+
+cal Program San Francisco Estuary 20-mm Survey 1995– 
+
+2024  ver 5. Environmental Data Initiative. https:// doi. org/ 
+
+10.6073/pasta/7b4dd8c7a63cf1b1ba345ad4b8f2f 6f0 
+
+Jeliazkov  A, Gavish  Y, Marsh  CJ , Geschke  J and others 
+
+(2022 ) Sampling and modelling rare species: conceptual 
+
+guidelines for the neglected majority.  Glob Change Biol 
+
+28 : 3754 –3777 
+
+Katz  GL , Denslow  MW , Stromberg  JC  (2012 ) The Goldilocks 
+
+effect: intermittent streams sustain more plant species 
+
+than those with perennial or ephemeral flow.  Freshw Biol 
+
+57 : 467 –480 
+
+Kayfetz  K, Bashevkin  SM , Thomas  M, Hartman  R and others 
+
+(2020 ) Zooplankton Integrated Dataset Metadata Report. 
+
+IEP Tech Rep 93. California Department of Water Resources. 
+
+20 Young et al.: Bioenergetics modeling for conservation 
+
+https://deltacouncil. ca. gov/ pdf/science-program/ 2020-11-
+
+09-iep-93-zoo plankton-integrated-dataset-metadata.pdf 
+
+Kimmerer  WJ , Rose  KA  (2018 ) Individual-based modeling of 
+
+delta smelt population dynamics in the Upper San Fran -
+
+cisco Estuary III. Effects of entrainment mortality and 
+
+changes in prey.  Trans Am Fish Soc  147 : 223 –243 
+
+Kimmerer  W, Avent  SR , Bollens  SM , Feyrer  F and others 
+
+(2005 ) Variability in length–weight relationships used to 
+
+estimate biomass of estuarine fishes from survey data. 
+
+Trans Am Fish Soc  134 : 481 –495 
+
+Kitchell JF, Stewart DJ, Weininger D (1977) Applications of 
+
+a bioenergetics model to yellow perch ( Perca flavescens )
+
+and walleye ( Stizostedion vitreum vitreum ). J Fish Board 
+
+Can 34:1922–1935 
+
+Komoroske  LM , Connon  RE , Jeffries  KM , Fangue  NA  (2015 )
+
+Linking transcriptional responses to organismal toler -
+
+ance reveals mechanisms of thermal sensitivity in a meso -
+
+thermal endangered fish. Mol Ecol 24: 4960–4981 
+
+Komoroske  LM , Jeffries  KM , Whitehead  A, Roach  JL  and 
+
+others  (2021 ) Transcriptional flexibility during thermal 
+
+challenge corresponds with expanded thermal tolerance in 
+
+an invasive compared to native fish.  Evol Appl  14 :931 –949 
+
+La  CGB , Huff Hartz  KE , Arkles  M, Grim  ME , Acuña  S, Sadro 
+
+S, Lydy  MJ  (2024 ) A baseline assessment of contamina -
+
+tion in the Sacramento deep water ship channel.  Environ 
+
+Pollut  360 : 124606 
+
+LaCava  MEF , Griffiths  JS , Ellison  L, Carson  EW , Hung  TC ,
+
+Finger  AJ  (2023 ) Loss of plasticity in maturation timing 
+
+after ten years of captive spawning in a delta smelt con -
+
+servation hatchery.  Evol Appl  16 :1845 –1857 
+
+LaCava  MEF , Donohue  IM , Badger  ME , Hung  TC  and others 
+
+(2024 ) Assessing captive spawning strategies for supple -
+
+mentation production of delta smelt.  Trans Am Fish Soc 
+
+153 : 129 –138 
+
+Lenoch  LK , Stumpner  PR , Burau  JR , Loken  LC , Sadro  S
+
+(2021 ) Dispersion and stratification dynamics in the 
+
+Upper Sacramento River Deep Water Ship Channel.  San 
+
+Franc Estuary Watershed Sci  19 : 5 
+
+Lewis  LS , Denney  C, Willmes  M, Xieu  W and others  (2021 )
+
+Otolith-based approaches indicate strong effects of envi -
+
+ronmental variation on growth of a Critically Endangered 
+
+estuarine fish.  Mar Ecol Prog Ser  676 : 37 –56 
+
+Loken  LC , Sadro  S, Lenoch  LEK , Stumpner  PR , Dahlgren  RA ,
+
+Burau  JR , Van Nieuwenhuyse  EE  (2022 ) Whole-ecosys -
+
+tem experiment illustrates short timescale hydrody -
+
+namic, light, and nutrient control of primary production 
+
+in a terminal slough. Estuar Coasts 45: 2428–2449 
+
+Luedeling  E, Caspersen  L, Fernandez  E (2024 ) chillR: statis -
+
+tical methods for phenology analysis in temperate fruit 
+
+trees. R package version 0.76. Comprehensive R Archive 
+
+Network 
+
+MacKenzie  DI , Nichols  JD , Sutton  N, Kawanishi  K, Bailey  LL 
+
+(2005 ) Improving inferences in population studies of rare 
+
+species that are detected imperfectly.  Ecology  86 :
+
+1101 –1113 
+
+Mahardja  B, Bashevkin  SM , Pien  C, Nelson  M, Davis  BE ,
+
+Hartman  R (2022 ) Escape from the heat: thermal stratifi -
+
+cation in a well-mixed estuary and implications for fish 
+
+species facing a changing climate. Hydrobiologia 849: 
+
+2895–2918 
+
+Mahardja  B, Bashevkin  SM , Pien  C, Khanna  S, Pearson  D,
+
+Davis  B, Basu  R (2025 ) Heatwaves and rising tempera -
+
+tures in the Upper San Francisco Estuary: trends and 
+
+effects on ecosystems and humans.  San Franc Estuary 
+
+Watershed Sci  23 : 4 
+
+Martin  ME , Delheimer  MS , Moriarty  KM , Early  DA  and 
+
+others  (2022 ) Conservation of rare and cryptic species: 
+
+challenges of uncertainty and opportunities for progress. 
+
+Conserv Sci Pract  4:e12809 
+
+Mitchell  L, Polansky  L, Newman  KB  (2026 ) Stopping rule 
+
+sampling to monitor and protect endangered species. 
+
+J Agric Biol Environ Stat 31: 198–216 
+
+Monsen NE, Cloern JE, Burau JR (2007) Effects of flow 
+
+diversions on water and habitat quality: examples from 
+
+California's highly manipulated Sacramento–San Joa -
+
+quin Delta. San Franc Estuary Watershed Sci 5:3 
+
+Moss  JH , Beauchamp  DA , Cross  AD , Farley  EV  and others 
+
+(2009 ) Bioenergetic model estimates of interannual and 
+
+spatial patterns in consumption demand and growth 
+
+potential of juvenile pink salmon ( Oncorhynchus gor -
+
+buscha ) in the Gulf of Alaska.  Deep Sea Res II  56 :
+
+2553 –2559 
+
+Moyle  PB , Brown  LR , Durand  JR , Hobbs  JA  (2016 ) Delta 
+
+smelt: life history and decline of a once-abundant species 
+
+in the San Francisco Estuary.  San Franc Estuary Water -
+
+shed Sci  14 : 6 
+
+Moyle  PB , Hobbs  JA , Durand  JR  (2018 ) Delta smelt and 
+
+water politics in California.  Fisheries  43 :42 –50 
+
+NatureServe (2014) Delta smelt  Hypomesus transpacificus 
+
+(errata version published in 2020). The IUCN Red List of 
+
+Threatened Species 2014: e.T10722A174778740. https:// 
+
+dx. doi.org/10.2305/IUCN.UK.2014-3.RLTS.T10722A 174 
+
+778740.en 
+
+Nobriga  ML , Smith  WE  (2020 ) Did a shifting ecological base -
+
+line mask the predatory effect of striped bass on delta 
+
+smelt?  San Franc Estuary Watershed Sci  18 : 1 
+
+Nobriga  ML , Sommer  TR , Feyrer  F, Fleming  K (2008 ) Long-
+
+term trends in summertime habitat suitability for delta 
+
+smelt (Hypomesus transpacificus ).  San Franc Estuary 
+
+Watershed Sci  6: 1 
+
+Pangle  KL , Malinich  TD , Bunnell  DB , DeVries  DR , Ludsin  SA 
+
+(2012 ) Context-dependent planktivory: interacting ef -
+
+fects of turbidity and predation risk on adaptive foraging. 
+
+Ecosphere  3:114 
+
+Pasparakis  C, Lohroff  T, Biefel  F, Cocherell  DE  and others 
+
+(2023 ) Effects of turbidity, temperature and predation 
+
+cue on the stress response of juvenile delta smelt.  Con -
+
+serv Physiol  11 : coad036 
+
+Phillips  KA , Tung  AM , McConnell  RM , O’Rear  TA , Rejmán -
+
+ková  E, Lawler  SP , Durand  JR  (2024 ) Forbs from seasonal 
+
+managed wetlands boost plankton production more than 
+
+emergent graminoids by supplying novel labile detritus. 
+
+Freshw Biol  69 :1686 –1701 
+
+Phillips  KA , Tung  AM , Platzer  E, O’Rear  TA , Lawler  SP ,
+
+Durand  JR  (2026 ) Pulsed zooplankton production in sea -
+
+sonally managed wetlands could supplement food avail -
+
+ability for a threatened fishery in the San Francisco Estu -
+
+ary.  Estuar Coasts  49 :69 
+
+Polansky  L, Newman  KB , Mitchell  L (2021 ) Improving infer -
+
+ence for nonlinear state-space models of animal popula -
+
+tion dynamics given biased sequential life stage data. 
+
+Biometrics  77 : 352 –361 
+
+Polansky  L, Mitchell  L, Nobriga  ML  (2024 ) Identifying 
+
+minimum freshwater habitat conditions for an endan -
+
+gered fish using life cycle analysis.  Conserv Sci Pract  6:
+
+e13124 
+
+R Core Team  (2025 ) R: a language and environment for statis -
+
+tical computing. R Foundation for Statistical Computing, 
+
+Vienna 
+
+Robinson A, Safran S, Beagle J, Grossinger R, Grenier L, 
+
+21 Endang Species Res 61:esr01553, 2026 
+
+Askevold R (2014) A delta transformed: ecological func -
+
+tions, spatial metrics, and landscape change in the Sacra -
+
+mento-San Joaquin Delta. San Francisco Estuary Insti -
+
+tute-Aquatic Science Cente, Richmond, CA 
+
+Rose  KA , Kimmerer  WJ , Edwards  KP , Bennett  WA  (2013 )
+
+Individual-based modeling of delta smelt population 
+
+dynamics in the Upper San Francisco Estuary: I. Model 
+
+description and baseline results.  Trans Am Fish Soc  142 :
+
+1238 –1259 
+
+Rose KA, Holsman K, Nye JA, Markowitz EH and others 
+
+(2024 ) Advancing bioenergetics-based modeling to 
+
+improve climate change projections of marine ecosys -
+
+tems.  Mar Ecol Prog Ser  732 : 193 –221 
+
+SacPAS  (2026 ) Delta smelt releases. Central Valley prediction 
+
+and assessment of salmon and other fishes.  https:// www. 
+
+cbr.washington.edu/sacramento/data/smelt_ releases. 
+
+html  (accessed 2 May 2026) 
+
+Schoellhamer  D (2000 ) Influence of salinity, bottom topo -
+
+graphy, and tides on locations of estuarine turbidity 
+
+maxima in northern San Francisco Bay.  Proc Mar Sci  3:
+
+343 –357 
+
+Schoellhamer  DH  (2011 ) Sudden clearing of estuarine waters 
+
+upon crossing the threshold from transport to supply reg -
+
+ulation of sediment transport as an erodible sediment 
+
+pool is depleted: San Francisco Bay, 1999.  Estuar Coasts 
+
+34 :885 –899 
+
+Schreier  BM , Baerwald  MR , Conrad  JL , Schumer  G, May  B
+
+(2016 ) Examination of predation on early life stage delta 
+
+smelt in the San Francisco Estuary using DNA diet analy -
+
+sis.  Trans Am Fish Soc  145 : 723 –733 
+
+Schultz  AA , Kalmbach  AJ  (2023 ) Directed Outflow Project 
+
+Lower Trophic Study ver 4. Environmental Data Initiative. 
+
+https://doi:10.6073/pasta/86a01140eb3bb756ee9f7f8dab 
+
+8aefc4 
+
+Scoville  C (2019 ) Hydraulic society and a ‘stupid little fish’: 
+
+toward a historical ontology of endangerment.  Theory 
+
+Soc  48 :1–37 
+
+Slater  SB , Baxter  RD  (2014 ) Diet, prey selection and body 
+
+condition of age-0 delta smelt,  Hypomesus transpacificus ,
+
+in the upper San Francisco Estuary.  San Franc Estuary 
+
+Watershed Sci  12: 1 
+
+Slater SB, Schultz A, Hammock BG, Hennessy A, Burdi C 
+
+(2019) Patterns of zooplankton consumption by juve -
+
+nile  and adult delta smelt ( Hypomesus transpacificus ). 
+
+Directed Outflow Project Tech Rep 1:9–54 
+
+Smith  WE , Nobriga  ML  (2023 ) A bioenergetics-based index 
+
+of habitat suitability: spatial dynamics of foraging con -
+
+straints and food limitation for a rare estuarine fish.  Trans 
+
+Am Fish Soc  152 : 650–671 
+
+Smits  AP , Loken  LC , Van Nieuwenhuyse  EE , Young  MJ  and 
+
+others  (2023 ) Hydrodynamics structure plankton com -
+
+munities and interactions in a freshwater tidal estuary. 
+
+Ecol Monogr  93 :e1567 
+
+Sommer  T, Mejia  F (2013 ) A place to call home: a synthesis of 
+
+delta smelt habitat in the upper San Francisco Estuary. 
+
+San Franc Estuary Watershed Sci  11 : 4 
+
+Sommer  T, Armor  C, Baxter  R, Breuer  R and others  (2007 )
+
+The collapse of pelagic fishes in the upper San Francisco 
+
+Estuary.  Fisheries (Bethesda, Md)  32 : 270 –277 
+
+Sommer  T, Mejia  FH , Nobriga  ML , Feyrer  F, Grimaldo  L (2011 )
+
+The spawning migration of delta smelt in the upper San 
+
+Francisco Estuary. San Franc Estuary Watershed Sci 9:2 
+
+Stompe  DK , Moyle  PB , Oken  KL , Hobbs  JA , Durand  JR  (2023 )
+
+A spatiotemporal history of key pelagic fish species in the 
+
+San Francisco Estuary, CA.  Estuar Coasts  46 :1067 –1082 
+
+Stratmann  TSM , Barrett  K, Floyd  TM  (2016 ) Locating suit -
+
+able habitat for a rare species: evaluation of a species dis -
+
+tribution model for bog turtles ( Glyptemys muhlenbergii )
+
+in the southeastern United States.  Herpetol Conserv Biol 
+
+11 : 199 –213 
+
+Stumpner  PR , Burau  JR , Forrest  AL  (2021 ) A Lagrangian-to-
+
+Eulerian metric to identify estuarine pelagic habitats. 
+
+Estuar Coasts  44 : 1231 –1249 
+
+Sturrock  AM , Ogaz  M, Neal  K, Corline  NJ  and others  (2022 )
+
+Floodplain trophic subsidies in a modified river network: 
+
+managed foodscapes of the future?  Landsc Ecol  37 :
+
+2991 –3009 
+
+Swanson  C, Reid  T, Young  PS , Cech  JJ  (2000 ) Comparative 
+
+environmental tolerances of threatened delta smelt ( Hypo -
+
+mesus transpacificus ) and introduced wakasagi ( H. nippo -
+
+nensis ) in an altered California estuary.  Oecologia  123 :
+
+384 –390 
+
+Tigan  G, Mulvaney  W, Ellison  L, Schultz  A, Hung  TC 
+
+(2020 ) Effects of light and turbidity on feeding, growth, 
+
+and survival of larval delta smelt ( Hypomesus transpaci -
+
+ficus , Actinopterygii, Osmeridae). Hydrobiologia 847: 
+
+2883–2894 
+
+Tillotson  M, Lee  CY , Garcia  C (2025 ) Association of delta 
+
+smelt with other small pelagic fishes suggests the poten -
+
+tial for competition and proxy monitoring.  Endang Spe -
+
+cies Res  56 :117 –134 
+
+Troia  MJ , Perkin  JS  (2022 ) Can fisheries bioenergetics mod -
+
+elling refine spatially explicit assessments of climate 
+
+change vulnerability?  Conserv Physiol  10 : coac035 
+
+United States Fish and Wildlife Service,  Macfarlane C, Good -
+
+man D, Erly K and others  (2024 ) Interagency Ecological 
+
+Program and US Fish and Wildlife Service: San Francisco 
+
+Estuary Enhanced Delta Smelt Monitoring Program data, 
+
+2016–2023, ver 11.  Environmental Data Initiative. https:// 
+
+doi.org/10.6073/pasta/3e290f 60357 f34b88c42135 aabee f
+
+df7 
+
+US Geological Survey  (2025 ) Water Data for the Nation. 
+
+National Water Information System 
+
+Vroom  J, van der Wegen  M, Martyr-Koller  R, Lucas  L (2017 )
+
+What determines water temperature dynamics in the 
+
+San Francisco Bay-Delta System?  Water Resour Res  53 :
+
+9901 –9921 
+
+Wagner RW, Stacey M, Brown LR, Dettinger M (2011) Statis -
+
+tical models of temperature in the Sacramento–San Joa -
+
+quin Delta under climate-change scenarios and ecologi -
+
+cal implications. Estuar Coasts 34:544–556 
+
+Wood S (2025) mgcv: mixed GAM computation vehicle 
+
+with  automatic smoothness estimation. https://CRAN. 
+
+R-project. org/package=mgcv 
+
+Young  MJ , Feyrer  F, Stumpner  PR , Larwood  V, Patton  O,
+
+Brown  LR  (2021 ) Hydrodynamics drive pelagic commu -
+
+nities and food web structure in a tidal environment.  Int 
+
+Rev Hydrobiol  106 :69 –85 
+
+Zimmerman JK, Carlisle DM, May JT, Klausmeyer KR, 
+
+Grantham TE, Brown LR, Howard JK (2018) Patterns and 
+
+magnitude of flow alteration in California, USA. Freshw 
+
+Biol 63:859–873 
+
+22

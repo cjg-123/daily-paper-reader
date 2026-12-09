@@ -1,0 +1,873 @@
+Title: MS
+
+URL Source: https://www.researchsquare.com/article/rs-9999753/latest.pdf
+
+Final URL: https://assets-eu.researchsquare.com/files/rs-9999753/v1_covered_73bbbf2f-b455-4c4a-af56-292458549f9d.pdf?c=1791356345
+
+Published Time: Wed, 07 Oct 2026 06:59:06 GMT
+
+Number of Pages: 63
+
+Markdown Content:
+Hydrologic pathway controls on surface and groundwater nutrient delivery under agricultural fallow and crop rotation in the Fuxian Lake watershed 
+
+Tingyu Ren 
+
+Dali Rays Computational Intelligence Lab 
+
+Xing Chen 
+
+Dali Rays Computational Intelligence Lab 
+
+Ziguan Wang 
+
+China University of Geosciences Beijing 
+
+Xiaolu Li 
+
+Dali Rays Computational Intelligence Lab 
+
+Xiaoling Zhang 
+
+Dali Rays Computational Intelligence Lab 
+
+Wenjing Ma 
+
+Dali Rays Computational Intelligence Lab 
+
+Rui Zou 
+
+Dali Rays Computational Intelligence Lab 
+
+Research Article 
+
+Keywords:  Agricultural nonpoint source pollution, Fallow and crop rotation, Surface water–groundwater exchange, Integrated watershed–groundwater–lake modeling, Pathway attribution, Fuxian Lake watershed 
+
+Posted Date:  July 8th, 2026 
+
+DOI:  https://doi.org/10.21203/rs.3.rs-9999753/v1 
+
+License:    This work is licensed under a Creative Commons Attribution 4.0 International License. 
+
+Read Full License 
+
+Additional Declarations:  No competing interests reported. 1
+
+# Hydrologic pathway controls on surface and groundwater nutrient 1
+
+# delivery under agricultural fallow and crop rotation in the Fuxian 2
+
+# Lake watershed 3
+
+Tingyu Ren 1,2,4 , Xing Chen ,1,2,4 , Ziguan Wang 3* Xiaolu Li 1,2 , Xiaoling Zhang 1, Wenjing Ma 1,4Rui Zou 1,2 *5
+
+> 1
+
+Dali Rays Computational Intelligence Lab, Dali 671000, China. 6 
+
+> 2
+
+Beijing Inteliway Environmental Co. Ltd., Beijing 100085, China. 7 
+
+> 3
+
+Research Institute of Nature & Culture, China University of Geosciences (Beijing), Beijing 8100083, China 9
+
+> 4
+
+These authors contributed equally to the work: Tingyu Ren, Xing Chen. 10 
+
+*Corresponding author at Research Institute of Nature & Culture, China University of 11 Geosciences (Beijing), Beijing 100083, China, e-mail address: rz5q2008@gmail.com , tel: +86 12 18288246985. 13 
+
+Tingyu Ren: tingyu_ren@outlook.com 14 
+
+Xing Chen: xing.chen@alumni.duke.edu 15 
+
+Ziguan Wang:lanaya8155@outlook.com 16 
+
+Xiaolu Li: 314157550@qq.com 17 
+
+Xiaoling Zhang:zhangxiaoling@pku.edu.cn 18 
+
+Wenjing Ma: xiashangshu@163.com 19 2
+
+Abstract: 20 
+
+Deep oligotrophic lakes can face water-quality risks when long-term agricultural nonpoint loading 21 coincides with strong monsoon transport. We quantified the effects of farmland fallow on inflow 22 loads to Fuxian Lake using an integrated watershed ñgroundwater ñlake modeling framework 23 constrained by multi-media monitoring and evaluated via consistent pre- (2014 ñ2017) and post-24 implementation (2018 ñ2020) accounting. Baseline mean inflow loads were 2601.75 t yr −1 for 25 chemical oxygen demand (CODCR), 84.13 t yr −1 for ammonium-N (NH4 ñN), 590.48 t yr −1 for 26 total nitrogen (TN), and 53.13 t yr −1 for total phosphorus (TP). In the ring-lake zone, groundwater 27 inflow decreased from 12.3 to 10.0 million m ≥ yr ⁻π, and groundwater-borne TN declined from 28 183.0 to 110.0 t yr ⁻π, indicating a substantial weakening of nearshore subsurface nitrogen supply 29 after fallowing. At the watershed scale, mean reductions strengthened with the assessment horizon: 30 TN and TP reductions increased from 4.63% and 2.82% over a 3-year window to 15.55% and 7.21% 31 over 7 years, consistent with cumulative benefits rather than a short-lived response. Seasonal 32 targeting was effective, with wet-season (summer) fallow reducing TN by 35.7% and TP by 31.9%. 33 Spatial extent controlled the maximum achievable reductions, with whole-cropland fallow 34 producing the deepest decreases in TN and TP, reaching 52.4% and 50.4%, respectively. Overall, 35 the pre ñpost comparison and mode-to-mode contrasts indicate that fallow outcomes depend 36 jointly on timing and spatial coverage, while pathway accounting suggests reduced groundwater 37 leaching and a residual load structure that is relatively more dominated by surface runoff. 38 
+
+Keyword: Agricultural nonpoint source pollution; Fallow and crop rotation; Surface water ñ39 groundwater exchange; Integrated watershed ñgroundwater ñlake modeling; Pathway attribution; 40 Fuxian Lake watershed 41 3
+
+42 
+
+43 
+
+44 
+
+45 
+
+46 
+
+47 
+
+48 
+
+49 
+
+50 
+
+51 
+
+52 
+
+53 
+
+# 1. Introduction 54 
+
+Water-quality degradation in lakes is rarely driven by a single in-lake process that can be isolated 55 and reversed. Instead, it typically emerges from the combined effects of long-term external loading 56 4
+
+from the watershed and hydrologic transport that mobilizes and delivers pollutants to the lake 57 (Aboelnour et al., 2023; Lintern et al., 2020). For deep lakes where nitrogen and phosphorus are 58 the primary limiting factors, persistent external inputs can erode self-purification capacity and 59 ecological resilience, while high-rainfall or high-flow periods amplify fluctuations in water quality 60 and increase the risk of algal blooms (Husk et al., 2024; Liu et al., 2024) .In recent decades, an 61 integrated “watershed-to-lake” perspective has increasingly shaped lake management practice: 62 (Chao et al., 2023; Cheng et al., 2025; Liu et al., 2024): effective restoration requires not only 63 reducing pollutant generation at the source, but also clarifying how pollutants are mobilized, routed 64 through different hydrologic pathways, and ultimately delivered to the receiving water (Wan et al., 65 2023; Zhou et al., 2024). Consequently, building an interpretable, accountable, and verifiable 66 evidence chain for reductions in lake-bound loads has become a cornerstone for moving lake 67 management from engineering-driven interventions toward refined, performance-oriented 68 governance (Liu et al., 2025; Trang et al., 2025) .69 
+
+Within watershed load control strategies, agricultural nonpoint-source pollution is widely 70 recognized as a major contributor to nitrogen and phosphorus inputs (Peng et al., 2022; Wang et 71 al., 2023; Zhao et al., 2023). Fallowing and crop rotation, as forms of cropping-system adjustment, 72 have been implemented in many regions to reduce input intensity, alter the activity of soil nutrient 73 pools, and modify runoff generation and infiltration by changing ground cover and soil physical 74 structure.(Bonab and Nayyer, 2020; Mehdi-Schulz et al., 2025; Ramião et al., 2024) . However, a 75 pronounced gap remains in existing research and practice-oriented assessments. Many evaluations 76 emphasize changes in total loads before and after implementation but provide limited mechanistic 77 interpretation of the hydrologic pathways responsible for those changes. As a result, comparable 78 load reductions are often difficult to reproduce across regions or to generalize across management 79 configurations. For decision-making, the critical questions extend beyond whether loads decline. 80 5
+
+Managers must determine whether observed reductions are driven primarily by decreased source 81 strength or by altered delivery capacity, whether the dominant reductions occur via surface runoff, 82 interflow or groundwater pathways, and whether compensatory shifts among pathways lead to a 83 structural reorganization of contributions. Without such information, optimization of intervention 84 portfolios tends to remain at a coarse “effective versus ineffective” level, making it difficult to 85 establish stable priorities and a sustainable trajectory for load reduction. Quantitatively attributing 86 loads to distinct pathways and media is therefore essential for decision-making: it enables managers 87 to identify where reductions are actually realized, avoid “apparent improvements” caused by 88 pathway switching, and allocate limited resources to interventions with verifiable, long-term 89 effectiveness. 90 
+
+A central methodological issue is that surface runoff and groundwater are not independent 91 conduits. Changes in cropping systems and land management primarily alter source strength, 92 especially fertilizer application rates and the size and lability of soil nutrient pools, rather than 93 fundamentally reorganizing watershed hydrology. Any hydrologic implications, if present, are 94 more plausibly mediated by management-related practices such as irrigation scheduling, drainage 95 operations, and field water control associated with different crop types and rotations. Groundwater 96 is not only a water-flux pathway but also a carrier of dissolved nitrogen species, where storage and 97 lag effects can sustain background inputs over extended periods, including during dry seasons. In 98 contrast, surface processes are often event-driven and can intensify particulate transport and 99 phosphorus export during storms. If assessments rely only on river cross sections or a single 100 environmental medium, reductions in one pathway may be overstated, while compensating 101 contributions from another pathway remain hidden, weakening the targeting and interpretability of 102 management decisions (Kujawa et al., 2022; Sharma et al., 2023; Venishetty et al., 2024). 103 6
+
+Accordingly, current evaluations of agricultural measures such as fallowing and crop rotation 104 exhibit at least three major research gaps that require systematic methodological advances. First, 105 there is a lack of quantitative interaction-coupling frameworks that explicitly integrate surface-106 water and groundwater processes for the purpose of assessing management interventions. Many 107 studies still estimate loads from surface runoff and groundwater separately, or simplify 108 groundwater as a fixed baseflow term, making it difficult to represent how changes in infiltration 109 and recharge induced by cropping-system adjustment propagate through groundwater systems and 110 further influence baseflow, nearshore exchange, and lake delivery. This also limits the ability to 111 interpret pathway reorganization within a single conservation-based accounting framework (Chang 112 et al., 2023; Wei et al., 2024). Second, there remains a shortage of evaluation paradigms that 113 constrain water-quality assessments with water-balance consistency (Biagi et al., 2022; Bodrud-114 Doza et al., 2025; Zhou et al., 2024). Because loads are jointly determined by concentration and 115 discharge, comparisons based solely on concentration or solely on load can obscure key 116 mechanisms, particularly when interventions simultaneously alter runoff generation and infiltration 117 (Miller et al., 2021; Wu and Chen, 2024) . Robust inference requires synchronized accounting of 118 hydrologic fluxes and constituent transport, supported by explicit pathway decomposition within a 119 consistent water-balance structure (He et al., 2023; Mooney et al., 2020; Wan et al., 2023) .Third, 120 evaluations of intervention effectiveness are often constrained by fragmented evidence across 121 media and by a lack of operational attribution frameworks that can translate modeling outputs into 122 verifiable management signals (Kujawa et al., 2022). Many studies report before and after changes 123 at monitoring sections or within a single medium, yet do not explicitly decompose where reductions 124 are realized (surface water, groundwater, or internal storage) and whether observed improvements 125 reflect a true net reduction or a redistribution among pathways (Husk et al., 2024; Ramião et al., 126 2024). A method that couples process-aware modeling with pathway-resolved accounting and 127 7
+
+consistent evaluation metrics can strengthen quantifiable assessment of intervention outcomes, 128 thereby improving decision support and priority setting (Venishetty et al., 2024). 129 
+
+These overarching gaps are compounded by several practical bottlenecks in evaluating fallowing 130 and crop rotation. Source-strength changes and delivery-capacity changes often occur 131 simultaneously. Fallowing may reduce agricultural inputs and modify soil nutrient pools, while 132 also altering ground cover and infiltration conditions, so that load responses are jointly controlled 133 by source terms and pathway terms. In addition, different pollutants behave differently across 134 pathways: dissolved nitrogen is more likely to be transported through groundwater and interflow, 135 whereas phosphorus is often associated with particulates and surface erosion processes. Without 136 joint multi-constituent accounting and pathway decomposition, assessments risk inferring 137 watershed-wide effectiveness from a single indicator. Finally, nearshore exchange processes are 138 highly heterogeneous in space, and groundwater inflow to lakes is frequently estimated with 139 empirical assumptions unless supported by coupled models and monitoring constraints, limiting 140 fine-scale management and scenario optimization. 141 
+
+Fuxian Lake provides a representative and urgent application setting for these scientific and 142 management challenges. As a typical deep lake, Fuxian Lake reaches a maximum depth of 143 approximately 158.9 m, stores about 20.62 billion m³ of water, and accounts for about 68.3% of 144 the total storage of the nine plateau lakes in Yunnan Province, highlighting its exceptional scarcity 145 and strategic value. In recent years, the lake has generally maintained Class I water quality, yet 146 total nitrogen has increased and approached the Class I threshold; the mean lake concentration 147 reached 0.2 mg/L in 2018, touching the Class I limit. Meanwhile, noncompliance among major 148 inflowing rivers remains prominent: some channels persistently fall into inferior Class V, and 149 multiple inflows still fail to meet inflow standards, indicating that the management challenge is 150 8
+
+both severe and persistent. In terms of source structure, agricultural nonpoint-source pollution is 151 considered an important contributor to watershed nitrogen and phosphorus loads, and the expansion 152 of high-fertilizer, high-irrigation vegetable production in the plain areas has further intensified 153 nonpoint-source pressures. To control agricultural nonpoint-source pollution and protect Fuxian 154 Lake, a farmland fallowing program was formulated in 2017 with phased implementation pathways 155 and explicit targets for reductions in total nitrogen and total phosphorus, signaling a transition from 156 general advocacy to goal-constrained and performance-oriented load management. Under this 157 context, if an assessment cannot answer where lake-bound loads originate, through which pathways 158 reductions occur, and whether pathway contributions are reorganized, it cannot credibly support 159 decisions on the scale and configuration of fallowing, nor can it adequately address the practical 160 tradeoffs between water-quality protection and regional development. 161 
+
+Against this backdrop, the central question addressed in this study is as follows: under cropping-162 system adjustments such as fallowing and crop rotation, how can an evaluation system be 163 constructed that unifies surface and subsurface processes within a single mass-conservation 164 framework, enabling synchronized quantification of water allocation, pathway switching, and 165 nitrogen and phosphorus transport, and allowing mechanism-interpretable and verifiable 166 identification of effects through implementation–control comparison. Emphasizing surface– 167 groundwater unity is essential because the water-quality benefits of fallowing and rotation cannot 168 be reliably evaluated by a single medium or a single process in isolation. Instead, a watershed-169 system perspective is required that couples watershed hydrologic and water-quality processes, 170 groundwater–surface-water exchange, and the lake’s internal hydrodynamic and water-quality 171 responses. Specifically, three operational scientific questions are addressed. First, we establish the 172 credibility of the modeling framework by quantitatively evaluating simulation–observation 173 agreement for key hydrologic and water-quality variables, reporting performance and errors in a 174 9
+
+transparent manner to support interpretable inference. Second, using a consistent scenario design, 175 we quantify the magnitude of load reductions attributable to fallowing and rotation by comparing 176 pre-intervention and post-intervention periods, providing effect sizes that directly reflect 177 management-relevant improvements. Third, we further quantify and rank the incremental load-178 reduction benefits of alternative fallowing measures, enabling evidence-based prioritization of 179 intervention portfolios toward sustained nitrogen and phosphorus reduction. 180 
+
+# 2 Methods 181 
+
+2.1 Study Area Overview and Sampling Design 182 
+
+The Fuxian Lake watershed is located in the central Yunnan Plateau, Yunnan Province, China, 183 with geographic coordinates of 24.35°–24.63° N and 102.82°–102.97° E (Figure 1). The watershed 184 covers an area of approximately 477 km² and features a south–high to north–low topographic 185 gradient dominated by plateau mountains and hills. Elevation ranges from 1612 to 2774 m, yielding 186 a relative relief of 1162 m. Steep slopes are widespread (slopes >20° account for ~24% of the 187 watershed area), while gentler cultivated slopes are mainly distributed in the lakeside basin/terrace 188 zone (slopes <10° account for ~40%). The region has a subtropical monsoon climate, with a mean 189 annual temperature of ~15.5 °C and mean annual precipitation of ~950 mm. Approximately 80– 190 85% of rainfall occurs during the wet season from May to October. Fuxian Lake is a deep-water 191 lake at the center of the watershed, with a lake-surface elevation of ~1723 m, an area of 216.6 km², 192 a mean depth of ~95 m, and a maximum depth of 158 m. It is the third deepest freshwater lake in 193 China and has long remained in an oligotrophic state. More than 20 short rivers/streams flow into 194 the lake, and the lake has only one surface outflow—the Haikou River—located along the mid-195 eastern shore. Land use is dominated by forests and croplands: forest (including shrubland) 196 accounts for ~44% of the area, while cropland (e.g., dryland and paddy fields) accounts for ~33%; 197 10 
+
+the remainder consists of grassland, towns/villages, water bodies, and other land covers. 198 Agricultural activities are concentrated in the relatively flat ring-lake basin zone, where major crops 199 include rice, maize, vegetables, and cash crops. Over-fertilization and cropland expansion over 200 recent decades have increased non-point source pollution pressure, threatening lake water quality. 201 
+
+To evaluate the impacts of agricultural measures (e.g., fallow and crop rotation) on watershed 202 inflow water quality, this study conducted synchronous, multi-media and multi-site monitoring in 203 the Fuxian Lake watershed during 2018–2020. Specifically, eight surface-water monitoring 204 sections were established on major inflow rivers (Liangwang River, Fucheng River, Dufang Dagou, 205 Dongda River, Daicun River, Dajiyu River, Jianshan River, and Shanchong River). River water 206 samples were collected monthly from June 2018 to June 2020 (37 campaigns), resulting in 299 207 samples. Monitored indicators included total nitrogen (TN), total phosphorus (TP), chemical 208 oxygen demand (CODCR), and other nutrient/organic pollution metrics (Fig.1). 209 
+
+For groundwater, seven monitoring wells were deployed along the lakeshore and in the basin 210 zone (e.g., Guangnanying, Siji Farm, Guoziyuan, Xilongtan, Xipu Park, Heshang Village, and 211 Daqiansuo), complemented by sampling from several agricultural irrigation wells. Groundwater 212 was sampled monthly from March 2019 to June 2020, yielding more than 550 samples, and nutrient 213 concentrations were analyzed to characterize groundwater quality dynamics. In addition, 44 small 214 runoff monitoring plots were established within fallow pilot areas in key agricultural zones around 215 the lake to enable in situ observations of runoff, sediment yield, and nitrogen/phosphorus losses 216 under different land uses and management practices. Each plot (tens of square meters) represented 217 a specific crop or fallow regime and was equipped with devices such as collecting troughs and soil 218 lysimeters to capture surface runoff and percolation/leachate. Seven land-use/management modes 219 were included: vegetable cultivation, flue-cured tobacco cultivation, blueberry cultivation, vetiver 220 cultivation, rice–lotus cultivation, ecological nursery cultivation, and complete fallow. Each mode 221 11 
+
+included five spatially independent replicate plots. High-frequency monitoring was conducted from 222 June 2018 to June 2020: runoff and leachate samples were collected for major rainfall events, and 223 stratified soil samples were collected every six months at depths of 0–20 cm, 20–40 cm, 40–60 cm, 224 and 60–80 cm to capture temporal dynamics in soil nutrient pools. Figure 1 shows the study area 225 and the spatial distribution of monitoring sites, including Fuxian Lake and major inflow rivers, the 226 locations of fallow pilot areas, surface-water sampling sections, groundwater monitoring wells, and 227 runoff plots (with inset maps showing the locations of Yunnan Province and the watershed) (Figure 228 1). 229 
+
+230 
+
+Figure 1. Study area, soil sampling sites, groundwater monitoring wells, surface water sampling 231 stations, runoff monitoring plots, major inflow rivers and fallow pilot areas. 232 
+
+2.2 Model Structure and Evaluation Framework 233 
+
+We developed an integrated “watershed–groundwater–lake” hydrology–water quality modelling 234 and assessment system to quantify how fallow management alters pollutant loads delivered to the 235 lake and how these load changes propagate into lake water-quality responses. The overall 236 12 
+
+architecture and computational workflow are summarized in Figure 2. The system couples three 237 process-based modules that represent: (1) watershed rainfall–runoff generation, non-point source 238 pollutant production, and river-network delivery; (2) groundwater recharge, variably saturated 239 subsurface transport, and exchange fluxes with rivers and the lake; and (3) lake hydrodynamics 240 and biogeochemical water-quality dynamics. 241 
+
+242 
+
+Figure 2. Flowchart and methodology of this study 243 
+
+The integrated system was driven by continuous, watershed-scale simulations forced by hourly 244 meteorological time series covering 2014–2020. A baseline period (2014–2017; pre-fallow) was 245 simulated to characterize reference hydrological conditions and pollutant loading to the lake, 246 followed by scenario simulations for 2018–2020 in which alternative fallow strategies were 247 13 
+
+implemented to quantify load reductions. The three modules were configured with consistent 248 temporal resolution and explicit spatial coupling to enable the exchange of fluxes and 249 concentrations across model boundaries, forming a coherent dynamic chain of “rainfall–runoff– 250 infiltration–groundwater flow–lake inflow–water-quality response”. The watershed module 251 employs InteliWay-WS (Beijing Innowater Environmental Technology Co., Ltd.), which inherits 252 from and extends the U.S. EPA semi-distributed watershed model LSPC. InteliWay-WS adopts a 253 “subwatershed–HRU (hydrologic response unit)” representation to simulate rainfall–runoff 254 processes, soil-water balance, and the generation and routing of non-point pollutants (e.g., nitrogen 255 and phosphorus) through the landscape and stream network. Relative to conventional LSPC 256 applications that commonly prescribe fertilization inputs using coarse temporal averages and rely 257 on simplified build-up/wash-off descriptions for agricultural non-point processes, InteliWay-WS 258 incorporates enhanced agricultural management and nutrient-cycle representations to better resolve 259 short-term management perturbations and event-driven export responses 260 (https://www.innowater.com.cn/product_list_1_3.html). 261 
+
+Specifically, fertilization schedules can be prescribed at the HRU/field scale with hourly 262 resolution, which improves the model’s ability to reproduce rainfall-triggered export pulses 263 following fertilization events. The model also allows dynamic adjustment of the effective wash-off 264 soil-layer thickness and associated wash-off calculations, and it represents background pollutant 265 pools in near-surface soils to sustain baseline runoff concentrations even in the absence of recent 266 applications. In addition, pollutant accumulation and decay associated with plant uptake and 267 microbial processes are parameterized using first-order kinetics, and the model represents 268 interactions across the “soil–interflow–groundwater” continuum by allowing subsurface 269 concentrations to respond to infiltrating inputs. Collectively, these features provide a more 270 internally consistent depiction of nutrient mobilization, transport, and attenuation across runoff, 271 14 
+
+erosion-associated export, and leaching pathways under scenarios involving rotation, fallow, 272 fertilization, and irrigation. InteliWay-WS produces, for each HRU and subwatershed, time series 273 of streamflow contributions, percolation/leakage, and associated loads of TN, TP, CODCR and 274 related indicators, which serve as boundary inputs for the groundwater and lake modules. 275 
+
+Groundwater processes were simulated using InteliWay-SS3D (Beijing Innowater), a secondary 276 development based on the open-source PIHM platform. The model discretizes the watershed using 277 an unstructured triangular mesh in the horizontal domain and vertically layered elements to 278 represent soil and aquifer profiles, enabling three-dimensional distributed simulation of watershed 279 water flow. InteliWay-SS3D solves variably saturated groundwater flow coupled with river 280 channel flow, thereby representing the continuum from rainfall infiltration through surface runoff, 281 interflow, groundwater recharge, and groundwater discharge. To reflect key hydrogeologic 282 characteristics of the Fuxian Lake watershed and to improve the representation of river–lake 283 exchanges, additional process modules were incorporated. Seepage-control boundary conditions 284 were imposed on selected irrigation canals and river reaches to reflect the effects of canal lining on 285 surface-water/groundwater interactions. A lakeshore exchange module was implemented to 286 represent nearshore groundwater–lake interactions and to quantify groundwater discharge entering 287 the lake along the shoreline. The coupled water-balance equations for land-surface elements and 288 river elements are solved using an implicit scheme with adaptive time stepping to ensure numerical 289 stability and convergence in multi-year continuous simulations. Model outputs include 290 groundwater heads, lateral subsurface fluxes, baseflow exchanges with river reaches, and 291 groundwater inflow to the lake. When combined with groundwater quality monitoring, these 292 outputs enable estimation of groundwater-borne nitrogen and phosphorus loads delivered to the 293 lake. 294 15 
+
+Lake hydrodynamics and water quality were simulated using IWIND-LR (Beijing Innowater), a 295 secondary development based on the EFDC hydrodynamic–water quality model. IWIND-LR 296 integrates three-dimensional hydrodynamics, water quality, and aquatic ecological processes to 297 represent thermal stratification, circulation, and nutrient–algae dynamics, as well as the transport 298 and transformation of TN, TP, CODCR and related indicators. The model solves the three-299 dimensional momentum and advection–diffusion equations using a finite-difference scheme, and 300 incorporates external loading, sediment–water interactions (deposition/resuspension), and algal 301 growth and mortality dynamics. For deep, oligotrophic systems such as Fuxian Lake, the 302 framework includes nutrient-limitation functions under low background concentrations and a 303 sediment–water exchange module to represent internal nutrient release. The horizontal grid is 304 configured to accommodate complex basin morphology, and vertical layering is implemented with 305 sigma coordinates to represent deep basins and irregular shorelines. IWIND-LR is forced by hourly 306 inflow discharge and pollutant loads supplied by the watershed and groundwater modules, 307 including inflows and TN, TP and CODCR concentrations for the eight major tributaries as well 308 as lakeshore groundwater inflow fluxes and concentrations. Lake-surface evaporation and 309 precipitation, together with the outflow river, are included in the lake water balance. Model outputs 310 include time series of lake nutrient concentrations and water-quality states under alternative 311 management scenarios, and can be extended to additional indicators such as transparency and 312 chlorophyll-a where required. 313 
+
+Figure 3 conceptualizes the coupled mechanism represented by the integrated framework. 314 InteliWay-WS simulates runoff generation and non-point load production at an hourly time step 315 and routes discharge and associated TN, TP, CODCR loads to the river network. InteliWay-SS3D 316 represents unsaturated-zone infiltration, three-dimensional groundwater flow, and groundwater 317 discharge to rivers and the lake. Groundwater discharge to river reaches sustains baseflow and can 318 16 
+
+elevate dissolved nutrient concentrations, while nearshore groundwater discharge provides a direct 319 subsurface input to the lake that is not mediated by surface channels. Together, the watershed and 320 groundwater modules determine the time series of total inflow volume and pollutant loads to the 321 lake, which are then used as boundary conditions for IWIND-LR. The lake model simulates 322 dilution, transport, and biogeochemical transformation, thereby producing dynamic responses of 323 lake nutrient concentrations and overall water-quality states. By linking source processes in the 324 watershed to lake endpoints through explicit surface and subsurface pathways, this coupled 325 framework enables a consistent, process-based assessment of fallow measures in terms of both load 326 reduction and lake water-quality improvement. 327 17 
+
+328 
+
+Figure 3. The coupled mechanism represented by the integrated framework 329 
+
+2.3 Model Calibration and Uncertainty Analysis 330 
+
+Before applying the models, sensitivity analysis, calibration, and uncertainty evaluation were 331 conducted for key parameters. We employed the Morris screening (elementary effects) method to 332 18 
+
+test parameter sensitivity by perturbing individual parameters within prescribed ranges (e.g., ±10% 333 or ±20% of initial values) and evaluating their impacts on key outputs such as annual river runoff 334 volume, nitrogen/phosphorus loads to the lake, and groundwater heads. A set of highly sensitive 335 parameters was identified based on these analyses (Biagi et al., 2022; Sharma et al., 2023). 336 
+
+For these sensitive parameters, Bayesian Optimization was applied for automated calibration. 337 Bayesian optimization uses a Gaussian Process surrogate model to represent the parameter– 338 objective function relationship and employs an Expected Improvement (EI) acquisition function to 339 efficiently search the parameter space, improving convergence speed and global optimization 340 performance. A composite objective function was constructed by weighting statistical metrics such 341 as the Nash–Sutcliffe efficiency (NSE) coefficient and correlation coefficient. Historical 342 observations were used to calibrate the models and obtain optimal parameter values and their 343 posterior distributions. Key calibration parameters and ranges are summarized in Table 1. 344 
+
+Table 1 Key calibration parameters and their value ranges for the InteliWay-WS model 345    
+
+> Parameter Physical meaning Perturbation
+> range
+> LZSN
+> Represents the nominal water-holding capacity of the lower soil zone (i.e., the deeper root-zone/soil reservoir) that controls how much water can be stored before contributing to groundwater recharge/baseflow.
+> 3~15
+> UZSN
+> Represents the nominal storage capacity of the upper soil zone (near-surface layer) that must be satisfied before generating significant surface runoff or transmitting water to deeper zones.
+> 0.5~1.5
+> INFILT Controls the maximum infiltration rate/capacity of the soil surface in PERLND.
+> 0.2~4
+> LZETP
+> Controls the fraction/availability of potential ET that can be withdrawn from the lower soil zone, i.e., how strongly deep soil moisture can support evapotranspiration when the upper zone is dry.
+> 0.1~0.9
+> AGWETP
+> Controls evapotranspiration losses directly from the active groundwater storage (i.e., baseflow reservoir) when the water table is sufficiently shallow.
+> 0.001~0.4
+> eggcrate
+> Coefficient controlling the increase in constituent concentration in groundwater runoff induced by soil leaching, as a function of soil concentration and percolation amount; unit: 1/(d·inch).
+> 0~0.5
+
+19        
+
+> Parameter Physical meaning Perturbation
+> range
+> alpha
+> Surface-runoff depth required to wash off 50% of potentially removable surface constituents ( not applicable to impervious land segments ); controls the shape of the wash-off curve; unit: m.
+> 0.005~0.1
+> beta
+> Adjustment coefficient ( not applicable to impervious land segments ), typically used as an exponent together with alpha
+> to control the curvature of wash-off as runoff varies; dimensionless.
+> 0.1~5
+> sqodep Maximum soil depth that can be scoured within one hour; unit: m. 0.001~0.01
+> wsqop Surface runoff rate required to remove 90% of accumulated surface constituents; unit: inch/h. 0.1~5
+
+346 
+
+Calibration used 2014 to 2017 as the calibration period and 2018 to 2020 as the validation period. 347 The InteliWay-WS watershed model was calibrated using monthly mean flows and TN/TP 348 observations from the eight major inflow rivers. The InteliWay-SS3D groundwater model was 349 calibrated against groundwater heads from the monitoring wells and water-level data from selected 350 river reaches. The IWIND-LR lake model was calibrated and validated using observed lake water 351 levels, vertical temperature profiles, TN and TP concentrations at different depths in the lake center, 352 Secchi depth (transparency), and chlorophyll-a. After parameter optimization, discrepancies 353 between simulated and observed outputs (e.g., inflow discharge and pollutant loads, groundwater 354 head dynamics, and lake nutrient concentrations) were substantially reduced, and evaluation 355 metrics reached “good” or better levels commonly accepted in practice, supporting subsequent 356 scenario simulations. 357 
+
+2.4 Scenario Design and Construction of Model Inputs 358 
+
+To systematically evaluate the water-quality benefits of different fallow/rotation strategies, we 359 designed one baseline scenario and multiple agricultural management scenarios (Table 2): Baseline 360 scenario (No Fallow): No fallow implementation, representing conventional farming. Land use and 361 cropping structure remain consistent with 2014–2017, and the same management continues 362 20 
+
+through 2018–2020 as the reference for comparison. Seasonal fallow scenarios: One season within 363 the annual cropping system is assigned as fallow. Summer fallow: No crop during the wet season 364 (May–September; typically the main growing season), leaving fields fallow. Winter fallow: No 365 crop during the dry season (November to March of the following year; the minor season). Cropping 366 in the remaining seasons follows conventional practices. Alternating-year rotation fallow scenario: 367 A biennial rotation where each field is fallowed for a full year every two years. In the simulation 368 period, all cropland is fully fallowed in even years (e.g., 2018 and 2020) and returns to normal 369 cultivation in odd years, representing a possible alternate-year rotation system.Spatially targeted 370 fallow scenarios: Selective fallow implementation based on cropland type, applied continuously 371 throughout the simulation years, including three sub-scenarios: Paddy-field fallow: Only paddy 372 fields are fully fallowed; dryland remains cultivated.Dryland fallow: Only dryland is fully fallowed; 373 paddy fields remain cultivated. Whole-cropland fallow: All cropland is fully fallowed. Intensity-374 variant scenarios: Scenarios that differ in fallow duration and spatial coverage.Scaling-up scenarios: 375 gradual expansion of fallow area to assess the effects of policy intensity (fallow proportion) on 376 load reductions. 377 21 
+
+Table 2 Summary of agricultural non-point source control measures 378 
+
+379 
+
+380 
+
+381 
+
+382 
+
+383 
+
+384 
+
+385 
+
+386 
+
+387 
+
+388 
+
+389 
+
+390 
+
+391 
+
+392 
+
+393 
+
+394 
+
+395 
+
+396 
+
+397 
+
+398 
+
+399 
+
+Control 
+
+Measure 
+
+Scenario 
+
+Name 
+
+Fertilization 
+
+Rate 
+
+(kg/mu/year) 
+
+Fertilization 
+
+Rate 
+
+(kg/mu/year) 
+
+Fertilization 
+
+Timing 
+
+(Month) 
+
+Crop Type 
+
+TN  TP  TP 
+
+Fertilization 
+
+Timing 
+
+Uniform 
+
+Fertilization  43.5  10.35  1~12  Vegetables 
+
+Concentrated 
+
+Fertilization  43.5  10.35  5, 11  Vegetables 
+
+Chemical 
+
+Fertilizer 
+
+Reduction 
+
+20% 
+
+Reduction  34.8  8.28  5~8, 11~1  Vegetables 
+
+40% 
+
+Reduction  26.1  6.21  5~8, 11~1  Vegetables 
+
+60% 
+
+Reduction  17.4  4.14  5~8, 11~1  Vegetables 
+
+80% 
+
+Reduction  8.7  2.07  5~8, 11~1  Vegetables 
+
+Crop Type  Tobacco  5 2.5  5~8  Tobacco 
+
+Rapeseed  18  5 5~8, 11~1  Rapeseed 
+
+Maize  15  5 5~8, 10  Maize 
+
+Fallow 
+
+Timing 
+
+Fallow in 
+
+Main 
+
+Growing 
+
+Season 
+
+17.3  4.1  11~1  Vegetables 
+
+Fallow in 
+
+Off-Season  26.3  6.2  5~8  Vegetables 
+
+Alternate-
+
+Year Fallow  43.5 / 0  10.35 / 0  5~8, 11~1  Vegetables 
+
+Fallow 
+
+Spatial 
+
+Pattern 
+
+Paddy Field  43.5  10.35  5~8, 11~1  Vegetables 
+
+Dryland  43.5  10.35  5~8, 11~1  Vegetables 
+
+Farmland  0 0 5~8, 11~1  Vegetables 
+
+Baseline  43.5  10.35  5~8, 11~1 22 
+
+To implement these scenarios, cropping and fertilization management parameters were modified 400 accordingly. In a GIS environment, a field-parcel-based cropping structure database was 401 established, and fallow policy information was overlaid on the 2017 baseline land-use map to 402 generate scenario-specific spatiotemporal land-use/cropping distributions. For seasonal fallow 403 scenarios, field parcels in the designated fallow season were assigned a “fallow” vegetation type, 404 and fertilization and irrigation operations during that period were removed to reflect the absence 405 of cropping and nutrient inputs. For the alternating-year scenario, planting and fertilization 406 operations were disabled for all cropland in 2018, 2020, and other designated years. For paddy- or 407 dryland-targeted scenarios, management operations were suspended only for the corresponding 408 cropland type via land-use filtering. 409 
+
+These implementations allowed the temporal reduction and spatial contraction of 410 nitrogen/phosphorus source strength under different fallow strategies to be represented explicitly 411 in the models. Meanwhile, changes in evapotranspiration and surface cover conditions on fallow 412 land were also considered—for example, representing fallow parcels as bare land or naturally 413 grassed land to capture linked effects on runoff and erosion processes. To ensure scientific 414 comparability across scenarios, all simulations used the same meteorological forcing as the 415 baseline; differences among scenarios were attributable only to fallow management. After each 416 scenario simulation, annual total inflow loads (TN, TP, CODCR) for 2018–2020 were extracted 417 and summarized, together with percentage reductions relative to the baseline. These outputs were 418 used to compare the effectiveness of different fallow strategies and diagnose sources of differences. 419 By integrating high-frequency monitoring data to verify the plausibility of model outputs, we 420 evaluated the pollution reduction and water-quality improvement benefits of fallow/rotation 421 measures in the Fuxian Lake watershed, providing a scientific basis for optimizing agricultural 422 non-point source pollution control policies in the region. 423 23 
+
+# 3 Results 424 
+
+# 3.1 Model performance: simulated versus observed runoff and water quality 425 
+
+Model performance was assessed using two complementary evaluation windows that align with 426 the project implementation timeline. The period 2014 to 2017 represents the pre-fallow baseline, 427 before the large-scale fallow and rotation measures were implemented. This baseline window is 428 used for runoff validation at the monitored river and ditch outlets, and it also provides a reference 429 for inflow load accounting. The period 2018 to 2020 represents the post-fallow implementation 430 stage, during which fallow and rotation were actively applied in designated areas. Water quality 431 evaluation therefore spans both windows, so that the model can be checked against observed 432 concentrations before and after policy implementation, while maintaining consistent process 433 representation. 434 
+
+Figures 4 jointly summarize the model performance and the seasonal characteristics of total 435 inflow discharge to the lake for the pre-fallow (2014–2017) and post-fallow (2018–2020) periods. 436 The continuous time-series comparison (Sim as lines; Obs as points) indicates that the model 437 captures the dominant intra-annual hydrological cycle, with low and relatively stable flows in the 438 dry season (Nov–Apr) and markedly elevated, event-driven flows in the wet season (May–Oct). In 439 the pre-fallow period, observed wet-season events include several short-duration, high-magnitude 440 peaks (reaching ~19 in the dataset units) that are not fully reproduced by the simulation. Simulated 441 peaks are generally lower (often <~8), implying that the model underestimates the most intense 442 runoff responses even when the seasonal timing of wet-season rising limbs is broadly consistent. 443 In the post-fallow period, the model continues to reproduce the seasonal clustering of high flows 444 in the wet season and the recession toward near-baseflow conditions during the dry season; 445 24 
+
+nevertheless, mismatches remain most pronounced during wet-season peak periods, when observed 446 variability increases and the simulation tends to smooth or damp extreme responses. 447 
+
+448 
+
+Figure 4. Comparison of simulated and observed values before and after fallow implementation 449 (2014-2020) 450 
+
+451 
+
+In Figure 4, peak flows are concentrated in mid-year months, and the model reproduces the 452 timing of most peaks but can overpredict or underpredict individual events at some outlets. This 453 behavior is consistent with uncertainties in rainfall spatial heterogeneity, small-scale hydraulic 454 structures, and rapid hillslope to channel connectivity during intense storms. By contrast, during 455 dry-season conditions the simulated runoff remains close to zero for many days and generally 456 matches the observed low-flow regime, but small relative biases become more visible because the 457 denominator flow is small. This dry-season behavior is important for load assessment because low-458 flow periods can sustain background nutrient delivery through groundwater and near-channel 459 seepage, even when surface runoff is limited. 460 
+
+Beyond model–data agreement, the time series also reveals clear pre–post differences in flow 461 regime, especially in the timing and magnitude of wet-season pulses. Relative to the pre-fallow 462 period, the post-fallow record shows a longer segment of sustained low-to-moderate flows 463 25 
+
+punctuated by episodic peaks, with the most prominent peaks concentrated toward the later wet-464 season portions of the post period. In contrast, the pre-fallow period exhibits several exceptionally 465 large and abrupt spikes during the wet season that dominate the upper tail of the observed 466 distribution, suggesting stronger or more abrupt runoff generation under certain storm sequences 467 prior to fallow. Consistent with this visual impression, the seasonal error diagnostics (Figure 5) 468 indicate that the model’s systematic underestimation is a persistent feature across seasons and 469 periods, but its magnitude changes with fallow. In the dry season, performance improves 470 
+
+substantially from pre- to post-fallow, with NSE increasing from −1.26 to 0.47 and RMSE 471 
+
+decreasing from 0.50 to 0.26, while the negative bias is reduced (PBIAS improves from −55.0% to 472 
+
+−35.7%). This pattern suggests that after fallow the model tracks dry-season flow variability more 473 reliably and with smaller absolute errors, even though it still tends to underestimate dry-season 474 discharge on average. 475 26 
+
+476 
+
+Figure 5. Comparison of key error parameters in dry and wet seasons before and after fallow 477 implementation for flow 478 
+
+479 
+
+In the wet season, the effect of fallow is more nuanced and directly relevant to interpreting pre– 480 post differences in inflow magnitude. The bias becomes much smaller in the post-fallow period 481 
+
+(PBIAS improves from −38.0% to −13.5%), indicating that the simulated wet-season mean level 482 is closer to the observations after fallow than before fallow. At the same time, wet-season error 483 magnitude increases (RMSE rises from 0.75 to 1.70, with NSE decreasing slightly from 0.35 to 484 0.25), implying that the post-fallow period contains larger event-to-event deviations between 485 27 
+
+simulated and observed flows even though the average bias is reduced. In practical terms, this 486 means that the model is closer to the observed wet-season “baseline” after fallow but is less 487 consistent in reproducing the amplitude of individual storm-driven peaks and recessions. 488 
+
+Meanwhile, we evaluated the accuracy of the pollution load simulation. In Figure 6 (example 489 monitoring section), the simulated concentrations (lines) and observed measurements (points) 490 show a clear wet season signal (May to Oct) across all four indicators, with abrupt increases and 491 short lived peaks that coincide with the high runoff period, followed by comparatively stable low 492 values during the dry season (Nov to Apr). TN and TP both exhibit pronounced event scale 493 amplification during wet months, while remaining near a low baseline for long dry season intervals. 494 CODCR shows the strongest peakiness, with sharp rises during wet season episodes and rapid 495 recession afterward. NH 4-N follows a similar seasonal pattern but with a generally lower baseline 496 than TN. The pre-fallow segment (2014 to 2017) contains more frequent and higher amplitude 497 excursions in several years, whereas the post-fallow segment (2018 to 2020) tends to show a lower 498 background level and fewer extreme observed peaks for nitrogen species, consistent with a reduced 499 source strength and weaker delivery connectivity after fallow implementation. Across indicators, 500 the simulations capture the timing of most major rises and recessions, but the largest mismatches 501 concentrate in wet season peak periods, when observed points represent discrete sampling 502 snapshots while the model produces continuous dynamics, making peak magnitude alignment more 503 difficult. 504 28 
+
+505 
+
+Figure 6. Time-series variations of water quality parameters (TN, TP, CODcr, NH 4-N) from 2014 506 to 2020 507 
+
+508 
+
+The seasonal behavior and bias patterns also differ among rivers, which helps explain why the 509 overall seasonal error metrics show strong variability (Figure 7). For TN, wet season 510 underestimation was evident in several rivers in the pre-fallow period, such as Dongdahe (PBIAS 511 -10.2% wet, 16.9% dry) and Liangwanghe (PBIAS -4.5% wet, 48.6% dry), indicating that baseline 512 and peak representation can shift between seasons even within the same river. After fallow 513 implementation, some rivers show a tendency toward higher simulated TN relative to observations 514 29 
+
+during wet months, for example Fuchenghe (PBIAS 30.4% wet) and especially Jianshanhe (PBIAS 515 275.6% wet and 432.3% dry), while other rivers remain closer to neutral or still underestimate in 516 wet season, such as Dongdahe (PBIAS -28.2% wet). TP shows the most consistent cross river 517 contrast between periods: several rivers exhibited positive bias before fallow, particularly in the 518 dry season, for example Dongdahe (PBIAS 116.0% dry, 40.6% wet) and Liangwanghe (PBIAS 519 239.3% dry, 126.4% wet), whereas post-fallow TP became strongly underestimated in the wet 520 season across multiple rivers, including Dongdahe (PBIAS -85.0% wet), Liangwanghe (PBIAS -521 89.6% wet), and Fuchenghe (PBIAS -70.1% wet). For CODCR, the bias direction is more river 522 specific: Dongdahe shifted from wet season overestimation before fallow (PBIAS 86.4% wet) to 523 underestimation after fallow (PBIAS -22.5% wet), while Liangwanghe transitioned from strong 524 overestimation pre-fallow (PBIAS 120.6% wet and 124.1% dry) to near neutral or negative bias 525 post-fallow in the dry season (PBIAS -35.1% dry). NH4-N also shows substantial river 526 dependence, with Jianshanhe exhibiting very large positive bias after fallow (PBIAS 179.0% wet 527 and 275.5% dry), while Dongdahe shifted toward mild underestimation in both seasons post-fallow 528 (PBIAS -23.5% wet and -6.1% dry). 529 
+
+530 30 
+
+Figure 7. Comparison of key error parameters in dry and wet seasons before and after fallow 531 implementation for TN, TP and CODCR 532 
+
+533 
+
+534 
+
+# 3.2 Pre and post fallow changes in inflow loads and pathway contributions 535 
+
+Seasonal totals further clarify how inflow volumes changed after fallow. For river (runoff) 536 inflow, both simulation and observations consistently indicate that the wet season contributes the 537 majority of annual inflow, reflecting the monsoon-driven hydrologic regime (Figure 8). However, 538 the two data sources imply different pre–post directions. In the simulated totals, post-fallow 539 seasonal inflow volumes are lower in both dry and wet seasons, indicating an overall reduction in 540 runoff delivery to the lake during 2018–2020 relative to 2014–2017. This reduction is most 541 consequential in the wet season because wet-season flows dominate the annual water budget; even 542 moderate proportional decreases translate into large absolute declines in seasonal inflow volume 543 (Figure 8.a). In contrast, the observed seasonal totals (computed as the sum of available river 544 observations and therefore sensitive to monitoring completeness) suggest that post-fallow inflow 545 volumes are higher, with the increase being more apparent in the dry season and a smaller but still 546 positive change in the wet season. This pattern is consistent with the time-series comparison, which 547 shows a denser cluster of measurable flows outside of the most intense wet-season peaks in the 548 post-fallow period, even though peak magnitudes can still be event-driven and intermittent (Figure 549 8.b). 550 31 
+
+551 
+
+Figure 8. Seasonal lake inflow volume before and after fallow: simulated totals and observed, (a) 552 total of the rivers and (b) summary of the available rivers. 553 
+
+554 
+
+For groundwater inflow, the pre–post signal is clearer because it is derived from a continuous 555 monthly series (Figure 9.a). Mean annual groundwater inflow decreases from approximately 556 32 
+
+1230×10⁴ m³ in 2014–2017 to approximately 1006×10⁴ m³ in 2018–2020, corresponding to a 557 
+
+reduction of about 18% (≈224×10⁴ m³). Unlike river runoff, groundwater exhibits a weaker wet– 558 dry contrast because subsurface storage and delayed drainage buffer short-term rainfall variability. 559 In the pre-fallow period, the wet-season share accounts for only about 50–54% of annual 560 groundwater inflow, indicating that a substantial fraction of groundwater discharge to the lake 561 persists through the dry season. When the monthly groundwater inflow series is aggregated by 562 season, the post-fallow decline occurs in both seasons, with a slightly larger proportional reduction 563 in wet months than in dry months. This suggests that the reduction is not simply a seasonal 564 redistribution but a basin-wide decrease in groundwater contribution, consistent with a lower 565 recharge supply and/or reduced hydraulic gradients feeding the lake during 2018–2020. After 566 rainfall normalization, the river-runoff inflow shows a pronounced decline between the two periods: 567 
+
+the simulated total river inflow volume decreases from approximately 3.22×10⁴ m³ mm⁻¹ in 2014– 568 
+
+2017 to 2.21×10⁴ m³ mm⁻¹ in 2018–2020, corresponding to an absolute reduction of about 1.01×10⁴ 569 
+
+m³ mm⁻¹ (a 31.3% decrease). In contrast, the groundwater inflow exhibits only a marginal change 570 
+
+after the same normalization: the rainfall-normalized groundwater inflow decreases by 0.0265×10⁴ 571 
+
+m³ mm⁻¹ (≈ 265 m³ mm⁻¹), representing a 2.11% reduction. 572 33 
+
+573 
+
+Figure 9. Ring-lake groundwater inflow and associated pollutant loads before and after fallow, (a) 574 groundwater inflow volume and (b) groundwater pollutant loads. 575 
+
+576 
+
+To quantify how the implementation of fallow and rotation altered the delivery of pollutants to 577 Fuxian Lake, the analysis was organized around two complementary perspectives. The first 578 perspective focuses on total inflow loads at the watershed scale, where annual loads integrate all 579 transport pathways and source areas. The second perspective focuses on pathway contributions, 580 separating surface runoff, interflow, and groundwater leaching to identify how management actions 581 34 
+
+change the dominant routes of nitrogen and phosphorus export. Baseline inflow loads were 582 characterized for 2014 to 2017 (Table 3). The mean annual loads entering the lake during the 583 baseline period were 2601.75 t per year for CODCR, 84.13 t per year for NH 4- N, 590.48 t per year 584 for TN, and 53.13 t per year for TP. Interannual variability is evident across 2014 to 2017, 585 underscoring the importance of multi-year simulation for robust evaluation. Because the fallow 586 scenarios were assessed under consistent meteorological forcing and consistent model structure, 587 differences among scenarios can be interpreted as management driven rather than being artifacts 588 of short-term climate anomalies. 589 
+
+Table 3. Baseline watershed inflow loads to the lake (2014 to 2017). 590                         
+
+> Year COD (t/yr) NH 4-N (t/yr) TN (t/yr) TP (t/yr)
+> 2014 2698.64 78.89 552.17 49.36
+> 2015 3147.69 86.50 698.58 65.74
+> 2016 1941.22 81.77 478.78 43.61
+> 2017 2619.45 89.35 632.39 53.82
+> Mean 2601.75 84.13 590.48 53.13
+
+Note. Annual loads are reported in t per year. Mean values are shown for the baseline period. 591 
+
+The influence of fallow and rotation is particularly relevant for subsurface pathways in the ring 592 lake zone, where shallow groundwater can directly discharge to the lake and transport dissolved 593 nitrogen and organic matter. Figure. 9b shows both the ring lake groundwater inflow volume and 594 the associated pollutant loads for the baseline phase (2014 to 2017) and the post implementation 595 phase (2018 to 2020). The groundwater inflow volume decreased from approximately 12.3 million 596 cubic meters per year to about 10.0 million cubic meters per year. Consistent with this hydrologic 597 change, groundwater loads declined for all reported indicators. Table 3 summarizes the 598 corresponding mean loads and reduction ranges. TN delivered by ring lake groundwater decreased 599 35 
+
+from 183.0 t per year to 110.0 t per year, with a reduction range of 34 to 57 t per year across 600 hydrologic years. NO 3-N decreased from 50.8 to 30.3 t per year, while NH 4-N decreased from 22.8 601 to 14.1 t per year. CODCR decreased from 121.0 to 90.4 t per year, with a reduction range of 7.5 602 to 12.5 t per year. These values show that fallow and rotation can produce measurable 603 improvements in groundwater mediated loading, but that the magnitude of reduction differs among 604 constituents. 605 
+
+At the watershed scale, Figure 10.a and b compare annual TN and TP loads under no fallow 606 versus fallow conditions for 2018 to 2020. Loads are consistently lower in the fallow case across 607 the three years, indicating that the management intervention reduces export under different 608 hydrologic conditions. The percentage reductions aggregated over short and long time scales are 609 summarized in Table 4. Over a short term window defined as three consecutive years, the mean 610 reduction is 4.63 percent for TN and 2.82 percent for TP. Over a longer window defined as seven 611 consecutive years, the mean reduction increases to 15.55 percent for TN and 7.21 percent for TP. 612 
+
+613 36 
+
+Figure 10. No-fallow versus fallow effects on lake loads and pathway contributions (2018–2020): 614 (a) TN loads to lake under no-fallow and fallow conditions for 2018–2020, (b) TP loads to lake 615 under no-fallow and fallow conditions for 2018–2020, (c) pathway contribution to TN export 616 before and after fallow, and (d) pathway contribution to TP export before and after fallow. 617 
+
+618 
+
+Table 4. Ring lake groundwater loads to the lake (pre fallow versus post fallow). 619              
+
+> Indicator Pre-fallow mean load (t/yr)
+> Post-fallow mean load (t/yr)
+> Reduction range (t/yr)
+> NH 4-N 22.8 14.1 3.9–6.6
+> NO 3-N 50.8 30.3 9.6–16.0
+> TN 183.0 110.0 34–57
+> COD 121.0 90.4 7.5–12.5
+
+Note. Reduction range reflects variability across hydrologic years as reported in the project 620 outputs. 621 
+
+622 
+
+This pattern indicates that cumulative management effects and gradual adjustment of soil 623 nutrient pools and subsurface stores can amplify benefits over longer horizons, particularly for 624 nitrogen. The pathway contribution analysis in Figure. 10c and d provide mechanistic insight into 625 how the fallow program changes the route by which nutrients reach the lake. For TN, the surface 626 runoff share increases from roughly the mid 40 percent range before fallow to the mid 50 percent 627 range after fallow, whereas groundwater leaching decreases by a similar magnitude. Interflow 628 remains a minor component. For TP, surface runoff is the dominant pathway in both phases and 629 increases modestly after fallow, while groundwater leaching decreases correspondingly. These 630 shifts imply that fallow and rotation are more effective at suppressing groundwater mediated 631 nutrient transfer than at eliminating surface driven export. In turn, this suggests that complementary 632 measures targeting erosion control and storm runoff management remain important for controlling 633 37 
+
+TP and residual TN export from the remaining cultivated and disturbed. However, scenario 634 specific CODCR loads across all fallow configurations were not available in the current set of 635 scenario output tables. The results therefore support a robust conclusion on CODCR reduction for 636 the groundwater pathway but do not permit an equally detailed comparison among all fallow 637 scenarios for CODCR at the whole watershed scale. This limitation is addressed in the Discussion 638 by considering constituent specific transport mechanisms and by interpreting CODCR changes 639 primarily through hydrologic dilution and groundwater exchange pathways rather than through 640 fertilizer management alone. 641 
+
+The timing results in Table 5 show that summer-season fallow achieves the strongest reductions 642 among the timing options. TN load decreases from 682.9 t per year in the baseline to 439.4 t per 643 year under summer-season fallow, corresponding to a 35.7 percent reduction, whereas winter-644 season fallow yields a 17.6 percent reduction. Biennial fallow provides intermediate performance, 645 with a 31.4 percent reduction for TN. Across indicators, NH 4-N and TP respond similarly, with 646 reductions around one third under summer-season fallow. Spatial targeting further changes the 647 attainable reduction. When fallow is applied across all cultivated land, the reduction is markedly 648 larger than when restricted to paddy fields or dryland fields only. Under the farmland-wide option, 649 TN decreases to 325.1 t per year, a 52.4 percent reduction, and TP decreases to 31.9 t per year, a 650 50.4 percent reduction. 651 
+
+# 3.3 Scenario evaluation: effects of fallow timing and spatial targeting on inflow 652 
+
+# loads 653 
+
+Figure 11.a and Figure 11.b show the simulated annual mean loads for 2018 to 2020 under the 654 short-term intensity scenarios. For TN, the baseline is about 550 t per year and decreases 655 sequentially to roughly 450 t per year under short term fallow, about 400 t per year under short 656 38 
+
+term fallow plus a 10 percent cut, about 360 t per year under short term fallow plus a 20 percent 657 cut, and about 310 t per year under short term fallow plus a 30 percent cut. For TP, the baseline is 658 about 37 t per year and declines stepwise to about 35 t per year under short term fallow, around 31 659 t per year under the 10 percent cut, about 27 to 28 t per year under the 20 percent cut, and about 24 660 t per year under the 30 percent cut. All short-term scenarios remain below the capacity targets 661 shown by dashed lines, with the capacity targets indicated as 648.9 t per year for TN and 40.8 t per 662 year for TP, so the intensified scenarios further widen the margin to the target thresholds. 663 
+
+664 
+
+Figure 11. Scenario comparison of annual TN and TP loads under short-term reductions and 665 fallow timing relative to capacity targets: (a) annual mean TN load (2018–2020) across short-666 term scenarios, (b) annual mean TP load (2018–2020) across short-term scenarios, (c) TN load 667 (2014–2017 mean) under alternative fallow-timing scenarios, and (d) TP load (2014–2017 mean) 668 under alternative fallow-timing scenarios. 669 
+
+670 
+
+Figure 11.c and Figure 11.d compare fallow timing strategies using the 2014 to 2017 mean loads. 671 For TN, the baseline is about 780 t per year, summer season fallow reduces it to around 600 t per 672 39 
+
+year, winter season fallow reduces it to about 650 t per year, and alternate year rotation fallow 673 remains high at roughly 740 t per year, which is still above the TN capacity target line at 648.9 t 674 per year. For TP, the baseline is about 52 t per year, summer season fallow reduces it to about 39 t 675 per year, winter season fallow reduces it to roughly 38 to 39 t per year, and alternate year rotation 676 fallow is about 47 t per year, still above the TP capacity target line at 40.8 t per year. These panels 677 indicate that seasonal fallow, especially summer season fallow, is more effective than alternate 678 year rotation for bringing multi-year mean loads closer to the capacity targets. 679 
+
+Table 5 reports the same scenario outcomes in a structured format and adds unit area load 680 generation for cropland. For the timing scenarios reporting loads into the lake in t per year, summer 681 season fallow yields the largest reduction across indicators, reducing NH 4-N to 138.9 t per year, 682 TN to 439.4 t per year, and TP to 43.8 t per year, while winter fallow yields smaller reductions and 683 biennial fallow yields intermediate to strong reductions. For the spatial scenarios, whole cropland 684 fallow produces the largest lake load reduction, NH 4-N to 107.2 t per year, TN to 325.1 t per year, 685 and TP to 31.9 t per year, whereas dryland fallow consistently reduces TN and TP more than paddy 686 field fallow. Panel C shows unit area load generation in kg per km2 per year, where the baseline 687 unit area loads are 1170.8 for NH 4-N, 4273.4 for TN, and 445.0 for TP. Paddy field fallow reduces 688 these to 748.0, 3151.8, and 316.1, respectively. Dryland fallow reduces them further to 491.0, 689 1929.0, and 238.9. Whole cropland fallow yields the strongest suppression, lowering unit area loads 690 to 139.5 for NH 4-N, 811.8 for TN, and 137.8 for TP. These unit area results indicate that the 691 superior performance of dryland and whole cropland fallow reflects not only reduced cultivated 692 area but also substantially lower nutrient generation intensity per unit land area. 693 
+
+Table 5. Consolidated scenario outcomes for timing, spatial targeting, and unit-area cropland load 694 generation. 695 40 
+
+Indicator  Baseline  Summer-season fallow 
+
+Winter-season fallow 
+
+Biennial fallow 
+
+Panel A. Timing scenarios (loads into the lake, t/year; reduction vs baseline in parentheses) 
+
+NH 4-N  213.0 (0.0%)  138.9 (34.8%)  174.2 (18.2%)  148.7 (30.2%) 
+
+TN  682.9 (0.0%)  439.4 (35.7%)  562.7 (17.6%)  468.7 (31.4%) 
+
+TP  64.3 (0.0%)  43.8 (31.9%)  49.5 (23.0%)  44.9 (30.2%) 
+
+Panel B. Spatial scenarios (loads into the lake, t/year; reduction vs baseline in parentheses) 
+
+Indicator  Baseline  Paddy-field fallow 
+
+Dryland fallow  Farmland fallow 
+
+NH 4-N  213.0 (0.0%)  160.3 (24.7%)  152.7 (28.3%)  107.2 (49.7%) 
+
+TN  682.9 (0.0%)  532.1 (22.1%)  470.1 (31.2%)  325.1 (52.4%) 
+
+TP  64.3 (0.0%)  48.1 (25.2%)  45.2 (29.7%)  31.9 (50.4%) 
+
+Panel C. Cropland unit-41 
+
+area load generation (kg/km2/year; reduction vs baseline in parentheses) 
+
+Indicator  Baseline  Paddy-field fallow 
+
+Dryland fallow  Farmland fallow 
+
+NH 4-N  1170.8 (0.0%)  748.0 (36.1%)  491.0 (58.1%)  139.5 (88.1%) 
+
+TN  4273.4 (0.0%)  3151.8 (26.2%)  1929.0 (54.9%)  811.8 (81.0%) 
+
+TP  445.0 (0.0%)  316.1 (29.0%)  238.9 (46.3%)  137.8 (69.0%) 
+
+Note. Panel C unit-area values are reported as kg per square kilometer per year based on typical 696 units for cropland load generation in watershed accounting outputs 697 
+
+698 
+
+Figure 12 provides the detailed scenario comparison of loads into the lake and percent reductions 699 relative to baseline. In the timing scenarios, NH 4-N decreases from 213.0 t per year at baseline to 700 138.9 t per year under summer season fallow, a 34.8 percent reduction, to 174.2 t per year under 701 winter season fallow, an 18.2 percent reduction, and to 148.7 t per year under biennial fallow, a 702 30.2 percent reduction (Figure 12.a). For TN, the baseline is 682.9 t per year and decreases to 439.4 703 t per year under summer season fallow, a 35.7 percent reduction, to 562.7 t per year under winter 704 season fallow, a 17.6 percent reduction, and to 468.7 t per year under biennial fallow, a 31.4 percent 705 reduction (Figure 12.b). For TP, the baseline is 64.3 t per year and decreases to 43.8 t per year 706 under summer season fallow, a 31.9 percent reduction, to 49.5 t per year under winter season fallow, 707 a 23.0 percent reduction, and to 44.9 t per year under biennial fallow, a 30.2 percent reduction 708 42 
+
+(Figure 12.c). In the spatial scenarios shown on the same figure, paddy field fallow reduces NH 4-709 N from 213.0 to 160.3 t per year, a 24.7 percent reduction, while dryland fallow reduces it to 152.7 710 t per year, a 28.3 percent reduction, and whole cropland fallow reduces it to 107.2 t per year, a 49.7 711 percent reduction. TN declines from 682.9 t per year to 532.1 t per year under paddy field fallow, 712 a 22.1 percent reduction, to 470.1 t per year under dryland fallow, a 31.2 percent reduction, and to 713 325.1 t per year under whole cropland fallow, a 52.4 percent reduction. TP declines from 64.3 t per 714 year to 48.1 t per year under paddy field fallow, a 25.2 percent reduction, to 45.2 t per year under 715 dryland fallow, a 29.7 percent reduction, and to 31.9 t per year under whole cropland fallow, a 50.4 716 percent reduction. Overall, the figure shows that summer season timing and whole cropland 717 coverage deliver the largest absolute reductions across all three indicators, while dryland targeted 718 fallow consistently outperforms paddy targeted fallow for TN and TP. 719 43 
+
+720 
+
+Figure 12. Loads into the lake under alternative fallow scenarios: a). NH 4-N, b). TN, and c). TP 721 and reductions from baseline 722 
+
+723 44 
+
+# 4 Discussion 724 
+
+# 4.1 Strengths of the Inteliway based modeling workflow for fallow and rotation 725 
+
+# assessment 726 
+
+The Inteliway-based workflow is designed as an integrated, process-based modeling system 727 rather than a single-model application. Its main advantage for fallow and rotation assessment is 728 that it connects management decisions at the parcel scale to load delivery at the lake boundary 729 through explicitly coupled hydrologic and biogeochemical pathways . In the project, this 730 integration includes a watershed hydrology and water quality model, a surface water and 731 groundwater coupled model, and a lake hydrodynamic and water quality framework that can 732 provide additional context for lake response. Although this paper focuses on inflow loads rather 733 than lake water quality, the availability of lake modules strengthens the boundary conditions and 734 supports water balance closure, which is critical when management actions alter both runoff 735 generation and subsurface delivery over multiple years (Esselman and Stevenson, 2023). 736 
+
+A key innovation for representing fallow and rotation is the explicit enCODcring of seasonal 737 crop structure and management heterogeneity at the field (or management-unit) scale. Using multi-738 season, multi-year planting-structure vector datasets in the fallow zone together with pre- and post-739 intervention fertilizer information, we constructed fertilization schedules comprising 136 distinct 740 time-series patterns (Nouri et al., 2019). This is critical in a watershed where crop calendars and 741 fertilizer timing govern the synchronization between nutrient availability and hydrologic transport. 742 Conventional watershed models often rely on uniform planting calendars or simplified fertilizer 743 timing, which can bias the simulated timing and magnitude of concentration pulses during wet-744 season storms. By introducing diversified rotation-specific fertilization sequences, the workflow 745 improves the realism of source dynamics and strengthens the interpretability of scenario outcomes. 746 45 
+
+A second methodological strength is the explicit coupling of surface water, groundwater, and 747 the downstream lake system, which is essential for the near-lake zone where shallow groundwater 748 can exchange with channels and directly discharge to the lake. Because the ring-lake groundwater 749 system is strongly influenced by downstream lake stage, its recharge–discharge behavior cannot 750 be reliably characterized without representing lake–groundwater interactions. (Winter, 1999; Xu 751 et al., 2021) We therefore implemented a coupled computational framework with a detailed 752 discretization (7,832 triangular elements in the horizontal domain, 721 river segments, and a 753 vertically layered configuration yielding 40,602 computational units). Hourly meteorological 754 forcing was applied, supported by 13 rain and meteorological stations for 2014–2017 and 28 755 stations for 2018–2020, improving the representation of storm spatial gradients and the seasonal 756 diagnostics reported in the Results (Pinnington et al., 2018). 757 
+
+The workflow further incorporated channel-type modules that distinguish ecological channels 758 from two-side and three-side lined channels, which differ in infiltration capacity, lateral exchange, 759 and leakage. Representing these channel classes supports a more realistic transport network from 760 fields through drainage ditches to ring-lake groundwater pathways, improving the credibility of 761 
+
+pathway-resolved load attribution (Čerkasova et al., 2018). Finally, to address a common challenge 762 in inflow-load assessment—equifinality, where multiple parameter sets can reproduce river 763 discharge while violating the lake water balance and misallocating groundwater exchange—we 764 adopted a multi-model, multi-constraint calibration strategy. Specifically, calibration was required 765 to satisfy consistency not only between simulated and observed river inflows, but also between 766 simulated inflow volumes and observed lake water levels, thereby constraining the basin-scale 767 water budget and reducing parameter non-uniqueness (Montanari et al., 2009). In addition, the 768 coupled lake–groundwater module enables bidirectional exchange under changing hydraulic 769 gradients; this structure provides a mechanistic basis for the ring-lake groundwater results (Figure 770 46 
+
+5). Importantly, water-quality consistency offers an additional cross-check: if inflow loads were 771 systematically overestimated, simulated lake concentrations would tend to exceed observations. 772 Jointly constraining water quantity and water quality through coupled calibration therefore helps 773 mitigate uncertainty arising from limited monitoring coverage and strengthens confidence in 774 scenario-based inference (Taylor et al., 2016). 775 
+
+The fallow and rotation assessment relies on the ability of the modeling workflow to represent 776 both hydrologic transport and nutrient cycling at the spatial and temporal scales that matter for 777 management. In this project, the Inteliway-WS platform was selected as the watershed hydrology 778 and water quality engine because it builds upon the LSPC lineage while being tailored for the 779 specific characteristics of the Fuxian Lake watershed and for the policy question of quantifying 780 agricultural non point source controls. A central advantage is that the platform provides a semi 781 distributed representation that is detailed enough to resolve land use and management heterogeneity 782 while remaining computationally stable for long term continuous simulation. 783 
+
+A key feature is the explicit treatment of agricultural management schedules. The fallow and 784 rotation benefit evaluation module supports fine grained representation of crop seasonal changes 785 and fertilization practices, including a large set of fertilization time series used to distinguish 786 different crop calendars and fallow windows . This capability is essential because the timing of 787 fertilizer application relative to rainfall and irrigation drives short term nutrient availability in the 788 near surface soil layer, which in turn determines the potential for wash off, runoff entrainment, and 789 leaching. Many conventional watershed models can represent fertilizer input as coarse monthly or 790 seasonal totals, but such simplification may blur the differences among management scenarios that 791 differ primarily in timing . By contrast, the Inteliway workflow enables scenario design that is 792 consistent with field surveys and parcel level planting structure, improving the realism of scenario 793 comparisons. 794 47 
+
+The modeling workflow also emphasizes process upgrades that are directly relevant to 795 agricultural non-point source export. These include enhanced representation of fertilizer 796 application processes, surface wash off from cropland, and the vertical migration and 797 transformation of nitrogen and phosphorus within the soil profile . When fallow is implemented, 798 the immediate effect is not only reduced fertilizer input but also changed soil cover and altered 799 infiltration and runoff generation. A modeling system that can represent these coupled changes is 800 better positioned to diagnose why load reductions differ among TN, TP, and NH 4-N, and why 801 subsurface pathways respond differently from surface pathways (Yuning et al., 2023). 802 
+
+Beyond the watershed surface domain, the project integrated a coupled surface water and 803 groundwater model using the Inteliway-SS3D platform. This platform is based on further 804 development of the open source PIHM framework and incorporates specialized modules tailored 805 to the basin (Song et al., 2020). Two examples are particularly relevant. First, channel lining 806 conditions, including two side lined and three side lined channels, were represented to capture how 807 engineered channels alter exchange between river water and groundwater. Second, explicit 808 modules were developed to simulate dynamic exchange between surface water, groundwater, and 809 the lake itself, which is essential in a lake basin where near shore groundwater discharge can deliver 810 dissolved pollutants directly to the receiving waterbody (Xu et al., 2021). 811 
+
+Taken together, these features constitute a strength of the Inteliway based workflow for decision 812 support. Rather than relying on a single model component, the project built a multi tiered system 813 linking watershed runoff generation, nutrient fate and transport, and surface groundwater exchange 814 in the ring lake zone. The evaluation against observations (Section 4.1) indicates that the 815 framework reproduces the dominant dynamics. This provides a credible foundation for the scenario 816 driven comparisons of fallow and rotation strategies and for interpreting the pathway level 817 mechanisms discussed below (Gonzales-Inca et al., 2022). 818 48 
+
+# 4.2 Fallow reshapes pathway contributions primarily through source-input 819 
+
+# control and irrigation-mediated subsurface transfer 820 
+
+The pathway shifts in Figure 10 should be interpreted as the combined outcome of reduced 821 source strength and changed irrigation-related delivery, rather than as a fundamental reorganization 822 of catchment hydrology. The primary intervention signal is a reduction in fertilizer-driven nutrient 823 availability: fallow and rotation lower direct N and P inputs and weaken the pool of readily 824 mobilizable mineral N in the root zone, reducing the concentration gradients that drive downward 825 solute transport. However, the subsurface pathway can remain non-negligible because leaching is 826 also supported by legacy nutrient pools accumulated during long-term cultivation. Even after input 827 reductions, stored nitrate in the vadose zone and shallow aquifer, together with continued 828 mineralization of organic N, can sustain dissolved N export during early implementation years, 829 which helps explain why groundwater leaching remains substantial even as its proportional 830 contribution declines (Wu et al., 2025). 831 
+
+Mechanistically, nitrogen export through groundwater reflects both biogeochemical supply and 832 hydraulic connectivity. Input reductions decrease the production and accumulation of nitrate (via 833 reduced fertilization and altered crop uptake), while also limiting the replenishment of labile nitrate 834 that would otherwise be flushed downward during wet periods or under irrigation. At the same 835 time, fallow/rotation can alter the timing of nutrient availability relative to transport windows: 836 when fertilizer pulses are reduced or shifted away from peak runoff and percolation periods, the 837 synchronization between high nitrate availability and strong advective transport is weakened 838 (Bourke et al., 2019). In addition, shallow groundwater nitrogen is subject to attenuation processes 839 (e.g., denitrification) that depend on redox and carbon availability; where intermittently reducing 840 conditions occur (common in irrigated lowlands and near-channel environments), reduced nitrate 841 supply can amplify the effectiveness of denitrification by making nitrate the limiting reactant. 842 49 
+
+These combined mechanisms are consistent with a stronger reduction in subsurface TN loading 843 than would be expected from water-flux change alone (Mienis and Arye, 2018). 844 
+
+Evidence from the near-lake system indicates that the subsurface pathway weakened in both 845 water flux and nitrogen mass transfer. Groundwater inflow to the lake decreases from 846 
+
+approximately 1230×10⁴ m³ yr⁻¹ (2014–2017) to 1006×10⁴ m³ yr⁻¹ (2018–2020), a reduction of 847 about 18% ( ≈224×10⁴ m³ yr⁻¹). After rainfall normalization, groundwater inflow decreases only 848 
+
+slightly by 0.0265×10⁴ m³ mm⁻¹ ( ≈ 265 m³ mm⁻¹, 2.11%), indicating that the groundwater 849 discharge per unit rainfall is relatively stable. In contrast, groundwater TN decreases from 183.0 to 850 
+
+110.0 t yr⁻¹ (Table 3). This combination implies a meaningful decline in the effective nitrogen 851 content of groundwater discharge (i.e., mass decreases more strongly than volume). As a simple 852 diagnostic, dividing mass by discharge volume suggests an implied mean groundwater TN 853 
+
+concentration decrease on the order of ~15 to ~11 mg L⁻¹ (approximately a ~25–30% reduction), 854 consistent with weakened leaching potential and reduced dissolved N availability in the subsurface 855 source zone. 856 
+
+The hydrologic linkage most defensible for management attribution in this setting is the 857 irrigation–drainage regime, especially in paddy-dominated systems. Irrigation and field drainage 858 can enhance percolation and near-channel recharge, strengthening hydraulic connectivity between 859 fields, shallow aquifers, drainage ditches, and the ring-lake groundwater system. When 860 management shifts away from high-water-demand crops or reduces the intensity and duration of 861 ponding and drainage, the anthropogenic recharge component can decrease, reducing the water 862 volume available to transport dissolved N through shallow groundwater (Abbas et al., 2024; LeCoz 863 et al., 2013). This mechanism is particularly plausible in a ring-lake zone where groundwater 864 exchange is also modulated by downstream lake stage: lake water levels set boundary gradients 865 50 
+
+that influence whether nearshore aquifers behave as net discharge zones or exchange zones, thereby 866 controlling the efficiency with which leached solutes are delivered to the lake. Under such 867 conditions, source-control (less nitrate available to leach) and delivery-control (less irrigation-868 mediated recharge and exchange volume) act in the same direction, producing a compounded 869 decrease in groundwater-mediated TN loading. 870 
+
+For phosphorus, the pathway response is expected to differ because P is more strongly retained 871 by sorption to mineral surfaces and is frequently exported with sediment during surface runoff 872 events. Reducing fertilizer inputs can lower dissolved reactive P availability, but the dominant TP 873 signal at the watershed scale often remains tied to erosion, particle mobilization, and storm runoff 874 connectivity, especially where disturbed soils, ditches, and channelized flow efficiently convey 875 sediment to the lake. In addition, legacy P stored in topsoil can continue to supply particulate and 876 colloidal P during intense rainfall, even when current inputs decline. These mechanisms are 877 consistent with Figure 6 showing surface runoff as the dominant TP pathway in both phases and 878 with a smaller long-term proportional reduction for TP relative to TN (Table 4), implying that 879 additional sediment control and storm-runoff management are required to achieve further TP 880 reductions beyond what source-input reduction alone can deliver. 881 
+
+A key interpretation of Figure 10 is that the surface-runoff share increases while total TN and 882 TP loads decrease under fallow. Because Figure 10 reports relative shares, this pattern occurs when 883 the groundwater component declines more strongly than the event-driven surface component: 884 surface runoff becomes a larger fraction of a smaller total. The strong reduction in groundwater 885 TN (Table 4), together with the modest rainfall-normalized change in groundwater discharge, 886 supports this compositional explanation. Therefore, an increased surface-runoff share should not 887 be interpreted as evidence that surface runoff loads increased in absolute terms; rather, it indicates 888 51 
+
+that subsurface improvements were proportionally stronger, leaving a residual load composition 889 that is more surface-dominated. 890 
+
+Seasonality reinforces this interpretation. Wet-season storms dominate short-duration export 891 pulses, particularly for particulate P, and are less directly controlled by fertilizer input reductions 892 alone because mobilization and connectivity can overwhelm concentration effects during extreme 893 events. In contrast, dry-season or low-flow periods emphasize slower pathways, including 894 groundwater discharge and near-channel seepage, where dissolved nitrogen transfer is more 895 sensitive to source strength and subsurface transport efficiency. Consequently, fallow and rotation 896 are expected to exert their clearest relative leverage on the subsurface nitrogen pathway, while 897 storm-driven surface export remains a key target for complementary measures focused on erosion 898 and runoff management (Nkwasa et al., 2022; Ray et al., 2015). 899 
+
+Finally, CODCR is included in the baseline and ring-lake groundwater accounting (Table 4), 900 where the groundwater-pathway response is modest. Because CODCR integrates mixed organic 901 matter sources and is not directly governed by fertilizer schedules, its change is more plausibly 902 linked to variations in groundwater exchange volume and associated dilution/processing effects 903 than to a direct reduction in an applied pollutant; hence CODCR is treated as secondary to the 904 fertilizer-driven TN/TP scenario interpretation. 905 
+
+# 4.3 Mechanism of different fallow modes produce inflow load reductions 906 
+
+Timing scenarios differ because they modify the overlap between periods of high nutrient 907 availability and periods of high transport capacity. Summer-season fallow reduces cropping and 908 fertilization during the main rainy period, when storm runoff and erosion are most capable of 909 exporting nutrients to channels and to the lake. This reduces the coincidence of fertilizer-derived 910 nitrogen with wet-season storms, explaining why summer-season fallow yields the largest 911 52 
+
+reductions in Table 5. Winter-season fallow reduces inputs during a lower-transport season, so its 912 effect on annual loads is smaller even if it reduces total fertilizer application (Ramião et al., 2022). 913 
+
+Spatial scenarios indicate that effectiveness depends on both source intensity and hydrologic 914 connectivity. Paddy fields can have high nutrient loss potential due to water management, frequent 915 fertilization, and direct connection to ditch networks. Dryland fields can contribute strongly during 916 erosive events, particularly for particulate phosphorus, but annual export depends on slope, soil, 917 and proximity to channels (Yiqing et al., 2022). When fallow is applied across all cultivated land, 918 both paddy and dryland contributions are reduced and the connectivity-weighted source strength 919 decreases, producing the largest reductions. 920 
+
+Different indicators respond through different mechanisms. NH 4-N and TN are closely tied to 921 fertilizer application and soil mineral nitrogen pools, so they can respond rapidly to reduced inputs, 922 especially through leaching pathways. TP has a larger particulate component associated with 923 erosion and sediment transport, so its reduction depends more strongly on ground cover, soil 924 structure, and runoff energy. Consequently, strategies that reduce wet-season erosive transport, 925 including summer-season fallow and rotation stages that maintain cover, are particularly important 926 for phosphorus. 927 
+
+CODCR aggregates organic matter sources that include crop residues, soil organic carbon 928 mobilization, and possible non-agricultural contributions. If fallow reduces fertilizer but does not 929 strongly reduce organic matter availability or sediment-associated carbon transport, CODCR 930 reductions can be smaller. The groundwater CODCR change in Figure 9 supports this 931 interpretation, as CODCR declines but remains substantial after implementation. Achieving larger 932 CODCR reductions may therefore require complementary measures such as riparian buffer 933 53 
+
+restoration, ditch sediment management, and improved rural wastewater control in addition to 934 fallow and rotation. 935 
+
+The scenario results provide a ranked portfolio that can be matched to feasibility constraints. If 936 the objective is the largest reduction, summer-season fallow and farmland-wide targeting are 937 prioritized. If constraints limit full-year implementation, alternate-year approaches can offer 938 intermediate reductions. The robustness of these conclusions is strengthened by calibration across 939 pre and post periods and by seasonal diagnostics indicating that dominant uncertainties are 940 concentrated in storm-event peaks rather than in the annual balance. Future work can further 941 enhance robustness by propagating uncertainty bounds and using monitoring feedback to update 942 scenarios as implementation and farmer behavior evolve . 943 
+
+Timing effects are primarily governed by the coincidence of nutrient availability with transport 944 capacity. In monsoonal climates, the wet season concentrates runoff energy and erosion potential 945 into a limited fraction of the year. When fertilizer is applied shortly before intense rainfall, a large 946 fraction of the applied nitrogen can remain in readily mobilized forms near the soil surface or in 947 the shallow soil water, making it susceptible to surface wash off and leaching (Tijjani et al., 2023). 948 Summer season fallow reduces fertilizer application during this high risk window and often 949 increases soil cover or reduces disturbance, which decreases both the source strength and the 950 transport efficiency. Winter season fallow, by contrast, reduces inputs during a period when runoff 951 transport is weaker, so the marginal benefit is smaller even if fertilizer input is reduced. Biennial 952 fallow sits between these extremes because it provides an intermittent interruption of source 953 buildup and can reduce soil nutrient pools, but it does not consistently remove inputs during every 954 wet season . 955 54 
+
+Spatial targeting effects are driven by heterogeneity in runoff generation, erosion, and 956 management intensity. Paddy fields and dryland fields differ in hydrologic behavior. Paddy 957 systems often include ponding and controlled drainage, which can attenuate runoff peaks and 958 promote sediment settling, but can also create conditions for nutrient retention and transformation 959 (Ray et al., 2015). Dryland fields, especially on slopes, are more directly connected to rainfall 960 driven overland flow and rill erosion. Consequently, the unit area reductions in Table 5 indicate 961 that dryland fallow can yield stronger relative reductions than paddy fallow on a per area basis. At 962 the same time, paddy fields can contribute a substantial share of dissolved nutrient export through 963 drainage and percolation when irrigated and fertilized. Therefore, the best spatial strategy is context 964 dependent and should consider both unit area export intensity and total area. 965 
+
+The largest reductions are achieved under farmland wide fallow, which combines both extensive 966 area coverage and alignment with multiple source areas. This scenario reduces TN by more than 967 fifty percent and TP by about fifty percent relative to baseline. Mechanistically, this reflects 968 simultaneous reduction of fertilizer inputs, reduced frequency of exposed soil surfaces, and 969 suppression of both surface and subsurface transport from a wide range of land parcels (Pinnington 970 et al., 2018). However, farmland wide fallow may not be feasible everywhere due to socioeconomic 971 constraints and food production requirements. The scenario analysis therefore supports the value 972 of hybrid approaches, where wet season fallow is prioritized in high risk sub catchments and 973 dryland fallow is prioritized on erosion prone slopes, while paddy management focuses on drainage 974 control, nutrient timing optimization, and near lake buffer protection . 975 
+
+The scenario results also illustrate that different indicators respond differently. TN shows large 976 reductions because it is sensitive to both fertilizer input changes and subsurface transport 977 suppression. NH 4-N reductions can be even larger than TN reductions in some spatial scenarios, 978 reflecting its strong association with near surface source conditions and with management of 979 55 
+
+nitrogen forms. TP reductions are substantial but slightly smaller than TN in several scenarios, 980 consistent with the persistence of erosion driven export even under fallow, particularly from legacy 981 phosphorus stored in soils and from non agricultural disturbed land surfaces. 982 
+
+From a decision support perspective, the results imply that achieving targets requires both 983 strategic timing and spatial prioritization. Figure 11 indicates that combining fallow with additional 984 fertilizer reduction steps can move TN and TP loads closer to capacity thresholds. This suggests 985 that fallow should be viewed as one component within a broader portfolio that includes fertilizer 986 optimization, erosion control, drainage management, and hotspot focused interventions. 987 
+
+In summary, the pathway-resolved evidence supports three transferable management 988 implications for agriculture-dominated watersheds with strong seasonality and mixed cropland 989 types. First, to maximize short-term benefits, fallow and rotation should be aligned with periods of 990 highest runoff risk (wet-season and storm-active months), when connectivity and transport capacity 991 are greatest (Yuning et al., 2023). Second, to achieve deeper and more stable reductions, spatial 992 targeting should prioritize land-use types and locations that combine high unit-area export intensity 993 with strong hydrologic connectivity to the receiving water . Consistent with this principle, the unit-994 area results in Table 5 (Panel C) indicate substantially stronger per-area benefits from dryland 995 fallow than from paddy-field fallow: for TN, dryland fallow reduces unit-area export by 54.9% 996 (4273.4 → 1929.0 kg km⁻² yr⁻¹), whereas paddy-field fallow reduces it by 26.2% (4273.4 → 3151.8 997 
+
+kg km⁻² yr⁻¹); for TP, the corresponding reductions are 46.3% (445.0 → 238.9 kg km⁻² yr⁻¹) versus 998 29.0% (445.0 → 316.1 kg km⁻² yr⁻¹). Third, because the post-implementation pathway composition 999 becomes relatively more surface-dominated as subsurface (groundwater) transfer is suppressed, 1000 complementary measures that directly reduce storm runoff and sediment transport remain 1001 necessary—especially for phosphorus control—so that residual event-driven export from 1002 remaining cultivated and disturbed areas can be further reduced. 1003 56 
+
+1004 
+
+Conclusion 1005 
+
+This study developed and applied a pathway-resolved assessment to quantify how fallow and 1006 rotation reshape inflow loading to Fuxian Lake and to identify management configurations with 1007 the greatest reductions. Baseline inflow loads during 2014–2017 were substantial, with mean TN 1008 
+
+and TP inputs of 590.48 and 53.13 t yr⁻¹, respectively (CODCR 2601.75 t yr⁻¹; NH₃–N 84.13 t yr⁻¹). 1009 Against this baseline, fallow and rotation produced consistent load reductions across hydrologic 1010 years, and the magnitude of benefit increased with longer implementation horizons: mean TN and 1011 TP reductions rose from 4.63% and 2.82% over three years to 15.55% and 7.21% over seven years, 1012 indicating that cumulative adjustments in soil nutrient pools and subsurface stores can amplify 1013 benefits over time. 1014 
+
+A key mechanism identified by the coupled accounting is the strong leverage of fallow and 1015 rotation on subsurface delivery. In the ring-lake zone, groundwater inflow declined from 12.3 to 1016 
+
+10.0 million m³ yr⁻¹, and groundwater-borne TN decreased from 183.0 to 110.0 t yr⁻¹ (with 1017 
+
+corresponding declines in NO₃–N, NH₄–N and CODCR). This pattern indicates that management 1018 actions can measurably suppress groundwater-mediated nutrient transfer to a deep lake, which is 1019 particularly important in basins where nearshore groundwater can discharge directly to the 1020 receiving water. 1021 
+
+Finally, the scenario analysis provides actionable priorities for management design. Timing 1022 
+
+matters: summer-season fallow delivered the largest reductions among timing options (TN −35.7%, 1023 
+
+TP −31.9%). Spatial coverage matters even more: farmland-wide fallow produced the deepest 1024 
+
+reductions (TN −52.4%, TP −50.4%), while dryland-targeted fallow outperformed paddy-only 1025 fallow in several comparisons and can be an efficient option when full-coverage implementation is 1026 57 
+
+infeasible. These results support a practical hierarchy: prioritize wet-season-aligned fallow where 1027 rapid benefits are needed, expand spatial targeting toward high-export and strongly connected 1028 croplands to achieve deeper reductions, and pair fallow with storm-runoff and erosion controls to 1029 address the increasingly surface-dominated residual load structure. 1030 
+
+Acknowledge 1031 
+
+The authors thank the monitoring and technical staff who contributed to field data collection and 1032 model preparation. 1033 
+
+Funding 1034 
+
+Not applicable. 1035 
+
+1036 
+
+Data Availability Statement 1037 
+
+Data Availability: 1038 
+
+The datasets generated and/or analyzed during the current study are available from the 1039 corresponding author upon reasonable request. 1040 
+
+1041 
+
+1042 
+
+1043 
+
+Author Contributions: 1044 
+
+Conceptualization: Rui Zou; Methodology: Tingyu Ren, Xing Chen, and Rui Zou; Data curation: 1045 Xiaolu Li, Xiaoling Zhang, and Wenjing Ma; Formal analysis: Tingyu Ren, Xing Chen, and Xiaolu 1046 Li; Writing-original draft: Tingyu Ren and Xing Chen; Writing-review and editing: Ziguan Wang, 1047 58 
+
+Rui Zou; Supervision: Ziguan Wang and Rui Zou. Tingyu Ren and Xing Chen contributed equally 1048 to this work. All authors have read and approved the final manuscript. 1049 
+
+1050 
+
+1051 
+
+Reference 1052 
+
+Abbas, S.A., Bailey, R.T., White, J.T., Arnold, J.G., White, M.J., Čerkasova, N., Gao, J., 2024. A 1053 framework for parameter estimation, sensitivity analysis, and uncertainty analysis for 1054 holistic hydrologic modeling using SWAT+. Hydrol. Earth Syst. Sci. 28(1), 21–48. 1055 https://doi.org/10.5194/hess-28-21-2024 1056 
+
+Aboelnour, M., Tank, J., Hamlet, A., Bertassello, L., Ren, D., Bolster, D., 2023. Modeling the 1057 impact of changing land use and vegetative cover on hydrology, nutrient, and sediment 1058 loads from an agricultural catchment of Lake Michigan (USA). EGU General Assembly 1059 2023, Vienna, Austria, 23–28 April 2023, EGU23–5142. 1060 https://doi.org/10.5194/egusphere-egu23-5142 1061 
+
+Biagi, K.M., Ross, C.A., Oswald, C.J., Sorichetti, R.J., Thomas, J.L., Wellen, C.C., 2022. Novel 1062 predictors related to hysteresis and baseflow improve predictions of watershed nutrient 1063 loads: An example from Ontario's lower Great Lakes basin. Sci. Total Environ. 826, 1064 154023. https://doi.org/10.1016/j.scitotenv.2022.154023 1065 
+
+Bodrud-Doza, M., Yang, W., Liu, Y., Yerubandi, R., Daggupati, P., DeVries, B., Fraser, E.D.G., 1066 2025. Evaluating best management practices for nutrient load reductions in tile-drained 1067 watersheds of the Laurentian Great Lakes Basin: A literature review. Sci. Total Environ. 1068 965, 178657. https://doi.org/10.1016/j.scitotenv.2025.178657 1069 
+
+Bonab, M.H., Nayyer, S., 2020. The impact of spatial decision variables influencing crop rotation 1070 on phosphorus load reduction: A hydrologic modeling approach 1071 
+
+Bourke, S., Iwanyshyn, M., Kohn, J., Hendry, M.J., 2019. Sources and fate of nitrate in 1072 groundwater at agricultural operations overlying glacial sediments. Hydrol. Earth Syst. Sci. 1073 23(3), 1355–1373. https://doi.org/10.5194/hess-23-1355-2019 1074 
+
+Čerkasova, N., Umgiesser, G., Ali, E., 2018. Development of a hydrology and water quality model 1075 for a large transboundary river watershed to investigate the impacts of climate change – A 1076 SWAT application. Ecol. Eng. 124(0), 99–115. 1077 https://doi.org/10.1016/j.ecoleng.2018.09.025 1078 
+
+Chang, C.F., Astitha, M., Yuan, Y., Tang, C., Vlahos, P., Garcia, V., Khaira, U., 2023. A new 1079 approach to predict tributary phosphorus loads using machine learning- and physics-based 1080 modeling systems. Artif. Intell. Earth Syst. 2(3), 1–20. https://doi.org/10.1175/aies-d-22-1081 0049.1 1082 
+
+Chao, X., Witthaus, L., Bingner, R., Jia, Y., Locke, M., Lizotte, R., 2023. An integrated watershed 1083 and water quality modeling system to study lake water quality responses to agricultural 1084 management practices. Environ. Model. Software. 164, 105691. 1085 https://doi.org/10.1016/j.envsoft.2023.105691 1086 
+
+Cheng, X., Dong, Y., Li, Y., Wang, S., 2025. New Source-Transfer-Sink analytical framework for 1087 dynamic tracking of nitrogen and phosphorus flows and changes in watersheds. EGU 1088 59 
+
+General Assembly 2025, Vienna, Austria, 27 April–2 May 2025, EGU25–5073. 1089 https://doi.org/10.5194/egusphere-egu25-5073 1090 
+
+Esselman, P.C., Stevenson, R.J., 2023. Model-based assessment and mapping of total phosphorus 1091 enrichment in rivers with sparse reference data. Sci. Total Environ. 884, 163418. 1092 https://doi.org/10.1016/j.scitotenv.2023.163418 1093 
+
+Gonzales-Inca, C., Calle, M., Croghan, D., Haghighi, A.T., Marttila, H., Silander, J., Alho, P., 1094 2022. Geospatial Artificial Intelligence (GeoAI) in the integrated hydrological and fluvial 1095 systems modeling: Review of current applications and trends. Water 14(14), 2211. 1096 https://doi.org/10.3390/w14142211 1097 
+
+He, D., Liu, X., Fu, Y., Wang, T., Zhu, B., 2023. Field baseflow eluting SOM-rich sandy soil to 1098 exacerbate non-point source pollution of Lake Erhai, Southwest China. Horticulturae 9(8), 1099 898. https://doi.org/10.3390/horticulturae9080898 1100 
+
+Husk, B., Julian, P., Simon, D., Tromas, N., Phan, D., Painter, K., Baulch, H., Sauvé, S., 2024. 1101 Improving water quality in a hypereutrophic lake and tributary through agricultural nutrient 1102 mitigation: A Multi-year monitoring analysis. J. Environ. Manage. 354, 120411. 1103 https://doi.org/10.1016/j.jenvman.2024.120411 1104 
+
+Kujawa, H., Kalcic, M., Martin, J., Apostel, A., Kast, J., Murumkar, A., Evenson, G., Aloysius, N., 1105 Becker, R., Boles, C., Confesor, R., Dagnew, A., Guo, T., Muenich, R.L., Redder, T., 1106 Wang, Y.-C., Scavia, D., 2022. Using a multi-institutional ensemble of watershed models 1107 to assess agricultural conservation effectiveness in a future climate. J. Am. Water Resour. 1108 Assoc. 58(6), 1326–1340. https://doi.org/10.1111/1752-1688.13023 1109 
+
+LeCoz, M., Favreau, G., Ousmane, S., 2013. Modeling increased groundwater recharge due to 1110 change from rainfed to irrigated cropping in a semiarid region. Vadose Zone J. 12(2), 2– 1111 12. https://doi.org/10.2136/vzj2012.0148 1112 
+
+Lintern, A., McPhillips, L., Winfrey, B., Duncan, J., Grady, C., 2020. Best management practices 1113 for diffuse nutrient pollution: wicked problems across urban and agricultural watersheds. 1114 Environ. Sci. Technol. 54(15), 9159–9174. https://doi.org/10.1021/acs.est.9b07511 1115 
+
+Liu, D., Huang, L., Jia, L., Li, S., Wang, P., 2024. Evaluation of best management practices for 1116 mitigating harmful algal blooms risk in an agricultural lake basin using a watershed model 1117 integrated with Bayesian Network approach. J. Environ. Manage. 364, 121433. 1118 https://doi.org/10.1016/j.jenvman.2024.121433 1119 
+
+Liu, Y., Yang, W., Bass, B., Rao, Y.R., 2025. Effectiveness of agricultural BMPs on phosphorus 1120 load reduction for the Canadian Lake Erie Basin: a literature review. Environ. Rev. 33, 1– 1121 24. https://doi.org/10.1139/er-2024-0069 1122 
+
+Mehdi-Schulz, B., Moura Lima, E., Egger, C., Gaube, V., 2025. Quantifying nitrogen flows from 1123 agricultural land using an ABM to inform future land use change for ecohydrological 1124 modelling. EGU General Assembly 2025, Vienna, Austria, 27 April–2 May 2025, EGU25– 1125 12089. https://doi.org/10.5194/egusphere-egu25-12089 1126 
+
+Mienis, O., Arye, G., 2018. Long-term nitrogen behavior under treated wastewater infiltration 1127 basins in a soil-aquifer treatment (SAT) system. Water Res. 134(1), 192–199. 1128 https://doi.org/10.1016/j.watres.2018.01.069 1129 
+
+Miller, J.W., Karimi, K., Sankarasubramanian, A., Obenour, D.R., 2021. Assessing interannual 1130 variability in nitrogen sourcing and retention through hybrid Bayesian watershed modeling. 1131 Hydrol. Earth Syst. Sci. 25(5), 2789–2804. https://doi.org/10.5194/hess-25-2789-2021 1132 
+
+Montanari, M., Hostache, R., Matgen, P., Schumann, G., Pfister, L., Hoffmann, L., 2009. 1133 Calibration and sequential updating of a coupled hydrologic-hydraulic model using remote 1134 sensing-derived water stages. Hydrol. Earth Syst. Sci. 13(3), 367–380. 1135 https://doi.org/10.5194/hess-13-367-2009 1136 60 
+
+Mooney, R.J., Stanley, E.H., Rosenthal, W.C., Esselman, P.C., Kendall, A.D., McIntyre, P.B., 1137 2020. Outsized nutrient contributions from small tributaries to a Great Lake. Proc. Natl. 1138 Acad. Sci. U.S.A. 117(45), 28175–28182. https://doi.org/10.1073/pnas.2001376117 1139 
+
+Nkwasa, A., Chawanda, C.J., Jägermeyr, J., Griensven, a.A.v., 2022. Improved representation of 1140 agricultural land use and crop management for large-scale hydrological impact simulation 1141 in Africa using SWAT+. Hydrol. Earth Syst. Sci. 26(1), 71–89. 1142 https://doi.org/10.5194/hess-26-71-2022 1143 
+
+Nouri, H., Stokvis, B., Galindo, A., Blatchford, M., Hoekstra, A.Y., 2019. Water scarcity 1144 alleviation through water footprint reduction in agriculture: The effect of soil mulching and 1145 drip irrigation. Sci. Total Environ. 653(0), 241–252. 1146 https://doi.org/10.1016/j.scitotenv.2018.10.311 1147 
+
+Peng, J., Jin, C., Wu, Y., Hou, Z., Gao, S., Chu, Z., Zheng, B., 2022. Modeling non-point source 1148 nutrient loads with different cropping systems in an agricultural lake watershed in 1149 Southwestern China: From field to watershed scale. Mathematics 10(21), 4047. 1150 https://doi.org/10.3390/math10214047 1151 
+
+Pinnington, E., Quaife, T., Black, E., 2018. Impact of remotely sensed soil moisture and 1152 precipitation on soil moisture prediction in a data assimilation system with the JULES land 1153 surface model. Hydrol. Earth Syst. Sci. 22(4), 2575–2588. https://doi.org/10.5194/hess-22-1154 2575-2018 1155 
+
+Ramião, J.P., Carvalho-Santos, C., Pinto, R., Pascoal, C., 2022. Modeling the effectiveness of 1156 sustainable agricultural practices in reducing sediments and nutrient export from a river 1157 basin. Water 14(23), 3962. https://doi.org/10.3390/w14233962 1158 
+
+Ramião, J.P., Pascoal, C., Pinto, R., Carvalho-Santos, C., 2024. Mitigating water pollution in a 1159 Portuguese river basin under climate change through agricultural sustainable practices. 1160 Mitig. Adapt. Strateg. Glob. Change. 29(4), 25. https://doi.org/10.1007/s11027-024-10121-1161 91162 
+
+Ray, D.K., Gerber, J.S., MacDonald, G.K., West, P.C., 2015. Climate variation explains a third of 1163 global crop yield variability. Nat. Commun. 6(1), 5989. 1164 https://doi.org/10.1038/ncomms6989 1165 
+
+Sharma, S., Bijukshe, S., Puppala, S.S., 2023. Monitoring, modeling and planning best 1166 management practices (BMPs) in the Atwood and Tappan Lake watersheds with 1167 stakeholders engagements. Water 15(17), 3028. https://doi.org/10.3390/w15173028 1168 
+
+Song, J., Yang, Y., Sun, X., Lin, J., Wu, M., Wu, J., Wu, J., 2020. Basin-scale multi-objective 1169 simulation-optimization modeling for conjunctive use of surface water and groundwater in 1170 northwest China. Hydrol. Earth Syst. Sci. 24(5), 2323–2341. https://doi.org/10.5194/hess-1171 24-2323-2020 1172 
+
+Taylor, S.D., He, Y., Hiscock, K.M., 2016. Modelling the impacts of agricultural management 1173 practices on river water quality in Eastern England. J. Environ. Manage. 180, 147–163. 1174 https://doi.org/10.1016/j.jenvman.2016.05.002 1175 
+
+Tijjani, S.B., Qi, J., Giri, S., Lathrop, R., 2023. Modeling land use and management practices 1176 impacts on soil organic carbon loss in an agricultural watershed in the Mid-Atlantic Region. 1177 Water 15(20), 3534. https://doi.org/10.3390/w15203534 1178 
+
+Trang, N.T.N., Agnieszka, P.-L., Jolanta, D., Krystyna, M., 2025. Current challenges, methods, 1179 and strategies for reducing the transfer of nonpoint source pollution from agricultural areas 1180 to surface water J. Water Land Dev. 66(VII–IX), 187–205 1181 https://doi.org/10.24425/jwld.2025.155314 1182 61 
+
+Venishetty, V., Parajuli, P.B., To, F., Nepal, D., Baker, B., Gude, V.G., 2024. Evaluating best 1183 management practice efficacy based on seasonal variability and spatial scales. Hydrology 1184 11(4), 58. https://doi.org/10.3390/hydrology11040058 1185 
+
+Wan, L., Kendall, A.D., Martin, S.L., Hamlin, Q.F., Hyndman, D.W., 2023. Important role of 1186 overland flows and tile field pathways in nutrient transport. Environ. Sci. Technol. 57(44), 1187 17061–17075. https://doi.org/10.1021/acs.est.3c03741 1188 
+
+Wang, C., Huang, C., Zhang, S., Zhang, L., Li, T., Peng, J., Zhang, L., 2023. Research progress on 1189 nitrogen and phosphorus loss in small watersheds: A regional review. Water 15(16), 2894. 1190 https://doi.org/10.3390/w15162894 1191 
+
+Wei, Z., Alam, S., Verma, M., Hilderbran, M., Wu, Y., Anderson, B., Ho, D.E., Suckale, J., 2024. 1192 Integrating water quality data with a Bayesian network model to improve spatial and 1193 temporal phosphorus attribution: Application to the Maumee River Basin. J. Environ. 1194 Manage. 360, 121120. https://doi.org/10.1016/j.jenvman.2024.121120 1195 
+
+Winter, T.C., 1999. Relation of streams, lakes, and wetlands to groundwater flow systems. 1196 Hydrogeol. J. 7(1), 28–45. https://doi.org/10.1007/s100400050178 1197 
+
+Wu, H., Chen, D., 2024. Modification of exploration of long‐term nutrient trajectories for 1198 phosphorus (ELEMeNT-P) model to quantify legacy phosphorus dynamics in a typical 1199 watershed of eastern China. EGU General Assembly 2024, Vienna, Austria, 14–19 April 1200 2024, EGU24–713. https://doi.org/10.5194/egusphere-egu24-713 1201 
+
+Wu, H., Zhou, J., Wang, Y., Jiao, X., Pan, Z., Zhang, Y., Du, J., Zhang, Z., Ma, L., Chen, D., 2025. 1202 
+
+Modification of Exploration of Long‐term Nutrient Trajectories for Phosphorus 1203 (ELEMeNT-P) model to quantify legacy phosphorus dynamics in a typical watershed of 1204 eastern China. J. Hydrol. 661, 133718. https://doi.org/10.1016/j.jhydrol.2025.133718 1205 
+
+Xu, S., Frey, S.K., Erler, A.R., Khader, O., Berg, S.J., Hwang, H.T., Callaghan, M.V., Davison, 1206 J.H., Sudicky, E.A., 2021. Investigating groundwater-lake interactions in the Laurentian 1207 Great Lakes with a fully-integrated surface water-groundwater model(Article). J. Hydrol. 1208 595, 125911. https://doi.org/10.1016/j.jhydrol.2020.125911 1209 
+
+Yiqing, Y., Lund, J.R., Harter, T., 2022. Conjunctive water management for agriculture with 1210 groundwater salinity. Water Resour. Res. 58(10), e2021WR031058. 1211 https://doi.org/10.1029/2021wr031058 1212 
+
+Yuning, S., Montes, F., Kemanian, A.R., 2023. Cycles-L: A coupled, 3-D, land surface, hydrologic, 1213 and agroecosystem landscape model. Water Resour. Res. 59(8), e2022WR033453. 1214 https://doi.org/10.1029/2022wr033453 1215 
+
+Zhao, H., Wang, Y., Dong, Y., He, Z., Wang, P., Zheng, H., He, J., Zeng, W., 2023. Modeling the 1216 response of agricultural non-point source pollution to planting structure and fertilization 1217 level in Erhai Lake Basin under low-latitude plateau climate. Ecol. Indic. 154, 110829. 1218 https://doi.org/10.1016/j.ecolind.2023.110829 1219 
+
+Zhou, J., Mogollón, J.M., van Bodegom, P.M., 2024. Assessing nutrient fate from terrestrial to 1220 freshwater systems using a semi-distributed model for the Fuxian Lake Basin, China. Sci. 1221 Total Environ. 921, 171068. https://doi.org/10.1016/j.scitotenv.2024.171068 1222 
+
+1223

@@ -1,0 +1,703 @@
+Title: Chlorophyll-a Is a Weak Predictor of Microcystin in Three North-Central U.S. Reservoirs (Mississinewa, Salamonie, and Shafer Lakes, Indiana): A 2024 Spatiotemporal Water-Quality Assessment
+
+URL Source: https://www.mdpi.com/2072-6651/18/12/521/pdf
+
+Final URL: https://mdpi-res.com/d_attachment/toxins/toxins-18-00521/article_deploy/toxins-18-00521.pdf?version=1796105881
+
+Published Time: Tue, 01 Dec 2026 06:18:01 GMT
+
+Number of Pages: 22
+
+Markdown Content:
+Received: 13 August 2026   
+
+> Revised: 21 November 2026
+> Accepted: 27 November 2026
+> Published: 1 December 2026
+> Copyright: © 2026 by the authors. Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license .
+
+Article 
+
+# Chlorophyll-a Is a Weak Predictor of Microcystin in Three North-Central U.S. Reservoirs (Mississinewa, Salamonie, and Shafer Lakes, Indiana): A 2024 Spatiotemporal Water-Quality Assessment 
+
+Nileshwari R. Yewle 1 , * , Isaac Bradford 1 , Nhu Hoang Van Pham 2 , Cary D. Troy 2 , Melba M. Crawford 2 , 3 ,Zhi Zhou 2 , 4 and Keith A. Cherkauer 1 , * 
+
+> 1
+
+School of Agricultural and Biological Engineering, Purdue University, West Lafayette, IN 47907, USA; ibradfo@purdue.edu  
+
+> 2
+
+Lyles School of Civil and Construction Engineering, Purdue University, West Lafayette, IN 47907, USA; pham69@purdue.edu (N.H.V.P.); troy@purdue.edu (C.D.T.); mcrawford@purdue.edu (M.M.C.); zhizhou@purdue.edu (Z.Z.)  
+
+> 3
+
+Department of Agronomy, Purdue University, West Lafayette, IN 47907, USA  
+
+> 4
+
+School of Sustainability Engineering and Environmental Engineering, Purdue University, West Lafayette, IN 47907, USA 
+
+* Correspondence: nyewle@purdue.edu (N.R.Y.); cherkaue@purdue.edu (K.A.C.) 
+
+Abstract 
+
+Harmful algal blooms (HABs) pose increasing risks to freshwater systems, where algal biomass and cyanotoxin production are linked through complex, context-dependent biotic and abiotic controls rather than a simple proportional relationship. This variability makes toxin risk difficult to predict in inland reservoirs, where monitoring is often sparse. This study applies a spatially and temporally resolved sampling design to compare water quality and microcystin occurrence across three Midwestern U.S. reservoirs: Mississinewa Lake, Salamonie Lake, and Lake Shafer. Chlorophyll-a (Chl-a), total microcystins, nutrients, and physicochemical parameters (water temperature, dissolved oxygen, pH, specific conduc -
+
+tance, and turbidity) were measured approximately biweekly during the 2024 field season (June–September; 5–7 sampling dates per reservoir) at 11–13 sites per lake along upstream-to-downstream transects, and analyzed using principal component analysis (PCA), correla -
+
+tion analysis, and two-way ANOVA. Upstream-to-downstream position structured Chl-a
+
+in two reservoirs: elevated Chl-a (35–45  μg/L) occurred upstream in Salamonie Lake and near the dam in Lake Shafer, whereas Mississinewa Lake showed no significant gradient. Microcystin did not follow these patterns, generally remaining below 1  μg/L with weak as -
+
+sociations with Chl-a. A direct regression showed that Chl-a explained  ≤10% of microcystin variance in every lake; notably, the highest microcystin concentrations consistently occurred at low-to-moderate Chl-a, indicating that Chl-a is a poor predictor of toxin risk rather than being simply unrelated to it. The lakes also differed strongly in pH, nitrate–nitrite, and specific conductance but were similar in dissolved oxygen. PCA identified nutrients, organic carbon, and longitudinal position as major drivers of water quality, whereas microcystins varied independently. These findings demonstrate that Chl-a alone is not a reliable predictor of microcystin risk and highlight the need to incorporate spatial and temporal variability, with direct toxin measurement, into monitoring programs. 
+
+Keywords:  harmful algal blooms (HABs); microcystins; chlorophyll-a; cyanotoxins; reser -
+
+voirs; nutrient dynamics; multivariate analysis; ecological indicators 
+
+Toxins 2026 , 18 , 521 https://doi.org/10.3390/toxins18120521 Toxins 2026 , 18 , 521 2 of 22 
+
+Key Contribution:  Across three Midwestern reservoirs, chlorophyll-a explained  ≤10% of microcystin variance and the highest toxin concentrations occurred at low-to-moderate biomass, demonstrating that chlorophyll-a is a poor predictor of microcystin risk and that direct toxin measurement, together with spatial and temporal sampling, is needed for reliable HAB monitoring. 
+
+# 1.  Introduction 
+
+The increasing occurrence of harmful algal blooms (HABs) in freshwater ecosystems has become a major environmental and public health concern, particularly in lakes and reservoirs across the United States [ 1]. These blooms, fueled by excess nutrients (mainly nitrogen and phosphorus), pose significant risks to water quality, aquatic life, and public health [ 2,3]. Lakes in the North-Central U.S. are increasingly experiencing HAB events, driven by agricultural runoff, urbanization, and climate change [ 4,5]. These blooms de -
+
+grade water quality, disrupt aquatic food webs, and pose serious risks to human health by producing cyanotoxins. The presence of HABs not only compromises the recreational and ecological value of these water bodies but also leads to contamination of drinking water supplies, as seen in the 2014 Toledo water crisis linked to  Microcystis  blooms in Lake Erie [ 6,7]. 
+
+Chlorophyll-a (Chl-a) is widely used as a proxy for algal biomass in routine moni -
+
+toring programs; however, growing evidence indicates that toxin production, particularly microcystins, is not consistently proportional to algal abundance [ 5,8,9]. Microcystins, the most prevalent cyanotoxins in Midwestern freshwater systems, may persist or peak after declines in Chl-a, resulting in temporal mismatches between bloom magnitude and toxicity [ 10 ,11 ]. This decoupling between Chl-a and toxins complicates risk assessment, as monitoring programs relying solely on Chl-a may not accurately identify human and ecological health risks. 
+
+Existing research on HABs has primarily focused on large, well-studied water bod -
+
+ies, such as the Laurentian Great Lakes, or regions with documented nutrient over-enrichment [ 2,6]. In contrast, smaller lakes, which also provide critical ecosystem services such as drinking water, irrigation, and recreation, remain underrepresented in HAB research despite their vulnerability to nutrient enrichment and hydrological variability [ 12 ,13 ]. More -
+
+over, HAB dynamics are typically examined within individual lakes, limiting the ability to identify consistent patterns across systems with varying hydrological and watershed char -
+
+acteristics. Comparative, multi-lake studies are essential for understanding how differences in nutrient inputs, hydrodynamics, and ecological processes shape bloom development and toxin production [ 14 ,15 ]. 
+
+Bloom formation and toxin production in freshwater systems are governed by several well-documented drivers. Elevated nutrient loading, particularly nitrogen and phospho -
+
+rus, is the primary control on cyanobacterial biomass, and the form of nitrogen may also influence toxin production [ 9]. Warm water temperatures, thermal stratification, high light availability, and long water residence times further promote bloom development, while physiological stress during bloom senescence can trigger toxin release [ 2,14 ]. These drivers motivate our focus on the relationship between algal biomass and toxin concentration, and on the physicochemical conditions associated with toxin accumulation in the study reservoirs. To address these gaps, this study compares water quality chlorophyll-a, total microcystins, nutrients (ammonium, nitrate–nitrite, orthophosphate), total organic car -
+
+bon, and physicochemical parameters (water temperature, dissolved oxygen, pH, specific conductance, and turbidity) across three northern Indiana reservoirs: Mississinewa Lake,    
+
+> https://doi.org/10.3390/toxins18120521 Toxins 2026 ,18 , 521 3 of 22
+
+Salamonie Lake, and Lake Shafer. All three reservoirs are managed multi-use waterbodies in the Wabash River basin that provide drinking water, recreation, fishing, and flood control, and all have experienced recurrent summer cyanobacterial blooms [ 16 ]. They were selected because they span a range of reservoir types and residence times. Mississinewa Lake and Salamonie Lake are U.S. Army Corps flood-control reservoirs, whereas Lake Shafer is a run-of-river hydroelectric impoundment enabling comparison of HAB dynamics across contrasting hydrologic settings. 
+
+Using a combination of seasonal variability and longitudinal (upstream-to-downstream) gradients, we evaluate how spatial position and environmental conditions influence rela -
+
+tionships among Chl-a, nutrients, and microcystins. Our central research questions are: (1) How do Chl-a and toxin dynamics differ across lakes with distinct hydrological and watershed characteristics? (2) To what extent are microcystin concentrations decoupled from Chl-a and nutrient levels? (3) What lake-specific environmental drivers shape harmful algal bloom and toxin risk? By explicitly integrating both spatial and temporal perspectives, this study informs HAB risk assessment and monitoring in Midwestern inland lakes and provides actionable insights for adaptive monitoring and management strategies. Unlike many other HAB studies that examine single lakes, this research provides a comparative, multi-lake assessment of bloom and toxin dynamics across three Midwestern reservoirs using a unified spatiotemporal framework. By combining multivariate statistical analy -
+
+ses with a comparative, multi-lake design, this study advances understanding of HAB risk assessment in inland reservoirs. The findings highlight the limitations of Chl-a based monitoring approaches and emphasize the need for adaptive management strategies that incorporate direct toxin measurements alongside spatial and temporal variability. 
+
+# 2.  Results 
+
+2
+
+.1
+
+. Spatial Patterns of Chlorophyll-a and Total Microcystin Across the Three Lakes 
+
+Unless indicated as site means, summary statistics refer to all individual samples pooled across sites and dates; Figures  1–3 display the full distribution of individual observations. Spatial variations in Chl-a and microcystin concentrations were evaluated along upstream-to-downstream gradients in Mississinewa Lake, Salamonie Lake, and Lake Shafer; the results are presented lake by lake, beginning with Mississinewa Lake. Mississinewa Lake (Figure  1)experienced the highest Chl-a variability among the three lakes, with individual samples reaching 87.6  μg/L. Site-mean Chl-a ranged from 14.2 to 29.1  μg/L (CV = 24%); across all individual samples, Chl-a averaged 21.6  ± 17.8  μg/L (range 0.0–87.6  μg/L; CV = 82%). Elevated concentrations were observed at upstream sites, while mid-lake stations displayed more uniform values. Microcystin remained below the EPA recreational guideline of 8  μg/L at all sites. Across all individual samples, microcystin averaged 0.32  ± 0.30  μg/L (range 0.15–1.44  μg/L; CV = 94%); site-mean concentrations ranged from 0.18 to 0.49  μg/L. The highest concentrations were observed at the farthest upstream sites (e.g., B6, 16,444 m from the dam), where toxin levels exceeded 1.0  μg/L. This highlights a potential risk zone at the upstream end of the reservoir, where elevated microcystin coincided with only low-to-moderate Chl-a levels.    
+
+> https://doi.org/10.3390/toxins18120521 Toxins 2026 ,18 , 521 4 of 22
+
+Figure 1.  Temporal variation of chlorophyll-a (blue solid line, left axis) and total microcystin (red dashed line, right axis) at each sampling site in Mississinewa Lake during the 2024 field season. Each panel represents one site, arranged from nearest the dam (B12) to farthest upstream (B6); the inset map shows the locations of the sampling sites within the reservoir. The dotted horizontal line marks the Indiana dog recreational advisory value for microcystins (0.4  μg/L). Microcystin values below the 0.15  μg/L limit of quantification were set to half the limit of quantification (0.075  μg/L). 
+
+In Salamonie Lake (Figure  2), site-mean Chl-a ranged from approximately 14 to 39  μg/L, with lower variability at downstream sites and greater variability toward upstream loca -
+
+tions; individual samples ranged from 3.5 to 69.0  μg/L (mean 25.5  ± 17.1  μg/L). Chl-a
+
+concentrations were elevated at upstream sites (7900–11,270 m from the dam), with median values approximately 1.5–2 times higher than downstream locations, and greater variability was observed in upstream samples. Notably, the highest Chl-a values were observed near stations B7 and B9, located just upstream of the midpoint of the lake. Site-mean microcystin concentrations were low (0.03–0.24  μg/L; the highest site means occurred at B7 and B10, 
+
+≈0.23  μg/L, while most sites averaged below 0.15  μg/L). Across all individual samples,    
+
+> https://doi.org/10.3390/toxins18120521 Toxins 2026 ,18 , 521 5 of 22
+
+however, microcystin averaged 0.16  ± 0.19  μg/L and ranged from 0.00 to 0.80  μg/L, with approximately 17% of samples exceeding 0.4  μg/L, consistent with the distribution shown in Figure  2.
+
+Figure 2.  Temporal variation of chlorophyll-a (blue solid line, left axis) and total microcystin (red dashed line, right axis) at each sampling site in Salamonie Lake during the 2024 field season. Each panel represents one site, arranged from nearest the dam (B14) to farthest upstream (B10); the inset map shows the locations of the sampling sites within the reservoir. The dotted horizontal line marks the Indiana dog recreational advisory value for microcystins (0.4  μg/L). Microcystin values below the 0.15  μg/L limit of quantification were set to half the limit of quantification (0.075  μg/L). 
+
+Lake Shafer (Figure  3) experienced a distinct longitudinal pattern in Chl-a concentra -
+
+tions, with the highest levels observed at the downstream sites (B12 and B9), exceeding 35  μg/L. A marked decline followed across mid-lake sites, reaching the lowest values (~10  μg/L) between 4225 m and 5065 m from the dam. Downstream areas had moder -
+
+ately higher Chl-a, with a site-mean Chl-a of 19.0  μg/L (site-mean CV = 56%); across all    
+
+> https://doi.org/10.3390/toxins18120521 Toxins 2026 ,18 , 521 6 of 22
+
+individual samples, Chl-a averaged 19.9  ± 21.0  μg/L (range 0.5–86.6  μg/L; CV = 106%). Site-mean microcystin concentrations ranged from 0.15 to 0.36  μg/L (CV = 23%) and did not vary substantially among sites. Across all individual samples, microcystin averaged 0.25  ± 0.20  μg/L (range 0.15–0.80  μg/L), with about 25% of samples exceeding 0.4  μg/L (Figure  3). 
+
+Figure 3.  Temporal variation of chlorophyll-a (blue solid line, left axis) and total microcystin (red dashed line, right axis) at each sampling site in Lake Shafer during the 2024 field season. Each panel represents one site, arranged from nearest the dam (B12) to farthest upstream (B6); the inset map shows the locations of the sampling sites within the reservoir. The dotted horizontal line marks the Indiana dog recreational advisory value for microcystins (0.4  μg/L). Microcystin values below the 0.15  μg/L limit of quantification were set to half the limit of quantification (0.075  μg/L). 
+
+Coefficients of variation were lake-specific: microcystin was more variable than Chl-a
+
+in Mississinewa Lake (94% vs. 82%) and Salamonie Lake (118% vs. 67%), whereas Chl-a
+
+was more variable in Lake Shafer (106% vs. 79%). ANOVA was used to identify statistically significant differences between water-quality parameters based on distance from the dam    
+
+> https://doi.org/10.3390/toxins18120521 Toxins 2026 ,18 , 521 7 of 22
+
+(Table  1). No parameters exhibited significant differences spatially along Mississinewa Lake, indicating relatively uniform conditions along the reservoir gradient. In contrast, Salamonie Lake was found to have statistically significant variation in Chl-a, microcystin, specific conductance, dissolved oxygen, and temperature. Similarly, Lake Shafer exhibited significant spatial variation in Chl-a, dissolved oxygen, temperature, turbidity, and specific conductance. These results indicate that spatial heterogeneity was more pronounced in Salamonie Lake and Lake Shafer than in Mississinewa Lake for the dates when sampling was conducted.             
+
+> Table 1. Summary of ANOVA results for spatial variation, based on distance from the dam, in water-quality parameters in the three study lakes during summer 2024. Significance levels are indicated as follows: *** p< 0.001, ** p< 0.01, * p< 0.05, and ns = not significant. A two-way ANOVA (site + sampling date) was conducted for each lake, and the results are compiled by lake in the three columns. The ‘site’ effect therefore refers to variation among sampling sites within an individual lake, not among the three lakes. NH 4+(all lakes) and PO 43−(Mississinewa Lake and Salamonie Lake) were below the method detection limit in nearly all samples; they are reported as BDL (below detection limit) and their apparent variation is not interpreted.
+
+Parameter  Mississinewa Lake  Salamonie Lake  Lake Shafer 
+
+Ammonium (NH 4 + ) BDL  BDL  BDL 
+
+Nitrate Nitrite (NO x ) ns  ns  ns 
+
+Phosphate (PO 4 3− ) BDL  BDL  ns 
+
+Total Organic Carbon (TOC)  ns  ns  ns 
+
+Chlorophyll-a ns  ***  *** 
+
+Microcystin  ns  * ns 
+
+Specific Conductance  ns  ***  *
+
+Dissolved Oxygen  ns  * *** 
+
+pH  ns  ns  ns 
+
+Temperature  ns  **  *** 
+
+Turbidity  ns  ns  *** 
+
+Depth  ns  ns  ns 
+
+2
+
+.2
+
+. Temporal Variation in Chlorophyll-a and Microcystin 
+
+In all three lakes, two-way ANOVA showed that most water-quality parameters varied significantly between sampling dates during 2024 (Table  2). Variables with a significant effect ( p < 0.001) included Chl-a, microcystin, nitrate–nitrite, temperature, and turbidity; phosphate also varied significantly in Lake Shafer, the only lake where it was above detection. In Mississinewa Lake, Chl-a (F = 13.78,  p < 0.001) and microcystin (F = 21.18,  p < 0.001) varied significantly across sampling dates (Figure  4). Chl-a concentrations were highest on June 12 (43.88  μg/L, group a) and declined steadily through late summer to 8.92  μg/L by July 31 (group c). In contrast, microcystin concentrations peaked later on June 24 (0.66  μg/L, group a) and subsequently declined, reaching its lowest on June 12, when microcystin was below detection at all sites (group c). The later peak in microcystin relative to Chl-a suggests a possible lag between algal biomass accumulation and toxin production. In Mississinewa Lake, pH did not vary significantly among sampling dates (Table  2). 
+
+In Salamonie Lake, both Chl-a (F = 30.7,  p < 0.001) and microcystin (F = 49.9,  p < 0.001) varied significantly between sampling dates (Figure  5). Chl-a was highest on August 5 (44.5  μg/L; group “a”) and June 17 (31.6  μg/L; group “a”), and lowest on June 27 (9.9  μg/L; group “c”) and July 23 (12.5  μg/L; group “c”). Microcystin was highest on June 27 (0.48  μg/L; group “a”) and significantly lower on the remaining dates. These results show asynchronous peaks: Chl-a was highest in early August, whereas microcystin peaked in late June.    
+
+> https://doi.org/10.3390/toxins18120521 Toxins 2026 ,18 , 521 8 of 22
+
+Table 2.  Two-way ANOVA results for the effect of sampling date on water-quality parameters in the three study reservoirs during 2024. Significance levels are indicated as follows: ***  p < 0.001, **  p < 0.01, *  p < 0.05, and ns = not significant. NH 4 + (all lakes) and PO 4 3− (Mississinewa Lake and Salamonie Lake) were below the method detection limit in nearly all samples; they are reported as BDL, and their apparent variation is not interpreted. 
+
+Water-Quality Parameter  Mississinewa Lake  Salamonie Lake  Lake Shafer 
+
+Ammonium (NH 4 + ) BDL  BDL  BDL 
+
+Nitrate Nitrite (NO x ) ***  ***  *** 
+
+Phosphate (PO 4 3− ) BDL  BDL  *** 
+
+Total Organic Carbon (TOC)  ***  ***  ns 
+
+Chlorophyll-a ***  ***  *** 
+
+Microcystin  ***  ***  *** 
+
+Specific Conductance  **  ***  *** 
+
+Dissolved Oxygen  * ***  *** 
+
+pH  ns  ***  *** 
+
+Temperature  ***  ***  *** 
+
+Turbidity  ***  ***  *** 
+
+Figure 4.  Variation in chlorophyll-a (a) and microcystin ( b) among sampling dates in Mississinewa Lake during the 2024 field season. In each boxplot, the central line is the median, the box spans the interquartile range, and the whiskers extend to the most extreme values within 1.5  × the interquartile range; individual site observations are overlaid as points. Because the underlying distributions are right-skewed, the median line may appear offset from the center of the box; this reflects the asymmetry of the data rather than a plotting artifact. Letters above the boxes indicate Tukey HSD groupings; dates sharing a letter are not significantly different ( p < 0.05). The dashed blue line marks the Indiana dog recreational advisory value (0.4  μg/L). Microcystin non-detects (values below the 0.15  μg/L limit of quantification) are shown at zero; the half-LOQ substitution described in the Methods was applied only to the correlation and principal component analyses.         
+
+> https://doi.org/10.3390/toxins18120521 Toxins 2026 ,18 , 521 9 of 22
+> Figure 5. Variation in chlorophyll-a(a) and microcystin ( b) among sampling dates in Salamonie Lake during the 2024 field season. Boxplot elements overlaid individual observations, Tukey HSD letters, and the dashed advisory line are as defined in Figure 4. Microcystin values below the 0.15 μg/L limit of quantification were set to half the LOQ (0.075 μg/L).
+
+In Lake Shafer, all water-quality parameters except total organic carbon varied sig -
+
+nificantly ( p < 0.001) between sampling dates (Figure  6). Maximum Chl-a concentra -
+
+tions occurred in mid-August (47.44  μg/L), while the lowest values were observed in early July (6.82  μg/L). Microcystin concentrations also varied significantly over time (F = 21.82, 
+
+p < 0.001), with peak concentrations occurring in early July (0.58  μg/L). Across all lakes, varia -
+
+tion between sampling dates was a dominant factor influencing water quality, with consistent patterns observed across the field season in both nutrient and bloom-related parameters. 
+
+The post hoc Tukey HSD results found that Chl-a on August 14 (47.44  μg/L; group “a”) was significantly greater than all other dates, corresponding to the highest observed concentration. All other dates, including June 13 (24.49  μg/L), July 1 (6.82  μg/L), July 17, July 22 and July 30, were in group “b”. Chl-a was lowest on July 1, suggesting a mid-summer decline followed by a late-season bloom resurgence. Mean microcystin was highest on July 1 (0.58  μg/L), which differed significantly from all other dates. It was followed by a moderate level on July 17 (0.39  μg/L), with significantly lower concentrations on all other dates. This temporal pattern shows a sharp rise in toxin levels in early July, with a rapid decline in subsequent weeks. These results highlight a temporal mismatch between bloom intensity and toxin production, where peak Chl-a did not correspond with the highest microcystin levels. The timing of maxima differed between the two variables: Chl-a peaked on 12 June (Mississinewa Lake), 5 August (Salamonie Lake), and 14 August (Lake Shafer), whereas microcystin peaked earlier, on 24 June, 27 June, and 1 July, respectively. In every lake, the Chl-a and microcystin maxima occurred on different dates, consistent with a temporal decoupling of algal biomass and toxin production over the season. This emphasizes the need for simultaneous monitoring of both algal Chl-a and toxin concentrations to better manage public health risks in recreational waters.         
+
+> https://doi.org/10.3390/toxins18120521 Toxins 2026 ,18 , 521 10 of 22
+> Figure 6. Variation in chlorophyll-a(a) and microcystin ( b) among sampling dates in Lake Shafer during the 2024 field season. Boxplot elements overlaid individual observations, Tukey HSD letters, and the dashed advisory line are as defined in Figure 4. Microcystins values below the limit of quantifi -
+> cation (LOQ) of 0.15 μg/L were substituted with half the LOQ (0.075 μg/L) before statistical analysis.
+
+2
+
+.3
+
+. Relationship Between Chlorophyll-a and Microcystin 
+
+To test directly whether algal biomass predicts toxin concentration, microcystin was regressed on Chl-a for each lake (Figure  7). The relationship was weak in all three reservoirs, with the coefficient of determination explaining no more than about 10% of the variance (Mississinewa Lake R 2 = 0.03,  p = 0.17; Salamonie Lake R 2 = 0.10,  p = 0.02; Lake Shafer R2 = 0.05,  p = 0.07). In every case, the fitted slope was near zero or slightly negative, confirming that Chl-a is a poor linear predictor of microcystin concentration. Importantly, the scatter was not random: the highest microcystin values consistently occurred at low-to-moderate Chl-a, and high Chl-a was never accompanied by high microcystin. Thus, rather than being unrelated, the two variables show an asymmetric, non-linear pattern in which elevated toxin concentrations are associated with lower algal biomass, a relationship that a simple linear fit cannot capture. To check whether this asymmetry was better described by a non-linear form, an exponential-decay model was also fitted and compared with the linear model by AIC; it improved the fit only for Lake Shafer ( ΔAIC  ≈ 2.8) and gave no meaningful improvement for the other two lakes (see Figure  7), so the linear R 2 is retained as the quantitative summary.                
+
+> Figure 7. Relationship between Chl-aand microcystin in ( a) Mississinewa Lake, ( b) Salamonie Lake, and ( c) Lake Shafer during the 2024 field season. Each point is a single sample. The solid line is
+> https://doi.org/10.3390/toxins18120521 Toxins 2026 ,18 , 521 11 of 22
+> the ordinary least-squares linear fit and the dashed grey line is a fitted exponential-decay model (Microcystin = a ·exp ( −b·Chl-a) + c); the coefficient of determination for the linear (R 2) and exponential (exp R 2) fits, the significance of the linear fit ( p), and the sample size (n) are shown for each lake. The exponential model improved on the linear fit only for Lake Shafer (R 2= 0.11 vs. 0.05;
+> ΔAIC ≈2.8); for Mississinewa Lake and Salamonie Lake it provided no meaningful improvement, so the linear R 2(≤0.10) is used as the quantitative summary.
+
+2
+
+.4
+
+. Correlation Analysis of Physicochemical Parameters 
+
+Pearson correlation analysis revealed distinct relationships among water-quality pa -
+
+rameters across the three lakes (Figure  8). In Mississinewa Lake, Chl-a was found to be positively correlated with turbidity (r = 0.66), total organic carbon (r = 0.31), and dissolved oxygen (r = 0.38). Microcystin was negatively correlated with Chl-a (r =  −0.12) and TOC (r =  −0.25), and positively with turbidity (r = 0.66). In Salamonie Lake, microcystin was negatively correlated with pH (r =  −0.65), dissolved oxygen (r =  −0.50), nitrate–nitrite (r =  −0.36), and Chl-a (r =  −0.31), and positively correlated with specific conductance (r = 0.38). Water temperature was positively correlated with dissolved oxygen (r = 0.47) and pH (r = 0.39) but showed little relationship with Chl-a (r = 0.07). In Lake Shafer, Chl-a
+
+was strongly correlated with dissolved oxygen (r = 0.75) and pH (r = 0.53). Microcystin was positively correlated with turbidity (r = 0.45) and NO x (r = 0.44), and weakly or negatively correlated with other parameters, including Chl-a (r =  −0.22). The strong associations reported above are significant ( p < 0.05), whereas the weak Chl-a–microcystin correlations are significant only in Salamonie Lake (r =  −0.31,  p < 0.05) and not in Mississinewa Lake (r =  −0.12) or Lake Shafer (r =  −0.24), confirming that the coefficient value alone should not be read as significant without reference to sample size.         
+
+> Figure 8. Pearson correlation matrices of water-quality parameters for ( a) Mississinewa Lake, ( b) Sala -
+> monie Lake, and ( c) Lake Shafer, computed across all sites and sampling dates in 2024. Only the lower triangle is shown; the matrix is symmetric. Cell values are correlation coefficients (r); the shared color scale ranges from −1 to +1, and parameters appear in the same order in all panels. Asterisks denote statistical significance (* p< 0.05, ** p< 0.01, *** p< 0.001); cells without an asterisk are not statistically significant.
+
+2
+
+.5
+
+. Principal Component Analysis of Water-Quality parameters 
+
+Principal component analysis (PCA) was conducted to explore multivariate rela -
+
+tionships among environmental parameters and identify key drivers influencing spatial variability across the three lakes (Figure  9). Ammonium was excluded from all three lakes,    
+
+> https://doi.org/10.3390/toxins18120521 Toxins 2026 ,18 , 521 12 of 22
+
+and phosphate from Mississinewa Lake and Salamonie Lake, because these parameters were below the method detection limit in nearly all samples; phosphate was retained for Lake Shafer, where it was above detection. For Mississinewa Lake (Figure  9a), the first two components explained 61.9% of the total variance. PC1 (41.8%) was associated with turbid -
+
+ity, specific conductance, nitrate–nitrite, and total organic carbon, whereas PC2 (20.1%) was dominated by pH and dissolved oxygen, reflecting photosynthetic activity. In Salamonie Lake (Figure  9b), PC1 (33.8%) and PC2 (26.2%) together explained 60.0% of the variance. PC1 was aligned with pH, dissolved oxygen, and temperature and opposed by specific conductance, while PC2 contrasted nitrate–nitrite and turbidity against microcystin, which loaded strongly and negatively on this second axis. In Lake Shafer (Figure  9c), the first two components explained 56.3% of the total variance. PC1 (40.2%) was aligned with pH and dissolved oxygen and opposed by total organic carbon, whereas PC2 (16.1%) separated specific conductance from Chl-a and turbidity (Figure  9). Across all lakes, microcystin is consistently plotted near the origin, indicating that it was weakly represented on the first two principal components (weakly associated with the dominant gradients they capture) rather than statistically independent of the environmental variables. These findings high -
+
+light the importance of local hydrological and nutrient dynamics in shaping lake-specific bloom risk patterns.  
+
+> Figure 9. Principal component analysis (PCA) biplots of standardized water-quality parameters for (a) Mississinewa Lake, ( b) Salamonie Lake, and ( c) Lake Shafer, based on all observations across sites and dates in 2024. Grey points are individual samples (scores); arrows are parameter loadings. The percentage of total variance explained is shown on each axis.
+
+# 3.  Discussion 
+
+This study compared Chl-a, microcystin, and related water-quality parameters across three Indiana reservoirs, Mississinewa Lake, Salamonie Lake, and Lake Shafer, using a consistent spatial and temporal sampling and analytical framework. Applying the same design across ecologically distinct reservoirs allows bloom intensity and toxin dynamics to be compared directly among systems, which we discuss below in terms of the decoupling of biomass and toxins, seasonal and spatial controls, and implications for monitoring. 
+
+3
+
+.1
+
+. Decoupling of Chlorophyll-a and Microcystin Dynamics 
+
+This study demonstrates a consistent decoupling between Chl-a and microcystin con -
+
+centrations across all three reservoirs, indicating that algal biomass is not a reliable predictor of toxin risk. While Chl-a is widely used as an indicator of bloom intensity, toxin concen -
+
+trations did not consistently correspond with peak biomass in any of the lakes examined. This decoupling was confirmed quantitatively: across all three reservoirs, Chl-a explained no more than approximately 10% of the variance in microcystin (R 2 ≤ 0.10; Figure  7),    
+
+> https://doi.org/10.3390/toxins18120521 Toxins 2026 ,18 , 521 13 of 22
+
+with regression slopes near zero or slightly negative. Rather than indicating that the two variables are wholly unrelated, this pattern shows that Chl-a is a poor predictor of micro -
+
+cystin: the highest toxin concentrations occurred at low-to-moderate Chl-a, whereas high Chl-a was never associated with high microcystin. This asymmetric, non-linear relationship is consistent with toxin production being driven by physiological and community-level processes that are decoupled from bulk algal biomass. The timing of microcystin peaks also did not consistently track Chl-a peaks, reflecting a temporal mismatch between algal growth and toxin production. For example, in Mississinewa Lake, peak Chl-a occurred in early summer, whereas microcystin concentrations reached maximum levels approximately two weeks later. In contrast, in Salamonie Lake and Lake Shafer, the mismatch ran in the opposite direction: microcystin peaked earlier in the season (late June to early July), several weeks before Chl-a reached its maximum in August. Thus, rather than a fixed lag, the two variables were simply decoupled, with no consistent lead–lag relationship across lakes. These findings align with previous studies showing that microcystin production is regu -
+
+lated by factors beyond algal biomass, including cyanobacterial community composition, physiological stress, and nutrient availability [ 5,8,9,11 ,15 ,17 ,18 ]. Mechanistically, this tem -
+
+poral decoupling is often associated with bloom senescence and cellular stress. As blooms mature and nutrient conditions shift, cyanobacteria may increase toxin production or re -
+
+lease intracellular toxins through cell lysis. Additionally, shifts in dominant cyanobacterial taxa from fast-growing, non-toxic species to slower-growing, toxin-producing strains can further contribute to the observed mismatch between biomass and toxicity. The observed decoupling is consistent with findings from other freshwater systems [ 8,9,11 ,19 ]. These processes highlight the limitations of relying solely on Chl-a for HAB risk assessment and underscore the importance of direct toxin monitoring. 
+
+3
+
+.2
+
+. Seasonal Controls on Bloom and Toxin Dynamics 
+
+Temporal variation emerged as the dominant driver of water quality across all three lakes, with strong temporal patterns between sampling dates observed in nutrients, tem -
+
+perature, turbidity, and bloom-related parameters. Peak Chl-a concentrations generally occurred during early to mid-summer, coinciding with favorable light and temperature con -
+
+ditions that promote phytoplankton growth. Microcystin concentrations, however, peaked at different times across lakes, later than Chl-a in Mississinewa Lake, but earlier than Chl-a in Salamonie Lake and Lake Shafer. These temporal patterns are consistent with previous stud -
+
+ies demonstrating that thermal stratification, nutrient pulses, and hydrological conditions play key roles in shaping bloom dynamics [ 20 –22 ]. For example, elevated temperatures can enhance cyanobacterial growth rates, while subsequent nutrient limitation or internal nutrient recycling may trigger physiological stress and toxin production. In Salamonie Lake, microcystin was negatively correlated with nitrate–nitrite, suggesting that toxin maxima co -
+
+incided with periods of nitrogen drawdown rather than with elevated nitrogen availability. Although temporal trends were broadly consistent across lakes (Figures  4–6), some param -
+
+eters differed among systems. Total organic carbon varied significantly among sampling dates in Mississinewa Lake and Salamonie Lake but not in Lake Shafer (Table  2), indicating that the strength of temporal variation was not identical across reservoirs. Among the nutrients, nitrate–nitrite varied significantly in all three lakes and declined progressively over the season (from approximately 2.4 to 0.1 mg/L in Mississinewa Lake, 2.9 to 1.8 mg/L in Salamonie Lake, and from a mid-summer peak of ~5 mg/L to below 1 mg/L in Lake Shafer), consistent with progressive biological uptake and denitrification as the growing season advanced; the sharper mid-season pulse in Lake Shafer reflects its more riverine, inflow-driven character due to its smaller volume. The parameter, pH, likewise showed distinct temporal behavior among lakes: Mississinewa Lake and Salamonie Lake maintained    
+
+> https://doi.org/10.3390/toxins18120521 Toxins 2026 ,18 , 521 14 of 22
+
+consistently high and stable values ( ≈8.3–8.8), consistent with sustained photosynthetic CO 2 drawdown during productive periods, whereas Lake Shafer exhibited lower and more variable pH (7.3–8.1), its mid-July minimum coinciding with peak nitrate–nitrite inflow and turbidity. Ammonium remained at or below the analytical detection limit (0.1 mg/L) in nearly all samples in all three lakes; the apparent among-lake differences in its statistical variation therefore reflect near-detection variability rather than ecologically meaningful differences and are not interpreted. Orthophosphate was likewise below detection in most Mississinewa Lake and Salamonie Lake samples (see Table S1). These lake-specific differ -
+
+ences in the magnitude and timing of temporal change reflect each reservoir’s hydrology and nutrient-processing regime rather than a single common driver. 
+
+3
+
+.3
+
+. Assessment of Longitudinal Gradients 
+
+Spatial patterns in water quality varied substantially among lakes, reflecting differences in hydrology, morphology, and watershed inputs [ 23 –25 ]. Mississinewa Lake exhibited relatively uniform conditions along its longitudinal gradient, with no significant spatial variation detected for most parameters (Table  1). Chl-a also exhibited spatial structures that differed among the three lakes. These lake-specific gradients are consistent with the longitudinal zonation that characterizes many reservoirs, in which a riverine inflow zone, a transition zone, and a lacustrine zone near the dam differ in nutrient supply, light, and residence time [ 26 –28 ]. In Salamonie Lake, Chl-a increased markedly from the dam toward the upstream reaches, rising from approximately 14  μg/L near the dam to 37–39  μg/L at the most upstream sites (Chl-a vs. distance-from-dam, r = 0.93). This strong longitudinal gradient is consistent with the shallow, riverine upstream arm receiving greater external nutrient loading and supporting higher phytoplankton biomass, as reported for the inflow zones of other nutrient-loaded reservoirs [ 28 ,29 ]. Mississinewa Lake experienced a weaker and less consistent tendency toward higher Chl-a away from the dam (r = 0.53); because this gradient was not monotonic across sites, we do not attribute it to a single mechanism. Lake Shafer displayed the least organized pattern, with higher Chl-a at sites nearer the dam but high site-to-site variability (r =  −0.26), consistent with its more channelized, flow-through morphology in which local hydrodynamic conditions rather than a simple upstream–downstream gradient govern biomass distribution [ 28 ]. We therefore describe these spatial patterns as lake-specific and, for Mississinewa and Shafer, do not infer causal drivers beyond what the data support. 
+
+3
+
+.4
+
+. Multivariate Controls on Bloom and Toxin Variability 
+
+Correlation and principal component analyses revealed that bloom dynamics and toxin production are governed by lake-specific combinations of environmental drivers rather than a single, universal set of controls. Across all lakes, Chl-a was consistently associated with indicators of productivity, including nutrients, turbidity, and organic carbon. In contrast, microcystin concentrations exhibited weak or inconsistent relationships with these variables, reinforcing the observed decoupling between biomass and toxicity. In Mississinewa Lake, Chl-a was moderately correlated with turbidity, TOC, and dissolved oxygen, suggesting that suspended solids and organic matter contributed to bloom development. However, microcystin concentrations showed weak or negative correlations with these parameters, indicating that toxin production was largely independent of surface productivity gradients. The clearest association was with water temperature, with which microcystin increased (the strongest single relationship observed in this lake), consistent with thermal conditions favoring toxigenic cyanobacterial activity where other constraints were not limiting. Similar decoupling between cyanobacterial biomass and microcystin concentration has been re -
+
+ported in other freshwater systems [ 30 ,31 ]. In Salamonie Lake, microcystin was negatively    
+
+> https://doi.org/10.3390/toxins18120521 Toxins 2026 ,18 , 521 15 of 22
+
+correlated with nitrate–nitrite, pH, and dissolved oxygen, and positively correlated with specific conductance. These are correlative associations only; because the processes linking them to toxin production were not measured in this study, the mechanism underlying these relationships remains unclear, and we do not interpret it further. [ 14 ,32 ]. In Lake Shafer, Chl-a was strongly correlated with dissolved oxygen and pH, consistent with active photosynthesis during productive periods. Microcystin, by contrast, increased with nitrate– nitrite and turbidity and decreased with pH and dissolved oxygen, consistent with episodic nutrient- and particle-laden inflows in this more riverine, flow-through system coinciding with elevated toxin, again decoupled from the Chl-a gradient. Principal component anal -
+
+ysis further supported these findings, with nutrients and productivity-related variables dominating the primary axes of variation, while microcystin was weakly represented on the primary axes, loading near the origin relative to the dominant productivity gradient. This indicates that toxin variability operates along secondary or independent ecological gradients not captured by bulk water-quality parameters. 
+
+3
+
+.5
+
+. Implications for Monitoring and Management 
+
+The results of this study have important implications for HAB monitoring and water-quality management. The consistent decoupling of Chl-a and microcystin concentrations demonstrates that reliance on biomass indicators alone may lead to inaccurate assessments of toxin risk. Because Chl-a and microcystin were spatially and temporally decoupled, Chl-a alone is an unreliable indicator of toxin risk; predicting risk will require integrating additional environmental drivers, for example, through machine learning models alongside direct cyanotoxin measurement. Notably, microcystin exceeded the 0.4  μg/L advisory level for dogs in Indiana at multiple sites and dates in all three reservoirs, indicating a tangible risk to pets and recreational users even where concentrations remained well below the 8 μg/L U.S. EPA recommended recreational (human) criterion for microcystins. Unlike the EU, the United States has no national numeric Chl-a standard, but many states set their own criteria, and recreational cyanobacterial risk is managed through direct cyanotoxin thresholds (e.g., U.S. EPA’s recommended 8  μg/L for microcystins) rather than Chl-a. Fur -
+
+thermore, the strong influence of temporal dynamics highlights the importance of frequent sampling during bloom seasons to capture rapid changes in water quality. The observed spatial variability in Salamonie Lake and Lake Shafer suggests that monitoring programs should also account for longitudinal gradients, particularly in reservoirs with heterogeneous hydrological conditions. Importantly, this study shows that no single monitoring strategy is universally applicable. Instead, adaptive, system-specific approaches are required. For ex -
+
+ample, Mississinewa Lake may benefit from high-frequency temporal monitoring, whereas Salamonie Lake requires close attention to nutrient–toxin relationships, and Lake Shafer necessitates spatially distributed sampling to capture upstream and downstream variability. 
+
+3
+
+.6
+
+. Limitations and Future Research 
+
+Several limitations should be considered when interpreting these findings. First, sam -
+
+pling was limited to surface waters; because these reservoirs are shallow (maximum depth 2.7–4.9 m) and generally well-mixed, near-surface samples are broadly representative of the water column, but vertical variability in bloom and toxin dynamics was not assessed. Subsur -
+
+face Chl-a maxima and hypolimnetic processes may play important roles in toxin production. Second, cyanobacterial cell counts, taxonomic identification, and toxin-gene ( mcy ) presence were not measured; incorporating microscopic enumeration and molecular analysis would help attribute toxin dynamics to specific taxa and toxic genotypes. Third, the study was conducted over a single bloom season, and interannual variability remains uncharacterized. Finally, only microcystins were analyzed, while other cyanotoxins may also contribute to    
+
+> https://doi.org/10.3390/toxins18120521 Toxins 2026 ,18 , 521 16 of 22
+
+overall risk. In addition, nutrient-limitation status (e.g., nitrogen-to-phosphorus ratios) and watershed land-use characteristics were not quantified and incorporating them would strengthen the mechanistic interpretation of the lake-specific patterns reported here. The relationship between Chl-a and microcystin is also likely more complex than a linear 1:1 cor -
+
+relation can capture; future analyses should test non-linear and threshold models capable of representing the observed pattern of high toxin concentrations at low-to-moderate biomass. Future research should also incorporate vertical profiling, high-frequency sampling, and molecular approaches to identify toxin-producing cyanobacterial strains. Multi-year studies will be essential to assess the bloom and toxin occurrence. Integrating these approaches will improve mechanistic understanding and support the development of predictive models for toxin risk. 
+
+# 4.  Conclusions 
+
+This study provides a comparative assessment of water quality and microcystin oc -
+
+currence across three Midwestern reservoirs, based on routine monitoring of Chl-a, total microcystins, nutrients, and physicochemical parameters. It demonstrates that Chl-a is a poor predictor of microcystin concentration, with the highest toxin levels tending to occur at low-to-moderate Chl-a levels, rather than the two being simply unrelated. The three lakes were similar in Chl-a but differed significantly in microcystin, pH, nitrate–nitrite, and specific conductance, indicating that comparable algal biomass can coincide with markedly different toxin levels. Multivariate analysis showed lake-specific controls: Mississinewa Lake was dominated by temporal variability, Salamonie Lake by a strong upstream-to-downstream Chl-a gradient, and Lake Shafer by elevated conductance and nitrate–nitrite with a near-dam biomass maximum. These findings highlight the limitations of using Chl-a as a sole indicator of HAB risk and emphasize the need for integrated monitoring strategies that include direct toxin measurements. The lake-specific patterns identified in this study underscore the importance of adaptive, system-based management approaches. By combining spatial, temporal, and multivariate analyses, this work provides a transfer -
+
+able framework for improving HAB risk assessment and water-quality management in freshwater systems. 
+
+# 5.  Materials and Methods 
+
+5
+
+.1
+
+. Study Area 
+
+This study area comprises three reservoir systems within the Wabash River watershed in the North-Central United States. Each of these reservoirs lies within a 2-h drive from Purdue University’s West Lafayette campus. The study sites include Mississinewa Lake, Salamonie Lake, and Lake Shafer (Figure  10 ). Mississinewa Lake is a reservoir located in north-central Indiana, USA, within the Mississinewa River watershed at approximately 40°43 ′ N, 85°57 ′ W, at an elevation of 217 m. The lake covers an area of approximately 12.87 km 2 (1287 ha), with a maximum length of 12.1 km and a maximum width of 2.4 km, and was designed primarily for flood control along the Wabash River. The lake has a maximum depth of 4.9 m and an average depth of 2.4 m. 
+
+Salamonie Lake is a reservoir situated in Wabash and Huntington counties in Indiana, USA, at approximately 40°48 ′25″ N latitude and 85°40 ′45″ W longitude, with a normal water surface elevation of 229 m. Formed by the Salamonie Dam on the Salamonie River, the reservoir was developed primarily for flood control, water-resource management, recreation, fishing, and wildlife conservation. The summer pool surface area is around 10.79 km 2
+
+(2665 acres) [ 20 ], with a maximum length of 9.7 km and a maximum width of 1.6 km. The maximum depth of Salamonie Lake is 4.9 m, with an average depth of 1.8 m [ 33 ].     
+
+> https://doi.org/10.3390/toxins18120521 Toxins 2026 ,18 , 521 17 of 22
+> Figure 10. Location of the sampled lakes and their watersheds in Indiana, 2024, including the distribution of sampling locations and cultivated crop land use for Mississinewa Lake, Salamonie Lake, and Lake Shafer.
+
+Lake Shafer is a reservoir located in White County, Indiana, USA, at approximately 40°46 ′53″ N latitude and 86°45 ′26″ W longitude, with an elevation of about 190.5 m [ 34 ]. It was created by constructing the Norway Dam on the Tippecanoe River and is used primarily for hydroelectric power generation, recreation, boating, fishing, and tourism. The lake covers approximately 5.22 km 2 (1291 acres) and has a maximum depth of about 9.1 m (30 ft) [ 35 ]. 
+
+Overall, the three reservoirs differ substantially in size, with sampled transects extend -
+
+ing 0.6–16.4 km (Mississinewa Lake), 1.0–11.3 km (Salamonie Lake), and 0.3–8.2 km (Lake Shafer) upstream from the dam. This range in reservoir size is relevant when interpreting the spatial extent of the sampled longitudinal gradients. 
+
+5
+
+.2
+
+. Site-Sampling Methodology 
+
+Sampling was conducted from 12 June to 12 September 2024 at Mississinewa Lake (5 dates), from 6 June to 5 August 2024 at Salamonie Lake (5 dates), and from 13 June to 14 August 2024 at Lake Shafer (7 dates). Sampling was conducted by boat at locations shown in Figures  1–3, with sites distributed across each reservoir. Distances from the dam were measured along the main channel of each reservoir, so they can exceed the straight-line maximum lengths. Sampling focused on a single reservoir per trip, using a boat to measure the biogeochemical state of each water body and to collect spectral reflectance data at each site on each lake. Sampling dates for each lake were selected based on weather and hydrologic conditions, the timing of satellite overpasses, and the availability of equipment and personnel. 
+
+For each sampling date, the team arrived at the selected reservoir in the morning, with sampling concentrated approximately  ±2 h of local solar noon to provide the best lighting conditions. The boat was launched with everything required to collect water    
+
+> https://doi.org/10.3390/toxins18120521 Toxins 2026 ,18 , 521 18 of 22
+
+samples, measure near-surface water-quality parameters, and record spectral reflectance. The boat navigated to the correct sampling location using GPS, and then a standard suite of measurements were collected. 
+
+Each sample was labelled with a unique site identifier that was recorded on all field data sheets and sample bottles, and a Survey123 digital form was used to capture site notes at every sampling stop. Water samples were collected at all sites; two replicate grab samples were taken at each site as a quality-assurance measure and were averaged to a single value per site per sampling date. These averaged values (one per site per date) were the units used in all statistical analyses; the replicates were not treated as independent observations. Mississinewa Lake was sampled on five dates (12 June, 24 June, 18 July, 31 July, and 12 September 2024), Salamonie Lake on five dates (6 June, 17 June, 27 June, 23 July, and 5 August 2024), and Lake Shafer on seven dates (13 June, 19 June, 1 July, 17 July, 22 July, 30 July, and 14 August 2024). These yielded 65, 60, and 69 site–date value sets, respectively (Lake Shafer was slightly unbalanced, as not all 11 sites were sampled on every date. A Van Dorn water sampler (Wildco, Yulee, FL, USA) was used from the boat to obtain water samples from a depth of less than 0.5 m. Samples were then stored in 500 mL dark amber bottles (Nalgene; Thermo Fisher Scientific, Waltham, MA, USA) to prevent light exposure that could alter biological activity. To maintain sample integrity during transport, the bottles were placed in a cooler with ice packs until they could be unpacked and stored in a refrigerator at the on-campus lab. 
+
+A YSI Exo Sonde was used to measure water-quality parameters at varying depths. In-situ water-quality parameters (water temperature, dissolved oxygen, pH, specific con -
+
+ductance, and turbidity) were measured using a YSI EXO2 multiparameter sonde (YSI Inc., a Xylem brand, Yellow Springs, OH, USA). The YSI was lowered into the water, and one data point was recorded at every 1-m depth interval. The instrument was allowed to stabilize before each measurement to ensure data reliability. In situ measurements from the sonde included water depth, turbidity, temperature, dissolved oxygen (DO) concentration, pH, and electrical conductivity (EC). The sonde was calibrated with standard solutions [ 36 ]before each sampling trip. 
+
+5
+
+.3
+
+. Laboratory Analysis of Water Samples 
+
+Samples collected during the field campaigns were processed using standard laboratory methods to quantify nutrients including total nitrogen (TN), ammonium (NH 4 + ), nitrate– nitrite (NO x ), soluble reactive and total phosphorus (TP), total organic carbon (TOC), and chlorophyll-a (Chl-a). The samples were analyzed in the Agricultural and Biological Engineering Department laboratory using standard methods of analysis [ 31 ]. 
+
+5.3.1.  ELISA Analysis 
+
+The detection and quantification of microcystins in lake water samples were conducted using the total Microcystins-ADDA ELISA kit (Gold Standard Diagnostics, formerly Abraxis, Warminster, PA, USA; product no. 520011), following the quality control constraints of the U.S. EPA Method 546. ELISA analyses were conducted following the instructions provided by the manufacturer. Samples were analyzed in duplicate and diluted per ELISA kit instructions. Microcystins were quantified for every water sample collected (all sites on all sampling dates) using an enzyme-linked immunosorbent assay (ELISA); the numbers analyzed were 65 (Mississinewa Lake), 60 (Salamonie Lake), and 69 (Lake Shafer). 
+
+The ELISA kit was stored at a temperature range of 4–8 °C, ensuring the stability of the reagents. Before use, all reagents were brought to room temperature (20–25 °C) to maintain optimal performance. The wash buffer was prepared by diluting the five-times concentrate at a 1:5 ratio with deionized water. Water samples were collected in amber glass containers    
+
+> https://doi.org/10.3390/toxins18120521 Toxins 2026 ,18 , 521 19 of 22
+
+and analyzed within 48 h to minimize degradation. For total microcystins analysis, samples underwent three freeze–thaw cycles for cell lysis, following the Eurofins Abraxis ADDA ELISA protocol (consistent with U.S. EPA Method 546). Microcystin subsamples (100 mL, amber glass) were stored frozen at  −20 °C and analyzed within 14 days of collection. Prior to analysis, each sample underwent three freeze–thaw cycles to lyse cells and release intracellular toxin, so that total (intracellular + extracellular) microcystins were measured (EPA Method 546). Samples were then filtered (25 mm glass-fiber, 1.2; Whatman GF/C, Cytiva, Marlborough, MA, USA) before the assay. The assay quantifies total microcystins via the common ADDA moiety and is therefore congener-independent. Absorbance was measured at 450 nm using a CLARIOstar microplate reader (BMG LABTECH, Ortenberg, Germany) with path length correction enabled. 
+
+5.3.2.  Chlorophyll-a and Nutrient Analysis 
+
+Chl-a was evaluated using U.S. EPA Method 445.0 on a Turner Designs Trilogy Labora -
+
+tory Fluorometer [ 37 ]. Because sample preparation is time-consuming (approximately 8 h) and sensitive to handling, we applied the quality-control measures specified in U.S. EPA Method 445.0, including processing samples in batches with method blanks and duplicate analyses to identify and minimize handling errors [ 38 ]. 
+
+Soluble nutrients, ammonium (NH 4 + ), nitrate–nitrite (NO x ) and orthophosphate (PO 4 3− ), and total phosphorus (TP) were analyzed using a SEAL AQ2 discrete analyzer (SEAL Analytical Inc., Mequon, WI, USA), completing semi-automatic colorimetric analysis. These methods were approved modifications of U.S. EPA Method 103 (ammonia), U.S. EPA Method 114 (nitrate–nitrite), and U.S. EPA Method 365.1 (orthophosphate) with a persulfate digestion for total phosphorus. The TP and TN concentrations were determined with the Ascorbic Acid Reduction Method and the Diazotization Method, respectively, using unfiltered water [ 39 ,40 ]. 
+
+5
+
+.4
+
+. Data Processing and Statistical Analysis 
+
+All statistical analyses were conducted using R version 4.5.0 [ 41 ]. Data normality and homogeneity of variance were assessed using the Shapiro–Wilk test [ 42 ] and Levene’s test before analysis. A two-way, fixed-effects analysis of variance (ANOVA) with site and sampling date as factors (Variable ~ Site + Date) was used to evaluate spatial and temporal effects on each water-quality parameter. Because a single replicate-averaged value was available per site and date combination, the Site  × Date interaction was not estimable, and an additive model was fit. Principal components PC1 and PC2 are the first two orthogonal linear combinations of the standardized variables, capturing the largest and second-largest shares of total variance. Cyanobacterial cell counts and taxonomic identification were not performed. A separate two-way ANOVA (site + sampling date) was conducted for each lake, and the results are compiled by lake in the three columns. The ‘site’ effect therefore refers to variation among sampling sites within an individual lake, not among the three lakes. Tukey’s post hoc tests were applied to assess pairwise differences among groups. Pearson correlation analysis was used to evaluate relationships among variables. Principal component analysis (PCA) was performed on standardized (z-score normalized) data to identify dominant gradients in water-quality variables. Values below the analytical limit of quantification (LOQ) were substituted with half the LOQ prior to analysis (Chl-a,0.025  μg/L; microcystin, 0.075  μg/L). Parameters that were below the detection limit in the majority of samples (ammonium in all lakes; orthophosphate in Mississinewa and Salamonie Lakes) were treated as below detection and excluded from correlation, ANOVA, and PCA interpretation.    
+
+> https://doi.org/10.3390/toxins18120521 Toxins 2026 ,18 , 521 20 of 22
+
+Supplementary Materials:  The following supporting information can be downloaded at  https:// www.mdpi.com/article/10.3390/toxins18120521/s1 , Table S1. Descriptive statistics (mean  ± standard deviation, with range in parentheses) of water quality parameters measured in Mississinewa Lake, Salamonie Lake, and Lake Shafer during the 2024 field season. 
+
+Author Contributions:  N.R.Y.: Writing—original draft, Formal analysis, Data curation, Investiga -
+
+tion, Visualization, Conceptualization. I.B.: Data curation, Methodology, Investigation, Software. N.H.V.P.: Data curation, Formal analysis, Methodology, Writing—review and editing. C.D.T.: Super -
+
+vision, Methodology, Validation, Writing—review and editing. M.M.C.: Conceptualization, Supervi -
+
+sion, Methodology, Writing—review and editing. Z.Z.: Conceptualization, Supervision, Validation, Writing—review and editing. K.A.C.: Conceptualization, Supervision, Funding acquisition, Project administration, Writing—review and editing. All authors have read and agreed to the published version of the manuscript. 
+
+Funding:  Funding to support this study was provided by the National Aeronautics and Space Ad -
+
+ministration (NASA), Remote Sensing and Water Quality Program grant number (NNH21ZDA001N-RSWQ) and The National Needs Graduate and Postgraduate Fellowship (NNF), project award no. 2021-38420-34063, from the U.S. Department of Agriculture’s National Institute of Food and Agricul -
+
+ture. 
+
+Institutional Review Board Statement:  Not applicable. 
+
+Informed Consent Statement:  Not applicable. 
+
+Data Availability Statement:  The original contributions presented in this study are included in the article/Supplementary Material. Further inquiries can be directed to the corresponding authors. 
+
+Acknowledgments:  We are grateful to the undergraduate students who assisted with the laboratory analyses, whose contributions were invaluable to the completion of this study. Past graduate students Andrea Slotke and Shuo Chen are also acknowledged for their earlier contributions to the project. 
+
+Conflicts of Interest:  The authors declare no conflicts of interest. The funders had no role in the design of the study; in the collection, analysis, or interpretation of data; in the writing of the manuscript; or in the decision to publish the results. 
+
+# References 
+
+1.  Wiley, D.Y.; McPherson, R.A. The role of climate change in the proliferation of freshwater harmful algal blooms in inland water bodies of the United States.  Earth Interact 
+
+. 2024 , 28 , e230008. [ CrossRef ]
+
+2.  Paerl, H.W.; Hall, N.S.; Calandrino, E.S. Controlling harmful cyanobacterial blooms in a world experiencing anthropogenic and climatic-induced change.  Sci 
+
+. Total Environ 
+
+. 2011 , 409 , 1739–1745. [ CrossRef ]
+
+3.  Lopez, C.B.; Jewett, E.B.; Dortch, Q.; Walton, B.T.  Scientific Assessment of Freshwater Harmful Algal Blooms ; Interagency Working Group on Harmful Algal Blooms, Hypoxia, and Human Health: Washington, DC, USA, 2008. 
+
+4.  Ho, J.C.; Michalak, A.M.; Pahlevan, N. Widespread global increase in intense lake phytoplankton blooms since the 1980s.  Nature 
+
+2019 , 574 , 667–670. [ CrossRef ]
+
+5.  Paerl, H.W.; Otten, T.G. Harmful cyanobacterial blooms: Causes, consequences, and controls.  Microb 
+
+. Ecol 
+
+. 2013 , 65 , 995–1010. [CrossRef ]
+
+6.  Michalak, A.M.; Anderson, E.J.; Beletsky, D.; Boland, S.; Bosch, N.S.; Bridgeman, T.B.; Chaffin, J.D.; Cho, K.; Confesor, R.; Daloğlu, I.; et al. Record-setting algal bloom in Lake Erie caused by agricultural and meteorological trends consistent with expected future conditions.  Proc 
+
+. Natl 
+
+. Acad 
+
+. Sci 
+
+. USA  2013 , 110 , 6448–6452. [ CrossRef ]
+
+7.  Bullerjahn, G.S.; McKay, R.M.; Davis, T.W.; Baker, D.B.; Boyer, G.L.; D’Anglada, L.V.; Doucette, G.J.; Ho, J.C.; Irwin, E.G.; Kling, C.L.; et al. Global solutions to regional problems: Collecting global expertise to address the problem of harmful cyanobacterial blooms. A Lake Erie case study.  Harmful Algae  2016 , 54 , 223–238. [ CrossRef ]
+
+8.  Orihel, D.M.; Bird, D.F.; Brylinsky, M.; Chen, H.; Donald, D.B.; Huang, D.Y.; Giani, A.; Kinniburgh, D.; Kling, H.; Kotak, B.G.; et al. High microcystin concentrations occur only at low nitrogen-to-phosphorus ratios in nutrient-rich Canadian lakes.  Can 
+
+. J
+
+. Fish 
+
+.
+
+Aquat 
+
+. Sci 
+
+. 2012 , 69 , 1457–1462. [ CrossRef ]
+
+9.  Gobler, C.J.; Burkholder, J.M.; Davis, T.W.; Harke, M.J.; Johengen, T.; Stow, C.A.; Van de Waal, D.B. The dual role of nitrogen supply in controlling the growth and toxicity of cyanobacterial blooms.  Harmful Algae  2016 , 54 , 87–97. [ CrossRef ]   
+
+> https://doi.org/10.3390/toxins18120521 Toxins 2026 ,18 , 521 21 of 22
+
+10.  Horst, G.P.; Sarnelle, O.; White, J.D.; Hamilton, S.K.; Kaul, R.B.; Bressie, J.D. Nitrogen availability increases the toxin quota of a harmful cyanobacterium,  Microcystis aeruginosa . Water Res 
+
+. 2014 , 54 , 188–198. [ CrossRef ]
+
+11.  Wilhelm, S.W.; Bullerjahn, G.S.; McKay, R.M.L. The complicated and confusing ecology of Microcystis blooms.  mBio  2020 , 11 ,e00529-20. [ CrossRef ]
+
+12.  Glibert, P.M. Harmful algae at the complex nexus of eutrophication and climate change.  Harmful Algae  2020 , 91 , 101583. [ CrossRef ]
+
+13.  Vasilakou, K.; Nimmegeers, P.; Yao, Y.; Billen, P.; Van Passel, S. Global spatiotemporal characterization factors for freshwater eutrophication under climate change scenarios.  Sci 
+
+. Total Environ 
+
+. 2025 , 959 , 178275. [ CrossRef ]
+
+14.  Wagner, N.D.; Quach, E.; Buscho, S.; Ricciardelli, A.; Kannan, A.; Naung, S.W.; Phillip, G.; Sheppard, B.; Ferguson, L.; Allen, A.; et al. Nitrogen form, concentration, and micronutrient availability affect microcystin production in cyanobacterial blooms. 
+
+Harmful Algae  2021 , 103 , 102002. [ CrossRef ]
+
+15.  Pinto, A.; Botelho, M.J.; Churro, C.; Asselman, J.; Pereira, P.; Pereira, J.L. A review on aquatic toxins-Do we really know it all regarding the environmental risk posed by phytoplankton neurotoxins?  J
+
+. Environ 
+
+. Manag 
+
+. 2023 , 345 , 118769. [ CrossRef ]
+
+16.  U.S. Army Corps of Engineers, Louisville District. Salamonie Lake. Available online:  https://www.lrd.usace.army.mil/Submit-ArticleCS/Recreation/Article/3635908/salamonie-lake/  (accessed on 17 November 2026). 
+
+17.  Feist, S.M.; Lance, R.F. Genetic detection of freshwater harmful algal blooms: A review focused on the use of environmental DNA (eDNA) in Microcystis aeruginosa and Prymnesium parvum.  Harmful Algae  2021 , 110 , 102124. [ CrossRef ]
+
+18.  ToxStrategies, Inc.  Factors Contributing to Cyanobacteria Blooms and Cyanotoxin Production and Release ; Texas Commission on Environmental Quality: Austin, TX, USA, 2021. 
+
+19.  Pierce, E.F.; Schnetzer, A. Microcystin concentrations, partitioning, and structural composition during active growth and decline: A laboratory study.  Toxins  2023 , 15 , 684. [ CrossRef ]
+
+20.  Wells, M.L.; Trainer, V.L.; Smayda, T.J.; Karlson, B.S.O.; Trick, C.G.; Kudela, R.M.; Ishikawa, A.; Bernard, S.; Wulff, A.; Anderson, D.M.; et al. Harmful algal blooms and climate change: Learning from the past and present to forecast the future.  Harmful Algae 
+
+2015 , 49 , 68–93. [ CrossRef ]
+
+21.  Paerl, H.W.; Gardner, W.S.; Havens, K.E.; Joyner, A.R.; McCarthy, M.J.; Newell, S.E.; Qin, B.; Scott, J.T. Mitigating cyanobacterial harmful algal blooms in aquatic ecosystems impacted by climate change and anthropogenic nutrients.  Harmful Algae  2016 , 54 ,213–222. [ CrossRef ]
+
+22.  Coffey, R.; Paul, M.J.; Stamp, J.; Hamilton, A.; Johnson, T. A review of water quality responses to air temperature and precip-itation changes 2: Nutrients, algal blooms, sediment, pathogens.  J
+
+. Am 
+
+. Water Resour 
+
+. Assoc 
+
+. 2019 , 55 , 844–868. [ CrossRef ]
+
+23.  Hayes, N.M.; Deemer, B.R.; Corman, J.R.; Razavi, N.R.; Strock, K.E. Key differences between lakes and reservoirs modify climate signals: A case for a new conceptual model.  Limnol 
+
+. Oceanogr 
+
+. Lett 
+
+. 2017 , 2, 47–62. [ CrossRef ]
+
+24.  Zhao, J.; Peng, W.; Ding, M.; Nie, M.; Huang, G. Effect of water chemistry, land use patterns, and geographic distances on the spatial distribution of bacterioplankton communities in an anthropogenically disturbed riverine ecosystem.  Front 
+
+. Microbiol 
+
+. 2021 ,
+
+12 , 633993. [ CrossRef ]
+
+25.  Soranno, P.A.; Cheruvelil, K.S.; Wagner, T.; Webster, K.E.; Bremigan, M.T. Effects of Land Use on Lake Nutrients: The Importance of Scale, Hydrologic Connectivity, and Region.  PLoS ONE  2015 , 10 , e0135454. [ CrossRef ]
+
+26.  Thornton, K.W. Perspectives on reservoir limnology. In  Reservoir Limnology 
+
+: Ecological Perspectives ; Thornton, K.W., Kimmel, B.L., Payne, F.E., Eds.; Wiley-Interscience: New York, NY, USA, 1990; pp. 1–13. 
+
+27.  Carneiro, F.M.; Bini, L.M. Revisiting the concept of longitudinal gradients in reservoirs.  Acta Limnol 
+
+. Bras 
+
+. 2020 , 32 , e13. [ CrossRef ]
+
+28.  Rychtecký, P.; Znachor, P. Spatial heterogeneity and seasonal succession of phytoplankton along the longitudinal gradient in a eutrophic reservoir.  Hydrobiologia  2011 , 663 , 175–186. [ CrossRef ]
+
+29.  Ishikawa, M.; Gurski, L.; Bleninger, T.; Rohr, H.; Wolf, N.; Lorke, A. Hydrodynamic Drivers of Nutrient and Phytoplankton Dynamics in a Subtropical Reservoir.  Water  2022 , 14 , 1544. [ CrossRef ]
+
+30.  Hollister, J.W.; Kreakie, B.J. Associations between chlorophyll and various microcystin health advisory concentrations.  F1000Re -
+
+search  2016 , 5, 151. [ CrossRef ]
+
+31.  Dong, X.; Zeng, S.; Bai, F.; Li, D.; He, M. Extracellular microcystin prediction based on toxigenic Microcystis detection in a eutrophic lake.  Sci 
+
+. Rep 
+
+. 2016 , 6, 20886. [ CrossRef ]
+
+32.  Monchamp, M.E.; Pick, F.R.; Beisner, B.E.; Maranger, R. Nitrogen forms influence microcystin concentration and composition via changes in cyanobacterial community structure.  PLoS ONE  2014 , 9, e85573. [ CrossRef ]
+
+33.  Indiana Department of Natural Resources. Mississinewa Lake and Salamonie Lake- State Recreation Areas. Available online: 
+
+https://www.in.gov/dnr/state-parks/parks-lakes/mississinewa-lake/  (accessed on 12 October 2026). 
+
+34.  MyTopo. Lake Shafer (Reservoir), White County, Indiana. U.S. Geographic Features. Available online:  https://geo.my -
+
+topo.com/feature/indiana/white/reservoir/443258/lake-shafer/  (accessed on 21 November 2026). 
+
+35.  Visit Indiana. Lake Shafer. Available online:  https://visitindiana.in.gov/listing/lake-shafer/15558/  (accessed on 21 Novem -
+
+ber 2026).    
+
+> https://doi.org/10.3390/toxins18120521 Toxins 2026 ,18 , 521 22 of 22
+
+36.  American Public Health Association; American Water Works Association; Water Environment Federation.  Standard Methods for the Examination of Water and Wastewater , 20th ed.; APHA: Washington, DC, USA, 1998. 
+
+37.  Arar, E.J.; Collins, G.B.  Method 445 
+
+.0
+
+: In Vitro Determination of Chlorophyll a and Pheophytin a in Marine and Freshwater Algae by Fluorescence ; U.S. Environmental Protection Agency: Cincinnati, OH, USA, 1997. 
+
+38.  Birbeck, J.A.; Westrick, J.A.; O’Neill, G.M.; Spies, B.; Szlag, D.C. Comparative analysis of microcystin prevalence in Michigan lakes by online concentration LC/MS/MS and ELISA.  Toxins  2019 , 11 , 13. [ CrossRef ]
+
+39.  American Public Health Association (APHA).  Standard Methods for the Examination of Water and Wastewater , 21st ed.; APHA: Washington, DC, USA, 2005. 
+
+40.  Walumona, J.R.; Odoli, C.O.; Raburu, P.; Amisi, F.M.; Murakaru, M.J.; Kondowe, B.N.; Kaunda-Arara, B. Spatio-temporal variations in selected water quality parameters and trophic status of Lake Baringo, Kenya.  Lakes Reserv 
+
+. Res 
+
+. Manag 
+
+. 2021 , 26 , e012367. [CrossRef ]
+
+41.  R Core Team.  R
+
+: A Language and Environment for Statistical Computing ; R Foundation for Statistical Computing: Vienna, Austria, 2025. 
+
+42.  Royston, J.P. An extension of Shapiro and Wilk’s W test for normality to large samples.  J
+
+. R
+
+. Stat 
+
+. Soc 
+
+. Ser 
+
+. C Appl 
+
+. Stat 
+
+. 1982 , 31 ,115–124. [ CrossRef ]
+
+Disclaimer/Publisher’s Note: The statements, opinions and data contained in all publications are solely those of the individual author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury to people or property resulting from any ideas, methods, instructions or products referred to in the content.

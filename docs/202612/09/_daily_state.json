@@ -1,0 +1,233 @@
+{
+  "date": "20261209",
+  "date_label": "",
+  "generated_at": "2026-12-09 04:20:25 UTC",
+  "recommend_exists": true,
+  "run_count": 1,
+  "papers": [
+    {
+      "paper_id": "openalex-W7125593753",
+      "route": "202612/09/openalex-W7125593753-hydrodynamic-regulation-and-trophic-dynamics-of-fish-communities-downstream-of-xiangjiaba-dam-lower-jinsha-river",
+      "title": "Hydrodynamic regulation and trophic dynamics of fish communities downstream of Xiangjiaba Dam, Lower Jinsha River",
+      "section": "quick",
+      "tags": [
+        {
+          "kind": "query",
+          "label": "hydropeaking"
+        }
+      ],
+      "score": 8.0,
+      "evidence": "筑坝引起的水动力变化塑造河流鱼类营养结构",
+      "first_seen_at": "2026-12-09 04:20:25 UTC",
+      "updated_at": "2026-12-09 04:20:25 UTC"
+    },
+    {
+      "paper_id": "openalex-W7167733633",
+      "route": "202612/09/openalex-W7167733633-hydrologic-pathways-control-surface-and-groundwater-nutrient-delivery-under-agricultural-fallow-and-crop-rotation-in-the-fuxian-lake-watershed",
+      "title": "Hydrologic Pathways Control Surface and Groundwater Nutrient Delivery Under Agricultural Fallow and Crop Rotation in the Fuxian Lake Watershed",
+      "section": "quick",
+      "tags": [
+        {
+          "kind": "query",
+          "label": "reservoir-wq"
+        }
+      ],
+      "score": 7.0,
+      "evidence": "农业外源营养输入与湖泊水质风险",
+      "first_seen_at": "2026-12-09 04:20:25 UTC",
+      "updated_at": "2026-12-09 04:20:25 UTC"
+    },
+    {
+      "paper_id": "openalex-W7241965882",
+      "route": "202612/09/openalex-W7241965882-chlorophyll-a-is-a-weak-predictor-of-microcystin-in-three-north-central-us-reservoirs-mississinewa-salamonie-and-shafer-lakes-indiana-a-2024-spatiotemporal-water-quality-assessment",
+      "title": "Chlorophyll-a Is a Weak Predictor of Microcystin in Three North-Central U.S. Reservoirs (Mississinewa, Salamonie, and Shafer Lakes, Indiana): A 2024 Spatiotemporal Water-Quality Assessment",
+      "section": "quick",
+      "tags": [
+        {
+          "kind": "query",
+          "label": "reservoir-wq"
+        }
+      ],
+      "score": 7.0,
+      "evidence": "水库水质、叶绿素a与藻华毒素监测",
+      "first_seen_at": "2026-12-09 04:20:25 UTC",
+      "updated_at": "2026-12-09 04:20:25 UTC"
+    },
+    {
+      "paper_id": "openalex-W7242147932",
+      "route": "202612/09/openalex-W7242147932-advances-in-fish-monitoring-sensing-technologies-quantitative-analysis-and-an-integrated-framework",
+      "title": "Advances in Fish Monitoring: Sensing Technologies, Quantitative Analysis, and an Integrated Framework",
+      "section": "quick",
+      "tags": [
+        {
+          "kind": "query",
+          "label": "fish-habitat"
+        }
+      ],
+      "score": 7.0,
+      "evidence": "综述鱼类观测与追踪技术并提出集成监测框架",
+      "first_seen_at": "2026-12-09 04:20:25 UTC",
+      "updated_at": "2026-12-09 04:20:25 UTC"
+    },
+    {
+      "paper_id": "openalex-W7242205534",
+      "route": "202612/09/openalex-W7242205534-recurrent-cyanobacterial-blooms-in-high-mountain-lake-sevan-armenia-historical-trends-current-status-and-potential-drivers",
+      "title": "Recurrent Cyanobacterial Blooms in High-Mountain Lake Sevan (Armenia): Historical Trends, Current Status, and Potential Drivers",
+      "section": "quick",
+      "tags": [
+        {
+          "kind": "query",
+          "label": "reservoir-wq"
+        }
+      ],
+      "score": 7.0,
+      "evidence": "湖泊富营养化与蓝藻水华驱动因子",
+      "first_seen_at": "2026-12-09 04:20:25 UTC",
+      "updated_at": "2026-12-09 04:20:25 UTC"
+    },
+    {
+      "paper_id": "openalex-W7242427722",
+      "route": "202612/09/openalex-W7242427722-substrate-use-patterns-in-adult-rhinogobio-ventralis-under-low-light-and-still-water-conditions",
+      "title": "Substrate Use Patterns in Adult Rhinogobio ventralis Under Low Light and Still Water Conditions",
+      "section": "quick",
+      "tags": [
+        {
+          "kind": "query",
+          "label": "fish-habitat"
+        }
+      ],
+      "score": 7.0,
+      "evidence": "野外生境调查结合实验室鱼类底质利用实验",
+      "first_seen_at": "2026-12-09 04:20:25 UTC",
+      "updated_at": "2026-12-09 04:20:25 UTC"
+    },
+    {
+      "paper_id": "openalex-W7242632960",
+      "route": "202612/09/openalex-W7242632960-characterizing-watershed-reservoir-interactions-and-water-quality-dynamics-under-climate-change-a-coupled-modeling-approach-for-the-deji-reservoir-taiwan",
+      "title": "Characterizing watershed: reservoir interactions and water quality dynamics under climate change: a coupled modeling approach for the Deji Reservoir, Taiwan",
+      "section": "quick",
+      "tags": [
+        {
+          "kind": "query",
+          "label": "reservoir-wq"
+        }
+      ],
+      "score": 7.0,
+      "evidence": "气候变化下流域-水库耦合水质模拟",
+      "first_seen_at": "2026-12-09 04:20:25 UTC",
+      "updated_at": "2026-12-09 04:20:25 UTC"
+    },
+    {
+      "paper_id": "openalex-W7243778082",
+      "route": "202612/09/openalex-W7243778082-fragmentation-and-biological-invasions-drive-nested-native-fish-loss-and-non-native-assemblage-turnover",
+      "title": "Fragmentation and biological invasions drive nested native fish loss and non-native assemblage turnover",
+      "section": "quick",
+      "tags": [
+        {
+          "kind": "query",
+          "label": "fish-habitat"
+        }
+      ],
+      "score": 7.0,
+      "evidence": "水电驱动的河流破碎化与鱼类群落演变",
+      "first_seen_at": "2026-12-09 04:20:25 UTC",
+      "updated_at": "2026-12-09 04:20:25 UTC"
+    },
+    {
+      "paper_id": "openalex-W7211915773",
+      "route": "202612/09/openalex-W7211915773-bioenergetics-modeling-informs-conservation-of-a-ghost-fish-in-a-hydrodynamically-structured-tidal-ecosystem",
+      "title": "Bioenergetics modeling informs conservation of a ‘ghost fish’ in a hydrodynamically structured tidal ecosystem",
+      "section": "quick",
+      "tags": [
+        {
+          "kind": "query",
+          "label": "fish-habitat"
+        }
+      ],
+      "score": 6.0,
+      "evidence": "基于生物能量学模型评估水动力驱动的鱼类栖息地适宜性",
+      "first_seen_at": "2026-12-09 04:20:25 UTC",
+      "updated_at": "2026-12-09 04:20:25 UTC"
+    },
+    {
+      "paper_id": "openalex-W7213333900",
+      "route": "202612/09/openalex-W7213333900-integrated-multi-tissue-analysis-reveals-coordinated-hpgl-axis-regulation-of-reproduction-in-schizopygopsis-younghusbandi-under-elevated-temperature-stress",
+      "title": "Integrated multi-tissue analysis reveals coordinated HPGL axis regulation of reproduction in Schizopygopsis younghusbandi under elevated temperature stress",
+      "section": "quick",
+      "tags": [
+        {
+          "kind": "query",
+          "label": "fish-habitat"
+        }
+      ],
+      "score": 6.0,
+      "evidence": "温度胁迫对裂腹鱼亚科冷水鱼繁殖的影响",
+      "first_seen_at": "2026-12-09 04:20:25 UTC",
+      "updated_at": "2026-12-09 04:20:25 UTC"
+    },
+    {
+      "paper_id": "openalex-W7222990059",
+      "route": "202612/09/openalex-W7222990059-macrophyte-mediated-regulation-of-nutrient-loading-and-sediment-dynamics-in-a-eutrophic-highland-lake",
+      "title": "Macrophyte-mediated regulation of nutrient loading and sediment dynamics in a eutrophic highland lake",
+      "section": "quick",
+      "tags": [
+        {
+          "kind": "query",
+          "label": "reservoir-wq"
+        }
+      ],
+      "score": 6.0,
+      "evidence": "水生植物对富营养化湖泊内源营养负荷与沉积物再悬浮的调控",
+      "first_seen_at": "2026-12-09 04:20:25 UTC",
+      "updated_at": "2026-12-09 04:20:25 UTC"
+    },
+    {
+      "paper_id": "openalex-W7241978895",
+      "route": "202612/09/openalex-W7241978895-integrated-assessment-of-water-quality-environmental-interactions-and-carrying-capacity-in-borka-dam-lake-artvin-trkiye",
+      "title": "Integrated Assessment of Water Quality, Environmental Interactions, and Carrying Capacity in Borçka Dam Lake (Artvin, Türkiye)",
+      "section": "quick",
+      "tags": [
+        {
+          "kind": "query",
+          "label": "reservoir-wq"
+        }
+      ],
+      "score": 6.0,
+      "evidence": "水库水质与营养盐富集的现场监测评估",
+      "first_seen_at": "2026-12-09 04:20:25 UTC",
+      "updated_at": "2026-12-09 04:20:25 UTC"
+    },
+    {
+      "paper_id": "openalex-W7242020883",
+      "route": "202612/09/openalex-W7242020883-geographically-derived-indicators-of-rheophilic-fish-occurrence-and-river-health-a-bayesian-joint-species-distribution-modelling-approach",
+      "title": "Geographically derived indicators of rheophilic fish occurrence and river health: A Bayesian joint species distribution modelling approach",
+      "section": "quick",
+      "tags": [
+        {
+          "kind": "query",
+          "label": "fish-habitat"
+        }
+      ],
+      "score": 6.0,
+      "evidence": "水文与河流形态驱动喜流水鱼类出现",
+      "first_seen_at": "2026-12-09 04:20:25 UTC",
+      "updated_at": "2026-12-09 04:20:25 UTC"
+    },
+    {
+      "paper_id": "openalex-W7242109390",
+      "route": "202612/09/openalex-W7242109390-towards-an-integrated-trophic-state-assessment-framework-to-strengthen-south-africas-eutrophication-monitoring-programme",
+      "title": "Towards an integrated trophic state assessment framework to strengthen South Africa’s eutrophication monitoring programme",
+      "section": "quick",
+      "tags": [
+        {
+          "kind": "query",
+          "label": "reservoir-wq"
+        }
+      ],
+      "score": 6.0,
+      "evidence": "综合营养状态评价与富营养化监测框架",
+      "first_seen_at": "2026-12-09 04:20:25 UTC",
+      "updated_at": "2026-12-09 04:20:25 UTC"
+    }
+  ]
+}
