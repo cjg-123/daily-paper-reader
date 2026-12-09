@@ -1,0 +1,2370 @@
+Title: s12237-026-01845-9.pdf
+
+URL Source: https://link.springer.com/content/pdf/10.1007/s12237-026-01845-9.pdf
+
+Published Time: Thu, 19 Nov 2026 13:21:17 GMT
+
+Number of Pages: 17
+
+Markdown Content:
+MANAGEMENT APPLICATIONS      
+
+> Estuaries and Coasts (2027) 50:20
+> https://doi.org/10.1007/s12237-026-01845-9
+> Tingwen Guo and Hailang Yang contributed equally to this work and should be considered co-first author.
+> Communicated by Mark S. Peterson
+> Jianhui Wu
+> wjh0618@163.com
+> Haixia Wu
+> channelgood@163.com
+> Xuefang Wang
+> xfwang@shou.edu.cn
+> 1College of Marine Living Resources and Management,
+> Shanghai Ocean University, 999 Hucheng Huan Road,
+> Shanghai 201306, China
+> 2Shanghai Aquatic Wildlife Conservation and Research
+> Center, Shanghai 200092, China
+> 3Joint Laboratory for Monitoring and Conservation of Aquatic
+> Living Resources in the Yangtze Estuary, Shanghai
+> 201306, China
+
+Abstract 
+
+The population of Chinese tapertail anchovy  Coilia nasus , an estuarine-dependent migratory fish, has declined sub -
+
+stantially due to overfishing and habitat degradation, and the species is currently listed as endangered by the Interna -
+
+tional Union for Conservation of Nature (IUCN). Understanding seasonal changes in habitat distribution and evaluating 
+
+whether existing conservation areas encompass highly suitable habitats are essential for improving spatial management of 
+
+estuarine-dependent fishes. In this study, we evaluated eight species distribution modeling algorithms and developed an 
+
+ensemble model (EM) using seven of them to characterize seasonal habitat dynamics of  C. nasus  in the Yangtze River 
+
+Estuary (YRE) and assess potential gaps in the spatial coverage of the existing conservation reserve established to protect 
+
+the genetic diversity and important habitats of  C. nasus . The results showed that: (1) suitable habitats of  C. nasus  exhib -
+
+ited clear seasonal shifts in the YRE, with the extent of suitable habitats expanding progressively from spring to winter. 
+
+Highly suitable habitats were mainly distributed in the North Branch, northern channel, and offshore waters adjacent to 
+
+the South Branch; (2) water temperature was the most important predictor of seasonal habitat suitability, with relatively 
+
+high predicted suitability occurring around 15  °C. Predicted habitat suitability also increased within specific ranges of 
+
+chlorophyll-a (0.947–3.752  μg/L) and chemical oxygen demand (2.908–8.080  mg/L); (3) comparison between predicted 
+
+suitable habitats and the existing reserve’s experimental zone revealed that 80.26% and 46.68% of highly suitable habitat 
+
+areas were located outside the experimental zone in autumn and winter, respectively, particularly in offshore waters adja -
+
+cent to the South Branch. These findings provide spatial information on the seasonal habitat use of  C. nasus  and its overlap 
+
+with the existing reserve. The observed seasonal differences in spatial coverage highlight the importance of considering 
+
+seasonal habitat use when assessing conservation measures for migratory estuarine-dependent fishes. 
+
+Keywords  Coilia nasus  · Estuarine-dependent fish  · Habitat suitability  · Seasonal habitat dynamics  · Protected area 
+
+assessment  · Yangtze River Estuary 
+
+> Received: 11 August 2026 / Revised: 7 November 2026 / Accepted: 11 November 2026
+> © The Author(s) 2026
+
+# Seasonal Shifts in Suitable Habitats of  Coilia nasus  Reveal Gaps in 
+
+# Reserve Coverage in the Yangtze River Estuary 
+
+Tingwen Guo 1 · Hailang Yang 1 · Ting Wang 2 · Jianhui Wu 2,3  · Haixia Wu 1 · Xuefang Wang 1,3 1 3 20  Page 2 of 17 Estuaries and Coasts (2027) 50:20 
+
+# Introduction 
+
+Chinese tapertail anchovy  Coilia nasus  is an anadromous 
+
+fish widely distributed in Northeast Asia and the Yangtze 
+
+River Basin in China. It holds significant ecological and 
+
+economic value and was once one of the primary target spe -
+
+cies in traditional fisheries in the lower Yangtze River Basin 
+
+(Xu et al.,  2020 ). Since the 1970  s, however,  C. nasus  popu -
+
+lations have experienced a continuous decline due to mul -
+
+tiple stressors, including overfishing, hydraulic engineering 
+
+projects, increasing pollution, and habitat degradation (Liu 
+
+et al.,  2012 ; Zhai et al.,  2022 ). As a result, it is listed as 
+
+an endangered species by the International Union for Con -
+
+servation of Nature (IUCN). To protect  C. nasus  and its 
+
+important habitats, the Chinese government established the 
+
+Yangtze River  Coilia nasus  National Aquatic Germplasm 
+
+Resources Conservation Zone in 2013 (Ministry of Agricul -
+
+ture of China,  2012 ). This type of conservation zone is des -
+
+ignated to protect valuable aquatic biological resources and 
+
+their habitats, particularly important growth and breeding 
+
+areas (Ministry of Agriculture of China,  2011 ). 
+
+As the world’s third-largest estuarine ecosystem, the 
+
+Yangtze River Estuary (YRE) serves as a critical region for 
+
+the completion of the life cycle of  C. nasus  (Ma et al.,  2022 ). 
+
+Specifically, the estuary functions not only as a necessary 
+
+migratory corridor for its migration, but also as an important 
+
+feeding ground and salinity adaptation zone. As transitional 
+
+zones between riverine and marine environments, estuaries 
+
+are shaped by unique physicochemical gradients, including 
+
+salinity, turbidity, and nutrient levels, together with dynamic 
+
+hydrological processes that distinguish them from freshwa -
+
+ter or marine systems (Telesh & Khlebovich,  2010 ; Mon -
+
+tagna et al.,  2018 ). These dynamic environmental gradients 
+
+create spatially and temporally variable habitat conditions, 
+
+which may result in seasonal shifts in habitat use by estua -
+
+rine-dependent fishes. Understanding how suitable habitats 
+
+change across seasons is therefore essential for developing 
+
+effective conservation strategies for  C. nasus .
+
+However, under the combined effects of estuarine geo -
+
+morphological dynamics and intensive anthropogenic 
+
+disturbances, including land reclamation, channel engi -
+
+neering, and pollution, estuarine habitats are increasingly 
+
+characterized by a high degree of fragmentation (Kindl -
+
+mann & Burel,  2008 ). Such fragmentation may reduce 
+
+the size of suitable habitat patches and weaken habitat 
+
+connectivity, potentially threatening endangered species 
+
+that depend on estuarine environments (Schultz & Lud -
+
+wig,  2005 ). In highly dynamic estuarine systems, con -
+
+servation challenges are further complicated by seasonal 
+
+changes in habitat use that may not be fully represented 
+
+within fixed reserve boundaries. Therefore, identifying 
+
+the spatial and temporal dynamics of suitable habitats 
+
+and evaluating their spatial overlap with existing pro -
+
+tected areas can provide useful information for conserva -
+
+tion assessment and adaptive management of  C. nasus .
+
+Species distribution models (SDMs) predict changes 
+
+in the distributional range of suitable habitat for a given 
+
+species by exploring the relationship between species 
+
+presence/absence data and environmental data in the 
+
+habitats where the species is located (Guisan & Zim -
+
+mermann,  2000 ). These models have been increasingly 
+
+applied to support habitat assessment and spatial conser -
+
+vation planning for aquatic species. However, predictions 
+
+derived from individual algorithms may vary substan -
+
+tially because different modeling approaches rely on dis -
+
+tinct assumptions, parameterizations, and representations 
+
+of species-environment relationships (Elith et al.,  2006 ). 
+
+Ensemble modeling approaches integrate predictions 
+
+from multiple algorithms and have been proposed as a 
+
+means of reducing uncertainty associated with indi -
+
+vidual models and improving the robustness of habitat 
+
+predictions (Araújo et al.,  2005 ; Araújo & New,  2007 ). 
+
+Although ensemble models have been widely applied in 
+
+ecological forecasting, their advantages over individual 
+
+models are not universal and may depend on species, 
+
+datasets, and environmental contexts (Poulos et al.,  2012 ;
+
+Kaky et al.,  2020 ). Therefore, ensemble modeling should 
+
+be considered as an approach that combines predictions 
+
+from different model structures and reduces reliance on 
+
+any single algorithm, rather than a guarantee of superior 
+
+predictive performance. 
+
+For  C. nasus  in the YRE, the existing national aquatic 
+
+germplasm reserve has been established to protect impor -
+
+tant habitats, but the extent to which its experimental 
+
+zone overlaps with seasonally suitable habitats remains 
+
+unclear. This knowledge gap limits our understanding of 
+
+the seasonal spatial coverage of predicted suitable habi -
+
+tats within the existing reserve. 
+
+To address this gap, this study aimed to characterize 
+
+seasonal habitat dynamics of  C. nasus  in the YRE and 
+
+evaluate the seasonal spatial overlap between predicted 
+
+suitable habitats and the experimental zone of the exist -
+
+ing reserve. Specifically, we (1) developed an ensemble 
+
+habitat suitability model by integrating multiple SDMs to 
+
+characterize seasonal patterns of predicted habitat suit -
+
+ability; (2) identified the environmental variables asso -
+
+ciated with predicted habitat suitability and examined 
+
+seasonal changes in suitable habitat patterns; and (3) 
+
+quantified the seasonal spatial overlap between predicted 
+
+suitable habitats and the existing reserve’s experimental 
+
+zone to provide information relevant to future conserva -
+
+tion assessments. 1 3 Page 3 of 17  20 Estuaries and Coasts (2027) 50:20 
+
+# Materials and Methods 
+
+Study Area 
+
+The Yangtze River Estuary (YRE) is located at the conflu -
+
+ence of the Yangtze River and the East China Sea, forming 
+
+a typical estuarine system characterized by the mixing of 
+
+freshwater and seawater. The main water pathways of the 
+
+YRE include the South Branch, North Branch, South Chan -
+
+nel, and North Channel (Fig.  1). The YRE is characterized 
+
+by predominantly semidiurnal tides. Tidal processes and 
+
+river discharge jointly influence salinity distribution and 
+
+hydrodynamic conditions, resulting in pronounced seasonal 
+
+variability (Song et al.,  2020 ). Previous studies have shown 
+
+that  C. nasus  uses freshwater, brackish, and marine habitats 
+
+(Yang et al.,  2006 ). The YRE serves as an important migra -
+
+tion corridor connecting freshwater spawning habitats with 
+
+adjacent marine waters, as well as a feeding habitat for  C. 
+
+nasus  during certain life-history stages (Jiang et al.,  2015 ,
+
+2016 ). 
+
+Data Sources 
+
+The data used in this study were obtained from trawl sur -
+
+veys conducted in the YRE between 2013 and 2021. Sur -
+
+veys were conducted in May (spring: April-June), August 
+
+(summer: July-September), November (autumn: October-
+
+December), and February (winter: January-March) each 
+
+year, except in 2020, when only the August and November 
+
+surveys were completed due to the COVID-19 pandemic. 
+
+The use of consistent survey months across years facilitated 
+
+comparisons of seasonal patterns, while repeated surveys 
+
+over multiple years provided a basis for identifying broad 
+
+seasonal patterns in  C. nasus  occurrence. 
+
+A total of 18 fixed sampling stations were used to collect 
+
+species presence/absence and environmental data (Fig.  1). 
+
+These stations were part of the long-term monitoring pro -
+
+gram conducted by the Shanghai Aquatic Wildlife Conser -
+
+vation and Research Center. Their spatial arrangement took 
+
+into account the distribution of estuarine channels, spatial 
+
+variation in hydrological conditions, and previous moni -
+
+toring experience in the YRE. Previous studies have also 
+
+examined the spatial distribution of  C. nasus  and spatial 
+
+interpolation methods in this region (Ma et al.,  2020 ; Pan 
+
+et al.,  2021 ). 
+
+Fish samples were collected using a single-boat beam 
+
+trawl operated along the seabed at each sampling station. 
+
+The trawl had a mouth width of 6  m, a mouth height of 1.8  m, 
+
+a net length of 11  m, a warp length of 6  m, and a cod-end 
+
+mesh size of 20  mm. At each station, the trawl was towed 
+
+for 0.5  h at a speed of 2 knots (approximately 3.7  km/h). The 
+
+catch caught in both cod ends was taken to the laboratory 
+
+for species identification, counting, and weighing to obtain 
+
+the species presence/absence data for each station. Although 
+
+18 monitoring stations were established across the study 
+
+area, the number of stations surveyed varied among years   
+
+> Fig. 1 Location of the study area, conservation zones, and fish survey
+> stations in the Yangtze River Estuary. (The blue and green areas in the
+> upper-right panel represent the core zone and experimental zone of the
+> Coilia nasus national aquatic germplasm resources conservation zone,
+> respectively. The core zone is subject to stricter protection measures
+> under Chinese regulations. The red rectangle indicates the study area,
+> and black dots indicate survey stations. Background shading in the
+> lower-right panel represents salinity (0-30‰)).
+
+# 1 3 20  Page 4 of 17 Estuaries and Coasts (2027) 50:20 
+
+and seasons. Consequently, a total of 412 presence/absence 
+
+records were collected, including 146 presence records and 
+
+266 observed absence records. No pseudo-absence records 
+
+were generated for model fitting. 
+
+The environmental variables selected for this study, 
+
+including water temperature (Tem), salinity (Sal), dissolved 
+
+oxygen (DO), chemical oxygen demand (COD), pH, chlo -
+
+rophyll a (Chl a), and water depth (Depth), were based 
+
+on previous studies examining fish distribution in estua -
+
+rine ecosystems (Cabral et al.,  2007 ; Le Pape et al.,  2007 ;
+
+Rochette et al.,  2010 ; França et al.,  2011 ). 
+
+According to the Specifications for Oceanographic Sur -
+
+vey (GB/T 12763.6–2007) and Water Quality Standard 
+
+for Fisheries (GB 11607-89), surface seawater parameters 
+
+including salinity (Sal), temperature (Tem), dissolved oxy -
+
+gen (DO), and pH were measured in situ at each sampling 
+
+station using a multiparameter water quality analyzer (WTW 
+
+Multi-3430). Water depth (Depth) was recorded based on 
+
+the location-specific depth readings from electronic navi -
+
+gational chart. The sampling device used in this study was 
+
+a cylindrical acrylic (plexiglass) water sampler rather than 
+
+a conventional Niskin bottle. It was equipped with auto -
+
+matically closing upper and lower lids that allowed water 
+
+to enter during deployment and closed when the sampler 
+
+was retrieved. The samples were filtered under vacuum 
+
+using 0.45  μm mixed cellulose ester membranes to retain 
+
+phytoplankton cells. The filter membranes were then placed 
+
+into centrifuge tubes, preserved at low temperature, and 
+
+transported back to the laboratory for analysis. Chlorophyll 
+
+a (Chl a) concentration was determined using a portable 
+
+spectrophotometer (DR 2800, HACH, USA). Chemical 
+
+oxygen demand (COD) was measured using the dichromate 
+
+method. The specific details of the environmental variables 
+
+are shown in Table  1.
+
+Selection and Interpolation of Environmental 
+
+Variables 
+
+Correlations between certain marine environmental vari -
+
+ables can cause statistical redundancy and overfitting in 
+
+modeling, thereby reducing the predictive accuracy of the 
+
+model. Therefore, in this study, all environmental variables 
+
+were analyzed in pairs using Pearson correlation coeffi -
+
+cient, and only one variable from each pair of highly cor -
+
+related environmental variables (Pearson correlation  > 0.7) 
+
+was retained for analysis (Dormann et al.,  2013 ). 
+
+Previous research has examined the effects of different 
+
+spatial interpolation methods on predictions of  C. nasus 
+
+distribution in the Yangtze River Estuary (Pan et al.,  2021 ). 
+
+In this study, the environmental data collected at the sur -
+
+vey stations were interpolated using the spline with barri -
+
+ers tool in ArcGIS (version 10.4.1), which converts discrete 
+
+point-based measurements into continuous raster surfaces 
+
+covering the study area. The interpolated environmental 
+
+raster layers were not used for model training or validation 
+
+but were used exclusively as spatial predictors to project 
+
+the fitted models across the study area. This method con -
+
+siders the discontinuity of the input barriers and point data 
+
+(Smith & Wessel,  1990 ), making it suitable for the complex 
+
+geographic characteristics of the study area. 
+
+The study area was cropped to the same range 
+
+(121°19′48″E-122°17′31.2″E; 31°14′38.4″N-31°45′0″N) 
+
+and the raster resolution was resampled to 1′ × 1′. The 
+
+final habitat distribution predictions of the EM and single 
+
+models were converted into ASCII format and input into 
+
+ArcGIS for visualization. The environmental variable                                                                                   
+
+> Table 1 Abbreviations, ranges, and units of the environmental vari -
+> ables used in this study
+> Season Environment
+> variables
+> Abbreviation Range Unit
+> Spring Temperature Tem 15.100–
+> 24.900
+> ℃
+> Chlorophyll a Chl a 0.000–2.526 ug/L
+> Salinity Sal 0.000–20.500 -
+> Chemical Oxy -
+> gen Demand
+> COD 0.080–5.040 mg/L
+> pH pH 7.701–8.840 -
+> Dissolved
+> Oxygen
+> DO 8.010–9.880 mg/L
+> Depth Depth 1.800–18.000 m
+> Summer Temperature Tem 16.903–
+> 31.200
+> ℃
+> Chlorophyll a Chl a 0.000–3.752 ug/L
+> Salinity Sal 0.000–30.200 -
+> Chemical Oxy -
+> gen Demand
+> COD 0.460–8.080 mg/L
+> pH pH 7.700–8.820 -
+> Dissolved
+> Oxygen
+> DO 5.940–9.468 mg/L
+> Depth Depth 1.000–16.900 m
+> Autumn Temperature Tem 8.500–20.400 ℃
+> Chlorophyll a Chl a 0.000–2.302 ug/L
+> Salinity Sal 0.000–28.500 -
+> Chemical Oxy -
+> gen Demand
+> COD 0.160–7.200 mg/L
+> pH pH 7.310–10.470 -
+> Dissolved
+> Oxygen
+> DO 8.510–13.300 mg/L
+> Depth Depth 2.000–17.400 m
+> Winter Temperature Tem 4.900–11.800 ℃
+> Chlorophyll a Chl a 0.086–2.594 ug/L
+> Salinity Sal 0.000–30.300 -
+> Chemical Oxy -
+> gen Demand
+> COD 0.080–7.120 mg/L
+> pH pH 7.532–9.223 -
+> Dissolved
+> Oxygen
+> DO 7.791–12.600 mg/L
+> Depth Depth 1.500–17.400 m
+
+# 1 3 Page 5 of 17  20 Estuaries and Coasts (2027) 50:20 
+
+correlation analysis was performed in Origin (version 
+
+2022), while the interpolation processes were carried out 
+
+in ArcGIS (version 10.4.1). 
+
+Modeling and Validation of the EM 
+
+We evaluated eight species distribution modeling algo -
+
+rithms and constructed a heterogeneous ensemble model 
+
+using the algorithms that met the predefined performance 
+
+threshold. The modeling procedure was implemented using 
+
+BIOMOD2 (version 4.2.3) in R (version 4.2.0). Detailed 
+
+parameter settings for each model are provided in Table  S1 .
+
+Habitat Suitability Modeling and Validation 
+
+In this study, predictive accuracy refers to model perfor -
+
+mance evaluated using the area under the receiver oper -
+
+ating characteristic curve (AUC), the true skill statistic 
+
+(TSS), overall accuracy, and Cohen’s Kappa. Prediction 
+
+stability describes the consistency of spatial predictions 
+
+across repeated cross-validation runs, while robustness 
+
+denotes the ability of the ensemble approach to reduce 
+
+uncertainty associated with individual model structures. 
+
+Cross-validation is a common method used to assess the 
+
+generalization ability of a model with a more robust and 
+
+comprehensive performance than a single division of the 
+
+training and test datasets (Hyndman & Athanasopoulos, 
+
+2018 ). K-fold cross-validation is a mainstream approach 
+
+for model evaluation and selection that can address the 
+
+shortcomings of simple cross-validation (Francis et al., 
+
+2005 ). In this study, we employed 100 iterations of five-
+
+fold cross-validation, in which the original dataset was ran -
+
+domly divided into five equal subsets; four subsets were 
+
+used for model training and the remaining subset for testing 
+
+in each iteration, allowing predictive accuracy to be evalu -
+
+ated consistently across repeated runs. 
+
+Single-model performance was then evaluated based 
+
+on these accuracy metrics. The TSS is closely related to 
+
+the arithmetic mean of model sensitivity and specificity; 
+
+it ranges from −  1 to 1, with a value of 1 indicating per -
+
+fect agreement between the model predictions and obser -
+
+vations and a value of below 0 suggesting that the model 
+
+performs worse than completely random prediction, mak -
+
+ing the predictions unacceptable (Shrestha et al.,  2018 ). 
+
+The AUC expresses the relationship between sensitivity 
+
+and specificity at a number of categorical thresholds and 
+
+does not depend on specific thresholds (Fielding & Bell, 
+
+1997 ). Its value ranges from 0 to 1, with values of 0.5–0.6 
+
+indicating that the model’s performance is weak; values of 
+
+0.8–0.9 indicating a good fit; and values of 0.9–1 indicat -
+
+ing an excellent model fit (Swets,  1988 ). Overall accuracy 
+
+and Kappa were included as complementary metrics to 
+
+summarize classification agreement and chance-cor -
+
+rected performance (Fielding & Bell,  1997 ). The train -
+
+ing and testing of each baseline model were completed 
+
+through cross-validation and evaluation. 
+
+In addition to discrimination metrics, model cali -
+
+bration was assessed using binned calibration plots. 
+
+Predicted presence probabilities were grouped into prob -
+
+ability bins, and the mean predicted probability within 
+
+each bin was plotted against the corresponding observed 
+
+presence frequency. A fitted calibration line with confi -
+
+dence intervals was then compared with the 1:1 reference 
+
+line, with lines closer to the reference line indicating 
+
+better agreement between predicted probabilities and 
+
+observed occurrence frequencies (Dormann,  2020 ). 
+
+Selection and Ensemble of Models 
+
+Before constructing the EM, it is necessary to perform ini -
+
+tial validation of single models’ predictions to select models 
+
+with superior accuracy for inclusion in the EM (Hao et al., 
+
+2019 ). The selection process typically evaluates the accuracy 
+
+of model predictions by one or more discrimination metrics 
+
+derived from a confusion matrix, and modelers can exclude 
+
+poorly performing single models from the EM based on the 
+
+selected performance thresholds (e.g., AUC  > 0.7, TSS  > 0.5) 
+
+(Hao et al.,  2019 ). The Pearson correlation coefficient of the 
+
+evaluation metrics obtained in this study revealed a high cor -
+
+relation (Pearson correlation  = 0.92) between the AUC and 
+
+TSS values of the eight single models. Therefore, the AUC 
+
+was selected as the screening metric for the models in this 
+
+study, and single models with AUC values greater than 0.7 in 
+
+each set of runs were selected for integration to construct the 
+
+EM (5 * 100  = 500 sets in total) (Yang et al.,  2023 ). 
+
+Once the selection of appropriate single models is com -
+
+plete, a suitable fusion method must be selected to inte -
+
+grate the model predictions (Mohammed & Kora,  2023 ). 
+
+In this study, the voting method was chosen to integrate 
+
+the outputs of the baseline models into one output. This 
+
+method is well suited for classification and regression 
+
+problems (Mohammed & Kora,  2023 ). The weighted 
+
+average voting method was employed to construct the 
+
+EM by weighting the models based on their AUC value in 
+
+each set of runs, and the weights assigned to each single 
+
+model were calculated as shown in Eq.  1 (Marmion et al., 
+
+2009 ). Equation  1 is calculated as follows:      
+
+> 𝑊𝑊𝑊𝑊𝑗𝑗𝑗𝑗 = 𝑊𝑊 𝐴𝐴𝐴𝐴𝑗𝑗𝑗𝑗 − 𝑀𝑀𝑀𝑀𝑀𝑀 ( 𝑊𝑊 𝐴𝐴𝐴𝐴 𝑗𝑗 )𝑀𝑀𝑀𝑀𝑀𝑀 ( 𝑊𝑊 𝐴𝐴𝐴𝐴 𝑗𝑗 ) − 𝑀𝑀𝑀𝑀𝑀𝑀 ( 𝑊𝑊 𝐴𝐴𝐴𝐴 𝑗𝑗 )
+
+(1) 
+
+In the Eq.  1, WA ji  is the weight attributed to the single model  j
+
+included in the EM in the  ith prediction of the EM;  AUC ji  is the 
+
+AUC value of the single model  j in the  ith prediction of EM. 1 3 20  Page 6 of 17 Estuaries and Coasts (2027) 50:20 
+
+The higher the evaluation value of a single model, the 
+
+greater its weight and impact on the predictive perfor -
+
+mance of the EM (Thuiller et al.,  2016 ). The EM pre -
+
+dicts the probability of species presence according to the 
+
+weight occupied by the baseline model, which is calcu -
+
+lated as shown in Eq.  2 (Liu et al.,  2024 ). Equation  2 is 
+
+calculated as follows: 
+
+𝐸𝐸𝐸𝐸𝑠𝑠𝑠𝑠 = 1
+
+∑ 𝑛𝑛 𝑗𝑗𝑗𝑗 𝑊𝑊𝑊𝑊𝑗𝑗 𝑠𝑠 
+
+∑ 𝑛𝑛 𝑗𝑗𝑗𝑗 𝑊𝑊𝑊𝑊𝑗𝑗 𝑠𝑠  • 𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚  (2) 
+
+where  EM si  is the potential probability of the presence of 
+
+a species in the grid cell  s predicted by the EM for the  ith 
+
+prediction;  WA ji  is the weight of the single model  j in the 
+
+ith prediction of the EM;  mjsi  is the potential probability of 
+
+the presence of a species in the given grid cell  s predicted 
+
+by the single model  j in the  ith prediction of the EM; and  n
+
+is the number of single models incorporated into the EM. 
+
+Environmental Drivers of Habitat Suitability 
+
+The importance of environmental variables for each 
+
+model was assessed through a randomization procedure 
+
+that used new models constructed by randomizing indi -
+
+vidual variables to make predictions of species presence 
+
+probabilities, which were then subjected to Pearson cor -
+
+relation coefficient analyses with the original presence 
+
+probabilities (Thuiller et al.,  2016 ). The importance of 
+
+the variables was determined by 1 minus the Pearson cor -
+
+relation coefficient. In this equation, the higher the value, 
+
+the greater the influence of the variable on the model pre -
+
+dictions, indicating that the variable has a greater impact 
+
+on species habitat suitability. 
+
+To further interpret species-environment relationships, 
+
+response curves were generated for the most influential 
+
+environmental variables. These curves describe the mar -
+
+ginal effect of each predictor on the predicted occurrence 
+
+probability and were used to identify nonlinear responses 
+
+and suitable environmental ranges. Habitat conditions were 
+
+considered relatively favorable when the predicted occur -
+
+rence probability exceeded 0.5 (Liu et al.,  2023 ). Variable 
+
+importance was extracted using get_variables_importance(), 
+
+and response curves were generated using bm_PlotRespon -
+
+seCurves() in BIOMOD2 4.2.3 in R 4.2.0. The resulting 
+
+variable importance values and response relationships were 
+
+visualized using radar charts and response curves. 
+
+Assessment of Reserve Coverage of Suitable 
+
+Habitats 
+
+The spatial coverage of suitable habitats by the exist -
+
+ing national aquatic germplasm reserve was evaluated 
+
+by overlaying the predicted habitat suitability maps with 
+
+the boundaries of experimental zones of the reserve. Sea -
+
+sonal habitat suitability maps were classified into three 
+
+categories based on the predicted occurrence probability: 
+
+low suitability (<  0.25), moderate suitability (0.25–0.5), 
+
+and high suitability (>  0.5). Because the survey area was 
+
+limited to the Yangtze River Estuary and adjacent coastal 
+
+waters, some portions of the reserve’s core zone located 
+
+in Jiangsu Province fell outside the study area (Fig.  1), 
+
+preventing an assessment of suitable habitat coverage 
+
+in these areas. Therefore, this study focused on evaluat -
+
+ing the spatial overlap between predicted highly suitable 
+
+habitats and the existing reserve within the study area. 
+
+Considering that autumn (October-December) and 
+
+winter (January-March) are important periods when  C. 
+
+nasus  utilizes the YRE and adjacent coastal waters for 
+
+feeding and overwintering (Ma et al.,  2020 ; Wang et al., 
+
+2023 ), the distribution of suitable habitats during these 
+
+seasons can better reflect the spatial coverage of relatively 
+
+stable habitat-use areas by the existing reserve boundar -
+
+ies. Therefore, predictions for autumn and winter were 
+
+selected to evaluate the spatial coverage of suitable habi -
+
+tats by the existing reserve. Specifically, the spatial cov -
+
+erage of highly suitable habitats by the existing reserve 
+
+were assessed by calculating the proportion of highly 
+
+suitable habitat area within the existing experimental 
+
+zone relative to the total area of highly suitable habitats 
+
+within the study area. The experimental zone covers an 
+
+area of 938.66  km², while the study area encompasses 
+
+4,279.53  km². The calculation formula is as follows:    
+
+> 𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶𝐶 (%) = 𝐴𝐴ℎ𝑖𝑖𝑖𝑖 ℎ𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖 ℎ𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖 𝑖𝑖𝑖𝑖𝑖𝑖 ℎ𝑖𝑖𝑖𝑖 𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖 𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖 𝐴𝐴 𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖 ℎ𝑖𝑖𝑖𝑖ℎ 𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖 ℎ𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖
+
+(3) 
+
+where  Ahigh suitability habitat within experimental zone  represents 
+
+the area of highly suitable habitats within the existing 
+
+experimental zone, and  Atotal high suitability habitat  represents 
+
+the total area of highly suitable habitats within the study 
+
+area. Highly suitable habitats outside the experimental 
+
+zone but within the study area were also identified and 
+
+mapped. 
+
+# Results 
+
+Model Performance and Validation 
+
+Among the six candidate environmental variables 
+
+retained for modeling, all eight single models produced 
+
+habitat suitability predictions using 100 iterations of 
+
+five-fold cross-validation. The SRE model was excluded 
+
+because it consistently failed to achieve the predefined 1 3 Page 7 of 17  20 Estuaries and Coasts (2027) 50:20 
+
+performance threshold (AUC  > 0.7) and was therefore not 
+
+included in the EM. 
+
+Clear differences were observed among the remaining 
+
+single models in predictive performance (Fig.  2). RF and 
+
+GBM showed relatively higher discriminatory ability, 
+
+whereas ANN and GLM exhibited comparatively lower 
+
+performance, with these differences being particularly 
+
+evident in TSS and Kappa (Fig.  2 (2) and (4)). The EM 
+
+generally exhibited narrower interquartile ranges than 
+
+several individual models, particularly for AUC and 
+
+overall accuracy (Fig.  2 (1) and (3)). The EM achieved 
+
+an AUC of 0.756, a TSS of 0.460, an overall accuracy of 
+
+0.734, and a Kappa value of 0.404, indicating moderate 
+
+predictive performance. Although the EM did not con -
+
+sistently outperform all individual models, it provided a 
+
+balanced prediction by integrating information from mul -
+
+tiple algorithms. 
+
+The calibration analysis further demonstrated differ -
+
+ences in the agreement between predicted probabilities 
+
+and observed occurrence frequencies among models 
+
+(Fig.  3). The calibration curves of EM, RF, GBM, and 
+
+CTA were generally closer to the 1:1 reference line than 
+
+those of the other models. In contrast, GAM, FDA, and 
+
+GLM showed calibration curves generally below the   
+
+> Fig. 2 Model accuracy scores obtained by the EM (ensemble model)
+> and eight single models. The four panels represent (1) AUC (area
+> under the receiver operating characteristic curve), (2) TSS (true skill
+> statistic), (3) overall accuracy, and (4) Cohen's Kappa. The definitions
+> of model name abbreviations are provided in the notes of Table S1 .
+> (The central horizontal line within the box indicates the median; solid
+> circles indicate outliers; and the rug plot on the left shows the sparsity
+> of data distribution)
+
+# 1 3 20  Page 8 of 17 Estuaries and Coasts (2027) 50:20 
+
+reference line, while ANN exhibited a steeper calibration 
+
+curve with deviations across different probability ranges. 
+
+SRE showed the most pronounced deviation, with an 
+
+almost horizontal calibration curve. Among these mod -
+
+els, the EM showed relatively stable calibration across 
+
+probability intervals and reduced the large fluctuations 
+
+observed in some individual models, particularly at 
+
+extreme probability ranges. 
+
+Spatial Prediction Consistency and Uncertainty of 
+
+Habitat Suitability Models 
+
+The predicted habitat suitability patterns differed substan -
+
+tially among modeling approaches (Fig.  4, Supplemen -
+
+tary Figs.  S2-S5 ). RF and GBM generated spatial patterns 
+
+similar to those of the EM, whereas FDA, ANN, and GLM 
+
+showed weaker agreement with observed occurrence     
+
+> Fig. 3 Binned calibration results of predicted probabilities for Coilia
+> nasus based on eight single models and the EM (ensemble model)
+> from 2013 to 2021. The definitions of model name abbreviations are
+> provided in the notes of Table S1 . (The dotted line indicates the 1:1
+> reference line. The shaded areas surrounding the fitted calibration lines
+> represent 95% confidence intervals)
+
+# 1 3 Page 9 of 17  20 Estuaries and Coasts (2027) 50:20 
+
+patterns. The EM produced relatively continuous spa -
+
+tial predictions and showed better correspondence with 
+
+sampling stations where  C. nasus  was recorded across 
+
+seasons. However, discrepancies remained between pre -
+
+dicted suitability and observed absence records. Several 
+
+sampling stations with high predicted suitability did not 
+
+record  C. nasus , indicating that environmental suitability 
+
+alone could not fully explain species occurrence at indi -
+
+vidual sampling locations. 
+
+The spatial uncertainty analysis revealed considerable 
+
+differences in prediction stability among models (Fig.  5,
+
+Supplementary Figs.  S6-S9 ). CTA and SRE exhibited 
+
+relatively high SD values across the study area, indicat -
+
+ing greater variability among repeated model runs. In 
+
+contrast, RF, GBM, GLM, and EM generally showed 
+
+lower SD values and smoother spatial patterns. These 
+
+results suggest that ensemble predictions provided rela -
+
+tively stable spatial representations of habitat suitability 
+
+compared with several individual models. 
+
+Environmental Drivers and Habitat Suitability 
+
+Responses 
+
+The importance analysis identified water temperature as 
+
+the most important environmental predictor of habitat 
+
+suitability of  C. nasus , followed by chlorophyll-a, chemi -
+
+cal oxygen demand, salinity, pH, and depth (Fig.  6). The 
+
+EM generally reflected the overall patterns identified by         
+
+> Fig. 5 Comparison of SD (stan -
+> dard deviation) patterns in habitat
+> suitability predictions for Coilia
+> nasus in winter generated by
+> selected single models (RF and
+> GBM) and the EM (ensemble
+> model) from 2013 to 2021. (SD
+> values increase gradually from
+> blue to red, ranging from 0 to
+> 0.3)
+> Fig. 4 Comparison of the dis -
+> tribution of suitable habitat for
+> Coilia nasus in winter predicted
+> by the EM (ensemble model) and
+> selected single models (RF and
+> GBM) in 2013 with the actual
+> observations. The definitions of
+> model name abbreviations are
+> provided in the notes of Table
+> S1 . (Black dots indicate stations
+> where C. nasus was present,
+> white dots indicate stations where
+> C. nasus was absent, and the
+> potential probability of presence
+> increases gradually from blue to
+> red, with a range of [0,1])
+
+# 1 3 20  Page 10 of 17 Estuaries and Coasts (2027) 50:20 
+
+the best-performing individual models, with temperature 
+
+and chlorophyll-a consistently ranked among the most 
+
+important variables. 
+
+The response curves generated from the EM revealed 
+
+nonlinear relationships between environmental condi -
+
+tions and habitat suitability (Fig.  7). Habitat suitabil -
+
+ity was relatively high when water temperature ranged 
+
+from 8.088 to 17.386  °C, with the highest suitability 
+
+occurring at approximately 15  °C. Suitable conditions 
+
+were also associated with increasing chlorophyll-a 
+
+concentrations within the range of 0.947–3.752  μg/L and 
+
+chemical oxygen demand values of 2.908–8.080  mg/L. 
+
+In contrast, the relationship between salinity and habitat 
+
+suitability was relatively weak, although higher suit -
+
+ability occurred within two salinity ranges (0.368–9.794 
+
+and 20.200–29.994). These results indicate that thermal 
+
+conditions and indicators related to productivity and 
+
+water quality were important predictors associated with 
+
+the spatial distribution of suitable habitats for  C. nasus 
+
+in the YRE.    
+
+> Fig. 6 Radar charts of the importance of each environmental variable
+> predicted by the EM (ensemble model) and eight single models. The
+> definitions of model name abbreviations are provided in the notes of
+> Table S1 , and the definitions of environmental variable abbreviations
+> are provided in Table 1
+
+# 1 3 Page 11 of 17  20 Estuaries and Coasts (2027) 50:20 
+
+Fig. 7  Partial dependence plots of predicted habitat suitability for 
+
+Coilia nasus  derived from the ensemble model (EM) and two selected 
+
+single models (RF and GAM). The four rows represent water tempera -
+
+ture (Tem), chlorophyll a (Chl a), chemical oxygen demand (COD), 
+
+and salinity (Sal), respectively. Model abbreviations are defined in 
+
+Table  S1 1 3 20  Page 12 of 17 Estuaries and Coasts (2027) 50:20 
+
+Seasonal Shifts in Suitable Habitats of  Coilia nasus 
+
+and Gaps in Reserve Coverage 
+
+Based on the annual mean EM predictions from 2013 to 
+
+2021, habitat suitability of  C. nasus  in the YRE exhib -
+
+ited pronounced seasonal variations (Fig.  8). Overall, the 
+
+extent of suitable habitats showed a gradual expansion 
+
+from spring to winter. In spring, habitat suitability was 
+
+relatively low across most areas of the YRE, with highly 
+
+suitable habitats occurring only in limited regions. As 
+
+summer progressed, suitable habitats gradually expanded. 
+
+By autumn and winter, highly suitable habitats increased 
+
+substantially and were mainly distributed in the North 
+
+Branch, northern channel, and offshore waters adjacent 
+
+to the South Branch. 
+
+The assessment of the spatial coverage of suitable habi -
+
+tats by the existing reserve showed that the experimental 
+
+zone covered only 19.74% of highly suitable habitats in 
+
+autumn, indicating that a considerable proportion of poten -
+
+tially suitable habitats remained outside the current con -
+
+servation boundary. In contrast, the coverage increased to 
+
+53.32% in winter, suggesting that the expansion of highly 
+
+suitable habitats during winter resulted in greater spatial 
+
+overlap with the existing experimental zone and improved 
+
+its representation of suitable habitats for  C. nasus . However, 
+
+even in winter, some highly suitable habitats remained out -
+
+side the experimental zone, particularly in offshore waters 
+
+adjacent to the South Branch. 
+
+# Discussion 
+
+Performance and Limitations of Ensemble Habitat 
+
+Suitability Modeling 
+
+In dynamic estuarine ecosystems, predicting species-envi -
+
+ronment relationships is challenging because environmental 
+
+conditions exhibit substantial spatial and temporal variabil -
+
+ity. In this study, the eight individual models showed con -
+
+siderable differences in predictive performance and spatial 
+
+prediction patterns (Figs.  2 and  5). Among them, RF and 
+
+GBM achieved relatively high predictive accuracy, likely 
+
+because they can capture nonlinear relationships and com -
+
+plex interactions between species occurrence and envi -
+
+ronmental variables (Elith et al.,  2006 ). Other algorithms 
+
+represent species-environment relationships in different 
+
+ways. CTA generates interpretable classification rules but 
+
+may be sensitive to changes in training data, resulting in 
+
+unstable predictions (De’ath & Fabricius,  2000 ; Breiman, 
+
+1996 ). FDA allows nonlinear classification boundaries, 
+
+although its performance depends on model complexity and 
+
+the characteristics of the training data (Hastie et al.,  1994 ). 
+
+GLM provide a relatively simple and interpretable statistical 
+
+framework, but their flexibility is constrained by the speci -
+
+fied functional forms. GAM address some of these restric -
+
+tions through smooth functions, allowing more flexible 
+
+representations of nonlinear ecological responses, although 
+
+model complexity and the specification of interactions      
+
+> Fig. 8 Seasonal habitat suitability
+> of Coilia nasus in the Yangtze
+> River Estuary from 2013 to
+> 2021, predicted by the ensemble
+> model, and the proportion of
+> highly suitable habitat covered
+> by the experimental zone of the
+> existing reserve. (Panels (1)-(4)
+> show predicted habitat suitability
+> in spring, summer, autumn, and
+> winter, respectively. Panel (5)
+> shows the proportion of highly
+> suitable habitat within the study
+> area that overlaps with the
+> experimental zone in autumn and
+> winter. Solid and dotted boundar -
+> ies indicate the core zone and
+> experimental zone, respectively.
+> The core zone is a designated
+> area subject to strict protection
+> measures (Ministry of Agricul -
+> ture of China, 2016 )and is shown
+> only for spatial reference)
+
+# 1 3 Page 13 of 17  20 Estuaries and Coasts (2027) 50:20 
+
+remain important considerations (Guisan et al.,  2002 ). The 
+
+SRE model provides a straightforward representation of 
+
+environmental conditions associated with species occur -
+
+rence but has limited ability to capture complex response 
+
+surfaces and interactions among environmental variables 
+
+(Barry & Elith,  2006 ). These differences in model structure, 
+
+assumptions, and flexibility may help explain the varia -
+
+tion in predictive performance and spatial patterns among 
+
+algorithms. 
+
+Notably, RF is itself an ensemble-learning method that 
+
+combines multiple decision trees through a homogeneous 
+
+ensemble strategy, allowing flexible modeling of nonlin -
+
+ear relationships while reducing variability associated with 
+
+individual trees (Hao et al.,  2019 ). In contrast, the EM used 
+
+in this study integrates predictions from different algorithms 
+
+through a heterogeneous ensemble approach. The similar -
+
+ity between RF and EM in their spatial prediction patterns 
+
+and uncertainty (Figs.  4 and  5) suggests that RF may have 
+
+contributed substantially to the ensemble predictions, par -
+
+ticularly because models with higher AUC values received 
+
+greater weights. However, similarity in spatial predictions 
+
+alone cannot establish the magnitude of RF’s contribution. 
+
+By combining predictions from algorithms with different 
+
+assumptions and response functions, the heterogeneous EM 
+
+reduces reliance on a single modeling structure and may 
+
+moderate model-specific prediction errors (Araújo & New, 
+
+2007 ; Dormann et al.,  2018 ). Although the EM did not con -
+
+sistently outperform the best-performing individual models, 
+
+its main value lies in integrating predictions from different 
+
+algorithms to provide a more comprehensive representation 
+
+of habitat suitability in the YRE. 
+
+Beyond differences in model structure, field sampling 
+
+design and the representativeness of environmental data 
+
+may also affect model predictions. The 18 sampling stations 
+
+were part of a long-term monitoring program in the Yangtze 
+
+River Estuary, with their spatial arrangement informed by 
+
+estuarine hydrological conditions and previous monitoring 
+
+experience (Ma et al.,  2020 ). However, their uneven distri -
+
+bution may introduce uncertainty into the spatial interpo -
+
+lation of environmental variables and subsequent habitat 
+
+suitability predictions. In addition, repeated surveys con -
+
+ducted during generally consistent months from 2013 to 
+
+2021 provided a valuable basis for identifying overall sea -
+
+sonal distribution patterns of  C. nasus , although a single 
+
+survey per season may not fully capture short-term changes 
+
+within seasons. 
+
+In addition, bottom trawling primarily samples fish 
+
+occurring near the seabed, and  C. nasus  individuals occu -
+
+pying other water layers, particularly in deeper waters, 
+
+may not be detected, potentially resulting in false absence 
+
+records. Similarly, surface measurements of water tem -
+
+perature, salinity, and chlorophyll a may not fully represent 
+
+near-bottom environmental conditions in areas with vertical 
+
+stratification. Although these sampling limitations cannot 
+
+be eliminated by ensemble modeling alone, the available 
+
+data still provide valuable information on the overall spatial 
+
+patterns of seasonal habitat use by  C. nasus . Future studies 
+
+incorporating more frequent surveys, broader spatial cov -
+
+erage, and depth-resolved fish and environmental observa -
+
+tions would help improve habitat suitability predictions. 
+
+Environmental Factors Associated with Seasonal 
+
+Habitat Shifts 
+
+The seasonal dynamics of suitable habitats identified in this 
+
+study were closely associated with environmental variabil -
+
+ity in the YRE. Among the environmental variables consid -
+
+ered, water temperature showed the highest contribution 
+
+to the EM predictions, indicating that it was an important 
+
+predictor of the seasonal distribution of  C. nasus , although 
+
+this statistical association does not necessarily imply an 
+
+independent effect of temperature on habitat selection. 
+
+The response curves indicated that predicted habitat suit -
+
+ability was relatively high within a temperature range of 
+
+approximately 8–17  °C, with the highest suitability occur -
+
+ring around 15  °C (Fig.  7 (3). The expansion of suitable 
+
+habitats from spring to winter may be associated with both 
+
+seasonal temperature changes and the migratory behavior 
+
+of  C. nasus . As an anadromous migratory fish,  C. nasus 
+
+experiences seasonal changes in habitat use throughout its 
+
+life cycle, and temperature variation has been considered an 
+
+important factor associated with migration timing and habi -
+
+tat utilization in migratory fishes (Ma et al.,  2020 ; Wang et 
+
+al.,  2023 ). Because seasonal temperature changes may coin -
+
+cide with the migration patterns of  C. nasus , the importance 
+
+of temperature identified by the model may reflect both its 
+
+influence on habitat use and its association with migration 
+
+phenology. The available data cannot fully distinguish these 
+
+effects, and the temperature range associated with high pre -
+
+dicted habitat suitability should therefore not be interpreted 
+
+as the physiological thermal optimum of  C. nasus . Includ -
+
+ing an explicit temporal predictor in future models may help 
+
+account for seasonal variation in  C. nasus  occurrence. 
+
+In addition to temperature, Chl a and COD were also iden -
+
+tified as important environmental variables associated with 
+
+habitat suitability (Fig.  6). These variables may represent 
+
+environmental conditions related to ecosystem productivity 
+
+and organic matter availability in the estuary. Chlorophyll 
+
+a is widely used as an indicator of phytoplankton biomass 
+
+and primary productivity (Cloern & Jassby,  2010 ), whereas 
+
+COD reflects the level of organic matter enrichment and 
+
+related water quality conditions (Lv et al.,  2024 ). Estuarine 
+
+systems often provide important feeding habitats for migra -
+
+tory fishes because of their high productivity and abundant 1 3 20  Page 14 of 17 Estuaries and Coasts (2027) 50:20 
+
+prey resources (Able,  2005 ; Elliott & Hemingway,  2008 ). 
+
+Therefore, the higher suitability predicted under specific 
+
+ranges of Chl a and COD may indicate that productive estu -
+
+arine environments contribute to habitat use by  C. nasus ,
+
+particularly during periods when individuals utilize the 
+
+estuary for feeding and recovery. 
+
+Although salinity showed relatively lower importance 
+
+compared with temperature, Chl a, and COD, its response 
+
+pattern suggested that  C. nasus  can utilize habitats across a 
+
+relatively broad salinity gradient. This pattern is consistent 
+
+with the ecological characteristics of estuarine-dependent 
+
+fishes that require physiological adaptation to variable salin -
+
+ity conditions during movements between freshwater and 
+
+marine environments (Able,  2005 ). However, because salin -
+
+ity contributed less to the overall model predictions, further 
+
+studies incorporating individual physiological information 
+
+and movement data are needed to better understand the role 
+
+of salinity in regulating habitat selection of  C. nasus .
+
+Seasonal Habitat Shifts Reveal Gaps in Reserve 
+
+Coverage 
+
+The seasonal habitat predictions generated by the EM revealed 
+
+clear temporal changes in the spatial distribution of suitable 
+
+habitats for  C. nasus  in the YRE. Suitable habitats were rela -
+
+tively limited in spring and gradually expanded during sum -
+
+mer, with extensive highly suitable areas appearing in autumn 
+
+and winter. These highly suitable habitats were mainly dis -
+
+tributed in the North Branch, northern channel, and offshore 
+
+waters adjacent to the South Branch (Fig.  8). This seasonal 
+
+expansion pattern is consistent with the life-history charac -
+
+teristics of  C. nasus , which uses different habitats throughout 
+
+its migration cycle. During the spawning migration period, 
+
+adults move toward upstream freshwater habitats, whereas 
+
+estuarine and coastal waters become increasingly important 
+
+during feeding recovery and overwintering periods (Li et al., 
+
+2024 ). Therefore, the seasonal habitat shifts identified by the 
+
+EM likely reflect changes in habitat utilization during differ -
+
+ent stages of the annual life cycle. Importantly, low predicted 
+
+habitat suitability in a particular season does not necessarily 
+
+indicate that local environmental conditions are unsuitable for 
+
+C. nasus , as individuals may have migrated to other habitats 
+
+during that period. Thus, the predicted seasonal habitat suit -
+
+ability should be interpreted as potential patterns of habitat use 
+
+influenced by both environmental conditions and migratory 
+
+behavior, rather than an independent measure of environmen -
+
+tal suitability. 
+
+The comparison between predicted habitat suitability 
+
+and the existing reserve boundary further revealed sea -
+
+sonal differences in spatial coverage. During autumn, when 
+
+highly suitable habitats expanded across the YRE, the exist -
+
+ing experimental zone overlapped with only 19.74% of 
+
+highly suitable habitats. In contrast, the overlap increased 
+
+to 53.32% in winter, when highly suitable habitats showed 
+
+greater spatial overlap with the experimental zone (Fig.  8
+
+(5)). However, a substantial proportion of highly suitable 
+
+habitats remained outside the experimental zone even dur -
+
+ing winter. This spatial difference was particularly evident 
+
+in offshore waters adjacent to the South Branch, where 
+
+some predicted highly suitable habitats occurred outside the 
+
+existing experimental zone. Nevertheless, spatial overlap 
+
+alone should not be equated with the actual conservation 
+
+effectiveness of the reserve. 
+
+Implications for Reserve Assessment and Adaptive 
+
+Management 
+
+The seasonal variation in the overlap between predicted 
+
+suitable habitats and the experimental zone of the existing 
+
+reserve highlights the challenges of protecting migratory 
+
+fish with fixed spatial boundaries. For migratory species 
+
+such as  C. nasus , the spatial distribution of suitable habitats 
+
+changes across seasons, suggesting that reserve assessment 
+
+should consider not only the spatial extent of protected areas 
+
+but also their coverage of habitats used during different sea -
+
+sons (Conners et al.,  2022 ). 
+
+Studies of other marine and estuarine protected areas 
+
+have shown that conservation outcomes are influenced by 
+
+spatial configuration, habitat connectivity, and human activ -
+
+ities (Gilby et al.,  2017 ; Zhang et al.,  2024 ). These findings 
+
+suggest that the spatial overlap between suitable habitats and 
+
+protected areas should be considered alongside conserva -
+
+tion objectives, fishing pressure, and existing management 
+
+measures when evaluating reserve performance. In this con -
+
+text, although spatial overlap alone is insufficient to assess 
+
+conservation effectiveness or support decisions on reserve 
+
+expansion, the highly suitable habitats identified outside 
+
+the experimental zone, particularly in waters adjacent to the 
+
+South Branch, represent priority areas for further ecological 
+
+investigation and management assessment. 
+
+Building on these findings, future management assessments 
+
+could compare alternative conservation measures rather than 
+
+assuming that changes to reserve boundaries are necessarily 
+
+required. Management Strategy Evaluation (MSE) provides a 
+
+framework for comparing management options under ecologi -
+
+cal and management uncertainty (Punt et al.,  2016 ). Potential 
+
+options include maintaining existing measures, evaluating the 
+
+effectiveness of seasonal fishing restrictions, and considering 
+
+adjustments to spatial protection where supported by additional 
+
+ecological and management evidence. 
+
+Although this study focused on  C. nasus , its manage -
+
+ment implications may also apply to other migratory and 
+
+estuarine-dependent species in the YRE. Many species rely -
+
+ing on river-estuary-coastal connectivity may face similar 1 3 Page 15 of 17  20 Estuaries and Coasts (2027) 50:20 
+
+conservation challenges because their habitat requirements 
+
+vary across life stages and seasons (Able,  2005 ). Future 
+
+conservation planning in the YRE could therefore benefit 
+
+from a broader, multi-species perspective that considers 
+
+habitat requirements and ecological connectivity across 
+
+riverine, estuarine, and coastal environments (Olds et al., 
+
+2016 ). Such an approach may provide a broader ecologi -
+
+cal basis for improving conservation effectiveness in highly 
+
+dynamic estuarine ecosystems. 
+
+Supplementary Information  The online version contains supplementary 
+
+material available at  https://doi.org/10.1007/s12237-026-01845-9.
+
+Acknowledgements  We thank the support from the Capacity Building 
+
+Project for Local Universities, Science and Technology Commission 
+
+of Shanghai Municipality [grant number 18050502000]. 
+
+Author Contributions  Tingwen Guo: Conceptualization, Methodol -
+
+ogy, Software, Validation, Formal analysis, Data curation, Writing 
+
+- Original draft, Writing - Review & editing, Visualization. Hailang 
+
+Yang: Methodology, Software, Validation, Formal analysis, Data cura -
+
+tion, Writing - Original draft, Writing - Review & editing, Visualiza -
+
+tion. Ting Wang: Investigation, Project administration, Data curation, 
+
+Writing - Review & editing. Jianhui Wu, Haixia Wu & Xuefang Wang: 
+
+Conceptualization, Methodology, Validation, Data curation, Writing -
+
+Original draft, Writing - Review & editing, Supervision, Project ad -
+
+ministration, Funding acquisition. 
+
+Funding  This work was financially supported by the Capacity Build -
+
+ing Project for Local Universities, Science and Technology Commis -
+
+sion of Shanghai Municipality [grant number 18050502000]. 
+
+Data Availability  The aquatic wildlife resource and environmental 
+
+datasets from the Yangtze Estuary used in this study were provided 
+
+by the Shanghai Aquatic Wildlife Conservation and Research Center. 
+
+These datasets are managed by the institution and are available from 
+
+the corresponding author upon reasonable request and with permission 
+
+from the data provider. 
+
+Declarations 
+
+Ethics Approval and Consent to Participate  Not applicable. 
+
+Consent for Publication  Not applicable. 
+
+Competing interests  The authors declare that they have no competing 
+
+interests. 
+
+Open Access  This article is licensed under a Creative Commons 
+
+Attribution 4.0 International License, which permits use, sharing, 
+
+adaptation, distribution and reproduction in any medium or format, 
+
+as long as you give appropriate credit to the original author(s) and the 
+
+source, provide a link to the Creative Commons licence, and indicate 
+
+if changes were made. The images or other third party material in this 
+
+article are included in the article’s Creative Commons licence, unless 
+
+indicated otherwise in a credit line to the material. If material is not 
+
+included in the article’s Creative Commons licence and your intended 
+
+use is not permitted by statutory regulation or exceeds the permitted 
+
+use, you will need to obtain permission directly from the copyright 
+
+holder. To view a copy of this licence, visit  h t  t p :  /  / c r  e a t  i v e  c  o  m  m  o  n  s  .  o 
+
+rg /  l  i  c  e  n  s  e  s  /  b  y  /  4  .  0  / .
+
+# References 
+
+Able, K. W. (2005). A re-examination of fish estuarine dependence: 
+
+Evidence for connectivity between estuarine and ocean habitats. 
+
+Estuarine, Coastal and Shelf Science,  64 (1), 5–17.  h t  t p s  :  / / d  o i .  o rg
+
+/ 1  0  .  1  0  1  6  /  j  .  e  c  s  s  .  2  0  0  5  .  0  2  .  0  0  2 
+
+Araújo, M. B., & New, M. (2007). Ensemble forecasting of species 
+
+distributions.  Trends in Ecology & Evolution , 22 (1), 42–47. 
+
+https:/ /doi.or g/10.10  16/j.  tree.2006.09.010 
+
+Araújo, M. B., Whittaker, R. J., Ladle, R. J., & Erhard, M. (2005). 
+
+Reducing uncertainty in projections of extinction risk from cli -
+
+mate change.  Global Ecology and Biogeography , 14 (6), 529– 
+
+538.  https:/ /doi.or g/10.11 11/j. 1466-822X.2005.00182.x 
+
+Barry, S., & Elith, J. (2006). Error and uncertainty in habitat models. 
+
+Journal of Applied Ecology , 43 (3), 413–423.  h t  t p s  :  / / d  o i .  o rg /  1  0  .  1 
+
+111 /  j  .  1  3  6  5  - 2  6  6  4  .  2  0  0  6  .  0  1 1 3  6  .  x 
+
+Breiman, L. (1996). Bagging predictors.  Machine Learning , 24 (2), 
+
+123–140.  https:/ /doi.or g/10.10  07/BF 00058655 
+
+Cabral, H. N., Vasconcelos, R., Vinagre, C., França, S., Fonseca, V., 
+
+Maia, A., Reis-Santos, P., Lopes, M., Ruano, M., Campos, J., Fre -
+
+itas, V., Santos, P. T., & Costa, M. J. (2007). Relative importance 
+
+of estuarine flatfish nurseries along the Portuguese coast.  Journal 
+
+of Sea Research , 57 (2), 209–217.  h t  t p s  :  / / d  o i .  o rg /  1  0  .  1  0  1  6  /  j  .  s  e  a  r  e 
+
+s .  2  0  0  6  .  0  8  .  0  0  7 
+
+Cloern, J. E., & Jassby, A. D. (2010). Patterns and scales of phyto -
+
+plankton variability in estuarine-coastal ecosystems.  Estuaries and 
+
+coasts , 33 (2), 230–241.  https://doi.org/10.1007/s12237-009-9195-3
+
+Conners, M. G., Sisson, N. B., Agamboue, P. D., Atkinson, P. W., Bay -
+
+lis, A. M., Benson, S. R., Baylis, A. M. M., Block, B. A., Bograd, 
+
+S. J., Bordino, P., Bowen, W. D., Brickle, P., Bruno, I. M., 
+
+González Carman, V., Champagne, C. D., Crocker, D. E., Costa, 
+
+D. P., Dawson, T. M., Deguchi, T., … Maxwell, S. M. (2022). 
+
+Mismatches in scale between highly mobile marine megafauna 
+
+and marine protected areas.  Frontiers in Marine Science,  9, Arti -
+
+cle 897104.  https:/ /doi.or g/10.33  89/fm  ars.2022.897104 
+
+De’ath, G., & Fabricius, K. E. (2000). Classification and regression 
+
+trees: A powerful yet simple technique for ecological data analy -
+
+sis.  Ecology,  81 (11), 3178–3192.  h t  t p s  :  / / d  o i .  o rg /  1  0  .  1  8  9  0  /  0  0  1  2  - 9  6 
+
+5 8  (  2  0  0  0  )  0  8  1  [  3  1  7  8  :  C  A  R TA P  ]  2  .  0  .  C  O  ;  2 
+
+Dormann, C. F. (2020). Calibration of probability predictions from 
+
+machine-learning and statistical models.  Global Ecology and Bio -
+
+geography,  29 (4), 760–765.  https:/ /doi.or g/10.11 11/ge b.13070 
+
+Dormann, C., Elith, J., Bacher, S., Buchmann, C., Carl, G., Carré, G., 
+
+Diekötter, T., García Márquez, J., Gruber, B., Lafourcade, B., 
+
+Leitão, P., Münkemüller, T., McClean, C., Osborne, P., Reinek -
+
+ing, B., Schröder, B., Skidmore, A., Zurell, D., & Lautenbach, S. 
+
+(2013). Collinearity: A review of methods to deal with it and a 
+
+simulation study evaluating their performance.  Ecography , 36 (1), 
+
+27–46.  https:/ /doi.or g/10.11 11/j. 1600-0587.2012.07348.x 
+
+Dormann, C. F., Calabrese, J. M., Guillera-Arroita, G., Matechou, 
+
+E., Bahn, V., Bartoń, K., Beale, C. M., Ciuti, S., Elith, J., Ger -
+
+stner, K., Guelat, J., Keil, P., Lahoz-Monfort, J. J., Pollock, L. 
+
+J., Reineking, B., Roberts, D. R., Schröder, B., Thuiller, W., 
+
+Warton, D. I., Wintle, B. A., Wood, S. N., Wüest, R. O., & Har -
+
+tig, F. (2018). Model averaging in ecology: A review of Bayes -
+
+ian, information-theoretic, and tactical approaches for predictive 
+
+inference.  Ecological Monographs , 88 (4), 485–504.  h t  t p s  :  / / d  o i .  o 
+
+rg /  1  0  .  1  0  0  2  /  e  c  m  .  1  3  0  9 
+
+Elith, J., Graham, C., Anderson, R., Dudík, M., Ferrier, S., Guisan, A., 
+
+Hijmans, R., Huettmann, F., Leathwick, J., Lehmann, A., Li, J., 
+
+Lohmann, L., Loiselle, B., Manion, G., Moritz, C., Nakamura, 
+
+M., Nakazawa, Y., Overton, J., Peterson, A., & Zimmermann, N. 
+
+(2006). Novel methods improve prediction of species’ distribu -
+
+tions from occurrence data.  Ecography , 29 (2), 129–151.  h t  t p s  :  / / d 
+
+oi .  o rg /  1  0  .  1 111 /  j  .  2  0  0  6  .  0  9  0  6  - 7  5  9  0  .  0  4  5  9  6  .  x 1 3 20  Page 16 of 17 Estuaries and Coasts (2027) 50:20 
+
+Elliott, M., & Hemingway, K. L. (2002).  Fishes in estuaries . Black -
+
+well Science.  https:/ /doi.or g/10.10  02/97  80470995228 
+
+Fielding, A. H., & Bell, J. F. (1997). A review of methods for the 
+
+assessment of prediction errors in conservation presence/absence 
+
+models.  Environmental Conservation,  24 (1), 38–49.  h t  t p s  :  / / d  o i .  o 
+
+rg /  1  0  .  1  0  1  7  /  S  0  3  7  6  8  9  2  9  9  7  0  0  0  0  8  8 
+
+França, S., Costa, M. J., & Cabral, H. N. (2011). Inter- and intra-estu -
+
+arine fish assemblage variability patterns along the Portuguese 
+
+coast.  Estuarine Coastal and Shelf Science , 91 (2), 262–271. 
+
+https:/ /doi.or g/10.10  16/j.  ecss.2010.10.035 
+
+Francis, M. P., Morrison, M. A., Leathwick, J., Walsh, C., & Middleton, 
+
+C. (2005). Predictive models of small fish presence and abundance 
+
+in northern New Zealand harbours.  Estuarine, Coastal and Shelf 
+
+Science,  64 (2), 419–435.  https://doi.org/10.1016/j.ecss.2005.03.007
+
+Gilby, B. L., Olds, A. D., Yabsley, N. A., Connolly, R. M., Maxwell, 
+
+P. S., & Schlacher, T. A. (2017). Enhancing the performance of 
+
+marine reserves in estuaries: Just add water.  Biological Conserva -
+
+tion,  210 , 1–7.  https:/ /doi.or g/10.10  16/j.  biocon.2017.03.027 
+
+Guisan, A., & Zimmermann, N. E. (2000). Predictive habitat distribu -
+
+tion models in ecology.  Ecological Modelling , 135 (2), 147–186. 
+
+https:/ /doi.or g/10.10  16/S0  304-3800(00)00354-9 
+
+Guisan, A., Edwards, T. C., Jr., & Hastie, T. (2002). Generalized linear 
+
+and generalized additive models in studies of species distribu -
+
+tions: Setting the scene.  Ecological Modelling,  157 (2–3), 89–100. 
+
+https:/ /doi.or g/10.10  16/S0  304-3800(02)00204-1 
+
+Hao, T., Elith, J., Guillera-Arroita, G., & Lahoz-Monfort, J. J. (2019). 
+
+A review of evidence about use and performance of species distri -
+
+bution modelling ensembles like BIOMOD.  Diversity and Distri -
+
+butions , 25 (5), 839–852.  https:/ /doi.or g/10.11 11/dd i.12892 
+
+Hastie, T., Tibshirani, R., & Buja, A. (1994). Flexible discriminant 
+
+analysis by optimal scoring.  Journal of the American Statistical 
+
+Association , 89 (428), 1255–1270.  h t  t p s  :  / / d  o i .  o rg /  1  0  .  1  0  8  0  /  0  1  6  2  1 
+
+4 5  9  .  1  9  9  4  .  1  0  4  7  6  8  6  6 
+
+Hyndman, R. J., & Athanasopoulos, G. (2018).  Forecasting: Princi -
+
+ples and practice . OTexts. 
+
+Jiang, X., Zhang, Y., & Zhong, J. (2015). Study on relationship between 
+
+distribution of zooplankton and  Coilia nasus  larvae feeding fea -
+
+tures in the surf zone of Yangtze River Estuary. Resources and 
+
+Environment in the Yangtze Basin.  (in Chinese) , 24 (9), 1507– 
+
+1513.  https:/ /doi.or g/10.11 870/c jlyyhj201509010 
+
+Jiang, T., Liu, H., Lu, M., Chen, T., & Yang, J. (2016). A possible 
+
+connectivity among estuarine tapertail anchovy ( Coilia nasus )
+
+populations in the Yangtze River, Yellow Sea, and Poyang Lake. 
+
+Estuaries and Coasts , 39 (6), 1762–1768.  h t  t p s  :  / / d  o i .  o rg /  1  0  .  1  0  0  7 
+
+/ s  1  2  2  3  7  - 0  1  6  - 0  1  0  7  - z 
+
+Kaky, E., Nolan, V., Alatawi, A., & Gilbert, F. (2020). A comparison 
+
+between ensemble and MaxEnt species distribution modelling 
+
+approaches for conservation: A case study with Egyptian medici -
+
+nal plants.  Ecological Informatics,  60 , 1–12.  h t  t p s  :  / / d  o i .  o rg /  1  0  .  1  0 
+
+1 6  /  j  .  e  c  o  i  n  f  .  2  0  2  0  .  1  0  1 1 5  0 
+
+Kindlmann, P., & Burel, F. (2008). Connectivity measures: A review. 
+
+Landscape Ecology , 23 (8), 879–890.  h t  t p s  :  / / d  o i .  o rg /  1  0  .  1  0  0  7  /  s  1  0 
+
+9 8  0  - 0  0  8  - 9  2  4  5  - 4 
+
+Le Pape, O., Baulier, L., Cloarec, A., Martin, J., Le Loc’h, F., & Dés -
+
+aunay, Y. (2007). Habitat suitability for juvenile common sole 
+
+(Solea solea , L.) in the Bay of Biscay (France): A quantitative 
+
+description using indicators based on epibenthic fauna.  Journal 
+
+of Sea Research,  57 (2), 126–136.  h t  t p s  :  / / d  o i .  o rg /  1  0  .  1  0  1  6  /  j  .  s  e  a  r  e 
+
+s .  2  0  0  6  .  0  8  .  0  1 1
+
+Li, Z. D., Tang, J. H., Wu, L., Yan, X., Ge, H., Shi, J. J., Wang, Y. P., 
+
+Zhu, H. C., & Wang, C. Q. (2024). Spatio-temporal distribution 
+
+and influencing factors of  Coilia nasus  in sea areas off Jiangsu 
+
+before fishing ban in Changjiang River.  Oceanologia et Limno -
+
+logia Sinica , 55 (2), 441–450.  h t  t p s  :  / / d  o i .  o rg /  1  0  .  1 1 6  9  3  /  h  y  h  z  2  0  2  3 
+
+11 0  0  2  3  9 
+
+Liu, K., Duan, J. R., Xu, D. P., Zhang, M. Y., Fang, D. A., & Shi, W. G. 
+
+(2012). Present situation of  Coilia nasus  population features and 
+
+yield in Yangtze River estuary waters in fishing season.  Chinese 
+
+Journal of Ecology , 31 (12), 3138.  h t  t p s  :  / / d  o i .  o rg /  1  0  .  1  3  2  9  2  /  j  .  1  0  0 
+
+0 - 4  8  9  0  .  2  0  1  2  .  0  4  0  7 
+
+Liu, S., Tian, Y., Liu, Y., Alabia, I. D., Cheng, J., & Ito, S. I. (2023). 
+
+Development of a prey-predator species distribution model for a 
+
+large piscivorous fish: A case study for Japanese Spanish mackerel 
+
+Scomberomorus niphonius  and Japanese anchovy  Engraulis japoni -
+
+cus . Deep Sea Research Part II: Topical Studies in Oceanography, 
+
+207 , Article 105227.  https://doi.org/10.1016/j.dsr2.2022.105227
+
+Liu, Z., Jin, Y., Yang, L., Yuan, X., Yan, L., Zhang, Y., Zhang, H., 
+
+Xu, M., Song, X., Tang, J., Zhou, Y., Hu, F., & Cheng, J. (2024). 
+
+Improving prediction for potential spawning areas from a two-
+
+step perspective: A comparison of multi-model approaches for 
+
+sparse egg distribution.  Journal of Sea Research,  197 (2), Article 
+
+102460.  https:/ /doi.or g/10.10  16/j.  seares.2023.102460 
+
+Lv, Z., Ran, X., Liu, J., Feng, Y., Zhong, X., & Jiao, N. (2024). Effec -
+
+tiveness of chemical oxygen demand as an indicator of organic 
+
+pollution in aquatic environments.  Ocean-Land-Atmosphere 
+
+Research,  3, Article 0050.  https:/ /doi.or g/10.34  133/o  lar.0050 
+
+Ma, J., Li, B., Zhao, J., Wang, X., Hodgdon, C. T., & Tian, S. (2020). 
+
+Environmental influences on the spatio-temporal distribution of 
+
+Coilia nasus  in the Yangtze River estuary.  Journal of Applied Ich -
+
+thyology,  36 (3), 315–325.  https:/ /doi.or g/10.11 11/ja i.14028 
+
+Ma, F. J., Yang, Y. P., Fang, D. A., Ying, C. P., Xu, P., Liu, K., & Yin, 
+
+G. J. (2022). Characteristics of  Coilia nasus r esources after fish -
+
+ing ban in the Yangtze River.  Acta Hydrobiologica Sinica , 46 (10), 
+
+1580–1590.  https:/ /doi.or g/10.75  41/20  23.2022.0070 (in Chinese). 
+
+Marmion, M., Saarimaa, M., Luoto, M., Heikkinen, R., & Thuiller, 
+
+W. (2009). Evaluation of consensus methods in predictive species 
+
+distribution modeling.  Diversity and Distributions , 15 (1), 59–69. 
+
+https:/ /doi.or g/10.11 11/j. 1472-4642.2008.00491.x 
+
+Ministry of Agriculture of China. (2011).  Interim Measures for the 
+
+Administration of Aquatic Germplasm Resources Conservation 
+
+Zones (Order No. 1 of 2011) . Ministry of Agriculture of China.  ht
+
+tps://english.moa.gov.cn/policies/201910/t20191009_298007.html
+
+Ministry of Agriculture of China. (2012).  Announcement No. 1873 of 
+
+the Ministry of Agriculture of the People’s Republic of China: List 
+
+of National Aquatic Germplasm Resources Conservation Zones 
+
+(Sixth Batch) . Ministry of Agriculture of China.  h t  t p s  :  / / y  y j .  m o a  .  g 
+
+o v . c  n  /  b  j  w  j  /  2  0  1  9  0  4  /  t  2  0  1  9  0  4  1  9  _  6  1  9  7  3  7  6  .  h  t  m  (In Chinese). 
+
+Ministry of Agriculture of China. (2016).  Interim Measures for the 
+
+Administration of Aquatic Germplasm Resources Conservation 
+
+Zones (amended by Order No. 3 of 2016) . Ministry of Agriculture 
+
+of China.  h t  t p s  :  / / w  w w. h e n  g q i  n . g  o  v . c n /  l  a  b  /  fl fg /  b  m  g  z  /  c  o  n  t  e  n  t  /  p  o  s  t 
+
+_ 3  6  6  2  6  4  1  .  h  t  m  l  (In Chinese). 
+
+Mohammed, A., & Kora, R. (2023). A comprehensive review on 
+
+ensemble deep learning: Opportunities and challenges.  Journal 
+
+of King Saud University-Computer and Information Sciences ,
+
+35 (2), 757–774.  https:/ /doi.or g/10.10  16/j.  jksuci.2023.01.014 
+
+Montagna, P. A., Hu, X., Palmer, T. A., & Wetz, M. (2018). Effect 
+
+of hydrological variability on the biogeochemistry of estuaries 
+
+across a regional climatic gradient.  Limnology and Oceanogra -
+
+phy , 63 (6), 2465–2478.  https:/ /doi.or g/10.10  02/ln  o.10953 
+
+Olds, A. D., Connolly, R. M., Pitt, K. A., Pittman, S. J., Maxwell, P. S., 
+
+Huijbers, C. M., Moore, B. R., Albert, S., Rissik, D., Babcock, R. 
+
+C., & Schlacher, T. A. (2016). Quantifying the conservation value 
+
+of seascape connectivity: A global synthesis.  Global Ecology and 
+
+Biogeography , 25 (1), 3–15.  https:/ /doi.or g/10.11 11/ge b.12388 
+
+Pan, S. Y., Tian, S. Q., Wang, X. F., Dai, L. B., Gao, C. X., & Tong, J. 
+
+F. (2021). Comparing different spatial interpolation methods to 
+
+predict the distribution of fishes: A case study of  Coilia nasus  in 
+
+the Changjiang River Estuary.  Acta Oceanologica Sinica,  40 (8), 
+
+119–132.  https:/ /doi.or g/10.10  07/s1  3131-021-1789-z 1 3 Page 17 of 17  20 Estuaries and Coasts (2027) 50:20 
+
+Poulos, H., Chernoff, B., Fuller, P., & Butman, D. (2012). Ensemble 
+
+forecasting of potential habitat for three invasive fishes.  Aquatic 
+
+Invasions , 7(1), 59–72.  https:/ /doi.or g/10.33  91/ai  .2012.7.1.007 
+
+Punt, A. E., Butterworth, D. S., de Moor, C. L., De Oliveira, J. A. A., & 
+
+Haddon, M. (2016). Management strategy evaluation: Best prac -
+
+tices.  Fish and Fisheries,  17 (2), 303–334.  h t  t p s  :  / / d  o i .  o rg /  1  0  .  1 11
+
+1 /  f  a  f  .  1  2  1  0  4 
+
+Rochette, S., Rivot, E., Morin, J., Mackinson, S., Riou, P., & Le Pape, 
+
+O. (2010). Effect of nursery habitat degradation on flatfish popu -
+
+lation: Application to  Solea solea  in the Eastern Channel (West -
+
+ern Europe).  Journal of Sea Research,  64 (1), 34–44.  h t  t p s  :  / / d  o i .  o 
+
+rg /  1  0  .  1  0  1  6  /  j  .  s  e  a  r  e  s  .  2  0  0  9  .  0  8  .  0  0  3 
+
+Schultz, E., & Ludwig, M. (2005). The essentials on estuarine fish hab -
+
+itat, its evaluation and protection by federal fisheries law. Ameri -
+
+ca’s Changing Coasts: Private Rights and Public Trust, 148–167. 
+
+https:/ /doi.or g/10.43  37/97  81781958544.00019 
+
+Shrestha, U. B., Sharma, K. P., Devkota, A., Siwakoti, M., & Shrestha, 
+
+B. B. (2018). Potential impact of climate change on the distribu -
+
+tion of six invasive alien plants in Nepal.  Ecological Indicators ,
+
+95 , 99–107.  https:/ /doi.or g/10.10  16/j.  ecolind.2018.07.009 
+
+Smith, W., & Wessel, P. (1990). Gridding with continuous curvature 
+
+splines in tension.  Geophysics , 55 (3), 293–305.  h t  t p s  :  / / d  o i .  o rg /  1 
+
+0 .  1 1 9  0  /  1  .  1  4  4  2  8  3  7 
+
+Song, Z., Shi, W., Zhang, J., Yuan, D., Wu, Q., & Wang, R. (2020). 
+
+Impact of sea level rise on estuarine salt water intrusion-A 
+
+numerical model study for Changjiang Estuarine. In IOP Con -
+
+ference Series: Earth and Environmental Science (Vol. 525, 
+
+No. 1, p. 012130). IOP Publishing.  https:/ /doi.or g/10.10  88/17 
+
+55-1315/525/1/012130 
+
+Swets, J. A. (1988). Measuring the accuracy of diagnostic systems. 
+
+Science , 240 (4857), 1285–1293.  h t  t p s  :  / / d  o i .  o rg /  1  0  .  1 1 2  6  /  s  c  i  e  n  c  e  . 
+
+3 2  8  7  6  1  5 
+
+Telesh, I. V., & Khlebovich, V. V. (2010). Principal processes within the 
+
+estuarine salinity gradient: A review.  Marine Pollution Bulletin ,
+
+61 (4), 149–155.  https:/ /doi.or g/10.10  16/j.  marpolbul.2010.02.008 
+
+Thuiller, W., Georges, D., Engler, R., & Breiner, F. (2016). biomod2: 
+
+Ensemble platform for species distribution modeling.  h t  t p s  :  / / c  r a n 
+
+.r- p  r  o  j  e  c  t  .  o  r g /  p  a  c  k  a  g  e  =  b  i  o  m  o  d  2 
+
+Wang, Y., Wu, X., Zheng, L., Wu, J., Zhang, S., & Wang, X. (2023). 
+
+Modeling seasonal changes in the habitat suitability of  Coilia 
+
+nasus  in the Yangtze River Estuary using tree-based methods. 
+
+Regional Studies in Marine Science,  67 , Article 103212.  h t  t p s  :  / / d 
+
+oi .  o rg /  1  0  .  1  0  1  6  /  j  .  r  s  m  a  .  2  0  2  3  .  1  0  3  2  1  2 
+
+Xu, G., Bian, C., Nie, Z., Li, J., Wang, Y., Xu, D., You, X., Liu, H., 
+
+Gao, J., Li, H., Liu, K., Yang, J., Li, Q., Shao, N., Zhuang, Y., 
+
+Fang, D., Jiang, T., Lv, Y., Huang, Y., Gu, R., Xu, J., Ge, W., 
+
+Shi, Q., & Xu, P. (2020). Genome and population sequencing of 
+
+a chromosome-level genome assembly of the Chinese tapertail 
+
+anchovy ( Coilia nasus ) provides novel insights into migratory 
+
+adaptation.  GigaScience , 9(1), 157.  h t  t p s  :  / / d  o i .  o rg /  1  0  .  1  0  9  3  /  g  i  g  a 
+
+s c  i  e  n  c  e  /  g  i  z  1  5  7 
+
+Yang, J., Arai, T., Liu, H., Miyazaki, N., & Tsukamoto, K. (2006). 
+
+Reconstructing habitat use of  Coilia mystus  and  Coilia ectenes 
+
+of the Yangtze River estuary, and of  Coilia ectenes  of Taihu 
+
+Lake, based on otolith strontium and calcium.  Journal of 
+
+Fish Biology , 69 (4), 1120–1135.  https:/ /doi.or g/10.11 11/j. 
+
+1095-8649.2006.01186.x 
+
+Yang, X., Zhang, X., Zhang, P., Bidegain, G., Dong, J., Hu, C., Li, M., 
+
+Zhang, Z., & Guo, H. (2023). Ensemble habitat suitability model -
+
+ing for predicting optimal sites for eelgrass ( Zostera marina ) in 
+
+the tidal lagoon ecosystem: Implications for restoration and con -
+
+servation.  Journal of Environmental Management,  330 , Article 
+
+117108.  https:/ /doi.or g/10.10  16/j.  jenvman.2022.117108 
+
+Zhai, L., Li, Z., Hu, Y., Huang, C., Tian, S., Wan, R., & Pauly, D. 
+
+(2022). Assessment of  Coilia mystus  and  C. nasus  in the Yang -
+
+tze River Estuary, China, using a length-based approach.  Fishes ,
+
+7(3), 95.  https:/ /doi.or g/10.33  90/fi  shes7030095 
+
+Zhang, X., Carroll, E. L., Constantine, R., et al. (2024). Effectiveness 
+
+of marine protected areas in safeguarding important migratory 
+
+megafauna habitat.  Journal of Environmental Management,  368 ,
+
+Article 122116.  https: //d  oi.  or g/10  .  10  16/j.  jenv  man.2024.122116 
+
+Publisher’s Note  Springer Nature remains neutral with regard to juris -
+
+dictional claims in published maps and institutional affiliations.

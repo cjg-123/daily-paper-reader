@@ -1,0 +1,185 @@
+{
+  "date": "20261110-20261209",
+  "date_label": "2026-11-10 ~ 2026-12-09",
+  "generated_at": "2026-12-09 02:54:42 UTC",
+  "recommend_exists": true,
+  "run_count": 1,
+  "papers": [
+    {
+      "paper_id": "openalex-W7229409480",
+      "route": "20261110-20261209/openalex-W7229409480-water-level-of-east-dongting-lake-affects-the-spawning-habitat-suitability-of-lacustrine-fish",
+      "title": "Water level of East Dongting Lake affects the spawning habitat suitability of lacustrine fish",
+      "section": "quick",
+      "tags": [
+        {
+          "kind": "query",
+          "label": "fish-habitat"
+        }
+      ],
+      "score": 9.0,
+      "evidence": "基于水深流速适宜度曲线与加权可利用面积响应水位波动的产卵栖息地评价",
+      "first_seen_at": "2026-12-09 02:54:42 UTC",
+      "updated_at": "2026-12-09 02:54:42 UTC"
+    },
+    {
+      "paper_id": "openalex-W7240244153",
+      "route": "20261110-20261209/openalex-W7240244153-research-advances-in-effects-of-river-connectivity-variations-on-fish-habitat-suitability",
+      "title": "Research Advances in Effects of River Connectivity Variations on Fish Habitat Suitability",
+      "section": "quick",
+      "tags": [
+        {
+          "kind": "query",
+          "label": "fish-habitat"
+        }
+      ],
+      "score": 9.0,
+      "evidence": "综述河流连通性变化经流量流速水温水位底质影响鱼类栖息地适宜性",
+      "first_seen_at": "2026-12-09 02:54:42 UTC",
+      "updated_at": "2026-12-09 02:54:42 UTC"
+    },
+    {
+      "paper_id": "openalex-W7161301224",
+      "route": "20261110-20261209/openalex-W7161301224-why-does-water-quality-improvement-fail-to-persist-after-external-nutrient-loading-reduction-evidence-of-internal-loading-dominance-from-yilong-lake",
+      "title": "Why does water quality improvement fail to persist after external nutrient loading reduction? Evidence of internal loading dominance from Yilong Lake",
+      "section": "quick",
+      "tags": [
+        {
+          "kind": "query",
+          "label": "reservoir-wq"
+        }
+      ],
+      "score": 8.0,
+      "evidence": "湖泊内源氮磷负荷主导，采用贝叶斯层次过程模型识别",
+      "first_seen_at": "2026-12-09 02:54:42 UTC",
+      "updated_at": "2026-12-09 02:54:42 UTC"
+    },
+    {
+      "paper_id": "openalex-W7225752513",
+      "route": "20261110-20261209/openalex-W7225752513-the-combined-effects-of-river-flow-and-water-quality-on-freshwater-fish-population-dynamics",
+      "title": "The Combined Effects of River Flow and Water Quality on Freshwater Fish Population Dynamics",
+      "section": "quick",
+      "tags": [
+        {
+          "kind": "query",
+          "label": "hydropeaking"
+        }
+      ],
+      "score": 8.0,
+      "evidence": "大坝调度下河流流量与水质共同驱动淡水鱼类种群动态",
+      "first_seen_at": "2026-12-09 02:54:42 UTC",
+      "updated_at": "2026-12-09 02:54:42 UTC"
+    },
+    {
+      "paper_id": "openalex-W7226009529",
+      "route": "20261110-20261209/openalex-W7226009529-migration-mediated-accessibility-determines-tributary-compensation-in-dammed-river-networks",
+      "title": "Migration-mediated accessibility determines tributary compensation in dammed river networks",
+      "section": "quick",
+      "tags": [
+        {
+          "kind": "query",
+          "label": "fish-habitat"
+        }
+      ],
+      "score": 8.0,
+      "evidence": "将河段尺度鱼类栖息地适宜性与汇流尺度迁移预测耦合，评估筑坝运行下栖息地连通性与支流补偿",
+      "first_seen_at": "2026-12-09 02:54:42 UTC",
+      "updated_at": "2026-12-09 02:54:42 UTC"
+    },
+    {
+      "paper_id": "openalex-W7230332126",
+      "route": "20261110-20261209/openalex-W7230332126-water-level-of-east-dongting-lake-affects-the-spawning-habitat-suitability-of-lacustrine-fish",
+      "title": "Water level of East Dongting Lake affects the spawning habitat suitability of lacustrine fish",
+      "section": "quick",
+      "tags": [
+        {
+          "kind": "query",
+          "label": "fish-habitat"
+        }
+      ],
+      "score": 8.0,
+      "evidence": "水位波动驱动鱼类产卵栖息地有效栖息地面积变化",
+      "first_seen_at": "2026-12-09 02:54:42 UTC",
+      "updated_at": "2026-12-09 02:54:42 UTC"
+    },
+    {
+      "paper_id": "openalex-W7236727843",
+      "route": "20261110-20261209/openalex-W7236727843-seasonal-shifts-in-suitable-habitats-of-coilia-nasus-reveal-gaps-in-reserve-coverage-in-the-yangtze-river-estuary",
+      "title": "Seasonal Shifts in Suitable Habitats of Coilia nasus Reveal Gaps in Reserve Coverage in the Yangtze River Estuary",
+      "section": "quick",
+      "tags": [
+        {
+          "kind": "query",
+          "label": "fish-habitat"
+        }
+      ],
+      "score": 8.0,
+      "evidence": "集成物种分布模型评估鱼类季节性栖息地适宜性",
+      "first_seen_at": "2026-12-09 02:54:42 UTC",
+      "updated_at": "2026-12-09 02:54:42 UTC"
+    },
+    {
+      "paper_id": "openalex-W7237037831",
+      "route": "20261110-20261209/openalex-W7237037831-mitigating-downstream-thermal-stress-and-hydropeaking-through-reservoir-operation-in-alpine-systems",
+      "title": "Mitigating downstream thermal stress and hydropeaking through reservoir operation in Alpine systems",
+      "section": "quick",
+      "tags": [
+        {
+          "kind": "query",
+          "label": "hydropeaking"
+        }
+      ],
+      "score": 8.0,
+      "evidence": "将水力调峰与下游水温显式纳入水库调度目标以实施减缓",
+      "first_seen_at": "2026-12-09 02:54:42 UTC",
+      "updated_at": "2026-12-09 02:54:42 UTC"
+    },
+    {
+      "paper_id": "openalex-W7239891524",
+      "route": "20261110-20261209/openalex-W7239891524-mechanisms-and-prediction-of-microcystis-removal-by-sediment-resuspension-in-drinking-water-reservoirs",
+      "title": "Mechanisms and Prediction of Microcystis Removal by Sediment Resuspension in Drinking-Water Reservoirs",
+      "section": "quick",
+      "tags": [
+        {
+          "kind": "query",
+          "label": "reservoir-wq"
+        }
+      ],
+      "score": 8.0,
+      "evidence": "沉积物再悬浮去除饮用水水库微囊藻",
+      "first_seen_at": "2026-12-09 02:54:42 UTC",
+      "updated_at": "2026-12-09 02:54:42 UTC"
+    },
+    {
+      "paper_id": "openalex-W7241973147",
+      "route": "20261110-20261209/openalex-W7241973147-seasonal-eutrophication-dynamics-in-the-ghrib-reservoir-northern-algeria-an-integrated-study-based-on-physicochemical-characteristics-phytoplankton-community-structure-and-carlsons-trophic-state-index",
+      "title": "SEASONAL EUTROPHICATION DYNAMICS IN THE GHRIB RESERVOIR (NORTHERN ALGERIA): AN INTEGRATED STUDY BASED ON PHYSICOCHEMICAL CHARACTERISTICS, PHYTOPLANKTON COMMUNITY STRUCTURE AND CARLSON’S TROPHIC STATE INDEX",
+      "section": "quick",
+      "tags": [
+        {
+          "kind": "query",
+          "label": "reservoir-wq"
+        }
+      ],
+      "score": 8.0,
+      "evidence": "基于营养盐与叶绿素a的水库季节性富营养化动态与营养状态评价",
+      "first_seen_at": "2026-12-09 02:54:42 UTC",
+      "updated_at": "2026-12-09 02:54:42 UTC"
+    },
+    {
+      "paper_id": "openalex-W7242575393",
+      "route": "20261110-20261209/openalex-W7242575393-spawning-responses-of-drifting-egg-fish-to-core-physical-habitat-factors-in-the-lower-jinsha-river-china-implications-for-sustainable-river-basin-management",
+      "title": "Spawning Responses of Drifting-Egg Fish to Core Physical Habitat Factors in the Lower Jinsha River, China: Implications for Sustainable River Basin Management",
+      "section": "quick",
+      "tags": [
+        {
+          "kind": "query",
+          "label": "hydropeaking"
+        }
+      ],
+      "score": 8.0,
+      "evidence": "漂卵鱼类产卵对水温与流量因子的非线性响应及阈值",
+      "first_seen_at": "2026-12-09 02:54:42 UTC",
+      "updated_at": "2026-12-09 02:54:42 UTC"
+    }
+  ]
+}

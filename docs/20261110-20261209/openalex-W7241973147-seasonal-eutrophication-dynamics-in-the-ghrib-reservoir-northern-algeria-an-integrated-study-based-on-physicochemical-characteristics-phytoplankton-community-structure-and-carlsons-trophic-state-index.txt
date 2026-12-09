@@ -1,0 +1,427 @@
+Title: SihemKhettar12HabibaElHaouati3RachidBoukedjouta3NawelHaouchine1MerzouqGuechaoui3SEASONALEUTROPHICATIONDYNAMICSINTHEGHRIBRESERVOIRNORTHALGERIA:PHYTOPLANKTONCOMMUNITYSTRUCTUREANDCARLSONSTROPHICSTATEINDEXpage173-182;-bcc97137fe.pdf
+
+URL Source: https://doi.org/10.31407/ijees16.418
+
+Final URL: https://ijees.net/images/pdf/SihemKhettar12HabibaElHaouati3RachidBoukedjouta3NawelHaouchine1MerzouqGuechaoui3SEASONALEUTROPHICATIONDYNAMICSINTHEGHRIBRESERVOIRNORTHALGERIA:PHYTOPLANKTONCOMMUNITYSTRUCTUREANDCARLSONSTROPHICSTATEINDEXpage173-182;-bcc97137fe.pdf
+
+Published Time: Wed, 18 Nov 2026 20:36:23 GMT
+
+Number of Pages: 10
+
+Markdown Content:
+International Journal of Ecosystems and Ecology Science (IJEES) Vol. 16 (4): 173-182 (2026) https://doi.org/10.31407/ijees https://doi.org/10.31407/ijees16.4 
+
+_____________________________________________________________________________________ 
+
+173 
+
+# SEASONAL EUTROPHICATION DYNAMICS IN THE GHRIB RESERVOIR (NORTHERN ALGERIA): AN INTEGRATED 
+
+# STUDY BASED ON PHYSICOCHEMICAL CHARACTERISTICS, PHYTOPLANKTON COMMUNITY STRUCTURE 
+
+# AND CARLSON’S TROPHIC STATE INDEX 
+
+Sihem Khettar 1,2,* , Habiba El Haouati 3, Rachid Boukedjouta 3,
+
+Nawel Haouchine 1, Merzouq Guechaoui 3
+
+> 1*
+
+Dynamic and Biodiversity Laboratory, Faculty of Biological Sciences, University of Sciences 
+
+and Technology Houari Boumediene, BP 32 El Alia, Bab Ezzouar, 16024 Algiers, Algeria; 
+
+> 2*
+
+Biotechnologies Environment and Health Laboratory, Faculty of Natural and Life Sciences, 
+
+University of Blida 1 Soumaa Road, BP 270, Blida 09000, Algeria; 
+
+> 3
+
+National Center for Research and Development of Fisheries and Aquaculture (CNRDPA), 
+
+Boulevard Colonel Amirouche, Bou Ismail, Tipaza, Algeria; 
+
+> *
+
+Corresponding Author Sihem KHETTAR, e-mail:  sihemkhettar@gmail.com ;
+
+Received June 2026; Accepted September 2026; Published October 2026; 
+
+DOI:  https://doi.org/10.31407/ijees16.418 
+
+ABSTRACT 
+
+Eutrophication is one of the major threats affecting continental aquatic ecosystems, particularly in reservoirs subjected to increasing anthropogenic pressures. Several studies have been conducted on the ecological functioning of Ghrib Reservoir (Northern Algeria), but few have simultaneously analyzed physicochemical characteristics, nutrients concentrations, chlorophyll-a, phytoplankton community structure, ecological diversity indices and Carlson’s Trophic State Index (TSI) to assess seasonal trophic dynamics. This study aimed to assess the seasonal variations in water quality, phytoplankton communities and trophic status in Ghrib Reservoir. Seasonal sampling was performed at five stations during winter, spring, summer and autumn of 2017. Physicochemical parameters, concentrations of nutrients (NO 2-, NH 4+ and PO 43-), composition of phytoplankton and chlorophyll-a were studied. We calculated specific richness (S), Shannon diversity (H′) and Pielou’s evenness (J). Carlson’s Trophic State Index assessed the trophic status of the reservoir. Water transparency decreased from approximately 2.08 m in winter and spring to 0.55 m in autumn and concentrations of chlorophyll-a increased from 13.94 to 84.69 μg L-1. Orthophosphate concentrations were 0.425 mg L-1 in autumn. 47 phytoplancton taxa were identified. Phytoplankton density decreased from 30,762,648 cells L -1 in winter to 6,910,400 cells L -1 in autumn. Specific richness varied from 14 to 26 taxa, Shannon diversity (H′) from 1.028 to 2.602 and Pielou’s evenness (J) from 0.389 to 0.799. Nitzschia cf palea was particularly abundant in winter and summer, Ceratium hirundinella in spring and Anabaena spiroides 
+
+in autumn. TSI values ranged from 53.0 to 71.3 indicating eutrophic to hypereutrophic conditions during the study period. The results revealed significant seasonal changes in the water quality and phytoplankton community structure. The use of physicochemical, biological and trophic indicators provides a useful framework for the Sihem Khettar 1,2,* , Habiba El Haouati 3, Rachid Boukedjouta 3,Nawel Haouchine 1, Merzouq Guechaoui 3
+
+> ________________________________________________________________________________________________________________________________________________
+
+174 
+
+monitoring of eutrophication in Mediterranean reservoirs and for the support of sustainable water-resource management. 
+
+Keywords: Eutrophication, Phytoplankton, Chlorophyll-a,  Shannon diversity index (H′) , Pielou’s evenness index 
+
+(J) , Carlson’s Trophic State Index , Ghrib Reservoir, Northern Algeria. 
+
+INTRODUCTION 
+
+Reservoirs are essential infrastructure for the sustainable management of water resources, providing drinking water, irrigation, hydropower generation, and flood control. They are important not only for socioeconomic reasons, but also for ecological reasons, because they maintain aquatic biodiversity and support the biogeochemical functioning of freshwater ecosystems. Anthropogenic pressures and climate change are, however, increasingly threatening the ecological functioning of reservoirs, profoundly altering their physical, chemical and biological processes (Carpenter et al., 1998; Wetzel, 2001; Smith & Schindler, 2009; Dodds & Smith, 2016; Woolway & Merchant, 2019). Eutrophication is generally considered one of the most serious environmental problems affecting lakes and reservoirs worldwide, among the many forms of freshwater degradation. Excessive nutrient enrichment, particularly with phosphorus and nitrogen, is the main contributing factor, leading to increase primary production and massive phytoplankton blooms (Schindler, 2006; Paerl and Otten, 2013). Eutrophication typically manifests as higher concentrations of chlorophyll-a, reduced water transparency, and, in more advanced stages of eutrophication, the formation of potentially toxic blooms of cyanobacteria. The synergistic effects of nutrient enrichment and climate warming have also significantly increased the frequency, duration and severity of these blooms in many freshwater ecosystems around the world (Paerl and Paul, 2012; Huisman et al., 2018; Ho et al., 2019). 
+
+Phytoplankton is widely recognized as a sensitive bioindicator of the health of a freshwater ecosystem because of its rapid response to environmental changes. Its composition, abundance and diversity are sensitive to variations in physicochemical conditions, nutrient availability and hydrological processes (Reynolds, 2006; Bellinger & Sigee, 2015). 
+
+In addition, chlorophyll-a concentration and water transparency are commonly used indicators for assessing the trophic status of reservoirs. Their integration into Carlson’s Trophic State Index (TSI) is a proven method for classifying lakes and reservoirs based on their trophic state (Carlson, 1977). These indicators can be further strengthened by combining them with physicochemical parameters, nutrient concentrations and phytoplankton community structure, thereby providing a more comprehensive understanding of eutrophication processes (Carlson and Simpson, 1996; Nürnberg, 1996). Such integrated approaches are useful because no single indicator can characterize the complexity of eutrophication in freshwater ecosystems. 
+
+In Algeria, surface water resources are important for drinking water supply, irrigation and industrial activities. In the face of increasing hydroclimatic variability and increasing anthropogenic pressures, the ecological quality of reservoirs has become a major environmental challenge. In northern Algeria, reservoirs are potentially at risk of eutrophication due to agricultural runoff, urban wastewater, and significant seasonal hydrological fluctuations associated with the Mediterranean climate. Ghrib Reservoir is a major reservoir in the Chelif River Basin, northern Algeria. It is located in Aïn Defla Province. Several studies have been carried out on this reservoir, in particular those of Khettar & Hebbache (2005), Khedam (2007), Hamaidi et al.  (2009), Harkat et al. (2011), Hamaidi (2012), 
+
+EL Haouati ( 2015), Hamil et al. (2018), Tou hari et al.  (2018) which have contributed to our understanding of the reservoir’s water quality, ecological functioning and eutrophication processes. 
+
+Despite previous studies on water quality, phytoplankton ecology and hydrochemical characteristics of Ghrib Reservoir, an integrated assessment of seasonal trophic dynamics remains limited. This study aimed to assess seasonal eutrophication by integrating physicochemical parameters, nutrient concentrations, chlorophyll-a, phytoplankton community structure, ecological diversity indices and the Carlson's Trophic State Index. International Journal of Ecosystems and Ecology Science (IJEES) Vol. 16 (4): 173-182 (2026) https://doi.org/10.31407/ijees https://doi.org/10.31407/ijees16.4 
+
+_____________________________________________________________________________________ 
+
+175 
+
+MATERIAL AND METHODS 
+
+Study area. The Ghrib Reservoir (36°07′47″ N, 2°35′53″ E) is situated on the Chelif River in the commune of Oued Chorfa, Aïn Defla Province, northern Algeria, around 150 km west of Algiers (Figure 1). Constructed in 1928 and commissioned in 1939, the dam collects water from a watershed of about 23,300 km 2 and is one of the main hydraulic structures of the Chelif Basin (ANRH, 1965). It plays a strategic role in irrigation (providing water to ca. 80,000 ha), drinking-water supply, flow regulation, hydropower generation and inter-basin water transfer. The reservoir is situated in a transition zone between the semi-arid and sub-humid Mediterranean bioclimatic regions with an average annual rainfall of about 607 mm. Due to its strategic role and exposure to anthropogenic pressures, the Ghrib Reservoir is a relevant study site to investigate the processes of eutrophication in Mediterranean freshwater ecosystems. 
+
+Sampling. Five sampling stations were selected along an upstream–downstream gradient, which corresponds to the main hydrological zones of the reservoir (Figure 1). 
+
+Figure 1. Location of Ghrib reservoir in northern Algeria and the five sampling stations (A-E). 
+
+To study the seasonal variation, seasonal sampling campaigns were performed in winter, spring, summer and autumn 2017 to investigate the water quality, nutrient concentrations, chlorophyll-a and phytoplankton community structure. 
+
+Water sampling and physicochemical analysis 
+
+In situ measurements of water temperature (°C), pH, dissolved oxygen concentration (mg L⁻¹), electrical conductivity (μS cm⁻¹) and salinity (PSU) were taken at each sampling station with a portable WTW Multi 340i multiparameter probe. Water transparency was measured with a Secchi disc. 
+
+Nitrite (NO 2−), ammonium (NH 4+) and orthophosphate (PO 43− ) concentrations were determined using the standardized analytical methods described by Rodier et al. (2009) at the National Center for fisheries and aquaculture research and development (CNRDPA). Nitrate (NO 3-) concentration was not determined due to analytical limitations. The Chlorophyll-a concentration was determined by spectrophotometry before and after acidification according to standardized analytical procedures and expressed in μg L⁻¹. 
+
+Phytoplankton analysis 
+
+Water and phytoplankton samples were collected simultaneously. The samples were concentrated in situ using a plankton net (20μm mesh size) and preserved in a 5% Lugol’s solution. After homogenization, a quantitative analysis was performed using an inverted microscope according to Utermöhl’s sedimentation method (Utermöhl, 1958). Identification was based on morphological characteristics, using the identification keys by Bourrelly (1972, 1981, 1985), Avancini et al. (2006) and Bellinger and Sigee (2015). Phytoplankton abundance was expressed in Sihem Khettar 1,2,* , Habiba El Haouati 3, Rachid Boukedjouta 3,Nawel Haouchine 1, Merzouq Guechaoui 3
+
+> ________________________________________________________________________________________________________________________________________________
+
+176 
+
+cells/L. The taxonomic groups of the identified taxa were classified into seven major groups of Bacillariophyta, Chlorophyta, Cyanobacteria, Euglenophyta, Dinophyta, Cryptophyta and Chrysophyta. 
+
+Ecological indices. Phytoplankton community diversity and structure were assessed using specific richness (S), Shannon–Wiener diversity index (H′) and Pielou's evenness index (J) (Shannon and Weaver, 1949; Pielou, 1966; Magurran, 2004). 
+
+The Shannon-Wiener diversity index was calculated as: 
+
+H′=−∑pᵢln(pᵢ). Where pᵢ is the relative abundance of species i. 
+
+The evenness index of Pielou was calculated as: 
+
+J=H’/ln(S). Where S is the total number of species recorded. 
+
+Carlson’s Trophic State Index (TSI) 
+
+The trophic status of Ghrib Reservoir was determined using Carlson’s Trophic State Index (TSI) (Carlson, 1977) that was calculated from Secchi depth (SD) and chlorophyll-a concentration (Chl-a). 
+
+Trophic indices were calculated using the following equations: 
+
+TSI(SD) = 60 - 14.41 ln(SD) 
+
+TSI(Chl-a) = 9.81 ln (Chl-a) + 30.6 
+
+Mean trophic state index was calculated as follows: 
+
+TSImean = [TSI (SD) + TSI (Chl-a)] / 2 
+
+The trophic status was classified according to Carlson (1977) as follows: 
+
+•TSI<40: Oligotrophic 
+
+•40≤TSI<50: Mesotrophic 
+
+•50≤TSI<70: Eutrophic 
+
+• TSI > = 70 Hypereutrophy 
+
+RESULTS 
+
+Seasonal variation of physicochemical parameters. Table 1 shows the seasonal variations of the main physicochemical parameters. The water temperature presented a clear seasonal pattern, increasing from 11.32 ± 0.36 °C in winter to a maximum of 25.32 ± 0.24 °C in summer, and decreasing to 8.74 ± 0.81 °C in autumn. In contrast, the pH remained consistently alkaline throughout the study, ranging between 7.97 and 8.53. Dissolved oxygen concentrations showed significant variation with season with the lowest level in winter (2.72 ± 0.03 mg L-1) and the highest in autumn (9.32 ± 2.00 mg L-1). Electrical conductivity and salinity showed similar seasonal trends. Both had their maximum values in summer (2,834 ± 75.37 μS cm-1 and 1.32 ± 0.04 PSU, respectively) and minimum values in autumn (1,843±88.63 μScm-1 and 0.66± 0.17 PSU, respectively). 
+
+Table 1. Seasonal variation of the physicochemical parameters of Ghrib Reservoir (2017). 
+
+Values are expressed as mean ± SD. ND, not determined.                           
+
+> Parameters Winter Spring Summer Autumn
+> Water temperature (°C) 11.32 ± 0.36 20.62 ± 0.46 25.32 ± 0.24 8.74 ± 0.81
+> pH 8.53 ± 0.03 8.14 ± 0.06 7.97 ± 0.03 ND
+> Dissolved oxygen (mg/L) 2.72 ± 0.03 6.72 ± 0.12 6.54 ± 0.46 9.32 ± 2.00
+> Salinity (PSU) 1.16 ± 0.05 0.80 ± 0.00 1.32 ± 0.04 0.66 ± 0.17
+> Electrical conductivity (μS/cm) 2436 ± 15.17 1959.6 ± 5.68 2834 ± 75.37 1843 ± 88.63
+
+The physicochemical parameters presented a pronounced seasonal variability, with warmer and more mineralized conditions in summer and less saline and with a lower electrical conductivity in autumn. International Journal of Ecosystems and Ecology Science (IJEES) Vol. 16 (4): 173-182 (2026) https://doi.org/10.31407/ijees https://doi.org/10.31407/ijees16.4 
+
+_____________________________________________________________________________________ 
+
+177 
+
+Seasonal variation in nutrients. Table 2 shows the variations of nutrient concentrations by season. Nitrite concentrations (NO 2-) showed significant seasonal variation, ranging from 0.027 ± 0.007 mgL-1 in the summer to 0.300 ± 0.031 mgL -1 in the spring. Intermediate concentrations were observed in winter (0.135 ± 0.012 mg L-1) and autumn (0.116 ± 0.015 mg L-1). Ammonium (NH 4+) showed a similar seasonal trend with the highest concentration in spring (0.292 ± 0.033 mgL -1 ), followed by winter (0.182 ± 0.084 mgL -1 ). Concentrations dropped significantly in summer (0.014 ± 0.003 mgL -1 ) and were still low in autumn (0.032 ± 0.043 mgL -1 ). Orthophosphate (PO₄³⁻) concentrations were also seasonally variable with the highest value being reported in autumn (0.179 ± 0.131 mgL -1 )and the next highest in spring (0.105 ± 0.196 mgL -1 ). Lowest concentrations were in summer (0.038 ± 0.005 mg L⁻¹) and winter (0.025 ± 0.005 mgL -1 ). 
+
+Table 2. Seasonal variation of nutrient concentrations in Ghrib Reservoir (2017). 
+
+Values are expressed as mean ± standard deviation (SD).                 
+
+> Parameters Winter Spring Summer Autumn
+> NO₂⁻ (mg/L) 0.135 ± 0.012 0.300 ± 0.031 0.027 ± 0.007 0.116 ± 0.015
+> NH₄⁺ (mg/L) 0.182 ± 0.084 0.292 ± 0.033 0.014 ± 0.003 0.032 ± 0.043
+> PO₄³⁻ (mg/L) 0.025 ± 0.005 0.105 ± 0.196 0.038 ± 0.005 0.179 ± 0.131
+
+In general, the highest values of nitrite and ammonium were recorded in spring whereas the highest orthophosphate values were recorded in autumn. 
+
+Seasonality variations in water transparency, chlorophyll-a and trophic state. Figure 2 shows the seasonal changes in water transparency, chlorophyll-a and Carlson’s Trophic State Index (TSI). 
+
+Figure 2. Seasonal variation of water transparency, chlorophyll-a concentration and Carlson’s Trophic 
+
+State Index (TSI) of Ghrib reservoir during 2017. Water transparency and chlorophyll-a values 
+
+are given as mean ± standard deviation (SD). Sihem Khettar 1,2,* , Habiba El Haouati 3, Rachid Boukedjouta 3,Nawel Haouchine 1, Merzouq Guechaoui 3
+
+> ________________________________________________________________________________________________________________________________________________
+
+178 
+
+Water transparency was 2.08 ± 0.30 m in winter and 2.08 ± 0.40 m in spring, decreasing to 1.08 ± 0.44 m in summer and reaching the lowest value in autumn (0.55 ± 0.23 m). In contrast, chlorophyll-a concentrations increased substantially over the study period. Mean concentrations were relatively low in winter (13.94 ± 2.07 μg L⁻¹) and spring (14.15 ± 2.96 μg L⁻¹), increased significantly in summer (34.58 ± 19.85 μg L⁻¹) and reached their highest concentration in autumn (84.69 ± 75.95 μg L⁻¹). 
+
+Carlson’s Trophic State Index was used to follow seasonal fluctuations in chlorophyll-a concentration and water transparency. Mean TSI values increased from winter and spring (53.0) to summer (62.1) to fall (71.3). According to Carlson’s classification, Ghrib Reservoir was eutrophic in winter, spring and summer, and hypereutrophic in autumn. The results indicate a seasonal decrease of trophic status in general, with an increase of chlorophyll-a concentrations and a decrease of water transparency. 
+
+Phytoplankton community structure and seasonal dynamics. Table 3 gives the seasonal variation in composition, abundance and diversity of phytoplankton. 47 taxa were recorded, belonging to seven major taxonomic groups. Bacillariophyta was the most species-rich group, followed by Chlorophyta and Cyanobacteria, while a smaller number of taxa were identified within the Euglenophyta, Dinophyta, Cryptophyta and Chrysophyta. 
+
+Table 3. Seasonal phytoplankton abundance and  diversity indices in Ghrib Reservoir.                    
+
+> Season Taxon richness
+> (S)
+> Total phytoplankton
+> abundance (N), cells L⁻¹) Shannon diversity (H')) Pielou’s evenness (J)
+> Winter 14 30,762,648 1.028 0.389
+> Spring 26 10,180,500 2.163 0.664
+> Summer 26 8,687,448 2.602 0.799
+> Autumn 18 6,910,400 2.053 0.710
+
+The total phytoplankton abundance showed significant seasonal changes. The maximum total abundance was recorded in winter (30,762,648 cells L⁻¹), followed by a decrease in spring (10,180,500 cells L⁻¹) and summer (8,687,448 cells L⁻¹), while the minimum value was observed in autumn (6,910,400 cells L⁻¹). The composition of the community showed marked seasonal variations. Winter communities were strongly dominated by the diatom 
+
+Nitzschia cf. palea . The dominant taxon in spring was Ceratium hirundinella . In summer, the community exhibited a more balanced distribution of abundance among the various taxa, although Nitzschia cf. palea remained abundant. In autumn, Cyanobacteria Anabaena spiroides became dominant, indicating a seasonal transition toward apredominance of cyanobacteria. Biological indices also reflected the seasonal variations. Seasonal abundance data revealed a taxonomic richness (S) of 14 in winter, 26 in spring, 26 in summer and 18 in autumn. The Shannon-Wiener diversity index (H′) rose from 1.028 in winter to 2.163 in spring, peaked at 2.602 in summer and then declined to 2.053 in autumn. The Pielou’s evenness (J) followed a similar trend, increasing from 0.389 in winter to 0.664 in spring and 0.799 in summer, before declining to 0.710 in autumn. Overall, the phytoplankton community exhibited marked seasonal variations in abundance, taxonomic composition, and diversity as well as a shift in dominance: diatoms predominated in winter, while Cyanobacteria took over in the autumn. 
+
+Discussion 
+
+Seasonal variability of physicochemical parameters and nutrient dynamics. The physicochemical characteristics of Ghrib Reservoir showed seasonal variation and the physicochemical characteristics of water quality were affected by seasonal environmental conditions. Water temperature increased from winter to summer and decreased in autumn, while the electrical conductivity and salinity reached their peak values in the summer. These variations may be related to seasonal variations in evaporation, water anflows, and concentrations of dissolved-ion. Temperature is another important factor that affects phytoplankton growth, metabolic activity and nutrient cycling in freshwater ecosystems (Wetzel, 2001; Reynolds, 2006). Nitrite and ammonium concentrations were highest in the spring, while orthophosphate concentrations reached their highest recorded levels in the autumn. The distinct patterns reflect variations in the availability of nitrogen and phosphorus during the study period. In reservoirs, external inputs, biological assimilation and internal recycling govern Nutrient concentrations. However, the lack of direct measurements of nutrient loading and sediment release in this study makes it impossible to determine the respective contribution of these factors to the observed seasonality. The coincidence of the autumn peak in orthophosphate and the maximum concentration of chlorophyll-a suggests that phosphorus availability may have played a role in phytoplankton growth. However, this temporal correlation does not prove that phosphorus was the limiting nutrient. International Journal of Ecosystems and Ecology Science (IJEES) Vol. 16 (4): 173-182 (2026) https://doi.org/10.31407/ijees https://doi.org/10.31407/ijees16.4 
+
+_____________________________________________________________________________________ 
+
+179 
+
+Nutrient control of phytoplankton growth varies among aquatic ecosystems, with both nitrogen and phosphorus playing a role in cyanobacterial blooms (Paerl & Otten, 2013; Paerl et al., 2016). Consequently, a more in-depth assessment of nutrient inputs and nutrient limitation is necessary to determine the main factors driving eutrophication in the Ghrib Reservoir. 
+
+Phytoplankton succession and biodiversity patterns. A total of 47 taxa were recorded. The group with the largest number of species was Bacillariophyta followed by Cyanobacteria and Chlorophyta. The community also exhibited marked seasonal variations in abundance and taxonomic composition, indicating that its structure underwent significant changes during the study period. Total abundance of phytoplankton peaked in winter and gradually declined toward through the autumn. Furthermore, the dominant taxa varied by season: winter was dominated by 
+
+Nitzschia cf. palea , spring by Ceratium hirundinella and autumn by Anabaena spiroides . During the summer, 
+
+Nitzschia cf. palea was among the abundant taxa, while, Anabaena spiroides dominanted in the autumn, illustrating the seasonal succession of different phytoplankton groups. The prevalence of Cyanobacteria in the autumn is consistent with broader evidence suggesting that eutrophication and environmental conditions, particularly temperature and nutrient availability, can promote cyanobacterial bloom (Paerl and Otten, 2013; Huisman et al., 2018). However, the available observations do not allow us to determine which of these factors was primarily responsible for the dominance of Anabaena spiroides in the Ghrib Reservoir. Biological indices also revealed seasonal variations in community structure. The highest taxonomic richness was recorded in spring and summer (S = 26), while the maximum values for the Shannon diversity (H′) and Pielou’s evenness (J) were observed in the summer (2.602 and 0.799, respectively). The lowest values were recorded in winter, a period during which Nitzschia cf. palea was overwhelmingly dominant. These results suggest that the seasonal distribution of abundance among taxa contributed to the observed diversity patterns, with greater equitability in summer than in winter. The results also revealed a marked difference between total cell abundance and chlorophyll-a concentration. Cell abundance peaked in winter, while chlorophyll-a peaked in autumn. These parameters reflect different characteristics of the phytoplankton community; cell count is a direct measure of abundance, and chlorophyll-a is an indicator of photosynthetic pigment biomass. Consequently, their seasonality may vary depending on the taxonomic composition, cell size and pigment content. Since phytoplankton biovolume and taxon-specific pigment contents were not measured, these possible explanations should be considered hypotheses rather than proved mechanisms. 
+
+Chlorophyll-a, trophic state and water transparency. Water transparency decreased from about 2.08 m in winter and spring to 0.55 m in autumn, while chlorophyll-a increased from 13.94 μg L⁻¹ in winter to 84.69 μg L⁻¹ in autumn. This inverse seasonal pattern is consistent with the fact that increased phytoplankton pigment biomass is accompanied by a decrease in water clarity. However, suspended particles and other sources of turbidity can also influence Secchi disk visibility depth. The Carlson’s Trophic State Index ranged from 53.0 in winter and spring to 62.1 in summer and 71.3 in autumn. According to the classification used in this study, the Ghrib Reservoir was eutrophic in winter, spring and summer, and hypereutrophic in autumn. The concurrent increase in chlorophyll-a and the Carlson index, combined with a decrease in transparency confirms the interpretation of a marked seasonal deterioration in trophic conditions. The Carlson’s index provide a framework for comparing these indicators; it should be used in conjunction with nutrient measurements and biological observations, not in isolation (Carlson, 1977). High concentrations of chlorophyll-a, low transparency, high level of orthophosphate and the predominance of Anabaena spiroides in autumn all point to poor trophic conditions during this season. The study covered an annual cycle; the results show seasonal variations, and on their own, do not establish a long-term trend toward deterioration. 
+
+Implications for management and long-term trophic change. Changes in water quality and trophic conditions were observed in the previous studies of the Ghrib Reservoir (Khettar & Hebbache (2005), Khedam (2007), Hamaidi et al.  (2009), Harkat et al. (2011), Hamaidi (2012), EL Haouati (2015), Hamil et al. (2018), Touhari et al.  (2018)). Eutrophic conditions, phytoplankton blooms and potential anthropogenic pressures have been reported there. The current results corroborate concerns regarding the eutrophication of the reservoir, particularly in the autumn, when chlorophyll-a and TSI reach their peak levels and cyanobacteria become predominant. Sihem Khettar 1,2,* , Habiba El Haouati 3, Rachid Boukedjouta 3,Nawel Haouchine 1, Merzouq Guechaoui 3
+
+> ________________________________________________________________________________________________________________________________________________
+
+180 
+
+CONCLUSION 
+
+• The results of this study revealed significant seasonal variations in the physicochemical characteristics and phytoplankton assemblages of Ghrib Reservoir. The Carlson’s Trophic State Index revealed eutrophic conditions in winter, spring and summer, shifting toward hypereutrophic conditions in the autumn, marked by increase in chlorophyll-a concentrations and decrease in water transparency. These changes were accompanied by increased orthophosphate concentration in the autumn; however, the current data are insufficient to establish a causal relationship. 
+
+• The composition of the phytoplankton also varied by season, with Nitzschia cf. palea was particularly abundant in winter and summer, Ceratium hirundinella in spring and Anabaena spiroides in autumn. The observed discrepancy between seasonal cell abundance and chlorophyll-a concentrations underscores the importance of using physicochemical, taxonomic and trophic indicators in combination to assess eutrophication in reservoirs. 
+
+• These results provide a useful baseline for the ecological monitoring and management of the Ghrib Reservoir. Further multi-year research including an assessment of nutrient-sources as well as monitoring of Cyanobacteria and potential cyanotoxins is needed to elucidate the mechanisms of eutrophication and propose effective management measures, particularly with regard to controlling of external nutrient inputs. 
+
+Acknowledgments. The authors would like to express their sincere gratitude to Fateh Chebel, formerly affiliated with the National Center for fisheries and aquaculture research and development (CNRDPA), for his invaluable assistance during the field sampling campaigns at the Ghrib Reservoir. We thank him for his contribution to the fieldwork. 
+
+Conflicts of interests. The authors have not conflict of interests. 
+
+REFERENCES 
+
+1.  ANRH (1965).  Monographie du bassin du Cheliff : Barrage Ghrib, arrondissement étude.  Ministère des 
+
+Travaux publics (S.E.G.G.T.H.), Agence Nationale des Ressources Hydrauliques (ANRH), Alger, Algérie, 
+
+80 p ;
+
+2.  Avancini, M., Cicero, A., Di Girolamo, I., Innamorati, M., Magaletti, E., & Zunini, T. S. (2006).  Guida al 
+
+riconoscimento del plancton dei mari italiani. Vol. I: Fitoplancton . Programma di monitoraggio per il 
+
+controllo dell’ambiente marino costiero. Ministero dell’Ambiente e della Tutela del Territorio e del Mare, 
+
+DPN, ICRAM, Istituto Centrale per la Ricerca Scientifica e Tecnologica Applicata al Mare, Italy. 503p ;
+
+3.  Bellinger, E.G., Sigee, D.C. (2015).  Freshwater Algae: Identification, Enumeration and Use as 
+
+Bioindicators , 2nd ed. Wiley -Blackwell, Chichester, UK. 275p. 
+
+https://doi.org/10.1002/9781118917152 ;
+
+4.  Bourrelly, P . (1972).  Les Algues d’Eau Douce. Tome I: Les Algues Vertes . Éditions N. Boubée et Cie, 
+
+Paris, France. 572p ;
+
+5.  Bourrelly, P . (1981).  Les Algues d’Eau Douce. Tome II: Les Algues Jaunes et Brunes . Éditions N. Boubée 
+
+et Cie, Paris, France. 517p ;
+
+6.  Bourrelly, P . (1985).  Les Algues d’Eau Douce. Tome III: Les Algues Bleues et Rouges . Éditions N. 
+
+Boubée et Cie, Paris, France. 400p ;
+
+7.  Carlson, R .E. (1977). A trophic state index for lakes.  Limnology and Oceanography  22(2): 361 –369. 
+
+https://doi.org/10.4319/lo.1977.22.2.0361 ;
+
+8.  Carlson, R .E., & Simpson, J . (1996). A Coordinator’s Guide to Volunteer Lake Monitoring Methods. North 
+
+American Lake Management Society (NALMS), Madison, WI, USA, 96 p. Available at: 
+
+https://files.knowyourh2o.com/pdfs/CGVLMM ;International Journal of Ecosystems and Ecology Science (IJEES) Vol. 16 (4): 173-182 (2026) https://doi.org/10.31407/ijees https://doi.org/10.31407/ijees16.4 
+
+_____________________________________________________________________________________ 
+
+181 
+
+9.  Carpenter, S .R., Caraco N .F., Correll, D .L., Howarth, R .W., Sharpley, A .N., Smith, V .H. (1998). Nonpoint 
+
+pollution of surface waters with phosphorus and nitrogen.  Ecological Applications  8(3): 559 –568. 
+
+https://doi.org/10.1890/1051 -0761(1998)008[0559:NPOSWW]2.0.CO;2 ;
+
+10.  Dodds, W .K., & Smith , V.H. (2016). Nitrogen, phosphorus, and eutrophication in streams.  Inland Waters 
+
+6(2): 155 –164.  https://doi.org/10.5268/IW -6.2.909 ;
+
+11.  El Haouati, H. (2015).  Adaptation d’un indice phytoplanctonique pour l’évaluation de la qualité des eaux 
+
+des écosystèmes lacustres algériens . Thèse de doctorat, Université des Sciences et de la Technologie 
+
+Houari Boumediene (USTHB), Alger, Algérie, 153 p ;
+
+12.  Hamaidi, M .S., Hamaidi, F., Zoubiri, A., Benouaklil, F., & Dhan, Y. (2009). Étude de la dynamique des 
+
+populations phytoplanctoniques et résultats préliminaires sur les blooms toxiques à cyanobactéries dans le 
+
+barrage de Ghrib (Aïn Defla, Algérie).  European Journal of Scientific Research , 32(3), 369 –380 ;
+
+13.  Hamaidi, F. (2012).  Contribution à la connaissance des peuplements planctoniques de six plans d’eau du 
+
+Nord de l’Algérie . Thèse de doctorat, Université Saad Dahlab de Blida, Blida, Algérie, 500 p ;
+
+14.  Hamil, S., Arab, S., Chaffai, A., Baha, M., & Arab, A. (2018). Assessment of surface water quality using 
+
+multivariate statistical analysis techniques: A case study from Ghrib dam, Algeria.  Arabian Journal of 
+
+Geosciences , 11(23), Article 754.  https://doi.org/10.1007/s12517 -018 -4102 -5;
+
+15.  Harkat, S., Arabi, M., & Taleb, S. (2011). Impacts des activités anthropiques sur l’érosion hydrique et la 
+
+pollution de l’eau de surface dans le bassin versant du Cheliff, Algérie / Impacts of human activities on 
+
+water erosion and pollution of surface water in the Algerian Cheliff watershed. Journal of Water Science 
+
+and Environment ( Revue scientifique et technique LJEE ), 10(19), 57 –75 ;
+
+16.  Huisman, J ., Codd, G .A., Paerl, H .W., Ibelings, B .W., Verspagen, J .M.H., & Visser, P .M. (2018). 
+
+Cyanobacterial blooms.  Nature Reviews Microbiology  16: 471 –483.  https://doi.org/10.1038/s41579 -018 -
+
+0040 -1;
+
+17.  Ho, J.C., Michalak, A.M., & Pahlevan, N. (2019). Widespread global increase in intense lake 
+
+phytoplankton blooms since the 1980s.  Nature  574: 667 –670.  https://doi.org/10.1038/s41586 -019 -1648 -7;
+
+18.  Khedam, H. (2007).  Eutrophisation et suivi du lac de barrage Ghrib (W. Aïn Defla) . Mémoire de magister, 
+
+Université des Sciences et de la Technologie Houari Boumediene (USTHB), Alger, Algérie, 74 p ;
+
+19.  Khettar, S., & Hebbache, S. (2005).  L’eutrophisation et suivi du lac de barrage Ghrib (wilaya de Aïn 
+
+Defla) . Mémoire d’ingéniorat, Université des Sciences et de la Technologie Houari Boumediene (USTHB), 
+
+Alger, Algérie, 41 p.  ;
+
+20.  Magurran, A .E. (2004).  Measuring Biological Diversity . Blackwell Publishing, Oxford, UK. 256p.  ;
+
+21.  Nürnberg GK (1996). Trophic state of clear and colored, soft - and hardwater lakes with special 
+
+consideration of nutrients, anoxia, phytoplankton and fish.  Lake and Reservoir Management  12: 432 –447. 
+
+https://doi.org/10.1080/07438149609354283 ;
+
+22.  Paerl, H .W., Otten, T .G. (2013). Harmful cyanobacterial blooms: Causes, consequences, and controls. 
+
+Microbial Ecology  65: 995 –1010.  https://doi.org/10.1007/s00248 -012 -0159 -y;
+
+23.  Paerl, H .W., Paul VJ (2012). Climate change: Links to global expansion of harmful cyanobacteria.  Water 
+
+Research  46: 1349 –1363.  https://doi.org/10.1016/j.watres.2011.08.002 ;
+
+24.  Paerl, H .W., Scott, J .T., McCarthy, M .J., Newell, S .E., Gardner, W .S., Havens, K .E., Hoffman, D .K.,
+
+Wilhelm, S .W., Wurtsbaugh, & W .A. (2016). It takes two to tango: When and where dual nutrient (N and 
+
+P) reductions are needed to protect lakes and downstream ecosystems.  Environmental Science &
+
+Technology  50(20): 10805 –10813.  https://doi.org/10.1021/acs.est.6b02575 ;
+
+25.  Pielou, E .C. (1966). The measurement of diversity in different types of biological collections.  Journal of 
+
+Theoretical Biology  13: 131 –144.  https://doi.org/10.1016/0022 -5193(66)90013 -0;
+
+26.  Reynolds, C .S. (2006).  The Ecology of Phytoplankton . Cambridge University Press, Cambridge, UK. 535p ;
+
+27.  Rodier, J., Legube, B., & Merlet, N. (2009).  L’Analyse de l’eau : eaux naturelles, eaux résiduaires, eau de 
+
+mer . 9th ed. Dunod, Paris, France, 1526 p ;
+
+28.  Schindler, D.W (2006). Recent advances in the understanding and management of eutrophication. 
+
+Limnology and Oceanography  51(1, Part 2): 356 –363. 
+
+29.  https://doi.org/10.4319/lo.2006.51.1_part_2.0356 ;
+
+30.  Shannon, C .E., Weaver, W . (1949).  The Mathematical Theory of Communication . University of Illinois 
+
+Press, Urbana, IL, USA. 117p.  ;Sihem Khettar 1,2,* , Habiba El Haouati 3, Rachid Boukedjouta 3,Nawel Haouchine 1, Merzouq Guechaoui 3
+
+> ________________________________________________________________________________________________________________________________________________
+
+182 
+
+31.  Smith, V .H., Schindler, D .W. (2009). Eutrophication science: Where do we go from here?  Trends in 
+
+Ecology & Evolution  24: 201 –207.  https://doi.org/10.1016/j.tree.2008.11.009 ;
+
+32.  Touhari, F., Mehaiguene, M., & Messelmi, H. (2018). Évolution de la qualité des eaux des barrages dans le 
+
+bassin du Haut Cheliff.  Systèmes Agraires et Environnement (SAGREN) , 2(1), 42 –57 ;
+
+33.  Utermöhl, H . (1958). Zur Vervollkommnung der quantitativen Phytoplankton -Methodik.  Mitteilungen der 
+
+Internationalen Vereinigung für Theoretische und Angewandte Limnologie  9: 1–38. 
+
+https://doi.org/10.1080/05384680.1958.11904091 ;
+
+34.  Wetzel, R .G. (2001).  Limnology: Lake and River Ecosystems , 3rd ed. Academic Press, San Diego, CA, 
+
+USA.  1006 p ;
+
+35.  Woolway, R .I., & Merchant, C .J. (2019). Worldwide alteration of lake mixing regimes in response to 
+
+climate change. Nature Geoscience, 12, 271 –276.  https://doi.org/10.1038/s41561 -019 -0322 -x;

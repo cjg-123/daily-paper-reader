@@ -1,0 +1,1153 @@
+Title: Spawning Responses of Drifting-Egg Fish to Core Physical Habitat Factors in the Lower Jinsha River, China: Implications for Sustainable River Basin Management
+
+URL Source: https://www.mdpi.com/2071-1050/18/23/12420/pdf
+
+Final URL: https://mdpi-res.com/d_attachment/sustainability/sustainability-18-12420/article_deploy/sustainability-18-12420.pdf?version=1796393266
+
+Published Time: Fri, 04 Dec 2026 14:07:46 GMT
+
+Number of Pages: 25
+
+Markdown Content:
+Academic Editor: Maria Filomena Magalh ães   
+
+> Received: 23 October 2026
+> Revised: 23 November 2026
+> Accepted: 2 December 2026
+> Published: 4 December 2026
+> Copyright: © 2026 by the authors. Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license .
+
+Article 
+
+# Spawning Responses of Drifting-Egg Fish to Core Physical Habitat Factors in the Lower Jinsha River, China: Implications for Sustainable River Basin Management 
+
+Jingxiao Zhou 1 , Yanwei Zhao 2 , Xuan Wang 2 and Yong Zeng 1 , * 
+
+> 1
+
+State Key Laboratory of Heavy Oil Processing, Beijing Key Laboratory of Oil and Gas Pollution Control, College of Chemical Engineering and Environment, China University of Petroleum (Beijing), Beijing 102249, China; 2025210644@student.cup.edu.cn  
+
+> 2
+
+School of Environment, Beijing Normal University, Beijing 100875, China; awei1974@bnu.edu.cn (Y.Z.); wangx@bnu.edu.cn (X.W.) 
+
+* Correspondence: zengyong@cup.edu.cn 
+
+Abstract 
+
+Cascade hydropower underpins low-carbon energy systems but alters the thermal and flow regimes that sustain riverine fish, creating a central sustainability trade-off between renewable energy generation and freshwater biodiversity. Using 2012–2024 daily hydrologi -
+
+cal records from the Sanduizi (less regulated) and Xiangjiaba (heavily regulated) gauges and matched ichthyoplankton surveys in the Panzhihua and Yibin reaches of the lower Jinsha River, China, we quantified the nonlinear spawning responses of drifting-egg fish to core physical habitat factors. Spearman’s rank correlation screened candidate thermal and flow metrics, and generalized additive models resolved their nonlinear and interactive effects and delineated suitable habitat thresholds. Mean water temperature was the domi -
+
+nant positive driver in both reaches, with empirical reference ranges of 19.00–19.80 °C at Panzhihua and 20.8–22.4 °C at Yibin. In the heavily regulated Yibin reach, flow rhythm took precedence: discharge variability showed a U-shaped response (suitable range 0.50–0.80), minimum flood discharge was most favorable at 1200–1750 m 3 /s, and the two interacted significantly, defining alternative favorable flow combinations. These thresholds trans -
+
+late routine hydrological monitoring into reach-specific ecological release targets, offering a transferable, evidence-based basis for reconciling hydropower operation with aquatic biodiversity conservation and sustainable river basin management. 
+
+Keywords:  fish spawning; suitable spawning habitat; ichthyoplankton abundance; general -
+
+ized additive model (GAM); sustainable river basin management 
+
+# 1.  Introduction 
+
+The lower Jinsha River provides critical spawning habitat for drifting-egg fish, in -
+
+cluding  Coreius guichenoti  (largemouth bronze gudgeon) and  Jinshaia sinensis  (Chinese loach) [ 1]. In recent decades, a cascade of hydropower stations, namely Wudongde, Bai -
+
+hetan, Xiluodu and Xiangjiaba, has been constructed along this river segment. Although these facilities yield substantial socioeconomic benefits, they have profoundly modified the physical habitat conditions required for fish reproduction [ 2,3] and adversely impacted spawning activities [ 4]. 
+
+Research examining hydropower impacts on fish populations originated in the mid-to-late twentieth century. Early investigations focused primarily on dams acting as physical 
+
+Sustainability 2026 , 18 , 12420 https://doi.org/10.3390/su182312420 Sustainability 2026 , 18 , 12420 2 of 25 
+
+barriers to migratory species and relied on field monitoring and fishway performance assess -
+
+ments [ 5]. Such work was limited by constrained monitoring capacity and generally poor fishway efficiency [ 6], while largely neglecting the indirect consequences of flow regime alteration [ 7]. Beginning in the 1990s, research attention shifted toward these indirect effects of hydrological modification on fish spawning habitats, accompanied by the gradual adop -
+
+tion of the Indicators of Hydrologic Alteration (IHA) framework [ 8] and habitat suitability models [ 9]. These tools enabled systematic quantification of multiple controlling factors, including discharge, water temperature and flow velocity. Nonetheless, most early models adopted one-dimensional or static formulations, which limited their capacity to capture coupled, multi-factor dynamic processes; the underlying ecological response mechanisms therefore remained poorly resolved [ 10 ]. Since the 2000s, an integrated technical paradigm of “hydrological monitoring–model simulation–habitat assessment–ecological response” has emerged [ 11 ], alongside two- and three-dimensional hydrodynamic modelling, ecolog -
+
+ical connectivity metrics and species distribution models. Even so, these approaches suffer from considerable parameter uncertainty and a scarcity of long-term validation datasets. Corresponding ecological operation and habitat restoration practices remain largely experi -
+
+mental, without widely accepted operational standards [ 12 ,13 ]. The most recent advances center on predictive quantitative frameworks that couple flow fields, thermal regimes, habi -
+
+tat structure, fish ontogenetic stages and population dynamics, facilitating field application of ecological regulation and restoration measures [ 14 ,15 ]. 
+
+The reproduction of drifting-egg fish is highly sensitive to hydrological cues such as flood pulses and water temperature. Their spawning responses therefore offer a valuable entry point for disentangling hydropower-driven hydrological impacts [ 16 ]. Existing studies of fish spawning responses have mainly targeted monitoring sections downstream of the Xiangjiaba Dam (the Yibin–Jiangjin reach), the Jiangjin cross-section and the Qiaojia reach in the middle Jinsha River, drawing on early life-stage surveys, correlation analyses of hydrological metrics and habitat modelling [ 17 –19 ]. This body of work has identified key hydrological thresholds for spawning of the four major Chinese carps under cascade regulation [ 20 ] and documented delayed thermal effects on suitable spawning windows as well as interspecific variations among fish species. However, most prior studies define spawning requirements using post-impoundment hydrological conditions as the reference baseline. Spatial comparisons of drifting-egg fish spawning responses across reaches with contrasting reservoir regulation intensity remain scarce. Accordingly, it is still unclear how, and to what magnitude, the quantitative spawning responses of drifting-egg fish to hydrological drivers differ between less regulated and heavily regulated river segments. This knowledge gap highlights an urgent need to quantify spawning response patterns to inform coordinated ecological reservoir operation. 
+
+This study targets the lower Jinsha River, the headwater reach of the Yangtze River in southwest China. Using long-term hydrological records (2012–2024) from the Sanduizi and Xiangjiaba stations, we selected discharge, water temperature, water level and suspended sediment concentration as explanatory variables representing physical habitat conditions. Concurrent field observations of drifting-egg fish ichthyoplankton abundance in the Panzhi -
+
+hua and Yibin reaches served as the response variable. We first applied Spearman’s rank correlation analysis to screen core physical habitat factors significantly associated with spawning activity. Generalized additive models (GAMs) were then implemented to charac -
+
+terize the nonlinear effects of these core variables on drifting-egg fish reproduction [ 21 –24 ], allowing us to compare how these factors shape spawning across reaches under contrasting regulation intensities.    
+
+> https://doi.org/10.3390/su182312420 Sustainability 2026 ,18 , 12420 3 of 25
+
+# 2.  Materials and Methods 
+
+2
+
+.1
+
+. Data Sources 
+
+Ichthyoplankton abundance data for drifting-egg fish from the Panzhihua and Yibin reaches were obtained from the 2024 Annual Report on Aquatic Ecological Monitoring in the Lower Jinsha River Basin (Institute of Hydroecology, Ministry of Water Resources and Chinese Academy of Sciences, March 2025). As shown in Table  1, the sampling site in the Panzhihua reach lies close to the Sanduizi hydrological station, while the Yibin sampling site is located 28 km downstream of the Xiangjiaba Dam (Figure  1). Eggs and larvae were collected via timed quantitative sampling using standard ichthyoplankton nets at monthly intervals throughout the spawning season. The abundance analyzed here is the pooled total count of the entire drifting-egg fish community rather than that of a single target species; because constituent species differ in their spawning responses to temperature and discharge, the fitted relationships should be read as community-level responses. Missing biological abundance records in the dataset were supplemented by interpolation for subsequent modelling. Counts were recorded following field sorting and laboratory taxonomic identification.  
+
+> Figure 1. Map of the study area in the lower Jinsha River, southwest China.
+
+The Sanduizi hydrological station was chosen as the hydrological control section matched to the ichthyoplankton survey data for the Panzhihua reach. Situated on the left bank, roughly 4 km downstream of the confluence between the lower Jinsha River and its tributary, the Yalong River [ 25 ], this station functions as the inflow control gauge for the four cascade hydropower facilities along the lower Jinsha River. Its continuous time series of water level, discharge and water temperature span the study period and are representative of the hydrological regime of the Panzhihua reach. Sanduizi lies upstream of the four lower-Jinsha dams and is therefore not affected by their storage and release; it is, however,    
+
+> https://doi.org/10.3390/su182312420 Sustainability 2026 ,18 , 12420 4 of 25
+
+downstream of the Yalong cascade (Ertan, Jinping-I) and of the middle-Jinsha stations including Guanyinyan, so its flow regime is regulated, but not by the four-dam cascade. The Xiangjiaba gauge lies directly downstream of the cascade and reflects its joint operation. The two reaches are therefore contrasted in terms of their position relative to the cascade rather than in terms of an overall degree of regulation, and inter-reach differences are interpreted as combining this positional contrast with natural spatial heterogeneity. No quantitative attribution to impoundment alone is made [ 26 ]. Because long-term in situ pre-impoundment time-series data are unavailable for the Xiangjiaba reach, this study relies on a spatial comparison between reaches under contrasting regulation intensities rather than a temporal before–after comparison. Reach-to-reach differences therefore reflect the combined influence of regulation intensity and natural spatial heterogeneity. According to Cao et al. (2026) [ 26 ], Sanduizi and Xiangjiaba exhibited highly synchronous thermal regimes before impoundment, and natural longitudinal water-temperature differences along the river were much smaller than reservoir-driven thermal alterations. Nevertheless, confounding effects originating from natural spatial heterogeneity cannot be fully excluded [ 27 ].  
+
+> Table 1. Ichthyoplankton abundance monitoring for drifting-egg fish in the Yibin and Panzhihua reaches (2012–2024).
+
+Year  Ichthyoplankton Abundance, Yibin Reach (Individuals.) 
+
+Ichthyoplankton Abundance, Panzhihua Reach (Individuals.) 
+
+2012  1594  2444 
+
+2013  1102  1286 
+
+2014  791  823 
+
+2015  202  0
+
+2016  199  0
+
+2017  132  -
+
+2018  187  485 
+
+2019  574  2447 
+
+2020  274  510 
+
+2021  457  215 
+
+2022  185  116 
+
+2023  230  920 
+
+2024  262  161 
+
+For the Yibin reach, the Xiangjiaba hydrological station was selected because data from the Yibin (II) station were unavailable. This gauge lies directly downstream of the Xiangjiaba Hydropower Station and captures discharge conditions modulated by the cas -
+
+cade reservoirs [ 28 ]. The four reservoirs entered impoundment sequentially starting in 2012 [ 29 ]. Following the closure of Xiangjiaba Reservoir, hydrological variables including outflow discharge and water temperature have been actively managed through reservoir operation. Substantial shifts have occurred in both the seasonal pattern and daily variability of the downstream natural runoff regime [ 30 ,31 ]. Monitoring records from the Xiangjiaba hydrological station accordingly represent the hydrological conditions under anthropogenic disturbance after cascade impoundment and operation [ 32 ,33 ]. Hydrological records at Xiangjiaba therefore represent the heavily regulated state of this reach and are compared spatially with the less regulated Sanduizi records over the same 2012–2024 period. Hydro -
+
+logical datasets for the Sanduizi and Xiangjiaba stations were sourced from the Hydrological Yearbook of the People’s Republic of China: Hydrological Data of the Yangtze River Basin. 
+
+In this study, daily hydrological records from the Sanduizi and Xiangjiaba gauges and matched ichthyoplankton abundance surveys from the Panzhihua and Yibin reaches were used to assess suitable spawning habitat. The dataset spans the primary spawning window, 1 May to 31 July annually, over the period 2012–2024. Missing hydrological values    
+
+> https://doi.org/10.3390/su182312420 Sustainability 2026 ,18 , 12420 5 of 25
+
+were imputed via trend-constrained time-series regression [ 34 ], in which a monotonic temporal trend is first fitted to the observed series and the fitted trend component is then used to estimate values at missing time points, thereby filling data gaps while preserving the long-term direction of the original series. 
+
+Because spawning-period discharge was a primary predictor in our spatial contrast, it is necessary to rule out that any apparent flow–abundance relationship simply reflects sampling dilution rather than a biological response. Dilution requires that abundance fall as the discharge that sets the dilution volume rises, so abundance should be negatively rank-correlated with the mean discharge of the spawning period. Using the full 2012–2024 series ( n = 13 at both reaches) and Spearman rank correlation, abundance was unrelated to spawning-period mean discharge at either reach: r =  −0.165 ( p = 0.591) at Yibin and r = 0.014 ( p = 0.964) at Panzhihua. The predicted negative association was therefore absent at both reaches. Accordingly, we therefore treat that association as correlative and do not build a mechanistic claim on it. 
+
+2
+
+.2
+
+. Methods 
+
+2.2.1.  Screening of Core Physical Habitat Metrics 
+
+Considering the thermal and physiological requirements for reproduction of drifting-egg fish in the lower Jinsha River [ 35 ], we selected spawning-period (May–July) metrics, including water temperature, discharge across multiple time windows, discharge extremes, discharge coefficient of variation, and the magnitude of sustained water-level change, to represent thermal conditions, baseline runoff, flood-pulse characteristics, and sustained water-rise stimuli during spawning. 
+
+Using the Indicators of Hydrologic Alteration (IHA) framework implemented in R 4.5.1, we predefined 15 flow metrics: mean monthly discharge for May, June and July; mean discharge across the three spawning months; maximum and minimum discharge during the spawning period; discharge coefficient of variation over the spawning period; counts of discharge rises and falls; frequency and timing of high and low flow pulses; and 5-day and 10-day mean rates of discharge rise. Combined with mean water level, water temperature, suspended sediment concentration and the 5-day magnitude of daily water-level variation; this produced a full set of 19 metrics. Monthly mean discharge was treated as an independent sample for each spawning month, while the remaining variables were treated as annual samples aggregated across the three spawning months, resulting in 
+
+n = 13 samples. 
+
+Spearman’s rank correlation analysis was implemented in SPSSAU. (Version 24.0) to examine pairwise associations between the candidate metrics and ichthyoplankton abun -
+
+dance, for the purpose of identifying core physical habitat metrics that modulate spawning abundance. As a standard nonparametric correlation technique, Spearman’s rank correla -
+
+tion quantifies monotonic associations between two variables without assumptions about data distribution, relying solely on the ranked values of observations [ 36 ]. This rank-based approach estimates both the direction and magnitude of relationships and reduces con -
+
+founding effects from outliers and non-normality in raw datasets [ 37 ]. The formula is expressed below: 
+
+𝜌  = 1 − 6∑𝑛  
+
+> 𝑖 =1
+
+𝑑 2
+
+> 𝑖
+
+𝑛 (𝑛 2 − 1) (1) 
+
+In the equation,  𝜌  is the Spearman rank correlation coefficient, ranging from  −1 to 1; n is the number of valid observations;  di is the difference in ranks between the two variables for the  i-th sample, i.e.,  di = RXi  − RYi  , where  RXi  is the rank of variable  X and  RYi  is the rank of variable  Y; and  ∑𝑛  
+
+> 𝑖 =1
+
+𝑑 2 
+
+> 𝑖
+
+is the total sum of squared rank differences.    
+
+> https://doi.org/10.3390/su182312420 Sustainability 2026 ,18 , 12420 6 of 25
+
+When tied observations occurred, average ranks were assigned to the tied values before calculating Spearman’s rank correlation coefficient. In the presence of tied ranks, the coefficient was calculated as the Pearson correlation coefficient between the ranked variables, as follows: 
+
+𝑟 𝑠  = ∑𝑛  
+
+> 𝑖 =1
+
+(𝑅 𝑋 𝑖  − 𝑅 𝑋 )(𝑅 𝑌 𝑖  − 𝑅 𝑌 )
+
+√[∑𝑛 
+
+> 𝑖 =1
+
+(𝑅 𝑋 𝑖  − 𝑅 𝑋 )2
+
+][∑𝑛 
+
+> 𝑖 =1
+
+(𝑅 𝑌 𝑖  − 𝑅 𝑌 )2
+
+]
+
+(2) 
+
+In the equation,  rs is the Spearman rank correlation coefficient, ranging from  −1 to 1, which measures the strength and direction of the monotonic association between two variables;  n is the number of valid paired observations;  𝑅 𝑋 𝑖  and  𝑅 𝑌 𝑖  are the ranks of the 
+
+i-th observations of variables  X and  Y, respectively; and  𝑅 𝑋  and  𝑅 𝑌  are the corresponding mean ranks. When tied observations occur, average ranks are assigned to the tied val -
+
+ues. The coefficient is then calculated as the Pearson correlation coefficient between the ranked variables. 
+
+2.2.2.  Development of Response Curves Linking Core Physical Habitat Metrics and Ichthyoplankton Abundance 
+
+Generalized additive models (GAMs) are semiparametric statistical models [ 38 ]. A key strength of GAMs is that they replace fixed linear terms for each predictor with data-driven nonlinear smooth functions. This structure allows flexible characterization of complex nonlinear associations while retaining interpretability and balancing predictive performance and result interpretability [ 39 –41 ]. Model fitting followed four sequential steps: (1) defining the candidate model structure; (2) fitting  f (X) via basis functions with a penalty term to regulate smoothness and suppress overfitting; (3) estimating smooth functions and regression coefficients using penalized likelihood; and (4) assessing model performance using the F-test, effective degrees of freedom (edf), and the coefficient of determination (R 2 ) [ 42 ]. To satisfy model assumptions, ichthyoplankton abundance was log(x + 1)-transformed to handle zero-count observations, and all habitat metrics were log-transformed prior to analysis [ 43 ]. The model form is given below: 
+
+𝑌  = 𝛽 0 + 𝑓  (𝑋 ) + 𝜖  (3) 
+
+𝑓  (𝑋 ) = ∑𝑘  
+
+> 𝑗 =1
+
+𝛽 𝑗 ∅𝑗 (𝑋 ) (4) 
+
+In the equation,  Y represents the response variable (ichthyoplankton abundance);  𝛽 0
+
+is the model intercept;  f (X) denotes the smooth function (thin-plate spline basis) used to build the nonlinear response curve;  𝜖  is the error term, assumed to follow a normal distribution ( 𝜖 ~N(0, 𝜎 2 ));  ∅j (X) is the  j-th spline basis function; and  𝛽 j is the corresponding basis coefficient. 
+
+For model diagnosis, edf = 1 suggests a linear association between predictor  X and response  Y, while edf > 1 signals a nonlinear effect. A statistically significant F-test ( p < 0.05) indicates that the smooth term captures a meaningful non-zero effect; such significance alone cannot confirm nonlinearity, because a significant smooth term with edf  ≈ 1 may still represent a purely linear trend. Adjusted R 2 quantifies the proportion of explained variance, while deviance explained represents the proportion of null deviance captured by the GAM fit; values closer to 1 indicate higher explanatory capacity. 
+
+2.2.3.  Multivariate GAM and Interaction Assessment 
+
+Using the significant habitat predictors retained from univariate GAMs, we developed multivariate GAMs to explore joint effects among multiple habitat variables. Extending    
+
+> https://doi.org/10.3390/su182312420 Sustainability 2026 ,18 , 12420 7 of 25
+
+the univariate GAM framework, multiple smooth functions can be included concurrently, and interaction terms may be introduced to capture non-additive relationships between predictors [ 44 ]. The general model form is given below: 
+
+𝑌  = 𝛽 0 + ∑𝑚  
+
+> 𝑖 =1
+
+𝑓 𝑖 (𝑋 𝑖 ) + ∑𝑖 <𝑗  𝑓 ij (𝑋 𝑖 , 𝑋 𝑗 ) + 𝜀  (5) 
+
+In the equation,  fi (Xi ) represents the smooth function for the main effect of the  i-th physical habitat metric;  fij  (Xi ,Xj ) denotes the interaction term between two predictors, constructed with tensor product smooths to test their joint effects on ichthyoplankton abundance; all other notation follows the definitions provided earlier. 
+
+The workflow for multivariate GAM fitting proceeded as follows: (1) beginning with predictors significant in univariate GAMs, main-effect terms were sequentially added via forward selection; (2) after including the three main effects, interaction terms were added individually, and candidate models were compared using AIC, GCV, deviance explained and adjusted R 2 [45 ]; (3) the final optimal model was selected based on the lowest AIC, highest adjusted R 2 , and statistically significant interaction terms ( p < 0.05); and (4) model fit and predictive performance were assessed using training-set fitting and leave-one-out cross-validation (LOOCV). 
+
+A significant interaction term implies that the two predictors influence ichthyoplankton abundance in a non-additive, synergistic fashion. In contrast, a non-significant interaction supports an independent additive effect. 
+
+Variance inflation factors (VIFs) and mgcv::concurvity() were used to detect linear and nonlinear collinearity; highly redundant predictors were excluded before univariate and multivariate GAM modelling. All GAMs applied cubic shrinkage splines (bs = “cs”) with k = 3, using REML for smooth-parameter estimation. We set  γ = 1.4 and select = TRUE to reduce over-fitting; terms shrunk to near-zero edf were kept in models without man -
+
+ual removal, and model selection was performed over full candidate structures via AIC, adjusted R 2 and deviance explained. Model-structure selection was executed once on the full dataset rather than re-fitted within each LOOCV fold, potentially introducing selection bias. Sensitivity tests for k and  γ assessed curve stability, while nested cross-validation was omitted due to low statistical power of the limited sample. 
+
+2.2.4.  Threshold Identification Approach 
+
+Thresholds were derived only when the fitted smooth contained an interior extremum within the observed data range. For monotonic or non-significant smooth terms without interior extremum, intervals calculated by the 50%-response criterion are still retained as ref -
+
+erence ranges within the observed sampling domain. Such intervals represent high-response segments of the existing dataset only and must not be extrapolated beyond observed predic -
+
+tor ranges; they do not represent intrinsic biological optima. For each GAM response curve, the predictor value at the curve extremum was defined as the reference range. Predictor values associated with the 50%-response interval were treated as thereference range [ 46 –49 ]. The detailed calculation steps are as follows: (1) The minimum, 50%-response-level and maximum values of the response variable  Y along the GAM curve were designated as  Rmin  ,
+
+Rmid  and  Rmax  , respectively. When habitat metric  X acts as a positive driver, the suitable range of response  Y is [ Rmid  ,Rmax  ]; otherwise, the suitable range follows [ Rmin  ,Rmid  ]. (2) The suitable range for habitat metric  X was calculated using the following expressions: 
+
+For habitat metric X as a positive driver: 
+
+[𝐼 𝑑 , 𝐼 𝑢 ] = {𝑋 ∣𝑅 mid  ≤ 𝑌  ≤ 𝑅 max } (6) 
+
+For habitat metric X as a negative driver: 
+
+[𝐼 𝑑 , 𝐼 𝑢 ] = {𝑋 ∣𝑅 min  ≤ 𝑌  ≤ 𝑅 mid } (7)    
+
+> https://doi.org/10.3390/su182312420 Sustainability 2026 ,18 , 12420 8 of 25
+
+In the equation,  Id represents the lower bound of the suitability interval, and  Iu repre -
+
+sents the upper bound of the suitability interval. 
+
+# 3.  Results 
+
+3
+
+.1
+
+. Screening Outcomes for Core Physical Habitat Metrics 
+
+Spearman’s rank correlation analyses between habitat metrics from the Sanduizi and Xiangjiaba gauges and ichthyoplankton abundance in the Panzhihua and Yibin reaches are summarized in Tables  2 and  3. 
+
+> Table 2. Spearman’s rank correlations between physical habitat metrics at the Sanduizi gauge and ichthyoplankton abundance in the Panzhihua reach (retained core habitat metrics).
+
+Physical Habitat Metric  Correlation Coefficient (r)  p-Value 
+
+MWT  0.725  p < 0.01 
+
+FWL  −0.705  p < 0.01 
+
+flood_min  0.587  p < 0.05      
+
+> Notes: (1) MWT: mean water temperature; FWL: 5-day magnitude of daily water-level change; and flood_min: minimum flood discharge. (2) p< 0.05 denotes statistical significance, and p< 0.01 denotes high significance.
+> Table 3. Spearman’s rank correlations between physical habitat metrics at the Xiangjiaba gauge and ichthyoplankton abundance in the Yibin reach (retained core habitat metrics).
+
+Physical Habitat Factor  Correlation Coefficient (r)  p-Value 
+
+MWT  0.550  p < 0.05 
+
+flood_cv  0.519  p < 0.05 
+
+month5  −0.525  p < 0.05 
+
+month6  −0.554  p < 0.05 
+
+raise.10  0.554  p < 0.05 
+
+flood_min  −0.643  p < 0.01    
+
+> Notes: (1) MWT: mean water temperature; flood_cv: coefficient of variation for flood discharge; month5: mean discharge in May; month6: mean discharge in June; and raise.10: 10-day mean rate of discharge rise. flood_min: Minimum flood discharge. (2) p< 0.05 denotes statistical significance, and
+> p< 0.01 denotes high significance.
+
+Tables  2 and  3 show that, for the Panzhihua reach, ichthyoplankton abundance ex -
+
+hibited a significant positive correlation with mean water temperature (MWT; r= 0.725, 
+
+p < 0.01), making MWT the primary positive driver, and a significant negative correlation with the 5-day magnitude of daily water-level change (FWL; r =  −0.705,  p < 0.01). Mini -
+
+mum flood discharge (flood_min) was positively correlated with abundance (r = 0.587, 
+
+p < 0.05), suggesting that a threshold minimum discharge is required and that extreme water-level fluctuations should be avoided. For the Xiangjiaba reach, ichthyoplankton abundance was positively correlated with mean water temperature (MWT; r = 0.550), the spawning-period discharge coefficient of variation (flood_cv; r = 0.519), and the 10-day rate of discharge rise (raise.10; r = 0.554). Significant negative correlations were found for May mean discharge (month5; r =  −0.525), June mean discharge (month6; r =  −0.554), and flood_min (r =  −0.643) ( p < 0.05 or  p < 0.01). The larger set of significant discharge metrics at this gauge implies that spawning responses are more sensitive to multi-faceted flow regimes. These retained predictors and ichthyoplankton abundance were subsequently adopted as explanatory and response variables for the nonlinear GAM fitting, respectively. 
+
+Among the Spearman-significant predictors, five discharge-derived metrics (month5, month6, flood_min, flood_cv, raise.10) stemmed from the same hydrological time-series. Collinearity diagnostics revealed obvious linear and nonlinear redundancy (Table  4). VIF    
+
+> https://doi.org/10.3390/su182312420 Sustainability 2026 ,18 , 12420 9 of 25
+
+values ranged from 4.24 to 7.46 and full-mode concurvity estimates varied between 0.76 and 0.96. Due to severe statistical redundancy that may distort smooth terms and  p-values in GAM outputs, month5, month6 and raise.10 were excluded from subsequent univariate and multivariate GAM analyses. Only MWT, flood_cv and flood_min entered the following GAM modelling procedures. 
+
+Table 4.  Collinearity diagnostics of discharge-derived predictors for the Yibin–Xiangjiaba reach. 
+
+Predictor  VIF  Concurvity (Estimate)  Included in GAM Modelling 
+
+month5  7.32  0.945  No 
+
+month6  7.46  0.959  No 
+
+flood_min  4.86  0.787  Yes 
+
+flood_cv  4.24  0.762  Yes 
+
+raise.10  6.45  0.946  No 
+
+Note: VIF > 5 indicates high linear collinearity; concurvity (estimate) > 0.8 denotes severe nonlinear concurvity. Predictors marked “No” were excluded from GAM modelling because severe redundancy may distort GAM smooth-term shapes and  p-values. 
+
+3
+
+.2
+
+. Single-Predictor Response Curves Linking Core Physical Habitat Metrics and Ichthyoplankton Abundance 
+
+Model diagnostics and response curves for core habitat metrics from the Sanduizi gauge against ichthyoplankton abundance in the Panzhihua reach are provided in Table  5
+
+and Figure  2.
+
+Figure 2.  Response curves for core physical habitat metrics at the Sanduizi gauge and ichthyoplankton abundance in the Panzhihua reach. Notes: (1) flood_min, minimum discharge; FWL, 5-day magnitude     
+
+> https://doi.org/10.3390/su182312420 Sustainability 2026 ,18 , 12420 10 of 25
+> of daily water-level change; and MWT, mean water temperature. (2) Within each panel, the solid black line shows the fitted smooth function, the pale blue shaded region indicates the 95% confidence interval, black points denote partial residuals, and short vertical rug ticks along the horizontal axis mark the locations of raw observations. The vertical axis shows centered partial effects, which quantify the net effect of each predictor on ichthyoplankton abundance after centering. (3) s(variable, edf) denotes the smooth function for the predictor, where the second numeric value is the estimated effective degrees of freedom.
+> Table 5. GAM diagnostic outcomes for response curves of physical habitat metrics at the Sanduizi gauge and ichthyoplankton abundance in the Panzhihua reach.
+
+Explanatory Variable  GAM Results 
+
+R2 p-Value  edf  D-e 
+
+MWT  0.429  0.0138  1.400  48.6% 
+
+FWL  0.150  0.2070  1.451  23.8% 
+
+flood_min  0.205  0.1460  1.822  30.9%  
+
+> Notes: (1) MWT, mean water temperature; FWL, 5-day magnitude of daily water-level change; and flood_min, minimum flood discharge. (2) R 2, coefficient of determination; edf, effective degrees of freedom; and D-e, deviance explained.
+
+As shown in Table  5 and the MWT response curve (Figure  2), mean water temper -
+
+ature exerted the strongest significant effect on ichthyoplankton abundance. The model yielded an adjusted R 2 of 0.429 with 48.6% deviance explained. Its effective degrees of freedom (edf = 1.400) are near unity, suggesting a predominantly monotonic increasing relationship. The curve demonstrates that mean water temperature exerts a negative effect on ichthyoplankton abundance below 18.5 °C. As temperature rises, the effect switches from negative to positive and continues to increase, with the positive influence intensifying substantially near 19.5 °C. This finding highlights that suitable thermal conditions are critical for supporting spawning activity in the Panzhihua reach. 
+
+Minimum flood discharge showed a nonlinear association with ichthyoplankton abun -
+
+dance, with edf = 1.822 and 30.9% deviance explained. Contrary to the significant positive association identified in the preceding correlation analysis, its response curve presents a distinct inverted-U pattern: minimum flood discharge promoted ichthyoplankton abun -
+
+dance within the intermediate range of 1200–1700 m 3 /s, while effects turned negative under low (<1200 m 3 /s) or high (>1800 m 3 /s) discharge conditions. This pattern implies that moderate baseline discharge sustains favorable spawning habitat. This comparison illus -
+
+trates the capacity of GAMs to resolve complex nonlinear patterns; despite weak statistical significance ( p = 0.146), the curve shape identifies a plausible ecological threshold. The response curve for the 5-day magnitude of daily water-level change displayed a generally shallow declining trend (edf = 1.451, 23.8% deviance explained,  p = 0.207). This trend suggests gradually increasing negative impacts on ichthyoplankton abundance with larger daily water-level fluctuations, though this relationship was not statistically significant across the observed dataset ( p > 0.05). For non-significant terms (flood_min, FWL) under  n = 13, thresholds were calculated using the central fitted line and 95% confidence-interval bounds, respectively. Values from the fitted line serve as point estimates, while confidence bounds yield uncertainty ranges. Only MWT thresholds are statistically supported ( p < 0.05); flood_min and FWL outputs are exploratory estimates. 
+
+In summary, of the three core habitat metrics examined, mean water temperature exerted a statistically significant nonlinear effect on ichthyoplankton abundance and acted as a key driver in the Panzhihua reach. While minimum flood discharge and the 5-day water-level change metric were not significant, their curves delineated a suitable baseline discharge range and the potential adverse impacts of water-level variability, respectively.    
+
+> https://doi.org/10.3390/su182312420 Sustainability 2026 ,18 , 12420 11 of 25
+
+Given the strong thermal control and the ecological threshold implied by flood_min, these two variables were retained as core habitat metrics for subsequent modelling. 
+
+Model diagnostic statistics and response curves for core physical habitat metrics at the Xiangjiaba gauge against ichthyoplankton abundance in the Yibin reach are provided in Table  6 and Figure  3.
+
+Figure 3.  Response curves for core physical habitat metrics at the Xiangjiaba gauge and ichthyoplank -
+
+ton abundance in the Yibin reach. Notes: (1) flood_cv, coefficient of variation for discharge during the spawning period; flood_min, minimum flood discharge; and MWT, mean water temperature. (2) Within each panel, the solid black line shows the fitted smooth function, the pale blue shaded region indicates the 95% confidence interval, black points denote partial residuals, and short vertical rug ticks along the horizontal axis mark the locations of raw observations. The vertical axis shows centered partial effects. (3) s(variable, edf) denotes the smooth function for the predictor, where the second numeric value is the estimated effective degrees of freedom. 
+
+Table 6.  GAM diagnostic outcomes for response curves of physical habitat metrics at the Xiangjiaba gauge and ichthyoplankton abundance in the Yibin reach. 
+
+Explanatory Variable  GAM Results 
+
+R2 p-Value  edf  D-e 
+
+MWT  0.667  0.000127  1.000  69.1% 
+
+flood_cv  0.824  1.70  × 10 −5 1.946  84.9% 
+
+flood_min  0.811  2.47  × 10 −5 1.878  83.6% 
+
+Note: R 2 , coefficient of determination; edf, effective degrees of freedom; and D-e, Deviance explained.    
+
+> https://doi.org/10.3390/su182312420 Sustainability 2026 ,18 , 12420 12 of 25
+
+As shown in Table  6 and Figure  3, all habitat metrics at the Xiangjiaba gauge exerted significant effects on ichthyoplankton abundance in the Yibin reach ( p < 0.05), with obvious differences in effect magnitude and response shape across predictors. The primary drivers comprised the spawning-period discharge coefficient of variation, minimum flood discharge, and mean water temperature. Minimum flood discharge and the spawning-period discharge coefficient of variation explained comparable and the largest proportions of deviance, both indicating strongly nonlinear responses; mean water temperature explained 69.1%. The curve presented a distinct U-shaped pattern: the fitted response reached its minimum at intermediate variability (0.35–0.55) and increased towards both ends of the observed range. This pattern suggests that intermediate flow variability suppresses spawning, while higher flow variability within the sampled range is associated with favourable spawning responses. 
+
+The response curve for minimum flood discharge presented a clear L-shaped, mono -
+
+tonic declining trend. Minimum flood discharge strongly promoted ichthyoplankton abun -
+
+dance below 1400 m 3 /s. As discharge increased, this positive effect diminished rapidly and transitioned to a sustained negative effect above 1800 m 3 /s. This finding implies that a relatively low baseline discharge is essential to sustain suitable spawning habitat in the Yibin reach, while excessively high baseline discharge imposes adverse impacts. Because the counts were not standardized to the volume of water filtered, part of this inverse associ -
+
+ation may reflect flow-driven dilution of eggs and larvae rather than a purely biological response. The curve for mean water temperature exhibited a typical monotonic increas -
+
+ing trend. MWT exerted negative effects on ichthyoplankton abundance below 21 °C; as temperature rose, effects switched from negative to positive and intensified, with a strong positive driving effect above 22 °C. This thermal response agrees with observations from the Sanduizi gauge and reinforces that suitable temperature is a fundamental requirement for spawning. Nevertheless, the deviance explained by MWT declined, and flow variables became more influential, demonstrating that flow processes dominate ichthyoplankton abundance dynamics in this reach. 
+
+Of the analyzed habitat metrics from the Xiangjiaba gauge, the spawning-period dis -
+
+charge coefficient of variation, minimum flood discharge and mean water temperature yielded the highest deviance explained and formed the core habitat set controlling ichthy -
+
+oplankton abundance. These three metrics jointly govern habitat suitability of the Yibin spawning reach across three dimensions: flow variability, baseline discharge magnitude and thermal conditions. They were retained as core habitat metrics for subsequent multi -
+
+variate modelling. 
+
+3
+
+.3
+
+. Analysis of Multi-Factor Synergistic Effects 
+
+Univariate GAM outputs from the Sanduizi gauge indicated that mean water tempera -
+
+ture was the primary predictor shaping drifting-egg fish responses (edf = 1.10,  p < 0.05). Minimum flood discharge entered the screening set based on its positive rank correlation, yet its univariate smooth did not reach statistical significance ( p = 0.146) and was there -
+
+fore treated as an exploratory factor rather than a confirmed primary predictor. For the Xiangjiaba gauge, univariate GAM identified spawning-period minimum flood discharge, discharge coefficient of variation and mean water temperature as the three leading controls on fish reproductive outcomes. To address the limitation that single-factor models cannot quantify interactive effects between predictors, we fitted independent multivariate GAMs using the retained key habitat metrics for each gauge to explore their joint effects. Modelling outputs for the Panzhihua reach are provided in Table  7, Figures  4 and  5.   
+
+> https://doi.org/10.3390/su182312420 Sustainability 2026 ,18 , 12420 13 of 25
+
+Figure 4.  GAM partial effect curves for mean water temperature (MWT) and minimum flood discharge (flood_min) against ichthyoplankton abundance. Notes: (1) Left panel, partial effect of MWT; right panel, partial effect of flood_min. (2) Each panel illustrates the independent effect of one predictor on ichthyoplankton abundance with the other predictor held fixed. (3) Within each panel, the solid black line shows the fitted smooth function, the pale blue shaded region indicates the 95% confidence interval, black points denote partial residuals, and short vertical rug ticks along the horizontal axis mark raw observation locations. The vertical axis shows centered partial effects. 
+
+Figure 5.  Comparison of observed and model-predicted ichthyoplankton abundance: ( a) training subset; ( b) leave-one-out cross-validation (LOOCV) subset. Notes: (1) ( a) Training subset; ( b) cross-validation subset. The red dashed line is the 1:1 reference line (y = x), corresponding to perfect prediction. (2) Black points in panel ( a) and blue points in panel ( b) stand for samples from the training and cross-validation subsets, respectively. R 2 refers to the coefficient of determination between observed and predicted values. (3) The training (R 2 = 0.503) and LOOCV (R 2 = 0.214) results show the model retains moderate predictive capacity, yet generalizability declines for unseen samples. 
+
+As shown in Table  7, model fit improved slightly with the sequential addition of main effects. From Model A1 to Model A2, the AIC declined from 26.56 to 26.46, adjusted R 2 rose from 0.423 to 0.438, and deviance explained increased from 46.80% to 48.71%. The fitted edf values (1.10 for MWT versus 0.13 for flood_min) indicate that the gain in explanatory power originates almost entirely from the thermal term; flood_min smooth was penalized to near-zero edf with only marginal deviance contribution (+1.91%). This shrunk term was kept in the model rather than manually dropped, and flood_min is treated as an exploratory factor. Including the tensor product interaction term in Model A3 yielded identical AIC, adjusted R 2 and deviance explained values to Model A2, and the interaction remained non-   
+
+> https://doi.org/10.3390/su182312420 Sustainability 2026 ,18 , 12420 14 of 25
+
+significant ( Ti-p  = 0.8419), suggesting no interactive effect between mean water temperature and minimum flood discharge. In practical terms, Model A3 collapsed to the main-effects structure of Model A2 after incorporating the non-significant interaction term. Model A2 achieved considerable explanatory power with the joint predictors: mean water temperature was the leading driver, accounting for 46.80% of deviance in the univariate model, and minimum flood discharge added an extra 1.91% of explained deviance once temperature was accounted for. Nevertheless, the two predictors operated independently rather than jointly: elevated water temperature directly facilitates spawning, while higher minimum flood discharge sustains baseline flow conditions, and the effect of one predictor does not vary with the magnitude of the other. 
+
+Table 7.  Multivariate GAM analysis of joint effects between core physical habitat metrics at the Sanduizi gauge and ichthyoplankton abundance in the Panzhihua reach. 
+
+No  Model_Structure  D-e  AIC  R2 edf-sum  Ti-p 
+
+Model A1  MWT  46.80%  26.56  0.423  1.10  –
+
+Model A2  MWT + flood_min  48.71%  26.46  0.438  1.23  –
+
+Model A3  MWT + flood_min + ti(MWT, flood_min)  48.71%  26.46  0.438  1.23  0.842 
+
+Notes: (1) MWT, mean water temperature; flood_min, minimum flood discharge; ti(MWT, flood_min), tensor product interaction term for testing the interactive effect between the two predictors; edf-sum, total effective degrees of freedom of all smooth terms within the model;  Ti-p , p-value of the tensor product interaction term; AIC, Akaike information criterion; and R 2 , adjusted coefficient of determination. “–” denotes models without an interaction term. (2) Lower AIC values and higher deviance explained indicate improved model performance. (3) In Model A2 the fitted effective degrees of freedom were 1.10 for s(MWT) and 0.13 for s(flood_min); the flood_min smooth was effectively shrunk to near zero under the applied penalty, so its contribution to deviance explained was marginal (+1.91%). Flood_min acts as an exploratory factor in this analysis. (4) Penalized-shrunk smooth terms (edf = 0) were retained without manual removal. Fixed tuning parameters: k = 3,  γ = 1.4. 
+
+Full term-wise diagnostics, cross-validation metrics, and sensitivity-analysis outputs for multivariate GAMs at the Sanduizi reach are provided in Table  8.
+
+Table 8.  Model diagnostics, cross-validation and sensitivity analysis of the multivariate GAMs for the Sanduizi reach. 
+
+Item  Setting  edf (Terms)  edf (Total) 
+
+Dev. Expl. (%)  Adj-R 2 LOOCV RMSE 
+
+LOOCV r
+
+Main model  Model A2: s(MWT) + s(flood_min), k = 3,  γ = 1.4 
+
+MWT 1.10; flood_min 0.13  1.23  48.7  0.438  — —
+
+Basis-dimension check  k-index  p, both smooths  0.23; 0.19  — — — — —
+
+LOOCV, fixed formula  Selected structure  — 1.23  48.7  0.438  0.573  0.462 
+
+LOOCV, re-selection each fold  Structure re-chosen per fold  — — — — 0.573  0.462 
+
+Sensitivity range  k = 3/4,  γ = 1.0/1.4  — 2.08–3.02  45.2–57.0  0.407–0.498  — —
+
+Notes: All smooths used cubic shrinkage splines (bs = “cs”) with REML estimation and select = TRUE. The model converged within six iterations; the Hessian was positive definite, and the maximum gradient was below 10 −7 . K-index  p-values above 0.05 indicate no evidence that k was set too low. The flood_min smooth was shrunk to edf = 0.13 and is treated as an exploratory factor. In 13 LOOCV folds, the fold-wise re-selection chose Mode A1 in 6 folds and Model A2 in 7 folds and never selected the interaction model (Model A3). Two LOOCV schemes differed by less than 10 −5 . Model-selection uncertainty therefore had a negligible effect on predictive performance of Model2; across the 12 sensi -
+
+tivity settings the ranking ModelA1 < Model A2  ≈ Model A3 remained unchanged, and the interaction term was always shrunk to zero. Univariate statistics are reported in Tables  5 and  6 of the main text. “—“ denotes not applicable.    
+
+> https://doi.org/10.3390/su182312420 Sustainability 2026 ,18 , 12420 15 of 25
+
+From Table  8, the k-index tests indicate appropriate basis-dimension settings for the Sanduizi multivariate GAM. Nearly consistent LOOCV metrics between fixed-structure and fold-wise re-selection schemes suggest that model-selection uncertainty exerted little influence on predictive outcomes. Sensitivity analysis demonstrates stable ranking of candidate models under varied penalty and basis-dimension parameters, confirming the robustness of the main modelling results. Although flood_min was retained in Model A2, its very low effective degrees of freedom further identifies it as an exploratory factor. 
+
+Overall, Model A2 (MWT + flood_min) was selected as the best multivariate GAM for the Sanduizi gauge. This model quantifies an independent regulatory pathway where water temperature acts as the dominant driver and minimum flood discharge serves as a secondary supporting factor. To visualize the independent partial effects of mean water temperature and minimum flood discharge within the optimal model (Model A2) and assess model robustness, we produced partial effect plots (Figure  4) and training-validation scatter plots (Figure  5). 
+
+As shown in Figure  4, mean water temperature exerted a significant positive effect on ichthyoplankton abundance (left panel). This partial effect curve followed a monotonic increasing trend, suggesting that warmer conditions support spawning activity. By com -
+
+parison, the partial effect curve for minimum flood discharge was nearly flat (right panel) and associated with a relatively broad confidence band, which reveals a weak independent effect of minimum flood discharge once temperature was accounted for. Inclusion of this predictor raised deviance explained from 46.80% to 48.71% (+1.91%) and lowered the AIC from 26.56 to 26.46, demonstrating that minimum flood discharge plays only a modest secondary role in regulating ichthyoplankton abundance. 
+
+The model achieved good fit for the training subset (Figure  5a). LOOCV outputs revealed that predicted values retained an overall positive correlation with observations, yet points were far more scattered than those in the training subset (Figure  5b). Low LOOCV-based predictive metrics reflect limited predictive reliability for the Panzhihua-reach model. No independent external dataset is available for external validation. This pattern implies that with the limited sample size of  n = 13, predictive performance is subject to non-negligible uncertainty, and model robustness needs further evaluation using extended time-series records. 
+
+Multivariate GAM outputs for the Yibin reach at the Xiangjiaba gauge are provided in Table  9. The model fit improved and then levelled off with the sequential addition of main effects. From Model 1 to Model 2, the AIC declined from  −0.28 to  −6.70, adjusted R 2 rose from 0.821 to 0.896, and deviance explained increased from 84.4% to 92.0%, confirming that the spawning-period discharge coefficient of variation and minimum flood discharge were the primary predictors of ichthyoplankton abundance. Adding mean water temperature in Model 3 yielded no change in AIC ( −6.70) or adjusted R 2 (0.896), showing that the standalone effect of mean water temperature contributed negligible explanatory power. 
+
+We then introduced each tensor product interaction term individually to the three main-effect structures. Model 4 delivered the best fit, with the lowest AIC ( −6.84), highest adjusted R 2 (0.902) and highest deviance explained (92.77%), and its interaction term was statistically significant ( Ti-p  = 0.007). The interaction terms in Model 5 ( Ti-p  = 0.334) and Model 6 ( Ti-p  = 0.629) were non-significant. Within Model 4, the spawning-period discharge coefficient of variation and minimum flood discharge together accounted for nearly all explanatory power, while the main effect of mean water temperature was marginal. Nevertheless, the flood_cv*flood_min interaction was significant, which reveals a statistical non-additive association rather than definitive biological synergy. Two distinct combinato -
+
+rial regimes on the response surface can produce favourable spawning responses: spawning can be promoted under high flow variability coupled with low-to-moderate minimum flood    
+
+> https://doi.org/10.3390/su182312420 Sustainability 2026 ,18 , 12420 16 of 25
+
+discharge; alternatively, positive spawning outcomes can also occur under low flow vari -
+
+ability together with high minimum flood discharge. Neither predictor alone is sufficient to guarantee favourable spawning conditions. Overall, Model 4 was selected as the optimal multivariate GAM for the Xiangjiaba gauge according to the Akaike information criterion (AIC), which balances goodness-of-fit and effective model complexity. The primary goal of this modelling step was to explore potential synergistic ecological interactions among hydrological predictors rather than to build a predictive forecasting tool. Although Model 4 yielded the lowest leave-one-out cross-validation predictive performance compared with additive alternatives, its tensor–product interaction term was statistically significant, and convergence and basis-dimension checks passed. We therefore retain Model 4 for mecha -
+
+nistic exploration while explicitly acknowledging its limited out-of-sample generalizability; the inferred synergistic effect should not be extrapolated beyond the observed data range.  
+
+> Table 9. Multivariate GAM analysis of joint effects among core physical habitat metrics at the Xiangjiaba gauge and ichthyoplankton abundance in the Yibin reach.
+
+No.  Model_Structure  D-e  AIC  R2 edf-sum  Ti-p 
+
+Model 1  flood_cv  84.40%  −0.28  0.821  1.81  -
+
+Model 2  flood_cv + flood_min  92.00%  −6.70  0.896  3.25  -
+
+Model 3  flood_cv + flood_min + MWT  92.00%  −6.70  0.896  3.25  -
+
+Model 4  flood_cv + flood_min + MWT + ti(flood_cv, flood_min)  92.77%  −6.84  0.902  3.63  0.007 
+
+Model 5  flood_cv + flood_min + MWT + ti(flood_cv, MWT)  92.00%  −6.70  0.896  3.25  0.334 
+
+Model 6  flood_cv + flood_min + MWT + ti(flood_min, MWT)  92.00%  −6.70  0.896  3.25  0.629       
+
+> Notes: (1) flood_cv, coefficient of variation for discharge during the spawning period; flood_min, minimum flood discharge; MWT, mean water temperature; and ti(flood_cv, flood_min), tensor product interaction term for testing the interactive effect between the two predictors. “–” denotes models without an interaction term. (2) Models were constructed via a stepwise workflow: the full main-effects model (flood_cv + flood_min + MWT) was fitted first, followed by the separate addition of each pairwise tensor term to examine interactive effects. (3) D-e, deviance explained; AIC, Akaike information criterion; R 2, adjusted coefficient of determination; edf-sum, total effective degrees of freedom of all smooth terms within the model; and Ti-p ,p-value of the tensor product interaction term. (4) Higher deviance explained and R 2, alongside lower AIC values, indicate improved model performance; Ti-p < 0.05 denotes a statistically significant interaction. Given the restricted sample size, only one interaction term was evaluated per model.
+
+Full term-wise diagnostics, cross-validation metrics, and sensitivity-analysis outputs for multivariate GAMs at the Xiangjiaba reach are shown in Table  10 .
+
+From Table  10 , the optimal Model 4 for the Xiangjiaba reach shows a statistically signif -
+
+icant interaction between flood_cv and flood_min, indicating synergistic regulatory effects between the two flow variables. Nevertheless, its leave-one-out cross-validation perfor -
+
+mance is inferior to additive models, demonstrating that the detected interaction is only supported by within-sample data with limited out-of-sample generalizability. Although the main-effect of MWT is shrunk close to zero by penalization, this finding only reflects the absence of independent main-effect after controlling flow covariates and does not negate the intrinsic ecological significance of water temperature. Collectively, Model 4 is suitable for mechanistic exploration and should not be extrapolated beyond the observed data range. 
+
+To visualize the joint interactive effect between spawning-period discharge coefficient of variation and minimum flood discharge within the optimal model (Model 4) and assess model robustness, we produced interaction contour plots (Figure  6) and training-validation scatter plots (Figure  7).    
+
+> https://doi.org/10.3390/su182312420 Sustainability 2026 ,18 , 12420 17 of 25
+
+Table 10.  Term-wise diagnostics and cross-validated comparison of the multivariate GAMs for the Xiangjiaba reach. 
+
+Panel  Model/Term  edf  p AIC  LOOCV RMSE  LOOCV Pred. R 2
+
+A. Optimal model (Model 4)  s(flood_cv)  1.56  0.00099  — — —
+
+A. Optimal model (Model 4)  s(flood_min)  ≈0 0.229  — — —
+
+A. Optimal model (Model 4)  s(MWT)  ≈0 0.712  — — —
+
+A. Optimal model (Model 4)  ti(flood_cv, flood_min)  2.07  0.007  — — —
+
+A. Optimal model (Model 4)  Model 4  3.63  — −6.84  0.275  0.650 
+
+B. Comparison  Mode 1  1.81  — −0.28  0.254  0.702 
+
+B. Comparison  Model 2/Model 3  3.25  — −6.70  0.229  0.758 
+
+Notes: All smooths used cubic shrinkage splines (bs = “cs”) with REML estimation and select = TRUE; Panel A: Model 4 converged within 13 iterations with a positive definite Hessian. K-index  p-values of 0.41, 0.86, 0.98 and 0.52 indicate no evidence that k was set too low. The flood_min and MWT main effects were shrunk to edf  ≈ 0 within Model 4; flood_min is therefore treated as an exploratory factor, and the loss of the MWT main effect after controlling for flow covariates does not negate its ecological significance established in univariate analysis. Panel B: Model 3 gave identical values to Model 2, while Model 5 and Model 6 ( Ti-p  = 0.334 and 0.629) did not improve on Model 3; therefore, only the three distinct specifications are listed. The AIC-selected Model 4 had the lowest training RMSE (0.125) but the highest LOOCV RMSE, whereas the additive Model 2/Model 3 attained the best LOOCV performance. Univariate statistics are reported in Table  6 of the main text. “—” denotes not applicable. 
+
+Figure 6.  Nonlinear joint effects of discharge coefficient of variation and minimum flood discharge on ichthyoplankton abundance. Notes: (1) This contour plot is derived from the tensor product interaction term ti(flood_cv, flood_min) of the multivariate GAM. The horizontal axis shows flood_cv, and the vertical axis shows flood_min. (2) Background shading denotes centered partial effects; the color gradient from blue to red corresponds to a transition from negative to positive partial effects. Solid grey lines mark contours of predicted partial effects, and the color bar on the right quantifies    
+
+> https://doi.org/10.3390/su182312420 Sustainability 2026 ,18 , 12420 18 of 25
+
+partial effect magnitudes. (3) Spatial color patterns illustrate the joint behavior of the two flow predictors: partial effects reach a minimum at moderate flood_cv (approximately 0.6, blue region, negative influence). At high flood_cv (>0.65) paired with low flood_min (<1600 m 3 /s), the two predictors produce a strong positive joint effect (dark red region). An additional positive response is visible at the upper margin of the plot, corresponding to low flood_cv combined with high flood_min. Note that this represents a statistical correlative pattern derived from observational data and does not confirm causal biological synergy. 
+
+Figure 7.  Comparison of observed and model-predicted ichthyoplankton abundance: ( a) training subset; ( b) leave-one-out cross-validation (LOOCV) subset. Notes: (1) ( a) Training subset; ( b) cross-validation subset. The red dashed line is the 1:1 reference line (y = x), corresponding to perfect prediction. Black points in panel ( a) and blue points in panel ( b) represent samples from the training and cross-validation subsets, respectively. (2) R 2 refers to the coefficient of determination between observed and predicted values. The training R 2 = 0.930 and LOOCV (R 2 = 0.695) results show good in-sample fitting, while out-of-sample predictive skill is only moderate given limited sample size. 
+
+As shown in Figure  6, discharge coefficient of variation and minimum flood discharge exerted pronounced nonlinear joint effects on ichthyoplankton abundance, with clear thresh -
+
+old behaviors. Background shading shifts from dark blue (negative partial effect, suppress -
+
+ing spawning) to dark red (positive partial effect, facilitating spawning), while white areas mark the transition zone where partial effects approach zero. For conditions with low minimum flood discharge (<1400 m 3 /s) and low discharge variability (<0.5), the dark blue shading indicates strong suppression of spawning under depleted, hydrologically homoge -
+
+nized flow regimes. A vertical white trough band emerges near a discharge coefficient of variation of 0.6, suggesting that moderate flow variability alone cannot support favorable spawning conditions. Dark red zones, corresponding to the strongest positive partial effects, occur under two scenarios: where discharge variability exceeds 0.65 alongside relatively low minimum flood discharge (<1600 m 3 /s), and where minimum flood discharge is very high (>1900 m 3 /s) alongside low discharge variability (<0.4). This pattern demonstrates that neither adequate baseline flow nor flow variability in isolation maximizes spawning re -
+
+sponse. Favorable spawning conditions emerge only from specific combinations of baseline discharge and flow variability. 
+
+As shown in Figure  7, cross-validation confirms that the model delivers predictive performance, accompanied by moderate uncertainty. Within the training subset (Figure  7a), black points cluster tightly along the red 1:1 reference line, reflecting excellent agreement with training observations (R 2 = 0.930). For leave-one-out cross-validation (LOOCV; Figure  7b), blue points retain an overall significant positive association (LOOCV R 2 = 0.695) yet are more scattered than training points; several observations depart considerably from the reference line, which implies non-negligible prediction error given the limited sample    
+
+> https://doi.org/10.3390/su182312420 Sustainability 2026 ,18 , 12420 19 of 25
+
+size. Even so, the global positive association across LOOCV points remains significant, LOOCV correlation-based R 2 was 0.695 and predictive R 2 was 0.650, with RMSE = 0.275 and MAE = 0.221. These metrics show limited out-of-sample predictive capacity. No indepen -
+
+dent external dataset exists to conduct external validation; cross-validation performance is only assessed via internal resampling. Given the decline relative to the additive specification, the model is considered to capture the dominant flow signal while retaining non-negligible uncertainty, and its transferability requires confirmation with longer records. Overall, Model 4 demonstrates that spawning habitat requirements at the Xiangjiaba gauge do not arise from the linear additive effects of individual predictors. Instead, they emerge from the joint interplay between baseline minimum flood discharge and flow variability regimes. 
+
+3
+
+.4
+
+. Suitable Ecological Threshold Ranges 
+
+Using single-factor response curves linking core physical habitat metrics to ichthy -
+
+oplankton abundance, we quantitatively derived upper and lower bounds of suitable spawn -
+
+ing thresholds for the Panzhihua and Yibin reaches following the proposed threshold identification approach. These results are summarized in Tables  11  and  12 . 
+
+> Table 11. Suitable ecological threshold ranges of physical habitat metrics for the Panzhihua reach.
+
+Physical Habitat Factor  Unit 
+
+Point Estimate (Central Smooth Line) 
+
+Interval from Upper 95%-CI Bound 
+
+Interval from Lower 95%-CI Bound 
+
+Threshold Type 
+
+MWT  °C  19.00–19.80  18.7–20.1  19.1–19.6  Statistically supported 
+
+FWL  m 0.33–0.52  0.28–0.58  0.36–0.48  Exploratory estimate 
+
+flood_min  m3 /s  1200–1700  1100–1850  1250–1650  Exploratory estimate    
+
+> Note: MWT, mean water temperature; FWL, 5-day magnitude of daily water-level change; flood_min, minimum flood discharge. Point estimates derive from the central fitted smooth line. The two addi -
+> tional intervals were obtained by applying the identical 50%-response-level workflow (Section 2.2.4 )to the upper and to the lower 95% confidence-interval bounds, respectively; the upper-bound curve yields a wider suitable interval and the lower-bound curve a narrower one, so their spread expresses estimation uncertainty. Exploratory estimates come from non-significant GAM fits and require prudent interpretation.
+> Table 12. Suitable ecological threshold ranges of physical habitat metrics for the Yibin reach.
+
+Physical Habitat Factor  Unit 
+
+Point Estimate (Central Smooth Line) 
+
+Interval from Upper 95%-CI Bound 
+
+Interval from Lower 95%-CI Bound 
+
+Threshold Type 
+
+MWT  °C  20.8–22.4  20.7–22.4  21.0–22.0  Statistically supported 
+
+flood_cv  - 0.50–0.80  0.48–0.82  0.53–0.78  Statistically supported 
+
+flood_min  m3 /s  1200–1750  1150–1800  1250–1700  Statistically supported  
+
+> Note: MWT, mean water temperature; flood_cv, coefficient of variation for discharge during the spawning period; and flood_min, minimum flood discharge. Point estimates derive from the central fitted smooth line. The 50%-response-level threshold-identification procedure defined in Section 2.2.4
+> was independently applied to the upper-bound and lower-bound curves of the 95% confidence interval to derive corresponding suitable-habitat intervals for each boundary.
+
+As shown in Table  11 , point estimates derived from the central fitted line are 19.00–19.80 °C for mean water temperature (MWT), 0.33–0.52 m for the 5-day magnitude of daily water-level change (FWL), and 1200–1700 m 3 /s for minimum flood discharge (flood_min). Corresponding intervals obtained from the upper- and lower-bound curves of the 95% confidence interval are also reported in Table  11 . MWT constitutes a data-bounded reference level threshold ( p < 0.05). Given that the flood_min smooth was shrunk to edf = 0.13 in the multivariate model and that both flood_min and FWL yielded non-   
+
+> https://doi.org/10.3390/su182312420 Sustainability 2026 ,18 , 12420 20 of 25
+
+significant univariate-model results, their intervals are exploratory estimates and should be interpreted prudently. 
+
+As shown in Table  12 , point estimates derived from the central fitted line are 20.8–22.4 °C for mean water temperature (MWT), 0.50–0.80 for spawning-period discharge coefficient of variation (flood_cv), and 1200–1750 m 3 /s for minimum flood discharge (flood_min). The MWT smooth for the Yibin reach is linear (edf = 1.00), rising to the upper limit of observed temperature; this interval represents the warm segment of sampled data rather than an ecological optimum. 
+
+Comparison between Tables  11  and  12  reveals that mean water temperature and minimum flood discharge serve as fundamental habitat metrics at both sites, while the Yibin reach exhibits more complex and restrictive hydrological needs. Suitable habitat at the Panzhihua reach is described by three metrics, with mean water temperature as the primary driver. In contrast, suitable spawning conditions at the Yibin reach depend on the joint effects of three metrics, where flow regime rhythm constitutes the dominant limiting factor for spawning. Such divergence highlights the reach-specificity of habitat associations and the need for caution when applying them beyond the reach in which they were estimated; separating the contribution of cascade operation from natural spatial gradients will require additional data. 
+
+# 4.  Discussion 
+
+4
+
+.1
+
+. Differences in Spawning-Habitat Associations of Drifting-Egg Fish Between Two River Segments 
+
+This study shows that drifting-egg fish exhibit markedly different spawning responses to habitat metrics in the Sanduizi and Yibin reaches. At the Sanduizi reach, spawning is primarily governed by mean water temperature, while minimum flood discharge exerts only a secondary effect, and no significant interaction occurs between these two variables. This pattern reflects the dependence of spawning on thermal regimes under relatively un -
+
+modified flow conditions. By comparison, spawning habitat at the Yibin reach is controlled by flow rhythm. The spawning-period discharge coefficient of variation and minimum flood discharge emerged as core predictors, and a statistically significant joint interaction was detected between discharge variability and minimum flood discharge. This finding indicates that the two flow attributes exert conditional joint effects rather than independent additive influences. Strong positive joint effects arise at high-variability with low baseline discharge and at low-variability with high baseline discharge, whereas intermediate variability forms a suppression band; the combination of low discharge together with low variability pro -
+
+duces the strongest spawning-suppressing effect. These contrasting association patterns are observed across the two reaches during the shared post-impoundment study window. Given the absence of pre-impoundment within-reach monitoring data in both segments, we cannot definitively attribute these inter-reach differences solely to cascade-driven hydro -
+
+logical modification. Multiple factors including natural longitudinal geographic gradients and differences in fish assemblage may also contribute to the observed divergence. 
+
+Multivariate GAMs for both reaches are built on small-sample observational datasets lacking independent external validation; LOOCV-derived RMSE and MAE indicate non-negligible prediction uncertainty that propagates to habitat-threshold outputs. Ichthy -
+
+oplankton abundance is an imperfect proxy for spawning intensity, and fitted relationships represent community-level statistical associations instead of absolute spawning output. The detected flow-variable interaction denotes statistical non-additive correlation from monitoring data rather than confirmed biological causality. All suitable intervals are model-based statistical outputs without independent biological validation and should be treated as statistical references instead of rigid quantitative management criteria. In addition, intervals    
+
+> https://doi.org/10.3390/su182312420 Sustainability 2026 ,18 , 12420 21 of 25
+
+derived from monotonic or non-significant smooths are observational-domain references and must not be extrapolated; given the absence of species-level assemblage data, cross-reach response differences may partly originate from community shifts and cannot be fully attributed to reservoir-modified fish physiological requirements. 
+
+4
+
+.2
+
+. Variation in Suitable Thermal Thresholds and Reservoir Thermal Modification 
+
+This study identified point-estimate thermal ranges of 19.00–19.80 °C for the Panzhihua reach and 20.8–22.4 °C for the Yibin reach. Both intervals are substantially narrower than the 19.0–22.7 °C suitable thermal range for spawning across the lower Jinsha River reported by Zhang et al. [ 50 ]. This divergence arises from inconsistent indicator definitions and modelling frameworks. The range proposed by Zhang et al. describes a tolerance interval for spawning activity, encompassing the full thermal envelope that enables spawning initiation. By contrast, the thresholds derived here mark high-response segments within sampled spawning conditions rather than proven physiological optima, since fitted thermal smooths were monotonic without interior peaks. 
+
+Documented thermal-phase shifts and 36-day thermal lag after impoundment [ 51 ,52 ]have been interpreted as suggestive of phenological spawning-delay effects in the down -
+
+stream reach, while the Panzhihua reach retains thermal conditions less altered by the four-dam cascade owing to its upstream location. Nevertheless, the higher thermal ref -
+
+erence level observed at Yibin can be attributed to three non-exclusive factors: natural longitudinal-elevational background gradients, reservoir-driven phenological delay, and methodological bias from monotonic GAM thermal smooths. Phenological delay may move spawning into calendar-warmer periods despite cooler reservoir outflow, and monotonic curves can push the 50%-response threshold toward the upper end of sampled data. Since the present dataset cannot statistically disentangle these mechanisms, the reported thermal intervals should be treated as empirical reach-scale observations rather than definitive evidence of a change in species-specific intrinsic thermal optima between the two reaches. 
+
+4
+
+.3
+
+. Variation in Suitable Discharge Thresholds 
+
+The 2000–4500 m 3 /s spawning discharge range for the four major Chinese carps at the Yibin reach was reported by Dai et al. [ 53 ]. This divergence is consistent differences in focal fish assemblages. Dai et al. targeted the four major Chinese carps, whose spawning relies heavily on rising-flow pulses and accordingly requires higher discharge magnitudes. By con -
+
+trast, the GAMs constructed here characterize aggregated spawning responses of drifting-egg fish assemblages in the Yibin reach, and hydrological sensitivity differs markedly across constituent species. Using early life-stage monitoring data collected in the Jiangjin reach from 2017 to 2022, Jiang et al. [ 54 ] reported suitable spawning discharge of 6000–15,000 m 3 /s for the four major Chinese carps. Such mismatch originates from differences in study seg -
+
+ments and monitoring periods. The Jiangjin reach lies roughly 200 km downstream of the Xiangjiaba Dam; its discharge regime integrates inflows from tributary confluences and in-channel storage effects. In addition, their dataset covers the period following formal joint ecological operation of the Xiluodu and Xiangjiaba Reservoirs, implying divergent reser -
+
+voir regulation regimes between the two investigations. Altered flow-temperature regimes under cascade regulation represent a plausible explanatory mechanism supported by the existing literature. Nevertheless, given our space-for-time observational design, causal links between reservoir regulation and inter-reach response differences cannot be statistically demonstrated from our dataset. All reach-specific operational recommendations derived from modelled thresholds should be interpreted as management hypotheses rather than validated definitive management measures.    
+
+> https://doi.org/10.3390/su182312420 Sustainability 2026 ,18 , 12420 22 of 25
+
+# 5.  Conclusions 
+
+This study used 2012–2024 hydrological records from the Sanduizi and Xiangjiaba gauges, paired with ichthyoplankton abundance data for drifting-egg fish in the Panzhihua and Yibin reaches. Integrating Spearman rank correlation and generalized additive models (GAMs), we quantified nonlinear spawning responses of drifting-egg fish to core physical habitat metrics, including thermal conditions and flow pulses, under contrasting reservoir regulation intensities. 
+
+(1)  Water temperature and flow variability collectively regulate spawning. Mean water temperature exerted a significant positive effect at both sites. Thermal responses were monotonic, so reported intervals (19.00–19.80 °C for Panzhihua, 20.8–22.4 °C for Yibin) are data-bounded reference levels rather than intrinsic optima. The spawning-period discharge coefficient of variation for the Yibin reach exhibited a “U-shaped” response and a point-estimate reference band of 0.50–0.80, indicating that relatively high flow variability within the sampled range is associated with favourable spawning responses. 
+
+(2)  Marked spatial heterogeneity exists in habitat requirements. Suitable habitat at the Panzhihua reach is defined by three metrics: mean water temperature, in contrast magnitude of daily water-level change, and minimum flood discharge, with thermal conditions as the primary driver. By comparison, suitable spawning conditions at the Yibin reach depend on the joint effects of three metrics, where flow regime rhythm serves as the dominant limiting factor. Such spatial heterogeneity reflects differing correlative patterns observed across the two reaches during the post-impoundment monitoring window and cannot be directly interpreted as evidence of reservoir-driven alteration of biological requirements. 
+
+(3)  Pairwise interactive patterns differ between sites. A significant interaction was detected between discharge variability and minimum flood discharge at the Yibin reach. The two metrics jointly modulate spawning outcomes via two alternative favourable combinato -
+
+rial patterns: high flow variability with low-to-moderate minimum flood discharge, or low flow variability together with high minimum flood discharge. No significant inter -
+
+action was identified between mean water temperature and minimum flood discharge at the Sanduizi reach, indicating independent effects of these two variables. 
+
+(4)  The observed cross-reach differences in correlative habitat-spawning patterns provide statistical insights and generate management hypotheses for reach-tailored ecological-regulation strategies, rather than proven operational schemes. For the Panzhihua reach, conservation may prioritize suitable thermal regimes and relatively stable water-level conditions. For the Yibin reach, model outputs suggest that baseline discharge could be considered within the reference favourable band of 1200–1750 m 3 /s dur -
+
+ing spawning periods, while avoiding the low-discharge/low-variability combination. Potential flow-dilution confounding effects should be noted, and practical implementa -
+
+tion requires further biological validation using density-based ichthyoplankton data. These suggestions stem solely from statistical model associations derived from post-impoundment observational data and require further biological validation prior to practical implementation. 
+
+(5)  This work is constrained by limited sample size and the length of available time-series records and lacks independent external datasets for model validation. Ob -
+
+served LOOCV RMSE and MAE indicate non-negligible prediction uncertainty that propagates to habitat-threshold outputs; model outputs should be interpreted pru -
+
+dently. GAMs capture statistical associations rather than causal mechanisms link -
+
+ing hydrodynamic processes to spawning activity. Subsequent research may couple two-dimensional or three-dimensional hydrodynamic models with habitat suitability    
+
+> https://doi.org/10.3390/su182312420 Sustainability 2026 ,18 , 12420 23 of 25
+
+frameworks to disentangle such underlying processes and verify these thresholds with longer-term monitoring data. 
+
+(6)  These results have both theoretical and practical value for the sustainable use of the river. Theoretically, they show that spawning responses to the same physical factors are reach-specific under contrasting regulation intensity, which supports reach-scale rather than basin-uniform environmental flow targets where species-level and pre-impoundment data are absent. Practically, the intervals are expressed in variables that reservoir operation already controls, so they narrow the range of spawning-period release options to be tested in existing ecological operation trials, without prescribing fixed rules. 
+
+Author Contributions:  Conceptualization, Y.Z. (Yanwei Zhao), X.W. and Y.Z. (Yong Zeng); Methodol -
+
+ogy, J.Z. and Y.Z. (Yong Zeng); Software, J.Z. and Y.Z. (Yong Zeng); Validation, X.W.; Formal analysis, J.Z., Y.Z. (Yanwei Zhao) and Y.Z. (Yong Zeng); Investigation, X.W. and Y.Z. (Yong Zeng); Data curation, J.Z., Y.Z. (Yanwei Zhao) and X.W.; Writing—original draft, J.Z.; Writing—review & editing, Y.Z. (Yong Zeng); Visualization, J.Z.; Supervision, X.W.; Project administration, Y.Z. (Yong Zeng); Funding acquisition, Y.Z. (Yanwei Zhao) and X.W. All authors have read and agreed to the published version of the manuscript. 
+
+Funding:  This work was supported by the National Key R&D Program of China (Grant No. 2023YFC3205904) and the National Natural Science Foundation of China (Grant No. 52270203). 
+
+Institutional Review Board Statement:  Not applicable. 
+
+Informed Consent Statement:  Not applicable. 
+
+Data Availability Statement:  The original contributions presented in this study are included in the article. Further inquiries can be directed to the corresponding author. 
+
+Conflicts of Interest:  The authors declare no conflict of interest. 
+
+# References 
+
+1.  Yang, C.H.; Yin, Z.J.; Xu, J.J. Characteristic analysis of high-flow pulses in the nature reserve of the upper Yangtze-River.  J
+
+. Beijing Norm 
+
+. Univ 
+
+. (Nat 
+
+. Sci 
+
+.)  2025 , 61 , 460–465. (In Chinese) [ CrossRef ]
+
+2.  Zhang, D.C.; Fan, H.; Wang, M.; Li, F.; Ruan, Y. Study on screening of target-breeding-fish for ecological regulation of Wudongde Hydropower Station in Jinsha River.  J
+
+. Hydro-Ecol 
+
+. 2022 , 43 , 73–82. (In Chinese) [ CrossRef ]
+
+3.  Yan, X.; Yang, Z.; Zeng, Q.; Yang, Q.; Lu, Q.; Yan, L.; Liu, H.; Hu, P. Proposal for ecological operation of cascade reservoirs to safeguard reproductive migration and egg development in drifting-egg fish.  J
+
+. Clean 
+
+. Prod 
+
+. 2025 , 496 , 145154. [ CrossRef ]
+
+4.  Yang, B.; Yin, X.; Gao, Z.; Zhang, Y.; Shao, Y.; Yang, L. Death traps in reservoirs: Enhancing the survival of drifting fish eggs through reservoir operation to create drifting passages.  J
+
+. Hydrol 
+
+. 2025 , 660 , 133356. [ CrossRef ]
+
+5.  Chan, J.C.F.; Lam, B.Y.K.; Dudgeon, D.; Liew, J.H. Global consequences of dam-induced river fragmentation on diadromous migrants: A systematic review and meta-analysis.  Biol 
+
+. Rev 
+
+. 2025 , 100 , 2020–2037. [ CrossRef ]
+
+6.  Dagmara, B.; Tarkan, A.S.; Britton, J.R. Passage efficiency through fishways of species of the family Cyprinidae and their management implications for fragmented rivers.  Sci 
+
+. Rep 
+
+. 2024 , 14 , 23015. [ CrossRef ]
+
+7.  Bozeman, B.B.; Pracheil, B.M.; Matson, P.G. The environmental impact of hydropower: A systematic review of the ecological effects of sub-daily flow variability on riverine fish.  Rev 
+
+. Fish Biol 
+
+. Fish 
+
+. 2025 , 35 , 45–76. [ CrossRef ]
+
+8.  Richter, B.D.; Baumgartner, J.V.; Powell, J.; Braun, D.P. A Method for Assessing Hydrologic Alteration within Ecosystems.  Conserv 
+
+.
+
+Biol 
+
+. 1996 , 10 , 1163–1174. [ CrossRef ]
+
+9.  Poff, L.R.; Allan, J.D.; Bain, M.B.; Karr, J.R.; Prestegaard, K.L.; Richter, B.D.; Sparks, R.E.; Stromberg, J.C. The Natural Flow Regime: A Paradigm for River Conservation and Restoration.  Bioscience  1997 , 47 , 769–784. [ CrossRef ]
+
+10.  Moreira, M.; Hayes, D.S.; Boavida, I.; Schletterer, M.; Schmutz, S.; Pinheiro, A. Ecologically-based criteria for hydropeaking mitigation: A review.  Sci 
+
+. Total Environ 
+
+. 2019 , 657 , 1508–1522. [ CrossRef ]
+
+11.  Liu, X.; Huang, W.; Qi, Z.; Li, C.; Cheng, G.; Cai, Y. Seasonal water storage of large reservoirs exacerbates eutrophication risk in the fluctuating backwater zone: A case study of Three Gorges Reservoir, China.  Ecol 
+
+. Indic 
+
+. 2025 , 171 , 113100. [ CrossRef ]
+
+12.  Rodeles, A.A.; Galicia, D.; Miranda, R. A new method to include fish biodiversity in river connectivity indices with applications in dam impact assessments.  Ecol 
+
+. Indic 
+
+. 2020 , 117 , 106605. [ CrossRef ]   
+
+> https://doi.org/10.3390/su182312420 Sustainability 2026 ,18 , 12420 24 of 25
+
+13.  Liu, J.H.; Fang, H.W.; Huang, L.; Huang, Z.; Zhang, P.; He, G. Cumulative ecological effects of cascade reservoir operation: A multi-life-stage fish habitat perspective.  Ecol 
+
+. Model 
+
+. 2026 , 519 , 111654. [ CrossRef ]
+
+14.  Zhu, D.; Wang, L.; Guo, W.; Chen, J.; Li, L.; Bu, H.; Zuo, J.; Chen, H. Optimizing multi-objective operation of cascade reservoirs to enhance hydropower generation and fish spawning demand synergies during the pre-flood drawdown period.  J
+
+. Hydrol 
+
+. Reg 
+
+.
+
+Stud 
+
+. 2025 , 62 , 102855. [ CrossRef ]
+
+15.  Bao, J.; Twardek, W.M.; Zhang, C.; Li, W.; Mi, X.; Zhang, D.; Wu, J.; Jiang, H.; Cooke, S.J.; Duan, M. Mitigating the cumulative effects of hydropower and climate change on riverine fishes.  Rev 
+
+. Fish Biol 
+
+. Fish 
+
+. 2023 , 33 , 915–930. [ CrossRef ]
+
+16.  Lv, X.; Yang, Z.; Hu, P.; Wang, W.; Zeng, Q.; Yan, X. Quantifying Environmental Flow in the Form of Pulse Flow for Fish Protection. 
+
+Water  2023 , 15 , 2820. [ CrossRef ]
+
+17.  Guo, W.X.; Chen, D.X.; Li, Y.; You, J. Evaluation of eco-hydrological regime in the lower Jinsha River based on IHA-RVA method. 
+
+Water Resour 
+
+. Hydropower Eng 
+
+. 2018 , 27 , 2014–2021. (In Chinese) [ CrossRef ]
+
+18.  Zeng, Q.; Hu, P.; Wang, H.; Pan, J.; Yang, Z.; Liu, H. The influence of cascade hydropower development on the hydrodynamic conditions impacting the reproductive process of fish with semi-buoyant eggs.  Sci 
+
+. Total Environ 
+
+. 2019 , 689 , 865–874. [ CrossRef ]
+
+19.  Zhang, P.; Yang, Z.; Cai, L.; Qiao, Y.; Chen, X.; Chang, J. Effects of upstream and downstream dam operation on the spawning habitat suitability of Coreius guichenoti in the middle reach of the Jinsha River.  Ecol 
+
+. Eng 
+
+. 2018 , 120 , 198–208. [ CrossRef ]
+
+20.  Zhu, J.; Cao, J.; Zhou, T.; Yang, Z.; Zhu, Z.; Zhu, Q. Current status of early life resources and spawning requirements of drifting-egg fish in the Jiangjin reach of the upper Yangtze River.  J
+
+. Hydro-Ecol 
+
+. 2024 , 45 , 75–86. (In Chinese) [ CrossRef ]
+
+21.  Jian, Y.; Zhang, Y.L.; Song, Y.H.; Zhang, C.L.; Ji, Y.P.; Ren, Y.P. Analysis on the influence of environmental factors on fish distribution based on GAM and GWR models-A case study of Sillago sihama in Shandong offshore waters.  Acta Oceanol 
+
+. Sin 
+
+. 2022 , 44 ,103–111. (In Chinese) [ CrossRef ]
+
+22.  Zhou, H.H.; Tian, H.W.; He, C.; Tang, X.L.; Fan, H.B.; Chen, D.Q.; Duan, X.B.; Liu, S.P. Study on early-stage resources of drifting-egg-producing fishes at Qiaojia section of the lower Jinsha River.  Resour 
+
+. Environ 
+
+. Yangtze Basin  2019 , 28 , 2019–2020. (In Chinese) [CrossRef ]
+
+23.  Zhu, D.; Xiong, M. Research on dynamic multi-objective operation of cascade reservoirs for drifting-egg fishes.  J
+
+. Hydro-Ecol 
+
+.
+
+2025 , 46 , 1–10. (In Chinese) [ CrossRef ]
+
+24.  Ren, J.; Peng, Q.D.; Lin, J.Q.; Bai, H.X.; Zhao, L. Reproductive ecological requirements of key fishes in the National Nature Reserve for Rare and Endemic Fishes in the upper Yangtze River.  Freshw 
+
+. Fish 
+
+. 2014 , 44 , 18–23. (In Chinese) [ CrossRef ]
+
+25.  Feng, Z.Y.; Deng, A.J.; Qin, L.L.; Lu, R.R. Study on the formula of gravel bedload transport rate in the Sanduizi reach of the lower Jinsha River.  J
+
+. Hydraul 
+
+. Eng 
+
+. 2024 , 55 , 35–47. (In Chinese) [ CrossRef ]
+
+26.  Cao, G.; Wang, H.; Liu, X.; Zhang, Q.; Jiang, W.; Dai, L.; Deng, Y. Analysis of cumulative water temperature impacts in the lower Jinsha River under cascade dynamic construction.  J
+
+. Hydroelectr 
+
+. Eng 
+
+. 2026 , 45 , 44–54. (In Chinese) [ CrossRef ]
+
+27.  Shi, X.T.; Gao, S.H.; Ke, S.F.; Jiao, Y.; Li, D.; Xu, J.; Yang, J.; Li, X.; Lu, J.; Zhu, S.; et al. Upstream migration behavior patterns of three typical fish species after passing through fishways and crossing dams in the Heishui River of the Jinsha River.  J
+
+. Lake Sci 
+
+.
+
+2025 , 37 , 1709–1721. (In Chinese) [ CrossRef ]
+
+28.  Liu, H.; Guo, C.; Qu, X.; Xiong, F.; Paukert, C.P.; Chen, Y.; Su, W. Fish Diversity, Endemism, Threats, and Conservation in the Jinsha River Basin (Upper Yangtze River), China.  N
+
+. Am 
+
+. J
+
+. Fish 
+
+. Manag 
+
+. 2021 , 41 , 967–984. [ CrossRef ]
+
+29.  Tang, C.; Deng, H.T.; Tian, H.W.; Wu, X.; Tang, X.; Pu, Y.; Wang, D.; Duan, X.; Liu, S.; Chen, D. Analysis on fish community-structure characteristics in the mainstream reach of the National Nature Reserve for Rare and Endemic Fishes in the upper Yangtze River.  J
+
+. Fish 
+
+. China  2023 , 47 , 79–98. (In Chinese) [ CrossRef ]
+
+30.  Wang, Z.; Cheng, F.; Hou, G.; Song, Y.; Sathrajith, A.T.; Xie, S. Distribution of Botia superciliaris (G ünther, 1892) ichthyoplankton in the upper mainstem of the Yangtze River pre-impoundment and post-impoundment of the upstream dam cascade.  River Res 
+
+.
+
+Appl 
+
+. 2019 , 35 , 1053–1061. [ CrossRef ]
+
+31.  Sheng, Y.; Qin, T.L.; Zhang, X.Y.; Hou, L. Assessment of fish habitats and suitable ecological flow under hydropower operation. 
+
+Water  2024 , 16 , 569. [ CrossRef ]
+
+32.  Zhe, S.; Li, W.; Wan, Y.; Wang, L.; Du, H.; Xiao, Y.; Yang, S. Dynamic response of fish community to hydrologic regime alteration in the upper reaches of the Yangtze River.  Environ 
+
+. Monit 
+
+. Assess 
+
+. 2025 , 197 , 636. [ CrossRef ]
+
+33.  Hu, X.K.; Shao, K.; Que, Y.F.; Zhu, B.; Ye, Q.; Chen, Z.; Li, C.; Xu, H.; Li, W. Dynamic changes of early-stage fish resources with drifting eggs in Yibin section of the lower Jinsha River.  J
+
+. Hydroecol 
+
+. 2023 , 44 , 73–80. (In Chinese) [ CrossRef ]
+
+34.  Jaradat, Y.; Masoud, M.; Manasrah, A.; Alia, M.; Jannoud, I. Review of Data Imputation Techniques in Time Series Data: Comparative Analysis.  Eurasia Proc 
+
+. Sci 
+
+. Technol 
+
+. Eng 
+
+. Math 
+
+. 2024 , 27 , 122–129. [ CrossRef ]
+
+35.  Zhang, X.D.; Du, C.L.; Cui, J.L.; Bao, W.; Lan, H.; Xie, Z.; Zeng, H.; Zhang, L. Eutrophication early-warning of Wuliangsuhai Lake based on Spearman correlation analysis and random forest model.  J
+
+. Environ 
+
+. Eng 
+
+. Technol 
+
+. 2025 , 15 , 1556–1562. (In Chinese) [CrossRef ]
+
+36.  Xu, S.Q.; Wang, Y.C.; Le, J.; Gao, K.; Qi, J.; Xu, E. Study on reservoir ecological flow considering hydrological variation.  J
+
+. Northeast Agric 
+
+. Univ 
+
+. 2020 , 51 , 83–89. (In Chinese) [ CrossRef ]   
+
+> https://doi.org/10.3390/su182312420 Sustainability 2026 ,18 , 12420 25 of 25
+
+37.  Wood, S.N.  Generalized Additive Models 
+
+: An Introduction with R , 2nd ed.; CRC Press: Boca Raton, FL, USA; Taylor & Francis Group: Oxfordshire, UK, 2017. [ CrossRef ]
+
+38.  Perko, D. Contribution of Ivan Gams to Slovenia’s regional geography and regionalization.  Acta Geogr 
+
+. Slov 
+
+. 2013 , 53 , 241–256. [CrossRef ]
+
+39.  Miller, D.L. Bayesian views of generalized additive modelling.  Methods Ecol 
+
+. Evol 
+
+. 2025 , 16 , 446–455. [ CrossRef ]
+
+40.  Detmer, A.R.; Ward, E.J.; Hunsicker, M.E.; Andrews, K.S.; Conrad, M.; Ferriss, B.E.; Hazen, E.L.; Holsman, K.K.; Indivero, J.; Large, S.I.; et al. Evaluating the robustness of generalized additive models as a tool for threshold detection in variable environments. 
+
+Ecosphere  2025 , 16 , 1. [ CrossRef ]
+
+41.  Meng, Z.H.; Hu, F.F.; Xiang, M.; Fu, X.; Li, X. Spatiotemporal dynamics of fish density in a deep-water reservoir: Hydroacoustic assessment of aggregation patterns and key drivers.  Animal  2025 , 15 , 1068. [ CrossRef ]
+
+42.  Freeman, E.A.; Moisen, G.G. A comparison of the performance of threshold criteria for binary classification in terms of predicted prevalence and kappa.  Ecol 
+
+. Model 
+
+. 2008 , 217 , 48–58. [ CrossRef ]
+
+43.  Zeng, Y.; Zhao, Y.; Yang, W. Integrated analytical framework for identifying factors related to the ecological degradation of lakes. 
+
+Sci 
+
+. Rep 
+
+. 2026 , 16 , 3259. [ CrossRef ]
+
+44.  Wood, S.N. Inference and computation with generalized additive models and their extensions.  TEST  2020 , 29 , 307–339. [ CrossRef ]
+
+45.  Pedersen, E.J.; Miller, D.L.; Simpson, G.L.; Ross, N. Hierarchical generalized additive models in ecology: An introduction with mgcv.  PeerJ  2019 , 7, e6876. [ CrossRef ]
+
+46.  Zhang, Y.X.; Bian, X.D.; Shan, X.J.; Wang, H.B. Spatiotemporal distribution of mackerel spawning grounds and its correlation with environmental factors in Yanwei offshore waters.  J
+
+. Fish 
+
+. Sci 
+
+. China  2022 , 29 , 618–632. (In Chinese) [ CrossRef ]
+
+47.  Cai, F.H.; Yi, X.; Gr üss, A.; Bundy, A.; Shannon, L.; Heymans, J.J.; Halouani, G.; Akoglu, E.; Lynam, C.P.; Coll, M.; et al. Responses of ecological indicators to fishing pressure under environmental change: Exploring non-linearity and thresholds.  ICES J 
+
+. Mar 
+
+. Sci 
+
+.
+
+2019 , 77 , 1516–1531. [ CrossRef ]
+
+48.  Yu, Y.; Zhao, R.; Zhang, J.; Du, S.; Zhou, T.; Fu, X.; Jiang, S. Identification and restoration of hydrological processes alteration during the fish spawning period.  Sci 
+
+. Rep 
+
+. 2023 , 13 , 11307. [ CrossRef ]
+
+49.  Webb, J.A.; Guo, D.; Koster, W.M.; Lauchlan-Arrowsmith, C.; Vietz, G.J. Can hydraulic measures of river conditions improve our ability to predict ecological responses to changing flows? Flow velocity and spawning of an iconic native Australian fish.  Front 
+
+.
+
+Environ 
+
+. Sci 
+
+. 2022 , 10 , 882495. [ CrossRef ]
+
+50.  Zhang, D.C.; Wang, M.; Li, F.; Fan, H.; Yu, J.; Ruan, Y.; Zhang, K. Eco-hydrological demands for natural reproduction of Jinshaia sinensis in the lower Jinsha River.  J
+
+. Hydro-Ecol 
+
+. 2024 , 45 , 96–102. (In Chinese) [ CrossRef ]
+
+51.  Wang, K.; Xiao, Y.; Mao, J.Q.; Gong, Y.; Zhang, P.; Wang, G. Research on the spawning period of typical fishes in the lower Jinsha River under water-temperature variation.  J
+
+. Hohai Univ 
+
+. (Nat 
+
+. Sci 
+
+.)  2023 , 51 , 50–55. (In Chinese) [ CrossRef ]
+
+52.  Hao, H.X.; Yang, X.; Yang, M.F.; Wang, J.; Pan, T.; Li, Z. Effects of cascade reservoirs on water temperature and suitable spawning time of fish in the lower Jinsha River.  J
+
+. Lake Sci 
+
+. 2023 , 35 , 247–257. (In Chinese) [ CrossRef ]
+
+53.  Dai, L.Q.; Wang, Y.; Dai, H.C.; Liu, H.; Guo, J.; Tang, Z.; Cai, Z. Quantitative analysis for habitat-area of four major Chinese carps under different outflow discharges of Xiangjiaba Reservoir in the lower Jinsha River.  Res 
+
+. Environ 
+
+. Sci 
+
+. 2021 , 34 , 1710–1718. (In Chinese) [ CrossRef ]
+
+54.  Jiang, W.; Pu, Y.; Deng, H.T.; Yu, L.-X.; Yang, H.; Dai, L.-Q.; Li, S.; Duan, X.-B.; Liu, X.; Tian, H.-W. Effects of ecological operation of the Xiluodu-Xiangjiaba cascade reservoirs on the reproduction of four major Chinese carps in the Jiangjin reach of the upper Yangtze River.  Acta Hydrobiol 
+
+. Sin 
+
+. 2025 , 49 , 38–47. (In Chinese) [ CrossRef ]
+
+Disclaimer/Publisher’s Note: The statements, opinions and data contained in all publications are solely those of the individual author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury to people or property resulting from any ideas, methods, instructions or products referred to in the content.
