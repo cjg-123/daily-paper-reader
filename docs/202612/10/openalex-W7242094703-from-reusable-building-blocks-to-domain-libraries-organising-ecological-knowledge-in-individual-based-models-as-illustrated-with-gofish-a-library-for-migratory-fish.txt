@@ -1,0 +1,1434 @@
+Title: From reusable building blocks to domain libraries: Organising ecological knowledge in individual-based models, as illustrated with GoFish, a library for migratory fish
+
+URL Source: https://ibe.pensoft.net/article/215163/download/pdf/
+
+Final URL: https://public.pensoft.net/items/?p=sWkUBZo%2Bd9Fftdxjomqmba%2FFGpest%2BG96IPgueP1pj9jmoE3cqNkE0iIPuO2aVSOoB1jLZ6cst4aZJdkD3zdAgjEHP94ao0gePpKjiTMHQemNXkqqVs%3D&n=ixhrB4V8MJJC7fdnvW3ifrHPU4rt6r%2F%2FtK%2Faudmzpz9tjw%3D%3D
+
+Number of Pages: 15
+
+Markdown Content:
+1
+
+# From reusable building blocks to domain libraries: Organising 
+
+# ecological knowledge in individual-based models, as illustrated 
+
+# with  GoFish , a library for migratory fish 
+
+Vanessa M. Quintana 1,2,3,4  , Kimberly Huguenard 1 , Kaylyn Zipp 2 , Joseph J. Dello Russo 2 ,
+
+Todd M. Swannack 5 
+
+> 1
+
+Civil and Environmental Engineering, University of Maine, Orono, Maine, USA  
+
+> 2
+
+School of Marine Sciences, University of Maine, Orono, Maine, USA  
+
+> 3
+
+Environmental Laboratory, U.S. Army Engineer Research and Development Center, Vicksburg, Mississippi, USA  
+
+> 4
+
+Oak Ridge Institute for Science and Education, Oak Ridge, Tennessee, USA  
+
+> 5
+
+Ars Critica, LLC, Austin, Texas, USA 
+
+Corresponding author: Vanessa M. Quintana ( vanessa.mahan@maine.edu )  
+
+> Copyright: This is an open access article distrib -
+> uted under the terms of the CC0 Public Domain
+> Dedication .
+
+Forum Paper 
+
+Abstract 
+
+Individual-based models (IBMs) encode decades of ecological theory and domain ex -
+
+pertise, but this knowledge is rarely reused because models are typically built as ques -
+
+tion-specific monoliths that leave behavioural rules embedded in project-specific code. 
+
+Reusable Building Blocks (RBBs) address this by making ecological processes inde -
+
+pendently documented, implemented and tested for reuse across applications. The 
+
+next step in individual-based ecology is to organise related RBBs into domain libraries 
+
+that preserve their scientific independence, while providing the shared conventions for 
+
+composition. Domain libraries can connect individual RBBs, complete models and com -
+
+munity repositories, allowing ecological knowledge to accumulate across applications. 
+
+We define a domain as the focal phenomenon a library is built to explain, contained 
+
+within the system in which it is built to study. We illustrate the concept with  GoFish , a 
+
+behavioural library built to explain methylmercury exposure in migratory fish in estuar -
+
+ies, co-developed through a participatory workshop. From this experience, we derive a 
+
+sequence of steps that modellers can follow to build domain libraries for their own sys -
+
+tems.  GoFish  coordinates twelve RBBs through a shared variable schema, documented 
+
+read–write interfaces, dependency-based scheduling rules and expert judgement of 
+
+compatibility and has been downloaded over 600 times since its release. 
+
+Key words:  Agent-based modelling, composable simulation, domain libraries, ecologi -
+
+cal modules, individual-based modelling, modularity, participatory modelling, reusable 
+
+building blocks 
+
+## Introduction 
+
+Individual-based ecology (IBE) is an important approach for studying com -
+
+plex ecological systems because it explicitly represents individual organisms, 
+
+their behaviour and their interactions within dynamic environments (DeAngelis 
+
+and Mooij 2005; Grimm and Railsback 2005; Grimm et al. 2025b; Jeltsch et al. 
+
+Academic editor:  Steven Railsback 
+
+Received:  28 September 2026 
+
+Accepted:  22 November 2026 
+
+Published:  2 December 2026 
+
+Citation:  Quintana VM, Huguenard 
+
+K, Zipp K, Dello Russo JJ, Swannack 
+
+TM (2026) From reusable building 
+
+blocks to domain libraries: Organising 
+
+ecological knowledge in individual-
+
+based models, as illustrated with 
+
+GoFish , a library for migratory fish. 
+
+Individual-based Ecology 2: e215163. 
+
+https://doi.org/10.3897/ibe.2.215163 
+
+Individual-based Ecology 2: e215163 (2026) 
+
+DOI:  10.3897/ibe.2.215163 
+
+This article is part of: 
+
+Individual-based Ecology at the 2026 
+
+NetLogo Conference 
+
+Edited by Steven Railsback 2Individual-based Ecology 2: e215163 (2026), DOI:  10.3897/ibe.2.215163 
+
+> Vanessa M. Quintana et al.: Domain libraries for IBMs
+
+2025). As ecological individual-based models (IBMs), also called agent-based 
+
+models (ABMs), have grown more sophisticated, they have also become re -
+
+positories of knowledge. Within each model, current theory and expertise are 
+
+translated into computational representations of ecological processes (e.g. 
+
+foraging and spawning; Railsback (2001); Grimm and Railsback (2005)), creat -
+
+ing records that contain decades of ecological knowledge spanning behaviour, 
+
+physiological processes and ecological interactions (DeAngelis and Grimm 
+
+2014). Despite this growing body of knowledge, little of it is reused (Tang et al. 
+
+2020; Berger et al. 2024; Micheletti et al. 2024). IBMs are commonly developed 
+
+as question-specific monoliths (e.g. for single species or systems; Lorscheid et 
+
+al. (2019); Berger et al. (2024)), leaving individual model rules and ecological 
+
+context buried within project-specific code (Lorscheid et al. 2019). When model 
+
+logic is difficult to extract, researchers repeatedly implement similar processes 
+
+ad hoc rather than collectively refining them as shared knowledge (Berger et al. 
+
+2024; Grimm et al. 2024). 
+
+This challenge has long been recognised and frameworks, such as the Over -
+
+view, Design concepts and Details (ODD) protocol and the TRAnsparent and 
+
+Comprehensive Ecological modelling framework (TRACE), have improved the 
+
+communication of IBMs (Lorek and Sonnenschein 1999; Grimm et al. 2006, 
+
+2010, 2014, 2020; Schmolke et al. 2010; Ayllón et al. 2021). However, model 
+
+descriptions often document the end-point of an iterative process without ful -
+
+ly preserving the reasoning developers need to evaluate an implementation’s 
+
+assumptions, applicability and scientific credibility for reuse (Markus 2001; 
+
+Grimm et al. 2025a). In practice, ecologists draw on existing theory and ex -
+
+pertise, adapting, extending, simplifying or recombining ecological mecha -
+
+nisms for new questions (Grimm and Railsback 2005; Grimm et al. 2005). In 
+
+alignment, Berger et al. (2024) argue that recurring mechanisms, rather than 
+
+complete models, should become the primary unit of reuse. Reusable Building 
+
+Blocks (RBBs) are submodels that each represent one such mechanism, such 
+
+as foraging or habitat selection, in a form that can be used across multiple 
+
+IBMs. Each RBB is documented, implemented and tested on its own and its 
+
+documentation records the ecological theory and assumptions behind its im -
+
+plementation, so users can judge whether it fits a new application. The mech -
+
+anism an RBB represents and the boundary drawn around it, can be specified 
+
+before implementation as an ecological module (Quintana et al. 2026c). Com -
+
+munity repositories, such as AGENTBLOCKS, support the dissemination, review 
+
+and refinement of RBBs (Filatova et al. 2025), although most RBBs there so far 
+
+come from socio-economic applications. 
+
+Reusing individual RBBs is only part of the challenge. Composing them into 
+
+a model also requires a way to evaluate where each mechanism applies and 
+
+whether the mechanisms are compatible (Markus 2001). We propose domain 
+
+libraries to meet this need. A domain library is a collection of RBBs that con -
+
+tribute to the same focal phenomenon within a defined system (e.g. methyl -
+
+mercury exposure in migratory fish in estuaries), together with the shared state 
+
+variables (e.g. fish location), interfaces and scheduling rules (Table 1) that allow 
+
+those RBBs to be combined in one model. Such libraries form an intermediate 
+
+level of organisation between individual RBBs and complete, application-spe -
+
+cific IBMs (Fig. 1). An individual RBB documents one mechanism and a com -
+
+munity repository can host RBBs from many fields, but neither specifies how a 3Individual-based Ecology 2: e215163 (2026), DOI:  10.3897/ibe.2.215163 
+
+> Vanessa M. Quintana et al.: Domain libraries for IBMs
+
+particular set of RBBs should exchange information within a model; a domain 
+
+library does (Fig. 1C). This organisation provides a foundation for composing 
+
+existing ecological knowledge into new models while keeping each mechanism 
+
+separate enough that its suitability for reuse can still be evaluated. For exam -
+
+ple, an energetics RBB used to calculate how a fish’s energy intake and expen -
+
+diture affect growth could also be used in a model asking how changes in food 
+
+availability affect migration or survival, provided its assumptions and inputs are 
+
+appropriate for that application. Using  GoFish  (Quintana et al. 2026a), a library 
+
+for methylmercury exposure in migratory fish, as a worked example, we devel -
+
+op the concept of domain libraries and their required conventions and derive 
+
+steps that modellers can follow to build libraries for their own domains. 
+
+## Domain libraries as the reusable unit 
+
+Ecological models represent functional processes operating across levels of 
+
+biological organisation. Hierarchy, near-decomposability and modularity have 
+
+long been recognised as features of complex systems (Simon 1962; O’Neill 
+
+et al. 1986) and recurring mechanisms within individual-based models (IBMs) 
+
+can likewise be represented as modular scientific units. However, how multiple 
+
+RBBs should be developed and organised as a scientifically coherent domain 
+
+library remains poorly understood. Filling this organisational gap requires mod -
+
+ularity to be considered from the beginning of model development, not added 
+
+afterwards by splitting existing code into files. 
+
+A domain library brings together RBBs relevant to its focal phenomenon with -
+
+out treating them as interchangeable. For example, a migration RBB developed 
+
+for Atlantic salmon may emphasise energetic condition and flow cues, while 
+
+one for European eels may prioritise lunar cycles and salinity gradients (Durif et 
+
+al. 2008; Persson et al. 2019). Both address migration, but their assumptions, 
+
+data requirements and levels of abstraction differ. A library can retain them 
+
+as alternative representations, allowing modellers to compare their predictions 
+
+and select one suited to a particular species and question. The selected RBB             
+
+> Figure 1. Progression from monolithic models to coordinated reuse of ecological mechanisms. A. Mechanisms embed -
+> ded within a monolithic IBM; B. Independently documented, implemented and tested Reusable Building Blocks (RBBs;
+> Berger et al. (2024)); C. RBBs organised into domain libraries; D. Community repositories supporting reuse across librar -
+> ies and domains (Filatova et al. 2025); E. Application-specific IBMs composed from compatible RBBs. Applied knowl -
+> edge feeds back to provide information for continued RBB development. 4Individual-based Ecology 2: e215163 (2026), DOI: 10.3897/ibe.2.215163
+> Vanessa M. Quintana et al.: Domain libraries for IBMs
+
+can then be combined with other RBBs whose assumptions and interfaces are 
+
+appropriate for that application. A library may be reused across applications 
+
+concerning its focal phenomenon, while individual RBBs may also contribute to 
+
+libraries organised around other phenomena. Each new use provides an oppor -
+
+tunity to assess whether an RBB’s stated boundary remains appropriate (Quin -
+
+tana et al. 2026c). 
+
+Successful reuse depends on preserving knowledge in a form that allows fu -
+
+ture users to determine whether it fits their application (Markus 2001). Musen 
+
+(1992) distinguished three kinds of knowledge: knowledge describing the sys -
+
+tem, methods specifying how that knowledge is operationalized, and reasoning 
+
+strategies governing when and how those methods are applied. The first two 
+
+are the concern of individual RBBs: an ecological module specifies a mecha -
+
+nism and its boundary and the RBB implements it (Quintana et al. 2026c). The 
+
+third is the concern of the library. Knowledge of which RBBs to use together, in 
+
+what order and under what conditions is rarely recorded with any single RBB; 
+
+however, it determines whether a composed model is scientifically coherent. 
+
+Domain libraries make this reasoning explicit, while keeping the RBBs them -
+
+selves independent. 
+
+Four shared conventions support composition of a domain library (Table 1). 
+
+Shared entities and state variables establish how individuals and their envi -
+
+ronments are represented. Interface conventions specify what each RBB reads 
+
+and writes, so dependencies are visible before integration. Scheduling conven -
+
+tions establish the order in which mechanisms interact. Library compatibility 
+
+considers whether multiple RBBs encode ecological premises that can rea -
+
+sonably co-exist, recognising that mechanisms operating at different scales, 
+
+states or environmental conditions may be compatible under one regime and 
+
+incompatible under another. The first three conventions can be documented 
+
+and implemented through the library architecture. The fourth requires scientific 
+
+judgement informed by domain expertise. These conventions operate at the 
+
+level of the library and complement the six aspects that specify each ecolog -
+
+ical module (Quintana et al. 2026c). A module’s state–process structure and 
+
+interface determine what it contributes to the shared schema and interface 
+
+conventions and its scale constrains where it can be scheduled. 
+
+These relationships cannot be recovered reliably from code alone. Indepen -
+
+dent re-implementations of published models have shown that results may de -
+
+pend on undocumented development (Edmonds and Hales 2003; Galán and 
+
+Table 1.  The four conventions that coordinate RBBs within a domain library.     
+
+> Convention What it specifies Where it is documented
+> Shared entities and
+> state variables
+> The individuals and environmental units the library represent and the state
+> variables through which RBB contributions to the focal phenomenon interact.
+> States owned by a single RBB stay internal to it (Quintana et al. 2026c).
+> Shared variable schema;
+> species-specific setup
+> procedures
+> Interface
+> conventions
+> For each RBB, which shared variables it reads and which it updates, so
+> dependencies are visible before integration.
+> Input and output sections of
+> module-level documentation
+> Scheduling
+> conventions
+> The order in which RBBs execute, based on dependencies and application.
+> Updates to a state written by multiple RBBs require a declared order.
+> Dependency record;
+> application schedule
+> Library compatibility Whether the ecological premises of RBBs used together can reasonably co-
+> exist within the same system under the conditions modelled.
+> Expert review; assumptions
+> and application boundaries in
+> module-level documentation 5Individual-based Ecology 2: e215163 (2026), DOI: 10.3897/ibe.2.215163
+> Vanessa M. Quintana et al.: Domain libraries for IBMs
+
+Izquierdo 2005; Donkin et al. 2017). Explicit library architecture makes these 
+
+relationships visible and preserves the context needed to revisit, adapt, eval -
+
+uate and recombine mechanisms across applications (Markus 2001). Each 
+
+RBB packages the implementation and scientific reasoning associated with an 
+
+ecological process, while the library makes related RBBs easier to compare 
+
+and compose. Results can be traced from executable code through mecha -
+
+nism-level documentation, domain expertise, theory and evidence, while theory 
+
+can be followed forward into its implementations, evaluation history and ap -
+
+plications. This traceability across interacting mechanisms allows ecological 
+
+knowledge to accumulate across model applications. 
+
+## GoFish : A domain-specific RBB library 
+
+To demonstrate this philosophy in practice, we developed  GoFish , a version-con -
+
+trolled, publicly archived and maintained behavioural library for fisheries IBMs 
+
+that supports the contribution of new RBBs (Quintana et al. 2026b). Its focal 
+
+phenomenon is methylmercury exposure in migratory fish moving through es -
+
+tuaries. Exposure emerges through contributions within individuals, such as 
+
+metabolism, digestion and lipid catabolism; between individuals and their en -
+
+vironment, such as migration cues, salinity exposure, feeding and movement; 
+
+and between individuals, such as schooling and predator–prey interactions 
+
+(Quintana et al. 2026c). Shared fish and environmental states connect these 
+
+contributions, including location, energy, salinity acclimation, suspended par -
+
+ticulate matter and mercury concentrations (Fig. 2). 
+
+GoFish  bounds each RBB around a distinct causal contribution to methyl -
+
+mercury exposure without requiring that contribution to be strictly atomic 
+
+(Quintana et al. 2026c). Contaminant exposure, predator–prey interactions and 
+
+small particulate feeding directly represent exposure pathways. Other RBBs, in -
+
+cluding Migration cues, Selective tidal stream transport and Salinity exposure, 
+
+affect when and where fish move, feed and encounter contamination (Fig. 2). 
+
+These processes may also contribute to models of passage timing, energet -
+
+ic condition or other phenomena in estuarine fish. The complete library could 
+
+support applications to other species, rivers or exposure scenarios, while indi -
+
+vidual RBBs could be used in libraries, organised around other phenomena. To 
+
+date, the complete  GoFish  library has been applied in one model (P-MEM; Quin -
+
+tana et al. (2026a)). Although the library has been downloaded more than 600 
+
+times and P-MEM 1,000 times, reuse in other models has yet to be documented 
+
+(Quintana et al. 2026a; Quintana et al. 2026b). 
+
+GoFish  originated from a practical problem. Existing fisheries IBMs, includ -
+
+ing  inSTREAM , inSALMO  and  FHAST , provide sophisticated representations of 
+
+movement, habitat selection and population dynamics, but were not designed 
+
+to investigate sediment-bound contaminant exposure in migratory fish (Rails -
+
+back et al. 2023; Dudley et al. 2025). Reuse through this lineage has generally 
+
+occurred at the level of the whole model rather than the mechanism, requiring 
+
+modellers to extract individual-level processes from a system built around dif -
+
+ferent questions and preventing improvements in one descendant from reach -
+
+ing the others.  GoFish  instead represents recurring fish mechanisms as inde -
+
+pendently documented and tested RBBs, while the library provides the shared 
+
+structure needed for their interactions to produce contaminant exposure. 6Individual-based Ecology 2: e215163 (2026), DOI:  10.3897/ibe.2.215163 
+
+Vanessa M. Quintana et al.: Domain libraries for IBMs 
+
+Library architecture 
+
+GoFish  is implemented in NetLogo, Python and R, with each RBB contained 
+
+in its own source file and paired with mechanism-level ODD documentation 
+
+(Grimm et al. 2006, 2010, 2020). A shared variable schema defines the fish and 
+
+environmental states that mechanisms hold in common (Fig. 2, Table 1), allow -
+
+ing independently developed RBBs to operate on compatible representations. A 
+
+state variable enters the schema when it crosses an RBB interface. States used 
+
+by only one RBB remain internal to it. States updated by more than one RBB are 
+
+declared as shared global variables, with an explicit update order (Quintana 
+
+et al. 2026c). Species-specific setup procedures initialise the required states 
+
+and parameters. Scheduling is determined by both RBB dependencies and the 
+
+application, which may apply a mechanism at different points or omit it entirely. 
+
+For example, Salinity exposure depends on Calculate metabolism (Fig. 2) and 
+
+must run after it in each time step. An application to a reach without a salinity 
+
+gradient could omit Salinity exposure, while retaining Calculate metabolism. 
+
+Researchers must, therefore, document which RBBs are included and how their 
+
+execution order represents the modelled system. They must also assess eco -
+
+logical compatibility: technical validity does not establish that the assumptions 
+
+of two RBBs are appropriate together under a particular set of conditions. GoFish Library Architecture: what each RBB reads from and writes to the shared state of the model Application Controls Agent States Patch States Reusable building block (RBB) Depends on RBB Species & life history Model schedule Migration cues Exposure thresholds Physiological parameters Migration state Position & movement Energy & metabolism Salinity acclimation & stress Feeding & digestion Schooling & predation Hg & MeHg exposure Temperature Salinity Velocity & depth SPM Hg & MeHg Routing costs 1Migration cues migration timing —2Landward movement landward route 13Seaward movement seaward route 14Selective tidal stream transport STST: active or passive transport 2, 3 5Schooling collective movement 2, 3 6Calculate metabolism metabolic demand —7Salinity exposure acclimation and energetic cost 68Digestion digestion and dietary exposure 69Lipid catabolism stored energy 610 Small particulate feeding particulate feeding —11 Predator–prey interactions predator–prey behavior 512 Contaminant exposure Hg and MeHg uptake 8, 10 reads state (input / influence) writes state (update) reads and writes 
+
+Figure 2.  Complete architecture of the  GoFish  library (Quintana et al. 2026b). Dependencies and application controls, 
+
+agent states and patch states read or updated by the twelve RBBs. Open, filled and half-filled circles indicate states read, 
+
+updated or both, respectively. The salinity exposure RBB is highlighted in blue as a focused example. 7Individual-based Ecology 2: e215163 (2026), DOI:  10.3897/ibe.2.215163 
+
+Vanessa M. Quintana et al.: Domain libraries for IBMs 
+
+Bounding mechanisms within domain knowledge 
+
+Using the Penobscot River, Maine, USA, as a study system, we convened 32 
+
+researchers, managers, Tribal representatives and community experts with 
+
+collective expertise in migration, estuarine ecology, physiology, contaminants, 
+
+hydrodynamics and fisheries management. Whereas participatory modelling 
+
+typically co-develops whole models (Hall et al. 2019; Herman et al. 2019), par -
+
+ticipants here evaluated mechanisms independently, refining scientific bound -
+
+aries, identifying missing drivers, judging whether proposed representations 
+
+reflected current understanding and establishing appropriate assumptions and 
+
+application boundaries. 
+
+Fig. 3 illustrates this process using Salinity exposure. We chose this RBB 
+
+because expert input substantially changed its scope (Fig. 3), its boundary was 
+
+judged consistent with its declared contribution in a retrospective assessment 
+
+(Quintana et al. 2026c) and its representation of fish moving between fresh 
+
+and salt water may be useful in libraries addressing other phenomena. Within 
+
+GoFish , salinity exposure contributes indirectly to methylmercury exposure: os -
+
+moregulatory costs affect metabolic demand and energetic condition, which 
+
+may alter when and where fish move and encounter contamination (Fig. 2). 
+
+Development began with published understanding of osmoregulatory physiolo -
+
+gy, chloride-cell proliferation, the energetic costs of ion regulation and delayed 
+
+acclimation (Evans and Claiborne 2008; Allen et al. 2009; Little et al. 2023). 
+
+Domain experts then bounded the ecological process represented by the sa -
+
+linity exposure RBB. They distinguished environmental salinity exposure from 
+
+physiological osmoregulation, incorporated age- and size-dependent energet -
+
+ic scaling, defined its inputs and established its assumptions. The RBB was 
+
+documented using an ODD-based description, implemented independently and 
+
+connected to the shared variables and interfaces of the  GoFish  library. 
+
+Verification of individual RBBs follows the workflow described in Quintana et 
+
+al. (2026c), in which each ecological module is specified, implemented as an 
+
+RBB and evaluated against its declared patterns before integration. A domain 
+
+library builds on that foundation. With each RBB already producing its expect -
+
+ed behaviour under prescribed inputs, evaluation at the library level can focus 
+
+on a different question: whether those behaviour remain coherent when RBBs Development pathway of a single RBB: Salinity Exposure 1. Ecological theory 2. Domain expertise 3. Document, implement, evaluate 4. Integration and reuse Grounded in Literature • Osmotic stress (Evans 2008) • Chloride-cell proliferation (Allen et al. 2009) • Energetic cost of ion regulation (Little et al. 2023) • Delayed, rate-limited acclimation (Evans 2008) Before • “osmoregulation” • generic energetic cost • no acclimation rate • no body-size effect After (expert bounded) • reframed as “salinity exposure” • age-and size-dependent efficiency scaling • scope and assumptions set by experts Tested in isolation 1. Mechanism-level ODD traceability map of entities, state variables, and submodels 2. Implement RBB self-contained and executable 3. Evaluate and verify pattern-oriented analysis (Grimm et al. 2005) Expected patterns more energy expended when crossing the salt wedge energy cost falls as acclimated and ambient salinity converge energy cost rises as acclimated and ambient salinity diverge Return to the library • Tested RBB connected to other RBBs through shared library states • Assembled into an application-specific individual-based model • Available for adaptation and reuse within its domain 
+
+Figure 3.  Development pathway of the salinity exposure RBB in the  GoFish  library (Quintana et al. 2026b). Progression 
+
+from ecological theory and domain expertise through independent documentation, implementation and evaluation, fol -
+
+lowed by library integration and reuse. 8Individual-based Ecology 2: e215163 (2026), DOI:  10.3897/ibe.2.215163 
+
+> Vanessa M. Quintana et al.: Domain libraries for IBMs
+
+exchange states and operate together. Some patterns, such as those Railsback 
+
+and Harvey (2002) used to compare alternative habitat-selection rules, emerge 
+
+only from these interactions and can be evaluated only in a complete model. In 
+
+GoFish , we examined these interactions in progressively more complex com -
+
+positions, culminating in the  Penobscot Mercury Exposure Model  (P-MEM ; Quin -
+
+tana et al. (2026a)), which applies the complete library within coupled hydrody -
+
+namic simulations of the Penobscot. In  P-MEM , the couplings summarised in 
+
+Fig. 2 allow migration, salinity exposure, predator–prey interactions, digestion 
+
+and sediment-associated contaminant transport to generate emergent methyl -
+
+mercury exposure dynamics. 
+
+Building a domain library: a practical sequence 
+
+The development of  GoFish  suggests a general sequence for building a do -
+
+main library. It begins by defining the domain and the focal phenomenon the 
+
+library is built to explain. Each contributing mechanism is then bounded as an 
+
+ecological module and implemented and evaluated individually (Quintana et 
+
+al. 2026c). Concurrently, the library’s conventions are documented (Table 1): a 
+
+shared schema, interfaces specifying what each RBB reads and updates and 
+
+rules governing execution order. RBBs are then integrated progressively, from 
+
+small compositions to a complete application and their boundaries and inter -
+
+actions are re-assessed through use. In  GoFish , participants identified missing 
+
+drivers while bounding mechanisms, prompting additions to the shared sche -
+
+ma. A later retrospective assessment found that eight of twelve RBBs matched 
+
+their declared contributions, while four required further work (Quintana et al. 
+
+2026c). Much of this work consists of documenting ecological and architectur -
+
+al decisions that might otherwise remain implicit in code. 
+
+## Discussion 
+
+Domain libraries provide a missing level of organisation between individual RBBs 
+
+and complete IBMs.  GoFish  shows that such a library can be organised around 
+
+a focal phenomenon, coordinated through four shared conventions and refined 
+
+through use: its twelve RBBs were bounded with domain experts, evaluated indi -
+
+vidually and combined in a complete application ( P-MEM ) and a retrospective as -
+
+sessment identified where their boundaries need revision (Quintana et al. 2026c). 
+
+Here, we consider what distinguishes a domain library from related forms of or -
+
+ganisation, how libraries could connect and the limits of the approach. 
+
+Filatova et al. (2025) identify context dependence as a limitation on trans -
+
+ferability of RBBs. For ecological IBMs, we reframe context dependence as a 
+
+boundary on reuse rather than a problem that technical standardisation can re -
+
+solve. Defining a library’s domain by its focal phenomenon makes this boundary 
+
+explicit. A library is organised around a modelling question (Grimm and Railsback 
+
+2005), while its RBBs carry documented conditions of application that determine 
+
+whether they can be reused for other questions. A domain library is neither a 
+
+modelling framework nor a well-organised codebase. Unlike a framework, it 
+
+does not supply a fixed structure into which RBBs are fitted and its components 
+
+remain extractable. A codebase may be modular without any of its parts being 
+
+independently interpretable as science (Voinov and Shugart 2013). A domain 9Individual-based Ecology 2: e215163 (2026), DOI:  10.3897/ibe.2.215163 
+
+> Vanessa M. Quintana et al.: Domain libraries for IBMs
+
+library instead preserves its components as documented and testable scientific 
+
+units, while providing the conventions needed to combine, adapt and reuse them. 
+
+The idea of building systems from reusable components is not new; it has 
+
+long roots in software engineering and formal simulation theory (Kaiser and 
+
+Garlan 1987; Lenz et al. 1987; Zeigler 2014). It is now also reaching the soft -
+
+ware most widely used in IBE.  NetLogo , the platform underlying  GoFish , intro -
+
+duced a module system that lets users export procedures from one model 
+
+and import them into another (Wilensky 2026). Ecological models, however, 
+
+need more than technical modularity. Software engineers usually divide a pro -
+
+gramme into modules around design decisions that are likely to change (Parnas 
+
+1972; Vedder et al. 2024). Ecologists, in contrast, divide systems into functional 
+
+processes organised by hierarchy (Simon 1962; O’Neill et al. 1986; Grimm and 
+
+Railsback 2005). RBBs combine these perspectives: each RBB can be changed 
+
+or replaced without rewriting the rest of the model and corresponds to a rec -
+
+ognisable ecological process. Modular IBM design is not simply a software 
+
+convention imported into ecology; it is a way to make a model’s structure mir -
+
+ror the ecological system it represents. A module system can carry an RBB’s 
+
+code between models, but the code alone does not establish whether the RBB 
+
+applies to a new question or how it should interact with other RBBs. A domain 
+
+library provides the documentation and shared conventions needed to make 
+
+those judgements, allowing developers to combine verified units rather than 
+
+re-implementing processes from scratch. 
+
+Libraries built around related phenomena will often overlap, sharing RBBs 
+
+with similar state variables, scales or causal contributions. A library built for the 
+
+timing of salmon smolt passage through an estuary, for example, would need 
+
+fish location, energy reserves, salinity acclimation and water temperature and 
+
+velocity, but not suspended particulate matter or mercury. Connecting it with 
+
+GoFish  does not mean merging their phenomena; it means agreeing on com -
+
+mon definitions and units for the overlapping variables or documenting how 
+
+the variables of one library map onto those of the other. RBBs could then be 
+
+combined from either library, while RBBs specific to one phenomenon, such as 
+
+contaminant exposure, would remain in the library built around it. Each library 
+
+thus stays focused on its phenomenon, while its more general RBBs contribute 
+
+to a broader body of reusable mechanisms. 
+
+Domain libraries are not the only way to organise RBBs. Modules in domain 
+
+libraries can also be grouped into broader phenomena families according to 
+
+relationships amongst their ecological explanations, established by comparing 
+
+alternative formulations across contexts (Quintana et al. 2026c) or alternative 
+
+representations of the same process. A domain library coordinates RBBs so 
+
+that they can be composed into a model capable of including RBBs so that 
+
+they can be compared. Connected libraries could together form a cumulative 
+
+structure that extends across levels of biological organisation and incorpo -
+
+rates libraries from other disciplines (e.g. socio-economics and engineering). 
+
+Community repositories could support the discovery, review, comparison and 
+
+versioning of RBBs, while allowing focused libraries and broader collections 
+
+of reusable mechanisms to co-exist (Filatova et al. 2025).  GoFish  RBBs could 
+
+contribute to AGENTBLOCKS individually, with the library’s schema and sched -
+
+uling conventions documented alongside them, which would also broaden the 
+
+repository beyond its current emphasis on socio-economic mechanisms. 10 Individual-based Ecology 2: e215163 (2026), DOI:  10.3897/ibe.2.215163 
+
+> Vanessa M. Quintana et al.: Domain libraries for IBMs
+
+Domain libraries could also support automated model assembly by making 
+
+assumptions, dependencies and evidence associated with each RBB available 
+
+alongside its code. Large language models (LLMs) can already translate ODD 
+
+descriptions into executable IBMs (Fachada et al. 2026) and formal specifica -
+
+tions increasingly drive automated model generation (Mesas et al. 2026). How -
+
+ever, executable code does not establish whether a generated component fits 
+
+the intended context or is consistent with the rest of the model. Those judge -
+
+ments still require human evaluation (Filatova et al. 2025). A domain library can 
+
+make the relevant information accessible; it cannot make the judgement itself. 
+
+That need for explicit documentation and evaluation also sets a practical limit 
+
+on the domain library approach. Formal development within a domain library is 
+
+most valuable when RBBs are expected to be reused. Simple models addressing 
+
+a single question may be more efficiently implemented as monoliths (Vedder 
+
+et al. 2024), while bespoke components tailored to one system may gain little 
+
+from formal documentation as RBBs. The value of a library depends less on 
+
+how complex a model is than on how far its mechanisms are expected to travel. 
+
+Successful reuse requires an abstraction broad enough to apply across related 
+
+contexts and explicit assumptions marking its boundaries. Library-level coor -
+
+dination may also be unnecessary when established theory can be transferred 
+
+through parameterisation, as with Dynamic Energy Budget theory (Filatova et al. 
+
+2025). Libraries provide the greatest benefit when RBBs must be selected and 
+
+adapted according to their assumptions, dependencies and conditions of appli -
+
+cation. The costs of modular design fall individually on developers and collec -
+
+tively on the IBE community. Developers must invest in documentation, interface 
+
+design, testing and maintenance (Vedder et al. 2024), while repositories require 
+
+ongoing curation to uphold scientific standards and version control (Filatova et 
+
+al. 2025). These investments may be recovered over time through reuse across 
+
+applications, but feasibility depends on keeping contribution requirements and 
+
+infrastructure costs manageable (Micheletti et al. 2024; Meier et al. 2025). 
+
+The architecture presented here addresses several limitations of reuse in IBE. 
+
+Documenting each RBB’s inputs, outputs, assumptions and dependencies makes 
+
+potential incompatibilities visible before assembly (Berger et al. 2024), while pair -
+
+ing concepts with implementations and evidence helps distinguish coding variants 
+
+from competing hypotheses (Filatova et al. 2025). Inclusion in a domain library 
+
+does not guarantee that an RBB is appropriate for every species, system, scale or 
+
+purpose. RBBs that produce expected patterns independently may behave unex -
+
+pectedly when combined (Galán and Izquierdo 2005; Voinov and Shugart 2013). 
+
+Library coherence supports composition, but contextual and compositional vali -
+
+dation remain responsibilities of the complete model. While  GoFish  and  P-MEM 
+
+have been widely downloaded, reuse of their RBBs in other models has yet to be 
+
+documented. Tracking documented reuse will be needed to evaluate whether do -
+
+main libraries deliver the cumulative benefits proposed here. A deeper theoretical 
+
+challenge lies in defining where one mechanism ends and another begins. 
+
+## Conclusions 
+
+The scientific value of domain libraries such as  GoFish  will emerge through re -
+
+peated use and comparison across IBM applications. Applying the same mech -
+
+anism in different systems or comparing alternative representations within a 11 Individual-based Ecology 2: e215163 (2026), DOI:  10.3897/ibe.2.215163 
+
+> Vanessa M. Quintana et al.: Domain libraries for IBMs
+
+model, can show where an ecological explanation holds, where it needs revi -
+
+sion and which conditions shape the patterns it produces. As that evidence 
+
+accumulates, researchers can test more rigorously how environmental differ -
+
+ences, historical conditions and management actions influence the patterns of 
+
+interest. In creating  GoFish , the greatest challenge was determining what could 
+
+be separated from a specific application, while retaining its ecological mean -
+
+ing. RBBs provided a structure for formalising recurring mechanisms, while the 
+
+domain library made the relationships needed to recombine them across ap -
+
+plications explicit. Reuse still requires judgement about whether a mechanism 
+
+is appropriate for a new species, system or scale and whether independent -
+
+ly developed mechanisms remain valid when combined. By documenting the 
+
+assumptions, interfaces and dependencies behind those decisions, domain 
+
+libraries make ecological explanations easier to evaluate, compare and revise 
+
+as they are used in new models. 
+
+## Acknowledgements 
+
+This research was shaped through collaborative workshop engagement. We 
+
+thank Katrina Armstrong for helping facilitate the workshop that informed 
+
+the development of the  GoFish  framework and Gayle Zydlewski for her con -
+
+tributions to the development of  GoFish . We are deeply grateful to the work -
+
+shop participants for sharing their time, expertise and lived experience: Ernie 
+
+Atkinson, Andrea Casey, Devon Gleason, Heather Hamlin, John Hildebrand, Dan 
+
+Kircheis, Diane Kopec, John Kocik, Dan Kusnierz, Chuck Loring, Dan McCaw, 
+
+Amelia McAvoy, Sasha Milsky, Elias Pinilla, Darren Ranco, Angie Reed, Lauren 
+
+Ross, Justin Stevens and Joe Zydlewski. We also thank the University of Maine 
+
+workshop volunteers (Nicolas Cyr, Saba Cyr, Katherine Daza, Nalika Lakmali, 
+
+Cristian Rojas and Malavika Sudhakaran) for their logistical and organisational 
+
+support. We are especially grateful to Kyle McKay and Damian Brady for their 
+
+mentorship, guidance and support throughout this research. 
+
+The  GoFish  co-development workshop was conducted within the tradi -
+
+tional homeland of the Penobscot Nation. We respectfully acknowledge the 
+
+Penobscot people’s enduring stewardship of these lands and waters and their 
+
+continuing contributions to ecological knowledge, fisheries stewardship and 
+
+environmental restoration. We recognise the sovereignty of the Penobscot Na -
+
+tion and the broader Wabanaki Nations and are grateful for the opportunity to 
+
+conduct research within their ancestral homeland. 
+
+## References    
+
+> Allen PJ, Cech JJ, Kültz D (2009) Mechanisms of seawater acclimation in a primitive,
+> anadromous fish, the green sturgeon. Journal of Comparative Physiology B 179(7):
+> 903–920. https://doi.org/10.1007/s00360-009-0372-2
+> Ayllón D, Railsback SF, Gallagher C, Augusiak J, Baveco H, Berger U, Charles S, Martin
+> R, Focks A, Galic N, Liu C, van Loon EE, Nabe-Nielsen J, Piou C, Polhill JG, Preuss TG,
+> Radchuk V, Schmolke A, Stadnicka-Michalak J, Thorbek P, Grimm V (2021) Keeping
+> modelling notebooks with TRACE: Good for you and good for environmental research
+> and management support. Environmental Modelling & Software 136: 104932. https://
+> doi.org/10.1016/j.envsoft.2020.104932 12 Individual-based Ecology 2: e215163 (2026), DOI: 10.3897/ibe.2.215163
+> Vanessa M. Quintana et al.: Domain libraries for IBMs
+
+Berger U, Bell A, Barton CM, Chappin E, Dreßler G, Filatova T, Fronville T, Lee A, van Loon 
+
+E, Lorscheid I, Meyer M, Müller B, Piou C, Radchuk V, Roxburgh N, Schüler L, Troost C, 
+
+Wijermans N, Williams TG, Wimmler M-C, Grimm V (2024) Towards reusable building 
+
+blocks for agent-based modelling and theory development. Environmental Modelling 
+
+& Software 175: 106003.  https://doi.org/10.1016/j.envsoft.2024.106003 
+
+DeAngelis DL, Grimm V (2014) Individual-based models in ecology after four decades. 
+
+F1000Prime Reports 6: 39.  https://doi.org/10.12703/P6-39 
+
+DeAngelis DL, Mooij WM (2005) Individual-based modeling of ecological and evolution -
+
+ary processes. Annual Review of Ecology, Evolution, and Systematics 36: 147–168. 
+
+https://doi.org/10.1146/annurev.ecolsys.36.102003.152644 
+
+Donkin E, Dennis P, Ustalakov A, Warren J, Clare A (2017) Replicating complex agent 
+
+based models, a formidable task. Environmental Modelling & Software 92: 142–151. 
+
+https://doi.org/10.1016/j.envsoft.2017.01.020 
+
+Dudley PN, Black JA, Diaz SG, Hermann TW, John C, Kim K (2025) FHAST: Fish Habitat As -
+
+sessment and Simulation Tool [Model documentation]. U.S. Army Corps of Engineers. 
+
+Durif CMF, Travade F, Rives J, Elie P, Gosset C (2008) Relationship between locomo -
+
+tor activity, environmental factors, and timing of the spawning migration in the 
+
+European eel,  Anguilla anguilla . Aquatic Living Resources 21(2): 163–170.  https:// 
+
+doi.org/10.1051/alr:2008031 
+
+Edmonds B, Hales D (2003) Replication, replication and replication: Some hard lessons 
+
+from model alignment. Journal of Artificial Societies and Social Simulation 6(4): 11. 
+
+https://www.jasss.org/6/4/11.html 
+
+Evans DH, Claiborne JB (2008) Osmotic and ionic regulation in fishes. In: Evans DH (Ed.) 
+
+Osmotic and Ionic Regulation: Cells and Animals. CRC Press, Boca Raton, 295–366. 
+
+https://doi.org/10.1201/9780849380525-8 
+
+Fachada N, Fernandes D, Fernandes CM, Matos-Carvalho JP (2026) Can large language 
+
+models implement agent-based models? An ODD-based replication study. Ecological 
+
+Modelling 517: 111624.  https://doi.org/10.1016/j.ecolmodel.2026.111624 
+
+Filatova T, Verbeek L, Warnier M, Ghorbani A, Nikolic I, Grimm V, Berger U, Barton M, Bell 
+
+A, Lee A, Magliocca NR, Wagenblast T (2025) AGENTBLOCKS: A community platform 
+
+for sharing, comparing, and improving reusable building blocks for (agent-based) 
+
+models. Journal of Artificial Societies and Social Simulation 28(4): 11.  https://doi. 
+
+org/10.18564/jasss.5831 
+
+Galán JM, Izquierdo LR (2005) Appearances can be deceiving: Lessons learned re-im -
+
+plementing Axelrod’s ‘evolutionary approach to norms’. Journal of Artificial Societies 
+
+and Social Simulation 8(3): 2.  https://www.jasss.org/8/3/2.html 
+
+Grimm V, Railsback SF (2005) Individual-based Modeling and Ecology. Princeton Univer -
+
+sity Press, Princeton.  https://doi.org/10.1515/9781400850624 
+
+Grimm V, Revilla E, Berger U, Jeltsch F, Mooij WM, Railsback SF, Thulke H-H, Weiner 
+
+J, Wiegand T, DeAngelis DL (2005) Pattern-oriented modeling of agent-based com -
+
+plex systems: Lessons from ecology. Science 310(5750): 987–991.  https://doi. 
+
+org/10.1126/science.1116681 
+
+Grimm V, Berger U, Bastiansen F, Eliassen S, Ginot V, Giske J, Goss-Custard J, Grand T, 
+
+Heinz SK, Huse G, Huth A, Jepsen JU, Jørgensen C, Mooij WM, Müller B, Pe’er G, Piou 
+
+C, Railsback SF, Robbins AM, Robbins MM, Rossmanith E, Rüger N, Strand E, Souissi 
+
+S, Stillman RA, Vabø R, Visser U, DeAngelis DL (2006) A standard protocol for de -
+
+scribing individual-based and agent-based models. Ecological Modelling 198(1–2): 
+
+115–126.  https://doi.org/10.1016/j.ecolmodel.2006.04.023 13 Individual-based Ecology 2: e215163 (2026), DOI:  10.3897/ibe.2.215163 
+
+> Vanessa M. Quintana et al.: Domain libraries for IBMs
+
+Grimm V, Berger U, DeAngelis DL, Polhill JG, Giske J, Railsback SF (2010) The ODD pro -
+
+tocol: A review and first update. Ecological Modelling 221(23): 2760–2768.  https:// 
+
+doi.org/10.1016/j.ecolmodel.2010.08.019 
+
+Grimm V, Augusiak J, Focks A, Frank BM, Gabsi F, Johnston ASA, Liu C, Martin BT, 
+
+Meli M, Radchuk V, Thorbek P, Railsback SF (2014) Towards better modelling and 
+
+decision support: Documenting model development, testing, and analysis using 
+
+TRACE. Ecological Modelling 280: 129–139.  https://doi.org/10.1016/j.ecolmod -
+
+el.2014.01.018 
+
+Grimm V, Railsback SF, Vincenot CE, Berger U, Gallagher C, DeAngelis DL, Edmonds B, Ge 
+
+J, Giske J, Groeneveld J, Johnston ASA, Milles A, Nabe-Nielsen J, Polhill JG, Radchuk 
+
+V, Rohwäder M-S, Stillman RA, Thiele JC, Ayllón D (2020) The ODD protocol for 
+
+describing agent-based and other simulation models: A second update to improve 
+
+clarity, replication, and structural realism. Journal of Artificial Societies and Social 
+
+Simulation 23(2): 7.  https://doi.org/10.18564/jasss.4259 
+
+Grimm V, Berger U, Meyer M, Lorscheid I (2024) Theory for and from agent-based 
+
+modelling: Insights from a virtual special issue and a vision. Environmental Modelling 
+
+& Software 178: 106088.  https://doi.org/10.1016/j.envsoft.2024.106088 
+
+Grimm V, Berger U, Calabrese JM, Cortés-Avizanda A, Ferrer J, Franz M, Groeneveld J, 
+
+Hartig F, Jakoby O, Jovani R, Kramer-Schadt S, Münkemüller T, Piou C, Premo LS, Pütz 
+
+S, Quintaine T, Rademacher C, Rüger N, Schmolke A, Thiele JC, Touza J, Railsback SF 
+
+(2025a) Using the ODD protocol and NetLogo to replicate agent-based models. Eco -
+
+logical Modelling 501: 110967.  https://doi.org/10.1016/j.ecolmodel.2024.110967 
+
+Grimm V, Hauber ME, Berger U, Meyer KM, Railsback SF (2025b) A manifesto for Indi -
+
+vidual-based Ecology. Individual-based Ecology 1: e147788.  https://doi.org/10.3897/ 
+
+ibe.1.147788 
+
+Hall DM, Lazarus ED, Thompson JL (2019) Mediated modeling and participatory 
+
+modeling. In: Fath BD (Ed.) Encyclopedia of Ecology (2 nd  edn). Elsevier, Oxford, 129– 
+
+135.  https://doi.org/10.1016/B978-0-12-409548-9.10574-3 
+
+Herman BD, McKay SK, Altman S, Richards NS, Reif M, Piercy CD, Swannack TM (2019) 
+
+Unpacking the black box: Demystifying ecological models through interactive work -
+
+shops and hands-on learning. Frontiers in Environmental Science 7: 122.  https://doi. 
+
+org/10.3389/fenvs.2019.00122 
+
+Jeltsch F, Roeleke M, Abdelfattah A, Arlinghaus R, Berg G, Blaum N, De Meester L, 
+
+Dittmann E, Eccard JA, Fournier B, Gaedke U, Gallagher C, Govaert L, Hauber M, 
+
+Jeschke JM, Kramer-Schadt S, Linstädter A, Lucke U, Mazza V, Metzler R, Nendel C, 
+
+Radchuk V, Rillig MC, Ryo M, Scheiter K, Tiedemann R, Tietjen B, Voigt CC, Weithoff G, 
+
+Wolinska J, Zurell D (2025) The need for an individual-based global change ecology. 
+
+Individual-based Ecology 1: e148200.  https://doi.org/10.3897/ibe.1.148200 
+
+Kaiser GE, Garlan D (1987) Melding software systems from reusable building blocks. 
+
+IEEE Software 4(4): 17–24.  https://doi.org/10.1109/MS.1987.231059 
+
+Lenz M, Schmid HA, Wolf PF (1987) Software reuse through building blocks. IEEE 
+
+Software 4(4): 34–42.  https://doi.org/10.1109/MS.1987.231062 
+
+Little A, Pasparakis C, Stieglitz J, Grosell M (2023) Metabolic cost of osmoregulation by 
+
+the gastro-intestinal tract in marine teleost fish. Frontiers in Physiology 14: 1163153. 
+
+https://doi.org/10.3389/fphys.2023.1163153 
+
+Lorek H, Sonnenschein M (1999) Modelling and simulation software to support 
+
+individual-based ecological modelling. Ecological Modelling 115(2–3): 199–216. 
+
+https://doi.org/10.1016/S0304-3800(98)00193-8 14 Individual-based Ecology 2: e215163 (2026), DOI:  10.3897/ibe.2.215163 
+
+> Vanessa M. Quintana et al.: Domain libraries for IBMs
+
+Lorscheid I, Berger U, Grimm V, Meyer M (2019) From cases to general principles: A call 
+
+for theory development through agent-based modeling. Ecological Modelling 393: 
+
+153–156.  https://doi.org/10.1016/j.ecolmodel.2018.10.006 
+
+Markus ML (2001) Toward a theory of knowledge reuse: Types of knowledge reuse situ -
+
+ations and factors in reuse success. Journal of Management Information Systems 
+
+18(1): 57–93.  https://doi.org/10.1080/07421222.2001.11045671 
+
+Meier L, Grimm V, Frank K (2025) Model perpetuation by designing and documenting 
+
+models and workflows so that they can be reused and further developed by others: 
+
+The case of multiple stressors in ecology. Ecological Modelling 501: 111029.  https:// 
+
+doi.org/10.1016/j.ecolmodel.2025.111029 
+
+Mesas F, Taboada M, Epelde F, Cabrera E, Wong A, Rexachs D (2026) From formal 
+
+specifications to executable simulations: A computation-driven metasystem for 
+
+agent-based modeling. In: Paszynski M, Barnard AS, Zhang YJ (Eds) Computational 
+
+Science – ICCS 2026 Workshops. Lecture Notes in Computer Science 16788. 
+
+Springer, Cham, 34–42.  https://doi.org/10.1007/978-3-032-29915-4_3 
+
+Micheletti T, Wimmler M-C, Berger U, Grimm V, McIntire EJB (2024) Beyond guides, 
+
+proto cols and acronyms: Adoption of good modelling practices depends on chal -
+
+lenging academia’s status quo in ecology. Ecological Modelling 496: 110829.  https:// 
+
+doi.org/10.1016/j.ecolmodel.2024.110829 
+
+Musen MA (1992) Dimensions of knowledge sharing and reuse. Computers and Bio -
+
+medical Research 25(5): 435–467.  https://doi.org/10.1016/0010-4809(92)90003-S 
+
+O’Neill RV, DeAngelis DL, Waide JB, Allen TFH (1986) A Hierarchical Concept of Ecosys -
+
+tems. Monographs in Population Biology 23. Princeton University Press, Princeton, 
+
+254 pp. 
+
+Parnas DL (1972) On the criteria to be used in decomposing systems into modules. Com -
+
+munications of the ACM 15(12): 1053–1058.  https://doi.org/10.1145/361598.361623 
+
+Persson L, Kagervall A, Leonardsson K, Royan M, Alanärä A (2019) The effect of physio -
+
+logical and environmental conditions on smolt migration in Atlantic salmon  Salmo 
+
+salar . Ecology of Freshwater Fish 28(2): 190–199.  https://doi.org/10.1111/eff.12442 
+
+Quintana VM, Huguenard K, Swannack TM (2026a) Penobscot Mercury Exposure Model 
+
+(P-MEM). Zenodo.  https://doi.org/10.5281/zenodo.19483469 
+
+Quintana VM, Huguenard K, Zydlewski G, Dello Russo JJ, Zipp K, Swannack TM (2026b) 
+
+GoFish: A next-generation toolkit for modeling migratory fish and quantifying sed -
+
+iment-bound contaminant risk in estuaries (Version 1.0). Zenodo.  https://doi. 
+
+org/10.5281/zenodo.21209898 
+
+Quintana VM, Huguenard K, Aros SK, Dello Russo JJ, Zipp K, Hernandez-Abrams DD, 
+
+Swannack TM (2026c) Building cumulative ecology through ecological modules 
+
+in individual-based modeling. Individual-based Ecology 2: e217419.  https://doi. 
+
+org/10.3897/ibe.2.217419 
+
+Railsback SF (2001) Concepts from complex adaptive systems as a framework 
+
+for individual-based modelling. Ecological Modelling 139(1): 47–62.  https://doi. 
+
+org/10.1016/S0304-3800(01)00228-9 
+
+Railsback SF, Harvey BC (2002) Analysis of habitat-selection rules using an individual-
+
+based model. Ecology 83(7): 1817–1830.  https://doi.org/10.2307/3071767 
+
+Railsback SF, Harvey BC, Ayllón D (2023) InSTREAM 7 user manual: Model description, 
+
+software guide, and application guide. General Technical Report PSW-GTR-276. 
+
+U.S. Department of Agriculture, Forest Service, Pacific Southwest Research Station, 
+
+Albany, CA.  https://doi.org/10.2737/PSW-GTR-276 15 Individual-based Ecology 2: e215163 (2026), DOI:  10.3897/ibe.2.215163 
+
+Vanessa M. Quintana et al.: Domain libraries for IBMs 
+
+Schmolke A, Thorbek P, DeAngelis DL, Grimm V (2010) Ecological models supporting en -
+
+vironmental decision making: A strategy for the future. Trends in Ecology & Evolution 
+
+25(8): 479–486.  https://doi.org/10.1016/j.tree.2010.05.001 
+
+Simon HA (1962) The architecture of complexity. Proceedings of the American Philo -
+
+sophical Society 106(6): 467–482.  https://www.jstor.org/stable/985254 
+
+Tang W, Grimm V, Tesfatsion L, Shook E, Bennett D, An L, Gong Z, Ye X (2020) Code 
+
+reusability and transparency of agent-based modeling: A review from a cyberinfra -
+
+structure perspective. In: Tang W, Wang S (Eds) High Performance Computing for 
+
+Geospatial Applications. Geotechnologies and the Environment 23. Springer, Cham, 
+
+115–134.  https://doi.org/10.1007/978-3-030-47998-5_7 
+
+Vedder D, Fischer SM, Wiegand K, Pe’er G (2024) Developing multidisciplinary mechanis -
+
+tic models: Challenges and approaches. Socio-Environmental Systems Modelling 6: 
+
+18701.  https://doi.org/10.18174/sesmo.18701 
+
+Voinov A, Shugart HH (2013) ‘Integronsters’, integral and integrated modeling. 
+
+Environmental Modelling & Software 39: 149–158.  https://doi.org/10.1016/j. 
+
+envsoft.2012.05.014 
+
+Wilensky U (2026) NetLogo (Version 7.1.0-alpha) [Computer software]. Center for Con -
+
+nected Learning and Computer-Based Modeling, Northwestern University, Evanston, 
+
+IL.  https://ccl.northwestern.edu/netlogo/ 
+
+Zeigler BP (2014) Object-oriented Simulation with Hierarchical, Modular Models: Intelli -
+
+gent Agents and Endomorphic Systems. Academic Press, San Diego. 
+
+Additional information 
+
+Conflict of interest 
+
+The authors have declared that no competing interests exist. 
+
+Ethical statement 
+
+This work is grounded in the Penobscot River, which flows through the 
+
+homeland of the Penobscot Nation on Marsh Island, where issues of water 
+
+and territorial rights remain ongoing. The Penobscot Nation is a distinct, 
+
+sovereign, legal and political entity with its own powers of self-governance 
+
+and self-determination, and is connected to the other Wabanaki Tribal Na -
+
+tions—the Passamaquoddy, Maliseet, and Micmac—through kinship, alli -
+
+ances, and diplomacy. The ecological understanding this work draws on 
+
+is inseparable from the Penobscot Nation's long-term stewardship of the 
+
+river's fisheries, and this research benefits directly from that stewardship, 
+
+as well as from the knowledge and participation of Penobscot Nation rep -
+
+resentatives in the workshop that shaped the development of GoFish. 
+
+Artificial Intelligence (AI) use 
+
+The authors accept full responsibility for the content of the manuscript, 
+
+including the disclosure of any use of AI. 
+
+Regarding the use of AI in the preparation of this manuscript, the authors 
+
+declare the following: Claude. 
+
+Used for:  Other. 
+
+Claude (Anthropic) was used to assist with manuscript anonymization and 
+
+to check adherence to the journal’s double-blind peer-review requirements. 
+
+No AI tools were used to generate, draft, or interpret scientific results. 
+
+Funding 
+
+The workshop was funded through a Special Initiative Award from the 
+
+Coasts, Oceans, Ports and Rivers Institute (COPRI) to the University of 
+
+Maine COPRI Student Chapter. This research was supported by the Univer -
+
+sity of Maine, the U.S. Army Engineer Research and Development Center 
+
+(ERDC) and the National Science Foundation under Award No. 2119485, 
+
+RII Track-2 FEC: Advancing Research Towards Industries of the Future to 
+
+Ensure Economic Growth for EPSCoR Jurisdictions—Advanced Wireless 
+
+Integration with Infrastructure Systems. 
+
+Author contributions 
+
+Vanessa Quintana contributed to conceptualization, writing of the original 
+
+draft, and review and editing. Kimberly Huguenard contributed to supervi -
+
+sion and review and editing. Joseph Dello Russo, and Kaylyn Zipp contribut -
+
+ed to review and editing. Todd Swannack contributed to conceptualization 
+
+and review and editing. 
+
+Author ORCIDs 
+
+V.M. Quintana  https://orcid.org/0000-0002-4179-3575 
+
+K. Huguenard  https://orcid.org/0000-0001-6285-3082 
+
+K. Zipp  https://orcid.org/0009-0008-0621-8285 
+
+J.J. Dello Russo  https://orcid.org/0009-0004-8460-7981 
+
+T.M. Swannack  https://orcid.org/0000-0003-4261-9621 
+
+Data availability 
+
+The  GoFish  library source code, ODD documentation and an online tutorial 
+
+book with executable code for each RBB (Quintana et al. 2026b) and the 
+
+P-MEM  application (Quintana et al. 2026a), are publicly available, version-
+
+controlled on GitHub and archived on Zenodo. The workflow for specifying 
+
+and evaluating individual modules is described in Authors (Quintana et al. 
+
+2026c).

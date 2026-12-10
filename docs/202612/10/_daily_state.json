@@ -1,0 +1,57 @@
+{
+  "date": "20261210",
+  "date_label": "",
+  "generated_at": "2026-12-10 08:37:50 UTC",
+  "recommend_exists": true,
+  "run_count": 1,
+  "papers": [
+    {
+      "paper_id": "openalex-W7214340594",
+      "route": "202612/10/openalex-W7214340594-juvenile-recruitment-and-early-life-history-responses-by-an-endangered-salmonid-to-flow-in-a-heavily-altered-tailwater",
+      "title": "Juvenile recruitment and early life history responses by an endangered salmonid to flow in a heavily altered tailwater",
+      "section": "deep",
+      "tags": [
+        {
+          "kind": "query",
+          "label": "hydropeaking"
+        }
+      ],
+      "score": 8.0,
+      "evidence": "濒危鲑科鱼类幼鱼补充与早期生活史对尾水流量的响应",
+      "first_seen_at": "2026-12-10 08:37:50 UTC",
+      "updated_at": "2026-12-10 08:37:50 UTC"
+    },
+    {
+      "paper_id": "openalex-W7247338280",
+      "route": "202612/10/openalex-W7247338280-soil-nitrogen-in-water-level-fluctuation-zones-processes-controls-and-eco-environmental-implication",
+      "title": "Soil Nitrogen in Water-Level Fluctuation Zones: Processes, Controls, and Eco-Environmental Implication",
+      "section": "quick",
+      "tags": [
+        {
+          "kind": "query",
+          "label": "reservoir-wq"
+        }
+      ],
+      "score": 7.0,
+      "evidence": "水位波动带土壤氮转化与消落带释放",
+      "first_seen_at": "2026-12-10 08:37:50 UTC",
+      "updated_at": "2026-12-10 08:37:50 UTC"
+    },
+    {
+      "paper_id": "openalex-W7242094703",
+      "route": "202612/10/openalex-W7242094703-from-reusable-building-blocks-to-domain-libraries-organising-ecological-knowledge-in-individual-based-models-as-illustrated-with-gofish-a-library-for-migratory-fish",
+      "title": "From reusable building blocks to domain libraries: Organising ecological knowledge in individual-based models, as illustrated with GoFish, a library for migratory fish",
+      "section": "quick",
+      "tags": [
+        {
+          "kind": "query",
+          "label": "fish-habitat"
+        }
+      ],
+      "score": 6.0,
+      "evidence": "面向迁徙鱼类生态的个体模型领域库",
+      "first_seen_at": "2026-12-10 08:37:50 UTC",
+      "updated_at": "2026-12-10 08:37:50 UTC"
+    }
+  ]
+}

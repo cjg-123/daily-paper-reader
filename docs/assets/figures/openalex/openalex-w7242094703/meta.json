@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "extractor": "pymupdf-images",
+  "figures": [
+    {
+      "url": "assets/figures/openalex/openalex-w7242094703/fig-001.webp",
+      "caption": "",
+      "page": 3,
+      "index": 1,
+      "width": 2469,
+      "height": 834
+    }
+  ]
+}

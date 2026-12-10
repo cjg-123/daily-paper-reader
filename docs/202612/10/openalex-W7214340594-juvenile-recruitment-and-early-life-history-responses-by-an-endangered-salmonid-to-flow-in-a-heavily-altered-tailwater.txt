@@ -1,0 +1,2810 @@
+Title: Document Title
+
+URL Source: https://link.springer.com/content/pdf/10.1007/s10641-026-01951-4.pdf
+
+Published Time: Tue, 08 Dec 2026 06:06:22 GMT
+
+Number of Pages: 19
+
+Markdown Content:
+Vol.: (0123456789) Environ Biol Fish (2027) 110:7 
+
+> https://doi.org/10.1007/s10641-026-01951-4
+
+# Juvenile recruitment and early life history responses 
+
+# by an endangered salmonid to flow in a heavily altered 
+
+# tailwater 
+
+Chase A. Ehlo  · Brad Cavallo · Kai Ross  ·
+
+Steven C. Zeug 
+
+> Received: 14 July 2026 / Accepted: 22 November 2026
+> © The Author(s) 2026
+
+Abstract  Diverse life-history strategies allow spe -
+
+cies to spread risk across a mosaic of habitat condi -
+
+tions. In Chinook salmon ( Oncorhynchus tshawyts -
+
+cha ), particularly in the Central Valley of California, 
+
+this is expressed through varied adult run timings, 
+
+delineated by season, and juvenile outmigration strat -
+
+egies, delineated by variation in outmigration tim -
+
+ing and space. Anthropogenic impacts, particularly 
+
+dams, disrupt these fundamental life-stage transi -
+
+tions, often forcing managed populations to adapt 
+
+to homogenized, less stochastic hydrologic regimes. 
+
+This is exemplified in the Sacramento River, where 
+
+the conservation of winter-run Chinook salmon, a run 
+
+that is listed as endangered under the United States 
+
+Endangered Species Act, requires balancing complex 
+
+water operations with the ecological needs of a popu -
+
+lation confined to a short stretch of approximately 10 
+
+river kilometers of suitable habitat downstream of 
+
+Shasta Reservoir, a major impoundment on the upper 
+
+Sacramento River. Using a 23-year dataset (2002– 
+
+2024), we evaluated the combined effects of flow, 
+
+temperature, and spawner abundance on juvenile pro -
+
+duction and life-history expression in this habitat. We 
+
+found that flow and spawner abundance, not tempera -
+
+ture, best predicted juvenile abundance at Red Bluff 
+
+Diversion Dam, a decommissioned dam approxi -
+
+mately 100-km downstream of Shasta Reservoir. The 
+
+proportion of juveniles utilizing upstream natal rear -
+
+ing habitat exhibited significant density dependence 
+
+that was negatively correlated to both female spawner 
+
+abundance and peak flows. These results suggest 
+
+focusing on temperature management alone may be 
+
+insufficient. Effective management strategies should 
+
+consider flow variability and habitat restoration to 
+
+facilitate varying migration strategies and expand 
+
+upstream rearing capacity. By addressing these physi -
+
+cal and hydrologic constraints, managers can better 
+
+support the full suite of life-history strategies neces -
+
+sary for the resilience of winter-run Chinook salmon. 
+
+Keywords  Central Valley · Early life history · Life 
+
+history diversity · Juvenile survival 
+
+Introduction 
+
+Pacific salmon ( Oncorhynchus  spp.) are character -
+
+ized by an anadromous life cycle where spawning 
+
+and early life stages are completed in freshwater and 
+
+most of their biomass is attained in the ocean. This 
+
+life cycle is comprised of multiple life history strate -
+
+gies for transitioning from freshwater natal streams,      
+
+> Supplementary Information The online version
+> contains supplementary material available at https:// doi.
+> org/ 10.  1007/ s10641-026-01951-4 .
+> C. A. Ehlo ( *) · K. Ross · S. C. Zeug
+> Modeling, Analysis, and Synthesis Laboratory, Cramer
+> Fish Sciences, Meadow Vista, CA, USA
+> e-mail: chase.ehlo@fishsciences.net
+> B. Cavallo
+> Westlands Water District, Sacramento, CA, USA Environ Biol Fish (2027) 110:7 7Page 2 of 19 Vol:. (1234567890)
+
+estuarine corridors, and marine feeding grounds 
+
+over the course of 2 to 8 years before culminating in 
+
+a return to natal tributaries for reproduction (Groot 
+
+and Margolis  1991 ; Crozier et al.  2008 ). These vari -
+
+able spatial and temporal scales complicate efforts 
+
+to identify specific limiting factors across life stages, 
+
+making population declines harder to address through 
+
+conservation and management (Kendall et al.  2023 ). 
+
+In lotic systems where spawning, egg incubation, and 
+
+juvenile rearing occur, large-scale alterations result -
+
+ing from dam construction, flow regulation, hatchery 
+
+operations, and land use changes can individually and 
+
+synergistically narrow opportunities for successful 
+
+life stage transitions and result in impacts to popula -
+
+tions (Merz et al.  2024 ). 
+
+In the Central Valley of California, the Sacra -
+
+mento and San Joaquin rivers and their tributaries 
+
+support four unique run timings of Chinook salmon 
+
+(Oncorhynchus tshawytscha ; Walbaum 1792). They 
+
+are named for the season of adult entry into fresh -
+
+water (winter, spring, fall, and late-fall; Yoshiyama 
+
+et al.  1998 ) and are a result of spatial and tempo -
+
+ral partitioning of the diverse habitats of the Cen -
+
+tral Valley. Two of these runs (spring and winter) 
+
+historically used higher elevation habitat for hold -
+
+ing and spawning, but population declines follow -
+
+ing widespread dam building and flow regulation 
+
+in the twentieth century have necessitated legal 
+
+protections. While all juvenile Chinook salmon in 
+
+the Central Valley migrate out of their natal habi -
+
+tat into the estuary, and finally the ocean, they 
+
+express multiple migration strategies to do so. This 
+
+allows populations to spread risk and take advan -
+
+tage of the mosaic of habitats that activate under 
+
+different hydrological conditions. Juveniles may 
+
+disperse from natal habitat soon after hatch and 
+
+subsequently rear in floodplains, tributaries, or the 
+
+estuary prior to ocean entry (Phillis et al.  2018 ). 
+
+Or they may remain in natal habitat and rear until 
+
+smolting, initiating migration as young-of-the-
+
+year (ocean type) or yearlings (stream type; Taylor 
+
+1990 ). This plasticity promotes life history diversity 
+
+and bolsters population resilience (Carlson and Sat -
+
+terthwaite  2011 ; Satterthwaite et al.  2017 ; Phillis 
+
+et al.  2018 ); a characteristic especially important 
+
+for Central Valley Chinook salmon because their 
+
+respective river systems and their flow regimes 
+
+have been extensively altered from their historical 
+
+structure and function to support agricultural and 
+
+urban development. Managers are continually bal -
+
+ancing the tradeoffs of a biologically diverse eco -
+
+system with the water demands of one of the largest 
+
+economies in the world served by an expansive and 
+
+complex water infrastructure system (Mall and Her -
+
+man  2019 ; Stewart et al.  2020 ). This often results in 
+
+mismatches between downstream agricultural and 
+
+municipal water needs and the ecological needs for 
+
+keystone species like Chinook salmon. 
+
+The tradeoffs between water delivery and species 
+
+conservation are most evident around winter-run 
+
+Chinook salmon. Historical spawning habitat for this 
+
+run included much of the upstream reaches of the 
+
+Sacramento River, including major tributaries such 
+
+as the McCloud and Pit Rivers, where holding and 
+
+spawning conditions, particularly water temperature, 
+
+were favorable during the summer spawning season 
+
+(Williams  2006 ). While winter-run Chinook salmon 
+
+have been exposed to many stressors, including over -
+
+harvest, pollution, and habitat degradation, blocking 
+
+access to historical spawning grounds via the con -
+
+struction of Shasta (1945) and Keswick (1950) Dams 
+
+is the primary culprit behind their decline. There 
+
+are no estimates of winter run spawning abundance 
+
+before dam construction, but the run contributed to a 
+
+popular recreational fishery in the 1960s and 1970s 
+
+numbering over 50,000 spawning adults in some 
+
+years (Williams  2006 ). Decades after being confined 
+
+downstream of its historical spawning range, to a 
+
+40 km reach of river on the valley floor downstream 
+
+of Keswick Dam, spawner abundance now ranges 
+
+anywhere from approximately 10,000 fish to less than 
+
+1000 fish (Williams  2006 ; Azat and Killam  2025 ). 
+
+This led to its listing first as threatened in 1990 and 
+
+later as endangered under the United States Endan -
+
+gered Species Act (ESA; Register  1994 ), and was 
+
+the first run of Chinook salmon to be federally listed 
+
+under the ESA (Nehlsen et al.  1991 ). This restricted 
+
+reach of the Sacramento River limits both the recov -
+
+ery potential of the run and the operational flexibil -
+
+ity of the Central Valley’s water infrastructure. This 
+
+is most evident during critical embryo incubation and 
+
+emergence periods, where Shasta and Keswick Dams 
+
+are managed to minimize early life-stage mortality 
+
+by operating for colder water temperatures while also 
+
+balancing the need for future water storage for human 
+
+and environmental needs. A task that is increas -
+
+ingly complicated by the hydrologic uncertainties of 
+
+a changing climate (Nickel et al.  2004 ; Yates et al. Environ Biol Fish (2027) 110:7  Page 3 of 19  7Vol.: (0123456789) 
+
+2008 ; Beer and Anderson  2013 ; Sapin et al.  2017 ;
+
+Hallnan et al.  2020 ). 
+
+Current management is almost entirely focused 
+
+on water temperature and its effect on embryo sur -
+
+vival (U.S. Fish and Wildlife Service  1999 ; Martin 
+
+et al.  2020 ; Anderson et al.  2022 ). While temperature 
+
+can be a strong driver of mortality, particularly in 
+
+drought years, the relative influence of other stress -
+
+ors, including flow volume, physical habitat quantity 
+
+and quality, and predation, remains poorly quanti -
+
+fied (National Academies of Sciences, Engineering, 
+
+and Medicine  2025 ). Density-dependent effects may 
+
+occur among spawning females or rearing juveniles 
+
+with impacts compounded by environmental stress -
+
+ors (Peterson et al.  2020 ). In turn, limited upstream 
+
+habitat for juvenile rearing may increase migration 
+
+of fry and parr into lowland river reaches (Greene 
+
+and Beechie  2004 ; Williams  2006 ). These habitats in 
+
+the lowland reaches have often been viewed as hos -
+
+tile for juvenile salmon, due to proliferation of non-
+
+native predators and channelization that limits habi -
+
+tat utility (Michel et al.  2015 ; Hellmair et al.  2018 ). 
+
+However, when high discharge periods overlap with 
+
+suitable environmental conditions, juveniles migrat -
+
+ing downstream can access productive floodplains, 
+
+tidal wetlands, and non-natal tributaries that provide 
+
+high-growth rearing alternatives that increase rearing 
+
+capacity (Jeffres et al.  2008 ; Katz et al.  2017 ; Phillis 
+
+et al.  2018 ). 
+
+Collectively, the interaction between environmen -
+
+tal drivers, juvenile production, and density-depend -
+
+ent population dynamics remains poorly resolved 
+
+within this spatially restricted reach, thereby limiting 
+
+conservation, restoration, and operational decisions. 
+
+To begin addressing this deficiency, we leveraged 
+
+a 23-year monitoring dataset to provide inference 
+
+about the roles of environmental drivers, and den -
+
+sity dependence in shaping juvenile production and 
+
+migratory life-history expression of this endangered 
+
+run. We pursue this through three separate but com -
+
+plementary analyses, (1) modeling total juvenile pro -
+
+duction as a function of environmental and biological 
+
+covariates, (2) modeling the environmental and bio -
+
+logical drivers of juvenile life history expression, and 
+
+(3) estimating the potential for density-dependent pro -
+
+duction of different juvenile migratory phenotypes. 
+
+These analyses are aimed at providing a more 
+
+holistic framework of abiotic and biotic drivers 
+
+of winter run early life history. The relationships 
+
+identified here can better inform management strate -
+
+gies by identifying tradeoffs that are obscured when 
+
+trying to optimize a single driver (temperature) but 
+
+have significant consequences to juvenile productiv -
+
+ity. The resulting models provide new insights into 
+
+population dynamics of this endangered run that can 
+
+be used to address stressors that are likely to be lim -
+
+iting for certain life stages within the constraints of 
+
+current habitat availability. 
+
+Methods 
+
+Study area 
+
+The Sacramento-San Joaquin River system rep -
+
+resents one of the most heavily altered hydrologic 
+
+landscapes in the world, requiring a delicate balance 
+
+between an extensive agricultural economy, the 
+
+water needs of densely populated metropolitan cent -
+
+ers, and the conservation of native flora and fauna 
+
+(Laćan and Resh  2016 ). The Sacramento River is 
+
+the largest in California and drains portions of the 
+
+Southern Cascades, Sierra Nevada, and Coastal 
+
+Range (Michalková et al.  2011 ), and is impounded 
+
+by Shasta Dam in 1945. Downstream of Shasta Dam 
+
+is a smaller reservoir impounded by Keswick Dam 
+
+that smooths out discharge fluctuations from Shasta 
+
+Dam operations and serves as the upstream extent 
+
+of anadromous fish migration. From Keswick Dam, 
+
+the river flows south for approximately 486 km 
+
+before entering the upper reaches of San Francisco 
+
+Bay. Our study focused on the approximate 100-km 
+
+section of the Sacramento River from Keswick Dam 
+
+to the decommissioned Red Bluff Diversion Dam 
+
+where a juvenile monitoring station, comprised of 
+
+multiple rotary screw traps designed to estimate 
+
+outmigration abundance, is operated. Most of the 
+
+winter-run spawning occurs in the first 9 km of the 
+
+study reach but previously extended downstream 
+
+almost 50 km to the confluence with Battle Creek 
+
+(Fig.  1). California’s Mediterranean climate brings 
+
+cool, wet winters and warm, dry summers (Pathak 
+
+et al.  2018 ). However, Shasta Dam operations sig -
+
+nificantly alter the Sacramento River’s natural sea -
+
+sonal flow pattern (Zeug et al.  2011 ). Peak flows are 
+
+now attenuated during the wet season to store water 
+
+for release during summer, when agricultural and 
+
+urban demands peak (Nichols et al.  1986 ). To better Environ Biol Fish (2027) 110:7 7 Page 4 of 19 Vol:. (1234567890) 
+
+manage the reservoir’s cold-water volume needed 
+
+for winter-run spawning temperature requirements 
+
+while also providing power generation, a tempera -
+
+ture control device (TCD) was installed on Shasta 
+
+Dam in 1997. This device can access and blend 
+
+water from different depths while maintaining the 
+
+hydropower capacity of Shasta Dam (Hanna et al. 
+
+1999 ). 
+
+Data collection 
+
+Adult spawning and juvenile monitoring data are col -
+
+lected annually by California Department of Fish and 
+
+Wildlife (CDFW) and United States Fish and Wild -
+
+life Service (USFWS). We collated 23 years of these 
+
+adult and juvenile winter-run monitoring data for this 
+
+analysis (2002–2024), beginning with 2002 because        
+
+> Fig. 1Map of the study
+> area showing approximate
+> spawning (orange) and
+> migratory (green) reaches
+> of winter-run Chinook
+> salmon Oncorhynchus
+> tshawytscha in the Sacra -
+> mento River from Keswick
+> Dam downstream to Red
+> Bluff Diversion Dam, CA Environ Biol Fish (2027) 110:7 Page 5 of 19 7Vol.: (0123456789)
+
+no juvenile data were collected during 2000–2001, 
+
+and methodologies for adult surveys were not stand -
+
+ardized prior to 2000. The CDFW and USFWS coor -
+
+dinate to complete adult population estimates via car -
+
+cass surveys. They estimate spawner abundance by 
+
+marking carcasses during weekly surveys and apply -
+
+ing a Cormac Jolly-Seber mark-recapture model to 
+
+estimate abundance. Detailed methodology of these 
+
+surveys are reported in Killam ( 2025 ). 
+
+Migrating juvenile Chinook salmon are monitored 
+
+by the USFWS at the decommissioned Red Bluff 
+
+Diversion Dam (RBDD) located approximately 94-km 
+
+downstream from Keswick Dam (Fig.  1). Detailed 
+
+methodology for this sampling program and methods 
+
+can be found in Poytress et al. ( 2014 ). In short, pas -
+
+sage is estimated by extrapolating captures of juvenile 
+
+Chinook salmon in multiple rotary screw traps (RSTs) 
+
+located immediately downstream of the RBDD. Using 
+
+capture efficiency data from mark-recapture trials, raw 
+
+catch data are expanded to an estimate of total pas -
+
+sage. Further, Chinook salmon migrate at different 
+
+life stages, and these are estimated separately based 
+
+on size, where fish  ≤ 45 mm are classified as  fry  and 
+
+fish  > 45 mm are classified as  pre-smolts/smolts.  The 
+
+data for both life stages are combined into a single 
+
+value of  fry equivalents  by applying a fry-to-smolt 
+
+survival value. This value is formally referred to as 
+
+the Juvenile Production Index or JPI which is used 
+
+in regulatory frameworks (Poytress and Mccraney 
+
+2025 ). For this analysis, we use passage estimates for 
+
+the two different migratory life histories as well as the 
+
+combined JPI. Because rotary screw traps classify  fry 
+
+and  pre-smolts/smolts  solely by size, their actual life 
+
+history stages likely overlap. To account for this, we 
+
+refer to fry-sized fish as  non-natal rearing  and smolt-
+
+sized as  natal rearing . Non-natal rearing individuals 
+
+are described by Apgar et al. ( 2021 ) as an early life-
+
+stage variant that hatches and quickly departs the natal 
+
+stream, whereas natal rearing individuals utilize their 
+
+birthplace habitat for up to 6 months. 
+
+Environmental data collection 
+
+We selected environmental variables based on 
+
+hypothesized drivers of variation in JPI and life his -
+
+tory expression, including both flow and temperature 
+
+data (Table  1 and Table S1 in supplementary mate -
+
+rials). We considered three temperature variables 
+
+with the first two metrics calculated at a station near 
+
+the California State Highway 44 bridge (Fig.  1). We 
+
+selected this location because it lies near the midpoint 
+
+of winter-run spawning habitat. For time periods 
+
+when data were unavailable at this station, we inter -
+
+polated values using a linear model with data from an 
+
+upstream station just below Keswick Dam and a sta -
+
+tion 9-km downstream near the limit of current win -
+
+ter-run spawning (Fig.  1). 
+
+We designed two temperature metrics to represent 
+
+both acute and chronic effects on incubating embryos. 
+
+The first metric, average daily temperature from July 
+
+1 through September 30 ( Temp_SAC_I ), covers the 
+
+period when cold water volume in the reservoir is 
+
+most likely limited and when most eggs hatch. This 
+
+metric represents potential chronic effects of tempera -
+
+ture on production across this period. The second met -
+
+ric, the number of degree-days over 12.0 °C between 
+
+May 1 and September 30 (DD_above_12.0_I ),                                                    
+
+> Table 1Summary
+> statistics for environmental
+> covariates used in JPI and
+> natal rearing proportional
+> passage modeling
+> 1Covariates used in the Juvenile Production Index and Natal Rearing Proportional Passage models
+> 2Covariates used only in the Natal Rearing Proportion Passage model
+> Variable Units Months Mean (± SE)
+> Females 1Individuals May–September 2985 (± 525.25)
+> Temp_SAC_I 1ºC July–September 11.75 (± 0.17)
+> DD_above_12.0_I 1days July–September 23.64 (± 8.81)
+> Temp_RB_M 1ºC October 13.62 (± 0.23)
+> Flow_IE 1m3/sec May–October 308.87 (± 11.98)
+> Total_discarge_IE 1m3/sec May–October 4.9 ×10 9(± 2.0 ×10 8)
+> Flow_M 1m3/sec October 217.22 (± 5.95)
+> Flow_CV_M 1-October 0.08 (± 0.01)
+> max_flow 2m3/sec October 213.45 (± 6.47) Environ Biol Fish (2027) 110:7 7Page 6 of 19 Vol:. (1234567890)
+
+represents acute effects that occur once the thresh -
+
+old was exceeded. The threshold value was adopted 
+
+by regulators as necessary to protect incubating eggs 
+
+(National Marine Fisheries Service  2024 ) based on an 
+
+analysis by Martin et al. ( 2017 ). 
+
+A third temperature metric, mean temperature at 
+
+RBDD (CDEC station RDB) during the peak month 
+
+(October) of juvenile winter-run catch ( Temp_RB_M ), 
+
+was designed to represent effects on juveniles rearing 
+
+in the river prior to passage at RBDD. We assumed 
+
+this temperature metric could reflect direct mortality 
+
+attributed to temperature as well as indirect effects 
+
+such as increased predator activity and disease sus -
+
+ceptibility at warmer temperatures. 
+
+We considered five flow variables in total, though 
+
+not all were included in every model. The first two 
+
+were hypothesized to affect winter-run during egg 
+
+incubation and emergence including, mean daily dis -
+
+charge at Bend Bridge (CDEC station BND; in cubic 
+
+meters per second  [m 3/s]) during incubation and emer -
+
+gence ( Flow_IE ), and total cumulative discharge  (m 3)
+
+at BND during incubation and emergence ( Total_dis -
+
+charge_IE ). The next three were hypothesized to affect 
+
+non-natal and natal rearing life stages including, mean 
+
+discharge  (m 3/s) at BND during the month of peak 
+
+catch (or migration; October) at RBDD ( Flow_M ), 
+
+the coefficient of variation in flow at BND during the 
+
+month of peak catch (or migration; October) at RBDD 
+
+(Flow_CV_M ), and mean daily maximum discharge 
+
+(m 3/s) at BND during the month of peak catch (or 
+
+migration; October) at RBDD ( max_flow ). 
+
+Data analysis 
+
+Our analytical approach progresses systematically 
+
+from drivers of total juvenile winter-run production 
+
+regardless of migratory phenotype, to stock-recruit -
+
+ment relationships by migratory phenotype to test for 
+
+density dependence and more nuanced models incor -
+
+porating environmental drivers of life history expres -
+
+sion. All analysis and data visualizations were carried 
+
+out using R programming language within RStudio: 
+
+Integrated Development Environment (R Core Team 
+
+2025 ; Posit team  2026 ). 
+
+Juvenile production index model 
+
+We first examined how environmental conditions and 
+
+spawner abundance influence JPI. For this analysis, 
+
+the response variable was the JPI which converts all 
+
+life stages captured into  fry equivalents  as described 
+
+earlier. We modeled the JPI as a function of female 
+
+spawner abundance, environmental variables, and 
+
+year to capture any variance in temporal trends for a 
+
+total of 10 potential predictors. Prior to modeling, we 
+
+examined correlations among variables and removed 
+
+any highly correlated pairs (see supplemental mate -
+
+rial) and scaled the variables to standard z-scores. 
+
+Multiple flow and temperature variables could 
+
+potentially influence variation in the JPI of winter run 
+
+Chinook salmon. Thus, we further refined our list of 
+
+potential factors using a Least Absolute Shrinkage 
+
+and Selection Operator (LASSO) model to highlight 
+
+important variables (McNeish  2015 ). Through regu -
+
+larization, LASSO models consider penalization for 
+
+the number of included parameters within the mod -
+
+eling itself, as opposed to post hoc comparisons. 
+
+Because of this, LASSO models perform well when 
+
+the number of predictors exceeds the sample size or 
+
+when strong correlations exist among predictors (Tib -
+
+shirani  1996 ; Dormann et al.  2013 ). Unlike stepwise 
+
+selection, LASSO models are not running multiple 
+
+tests, do not need Bonferroni corrections, and are 
+
+less likely to be overfit due to  data dredging  than a 
+
+stepwise procedure. Similarly, they are not sensitive 
+
+to variable naming or order since everything is con -
+
+sidered at once. Finally, the LASSO model output 
+
+contains quantitative measures of variable importance 
+
+that are easy to interpret and extend to other analyses. 
+
+Based on the results of the LASSO model, we 
+
+identified a set of candidate variables and used these 
+
+to construct a series of a priori models. These mod -
+
+els were fitted using varying combinations of the 
+
+candidate variables, alongside a null (intercept-only) 
+
+model as a baseline for comparison. JPI is an integer 
+
+count that is likely well modeled using a count pro -
+
+cess. Because the JPI data are over-dispersed, with 
+
+variance significantly higher than the mean, we chose 
+
+to model the process using negative binomial regres -
+
+sion, with a square-root link function to aid interpret -
+
+ability of effects. 
+
+Candidate models were compared using Bayes -
+
+ian Information Criterion (BIC) scores to determine 
+
+how well they were supported by the data while not 
+
+being overfit. BIC was chosen over Akaike Informa -
+
+tion Criterion (AIC) due to the low number of data 
+
+points and AIC’s propensity for overfitting with 
+
+small sample sizes (Burnham and Anderson  2011 ). Environ Biol Fish (2027) 110:7  Page 7 of 19  7Vol.: (0123456789) 
+
+BIC model weights were used to select top candidate 
+
+models and calculate model-averaged coefficients 
+
+and unconditional confidence intervals for those 
+
+models. Coefficients with unconditional confidence 
+
+intervals that did not include zero were considered to 
+
+have good support in the data (Burnham and Ander -
+
+son  2011 ). Individual model predictive performance 
+
+was assessed using leave-one-out cross-validation 
+
+(LOOCV). For each observation  i, we fit the model 
+
+to all data excluding observation  i, predicted the held-
+
+out value, and calculated the squared Pearson correla -
+
+tion between observed and predicted values across all 
+
+folds  (R 2LOOCV). 
+
+Modeling results were tabulated to summarize 
+
+model ranking metrics and model-averaged coeffi -
+
+cients. Additionally, we constructed marginal effects 
+
+plots for individual predictors using 95% confidence 
+
+intervals to illustrate the predicted range of JPI across 
+
+the observed values of each covariate. Finally, we 
+
+used average model results to hindcast predicted JPI 
+
+and overlay on observed JPI to further visualize pre -
+
+dictive capability of the final model. 
+
+Proportion natal rearing model 
+
+This analysis addresses how environmental and 
+
+demographic conditions influence the expression 
+
+of migratory phenotype, specifically the propor -
+
+tion choosing to rear upstream for weeks to months 
+
+(natal rearing) versus rapidly migrating downstream 
+
+of RBDD (non-natal rearing). Annual proportion of 
+
+natal to total non-natal passage was calculated as, 
+
+where  Natal p is the proportion of all juveniles rearing 
+
+in natal habitat and then migrating,  Sn is the estimated 
+
+natal rearing passage, and  Fn is estimated non-natal 
+
+rearing passage. 
+
+We again chose to use negative binomial regres -
+
+sion due to overdispersed count data where we mod -
+
+eled natal rearing passage counts with log-trans -
+
+formed total passage, sum of natal and non-natal 
+
+rearing passage counts, as an offset variable. Because 
+
+interpreting the offset in this way requires a log link, 
+
+we used a log-link function, in contrast to the square-
+
+root link used in the JPI model. Like the JPI model we 
+
+used the same suite of covariates of female spawner 
+
+Natal p = Sn
+
+(Sn + Fn
+
+)
+
+abundance, environmental variables, and added one 
+
+additional variable,  max_flow , for a total of 10 poten -
+
+tial predictors, all scaled by standard z-score. This 
+
+approach preserves estimated natal rearing passage 
+
+relative to total passage that would be lost by using 
+
+proportions directly. 
+
+Variable selection followed the same LASSO 
+
+regression approach described for the JPI model, 
+
+using a Gaussian distribution and leave-one-out 
+
+cross-validation given the small sample size ( n = 23). 
+
+Based on the results of the LASSO model, we iden -
+
+tified a set of candidate variables and used these to 
+
+construct a series of a priori models. These models 
+
+were fitted using varying combinations of the candi -
+
+date variables, alongside a null (intercept-only) model 
+
+as a baseline for comparison. Models were compared 
+
+using BIC scores and  R2 estimated from LOOCV. 
+
+BIC model weights were used to select top candidate 
+
+models and, if applicable, calculate model-averaged 
+
+coefficients and unconditional confidence intervals 
+
+for those models. 
+
+Modeling results were tabulated to summarize 
+
+model ranking metrics and model coefficients, or 
+
+model-averaged coefficients if applicable, with 95% 
+
+CIs. To visualize these relationships, we generated 
+
+marginal effects plots for individual predictors. All 
+
+model predictions were generated with the passage 
+
+offset set to 1, representing the predicted natal rearing 
+
+proportion across the observed range of each covari -
+
+ate. Finally, we used the top-performing model to 
+
+hindcast predicted natal rearing proportions, overlay -
+
+ing these values on observed data to evaluate the pre -
+
+dictive capability of the final model. 
+
+Density dependence and juvenile production 
+
+We employed stock-recruit models to test for density-
+
+dependent effects on JPI and abundance of individual 
+
+migratory phenotypes (non-natal and natal rearing). 
+
+We hypothesized that because non-natal rearing 
+
+individuals migrate soon after emergence and natal 
+
+rearing individuals spend weeks or months in natal 
+
+habitat before migrating, they can represent differ -
+
+ent mechanisms of density dependence. For example, 
+
+a density-dependent relationship between spawners 
+
+and non-natal rearing individuals may indicate lim -
+
+ited spawning habitat availability whereas a relation -
+
+ship between spawners and natal rearing individuals 
+
+may suggest that rearing habitat is limited. We first Environ Biol Fish (2027) 110:7 7 Page 8 of 19 Vol:. (1234567890) 
+
+establish stock-recruitment dynamics with standard 
+
+stock-recruit relationships to three response vari -
+
+ables: total JPI, non-natal rearing passage, and natal 
+
+rearing passage. For each, we compared a linear 
+
+null model against models with Beverton-Holt and 
+
+Ricker functional forms to characterize the underly -
+
+ing density-dependent processes. The linear model 
+
+assumes a proportional relationship between spawner 
+
+abundance and the production metric with no density 
+
+dependence. 
+
+The Beverton-Holt model assumes strong density-
+
+dependent mortality at high densities (Beverton and 
+
+Holt  1993 ), and takes the following form, 
+
+where  Np is equal to the targeted production param -
+
+eter,  α is the productivity parameter,  Ns is spawner 
+
+abundance, and  β is the density dependence 
+
+parameter. 
+
+The Ricker model assumes carrying capacity is 
+
+approximated by the peak of the stock-recruit curve, 
+
+with strong density-dependent mortality and over -
+
+compensation at high densities leading to reduced 
+
+recruitment at very high spawner abundance (Ricker 
+
+1954 ), 
+
+where  Np is equal to the targeted production param -
+
+eter,  α is the productivity parameter,  Ns is spawner 
+
+abundance, and  β is the density dependence 
+
+parameter. 
+
+We compared models using Bayesian Information 
+
+Criterion BIC and selected the best-fitting model for 
+
+each response variable. The model with the lowest 
+
+BIC score was designated as the best-fit model and 
+
+the BIC value of this model was subtracted from the 
+
+BIC values of other candidate models to calculate 
+
+ΔBIC. We tabulated results for each individual mod -
+
+eling effort and visualized the results with smoothed 
+
+stock-recruit curves with observed values. 
+
+Results 
+
+Estimated mean JPI was 2.8 million (±  0.6 SE) 
+
+between 2002 and 2024 with considerable variation 
+
+across the two plus decades of data. For example, 
+
+Np = aNs
+
+1 + Ns
+
+Np = aNse — Ns 
+
+JPI was lowest in 2022 (0.3 million) and highest in 
+
+2005 (8.9 million). Non-natal rearing individuals 
+
+comprised the majority of juvenile passage, averag -
+
+ing 2.0 million (±  0.5 SE) and ranging from 0.1 mil -
+
+lion (2022) to 7.5 million (2005). Mean natal rearing 
+
+passage was 0.5 million (±  0.1 SE), ranging from 0.1 
+
+million (in 2022) to 1.0 million (in 2013). The pro -
+
+portion of natal rearing passage in relation to total 
+
+juvenile passage averaged 0.28 (±  0.3 SE), ranging 
+
+from 0.1 (in 2002) to 0.57 (in 2013). Summary sta -
+
+tistics for environmental covariates are provided in 
+
+Table  1, with additional details in the supplementary 
+
+materials. 
+
+A detailed correlation matrix can be found in the 
+
+supplementary material. The correlation analysis 
+
+identified  Total_discharge_IE  and  Flow_IE  as the 
+
+only variable pair exceeding our collinearity thresh -
+
+old (r  > 0.99; Fig. S1), prompting removal of  Total_ 
+
+discharge_IE  from model fitting.  Temp_SAC_I  was 
+
+highly correlated with  DD_above_12.0_I  (r = 0.92), 
+
+Flow_m  was highly correlated with  max_flow 
+
+(r  = 0.96), and  Temp_SAC_I  was highly correlated 
+
+with  Temp_RB_Oct  (r = 0.92); collinearity among 
+
+these correlated variables was addressed during 
+
+LASSO variable selection. 
+
+Juvenile Production Index (JPI) modeling 
+
+The Lasso modeling process prioritized four key 
+
+covariates:  Females , Flow_IE , Flow_CV_M , and 
+
+DD_above_12.0_I . Initial candidate models that 
+
+included  year  showed it was not significant when 
+
+combined with these covariates ( p > 0.05), indicating 
+
+that the measured environmental variables adequately 
+
+explained temporal trends so  year  was excluded 
+
+from all candidate models. Of the eight candidate 
+
+models tested, the top three had substantial support 
+
+(ΔBIC  ≤ 1.5, cumulative weight  = 0.89) and explained 
+
+59–73% of the variation in JPI (Table  2); the inter -
+
+cept-only model held very little weight (<  0.01), con -
+
+firming that the included predictors meaningfully 
+
+contribute to the model. 
+
+Model-averaged coefficients indicate that JPI is 
+
+primarily driven by two factors: the number of female 
+
+spawners ( Females ) and mean flow during the incuba -
+
+tion and emergence period ( Flow_IE ; Table  3; Fig.  2). 
+
+Both variables exhibited a direct, positive relation -
+
+ship with JPI. Other factors, such as flow variation 
+
+at Red Bluff and water temperatures above 12 °C at Environ Biol Fish (2027) 110:7  Page 9 of 19  7Vol.: (0123456789) 
+
+Highway 44, did not receive strong statistical support; 
+
+evidenced by 95% CI overlapping 0 (Table  3; Fig.  2). 
+
+Overall, the model-averaged coefficients yielded 
+
+predictions that closely mirrored observed JPI, with 
+
+2002 and 2009 being the notable outliers (Fig.  4A). 
+
+These findings highlight a clear, strong link between 
+
+demographic and hydrologic factors in driving annual 
+
+juvenile recruitment. 
+
+Proportion natal rearing model 
+
+To investigate the environmental drivers of migratory 
+
+phenotypes for juvenile winter-run Chinook salmon, 
+
+we modeled among-year variation in the proportion 
+
+of natal rearing passage. While the Lasso model iden -
+
+tified a similar suite of variables, including female 
+
+abundance and various flow metrics, year remained a 
+
+significant predictor in all candidate models ( p < 0.05 
+
+in all cases), suggesting that important temporal 
+
+trends were not fully captured by the measured envi -
+
+ronmental covariates. Year was therefore retained in 
+
+all candidate models to control for unmeasured fac -
+
+tors potentially influencing natal rearing migrant 
+
+frequency. Of the seven candidate models tested, 
+
+the top model had substantial support (ΔBIC  ≤ 3.03, 
+
+weight  = 0.64; Table  4) and was the only candidate 
+
+model carried forward for the remainder of the analy -
+
+sis. The intercept-only model held little BIC weight, 
+
+confirming that the included predictors meaningfully 
+
+contribute to the model. The top model captured sim -
+
+ilar variation (72%) as the JPI models, albeit with dif -
+
+ferent predictor variables (Table  4). 
+
+After accounting for temporal trends (year effect, 
+
+β = 0.27,  p < 0.05), we found that proportion of natal-
+
+rearing individuals was significantly and negatively 
+
+associated with female spawner abundance ( Females )
+
+and average daily maximum flow ( max_flow ; Fig.  3;
+
+Table  5). The model accurately tracked interannual 
+
+variability in proportional natal rearing passage; how -
+
+ever, it substantially underestimated this proportion 
+
+in 2012 and 2013, when observed rates reached their 
+
+highest levels in the 23-year series and moderately 
+
+overpredicted in 2022 and 2024 (Fig.  4B). Despite 
+
+this, the results underscore that high flows and female 
+
+spawner abundance are critical, albeit partial, predic -
+
+tors of the proportion of progeny rearing in natal hab -
+
+itat upstream of Red Bluff Diversion Dam. 
+
+Stock -recruit relationships 
+
+Analysis using established stock-recruit relation -
+
+ships revealed that a linear model (density-inde -
+
+pendent) best described the relationship between 
+
+female spawners and both total JPI and non-natal 
+
+rearers based on BIC (Δ 3.06; Δ 2.14), with lit -
+
+tle support for Beverton-Holt or Ricker curves 
+
+(Table  6; Fig.  5). However, a Beverton-Holt rela -
+
+tionship (density-dependent) emerged as the best 
+
+fit for the female-spawner – natal rearing passage 
+
+relationship, with a Ricker model receiving modest                                                                                                
+
+> Table 2Model selection
+> results of the Juvenile
+> Production Index (JPI)
+> negative binomial model.
+> ΔBIC is based on model
+> with lowest BIC, weight
+> is the relative likelihood
+> of the model based on
+> BIC weights, and R2based
+> on leave one out cross-
+> validation
+> Model BIC ΔBIC Weight R2
+> 1. Females +Flow_IE 701.33 00.40 0.73
+> 2. Females +Flow_IE +Flow_CV_M 701.92 0.6 0.30 0.56
+> 3. Females +Flow_IE +DD_above_12.0_I 702.82 1.49 0.19 0.74
+> 4. Females +Flow_IE +Flow_CV_M +DD_above_12.0_I 703.96 2.63 0.11 0.56
+> 5. Females +DD_above_12.0_I 710.58 9.25 <0.01 0.71
+> 6. Females +Flow_CV_M +DD_above_12.0_I 713.35 12.02 <0.01 0.41
+> 7. Females +Flow_CV_M 718.12 16.79 <0.01 0.26
+> 8. Intercept Only 732.22 30.89 <0.01 0.00
+> Table 3Model averaged parameters and unconditional 95%
+> confidence intervals (standardized by z-score) for the JPI
+> negative binomial model calculated using the four top models
+> selected with BIC
+> Variable Coefficient CI_lower CI_upper
+> Intercept 1498.91 1341.59 1656.23
+> Females 526.74 332.77 720.71
+> Flow_IE 339.37 235.37 443.37
+> Flow_CV_M −62.16 −246.72 122.4
+> DD_above_12.0_I −14.24 −83.37 54.89
+
+Environ Biol Fish (2027) 110:7 7 Page 10 of 19 Vol:. (1234567890) 
+
+support (Δ 0.79; Table  6; Fig.  5). Parameters for 
+
+the best fit model (Beverton-Holt) indicated that in 
+
+the absence of density-dependence, 361 natal rear -
+
+ing individuals would be produced for each female 
+
+spawner ( α = 361) and carrying capacity for natal 
+
+rearing was estimated at 973,046 ( α/β) individuals. 
+
+These results suggest that while the non-natal life 
+
+stage scales linearly with spawner abundance, the 
+
+capacity for natal rearing is limited. 
+
+Table  4 Model selection 
+
+results of the proportion 
+
+of natal rearing negative 
+
+binomial model. Delta is 
+
+based on model with lowest 
+
+BIC, weight is the relative 
+
+likelihood of the model 
+
+based on BIC Weights, and 
+
+R2 based on leave one out 
+
+cross validation 
+
+Model  BIC  ΔBIC  Weight  R2
+
+1. Year  + Females  + max_flow  612.86  0.00  0.64  0.72 
+
+2. Year  + Females  + Flow_M  615.89  3.03  0.14  0.71 
+
+3. Year  + Females  + Flow_IE  + max_flow  617.48  4.62  0.06  0.66 
+
+4. Year  + Females  + Flow_IE  617.90  5.04  0.05  0.63 
+
+5. Year  + Females  + DD_above_12.0_I  617.97  5.11  0.05  0.64 
+
+6. Year  + Females  + Flow_IE  + max_flow  + DD_ 
+
+above_12.0_I  + Temp_RB_Oct 
+
+619.00  6.14  0.03  0.71 
+
+7. Year  + Females  + DD_above_12.0_I  + Temp_RB_Oct  619.54  6.68  0.02  0.65 
+
+8. Intercept Only  625.58  12.72  0.00  0.58 
+
+Fig.  2 Marginal effects plots of model predictor variables— 
+
+Flow_IE  (top-left),  Females  (top-right),  Flow_CV_M  (bottom-
+
+left), and  DD_above_12.0_I  (bottom-right)—constructed from 
+
+average model coefficients with the purpose of visualizing the 
+
+relationship, with uncertainty, of the response and predictor 
+
+variables. Solid line represents predicted Juvenile Production 
+
+Index (JPI) and gray ribbon represents 95% confidence intervals Environ Biol Fish (2027) 110:7  Page 11 of 19  7Vol.: (0123456789) 
+
+Discussion 
+
+Our analysis of more than two decades of monitoring 
+
+data revealed population dynamics and environmen -
+
+tal relationships that can directly inform management 
+
+and restoration actions for endangered winter-run 
+
+Chinook salmon. After accounting for spawner abun -
+
+dance, our results highlight river flow during egg 
+
+incubation and fry emergence as a strong driver of 
+
+JPI. However, the modeled relationships reported 
+
+here cannot isolate the specific mechanisms driv -
+
+ing this flow benefit. In salmonid early life stages, 
+
+the impact of flow varies depending on the interac -
+
+tion between habitat structure and flow magnitude 
+
+(Arthaud et al.  2010 ; Armstrong and Nislow  2012 ). 
+
+During incubation, hyporheic water flow is crucial for 
+
+delivering oxygen to the redd and removing metabolic 
+
+waste (Johnson  1980 ; Lapointe et al.  2004 ); con -
+
+versely, excessively high flows can mobilize substrate 
+
+and scour eggs from the gravel (May et al.  2009 ; Gen -
+
+daszek et al.  2018 ). Following emergence, flow con -
+
+tinues to affect fry and parr by altering rearing habi -
+
+tat quality, food delivery rates, and migratory cues 
+
+(Harvey et al.  2006 ; Zeug et al.  2014 ; Sturrock et al.                                   
+
+> Fig. 3Marginal effects plots of model predictor vari -
+> ables from top candidate model coefficients— Year (top-left),
+> Females (top-right), and max_flow (bottom-left)—with the
+> purpose of visualizing the relationship, with uncertainty, of the
+> response and predictor variables for the proportional natal rear -
+> ing model. Solid line represents predicted proportion of natal
+> rearers and gray ribbon represents 95% confidence intervals
+> Table 5Coefficients, standardized by z-score, and 95% confi -
+> dence intervals for the proportion of natal rearing individuals
+> negative binomial model calculated using the top model for
+> proportion of natal rearing individuals
+> Variable Coefficient Lower 95% CI Upper 95% CI
+> Intercept − 1.37 − 1.49 − 1.24
+> Year 0.27 0.12 0.42
+> Females − 0.17 − 0.31 − 0.03
+> max_flow − 0.18 − 0.32 − 0.04 Environ Biol Fish (2027) 110:7 7Page 12 of 19 Vol:. (1234567890)
+
+2015 ; Warkentin et al.  2022 ). When interpreting these 
+
+mechanisms within our study, it is important to note 
+
+that flows during winter-run incubation and emer -
+
+gence are highly regulated with observed mean daily 
+
+flow  ± standard deviation being higher but signifi -
+
+cantly less variable (244  ± 70  m3/s) from May–Octo -
+
+ber compared to the spectrum of flows observed 
+
+across the full year in the study area (197  ± 250  m3/s; 
+
+see Supplementary Material Fig. S4). Consequently, 
+
+extreme low flows (which dewater incubating eggs) 
+
+and extreme high flows (which cause scouring) are 
+
+generally avoided. 
+
+It was unexpected that temperature did not have a 
+
+stronger influence on JPI because thermal stress dur -
+
+ing egg incubation has been implicated as the primary 
+
+factor limiting winter-run early life stage survival      
+
+> Fig. 4Predicted (dashed orange line and square points) and
+> actual (solid blue line and circle points) values from the JPI
+> negative binomial ( A) and proportion of natal rearing ( B)
+> negative binomial models. Gray bars represent the difference
+> between actual and predicted values Environ Biol Fish (2027) 110:7 Page 13 of 19 7Vol.: (0123456789)
+
+(Martin et al.  2017 ; Anderson et al.  2022 ). These 
+
+previous analyses used the JPI and female spawner 
+
+abundance data to calibrate mechanistic models for 
+
+temperature mortality potentially occurring during 
+
+egg incubation. Generally, they found considerable 
+
+interannual variation in estimated egg-to-fry survival 
+
+could be explained by water temperatures experi -
+
+enced during egg incubation. However, neither Mar -
+
+tin et al. ( 2017 ) nor Anderson et al. ( 2022 ) evaluated 
+
+alternative models that included flow as a covariate. 
+
+Our findings, however, suggest temperature may not 
+
+be the sole contributor to mortality during incubation. 
+
+For example, Martin et al. ( 2020 ) found that thermal 
+
+tolerance of embryos depends on complex, nonlin -
+
+ear interactions between developmental stage, ambi -
+
+ent dissolved oxygen concentration, flow velocity, 
+
+and the presence of neighboring eggs. Notably, they 
+
+found that egg survival was poor at low water veloci -
+
+ties regardless of incubation temperature, suggesting 
+
+that adequate flows are essential even when thermal 
+
+targets are met. However, the modeled flow response 
+
+may reflect post-emergence processes rather than 
+
+strictly egg survival. For example, river discharge can 
+
+influence observed production by cuing and facili -
+
+tating dispersal and downstream migration of fry, 
+
+a pattern that is broadly supported by many previ -
+
+ous Central Valley salmon investigations (e.g., Som -
+
+mer et al.  2005 ; Del Rosario et al.  2013 ; Zeug et al. 
+
+2014 ; Munsch et al.  2020 ; Sturrock et al.  2020 ; Bur -
+
+ford et al.  2025 ). However, flow events that might cue 
+
+fry migration are absent during the emergence period 
+
+(September–October). Higher magnitude flow years 
+
+may simply increase displacement of fry or improve 
+
+survival of fry moving between spawning areas and 
+
+RBDD. 
+
+Our results do not imply that temperature manage -
+
+ment is unimportant. Because winter-run Chinook 
+
+salmon currently spawn far downstream of their his -
+
+toric, high-elevation habitat, maintaining cold water 
+
+via the Temperature Control Device (TCD) remains 
+
+critical to avoiding significant early life-history 
+
+impacts (USFWS 1999). Even under the current man -
+
+agement regime, severe drought years can deplete the 
+
+cold-water pool (Hallnan et al.  2020 ), risking a loss of 
+
+thermal control just as fry begin to emerge. However, 
+
+because operations tightly optimize water tempera -
+
+tures to meet strict regulatory targets, the day-to-day 
+
+and year-to-year operational variation is effectively 
+
+shifted onto discharge. Consequently, by successfully 
+
+minimizing thermal stress, the management regime 
+
+may ensure that flow-mediated dynamics and spawner 
+
+abundance determine a large fraction of the year-to-
+
+year variation in JPI. 
+
+There was strong evidence that migratory phe -
+
+notypes of winter-run Chinook salmon responded 
+
+differently to environmental drivers. In most years, 
+
+non-natal rearing accounted for the largest frac -
+
+tion of juvenile migrants. Yet as maximum dis -
+
+charge increased, the proportion of non-natal rear -
+
+ing migrants also increased. Zeug et al. (2014 )
+
+reported a similar pattern for fall run Chinook 
+
+salmon where both flow magnitude and flow vari -
+
+ance increased the proportion of juveniles migrat -
+
+ing as fry. Increasing flow magnitude may physi -
+
+cally displace newly emerged fry from natal habitat 
+
+as their swimming ability is still limited (Saltveit                                                       
+
+> Table 6Model summaries
+> for stock-recruit models
+> for Juvenile Production
+> Index (JPI; Top), non-natal
+> production (middle), and
+> natal rearing production
+> (bottom)
+> Model df Log likelihood BIC ΔBIC Weight
+> Juvenile Production Index (JPI)
+> Linear (density independent) 2− 360.24 726.75 0.00 0.70
+> Beverton-Holt 3− 360.20 729.81 3.06 0.15
+> Ricker 3− 360.21 729.82 3.07 0.15
+> Non-natal rearing production
+> Linear (density independent) 2− 358.20 722.67 0.00 0.59
+> Beverton-Holt 3− 357.70 724.81 2.14 0.20
+> Ricker 3− 357.71 724.83 2.16 0.20
+> Natal rearing production
+> Beverton-Holt 3− 317.12 643.65 0.00 0.55
+> Ricker 3− 317.52 644.44 0.79 0.37
+> Linear (density independent) 2− 320.67 647.62 3.97 0.08 Environ Biol Fish (2027) 110:7 7Page 14 of 19 Vol:. (1234567890)
+
+et al.  1995 ). In addition, Tiffan et al. ( 2002 ) found 
+
+a general decrease in available rearing habitat as 
+
+flows increase, suggesting that the lack of suit -
+
+able rearing habitat for early life stages may induce 
+
+downstream dispersal. Regardless of the specific 
+
+mechanism, Phillis et al. ( 2018 ) found that up to 
+
+65% of winter-run Chinook salmon adults reared 
+
+as juveniles in tributaries to the Sacramento River 
+
+or in the Delta. Juvenile winter-run entered these 
+
+habitats at small sizes but departed freshwater at a 
+
+similar size as those reared in the mainstem Sacra -
+
+mento River. Consequently, juvenile salmonids that 
+
+migrate downstream and rear in non-natal habitats 
+
+have been shown to make substantial contributions             
+
+> Fig. 5Graphs of fitted stock-recruit models for each popula -
+> tion faceted by stock-recruit models (columns) and life stage
+> (rows). Linear models are represented by dot-dash orange
+> lines, Beverton-Holt models by long-dash blue lines, and
+> Ricker models by solid green lines. JPI refers to Juvenile
+> Production Index, and non-natal and natal refer to non-natal
+> rearing and natal rearing passage estimates respectively as
+> described in the text Environ Biol Fish (2027) 110:7 Page 15 of 19 7Vol.: (0123456789)
+
+to subsequent adult spawning escapement in multi -
+
+ple river systems (Koski  2009 ; Miller et al.  2010 ;
+
+Bennett et al.  2015 ; Sturrock et al.  2015 ), suggest -
+
+ing that higher discharge could be facilitating access 
+
+to these non-natal rearing habitats and potentially 
+
+increasing the success of this life history strategy. 
+
+Our findings showed that the effect of female 
+
+spawner abundance also diverged among migratory 
+
+phenotypes; a well-supported density-dependent rela -
+
+tionship was evident for natal-rearing fish whereas 
+
+the relationship with  non-natal-rearing  fish was lin -
+
+ear. This indicates that the amount of suitable habitat 
+
+for juvenile rearing is a limiting factor, at least for the 
+
+natal-rearing component of the population. While the 
+
+aggregated JPI metric serves as a valuable  common 
+
+currency  within regulatory frameworks to estimate 
+
+total juvenile production, the stock-recruit modeling 
+
+reported here suggests it may obscure important pop -
+
+ulation dynamics. Otolith strontium isotope analysis 
+
+showed that 34 to 56% of juvenile winter-run had 
+
+reared primarily in the mainstem Sacramento River 
+
+(Phillis et al.  2018 ). However, this otolith analysis 
+
+could not identify where along the 412 km of the Sac -
+
+ramento River this extended rearing had occurred. 
+
+Mean natal-rearing passage estimates reported here 
+
+(0.5 million  ± 0.1 SE) suggest a substantial fraction 
+
+of mainstem Sacramento River rearing identified by 
+
+Phillis et al. ( 2018 ) may have occurred upstream of 
+
+Red Bluff Diversion Dam. Offsetting the limited 
+
+capacity of natal-rearing habitat, juvenile-rearing 
+
+habitats at or near spawning areas are expected to 
+
+provide consistently favorable environmental condi -
+
+tions, and potentially reduced exposure to predation, 
+
+as evidenced by the low outmigration survival in 
+
+downstream habitats observed across multiple acous -
+
+tic telemetry studies (e.g., Michel et al.  2015 ; Has -
+
+srick et al.  2022 ). In contrast, downstream non-natal 
+
+habitats are likely more stressful in drought years, but 
+
+providing better opportunities for growth and survival 
+
+primarily during cooler, wetter seasons (Coleman 
+
+et al.  2022 ). Despite downstream risks, however, phe -
+
+notypes that are less numerically abundant have been 
+
+found to contribute disproportionately to the adult 
+
+population (Cordoleani et al.  2021 ). Consequently, 
+
+evaluating juvenile production purely through a sin -
+
+gle, aggregated index may overlook the life-history 
+
+diversity that can buffer the population against envi -
+
+ronmental stochasticity and obscure factors limiting 
+
+juvenile production. 
+
+The mechanisms controlling density dependence 
+
+are not known but some inference can be made. The 
+
+lack of density dependence between female spawners 
+
+non-natal rearing fish suggests that spawning habitat 
+
+quantity is not limiting at current population levels 
+
+as redd superimposition (and thus embryo mortality) 
+
+would be expected at high spawner densities (Dud -
+
+ley  2019 ). However, this does not necessarily reflect 
+
+the quality of spawning habitat—improvements in 
+
+habitat productivity could shift the intercept of the 
+
+linear relationship higher (more recruits-per-female). 
+
+Einum et al. ( 2006 ) found that the mechanisms of 
+
+density dependence in juvenile salmonids can change 
+
+throughout ontogeny as the ability to respond to 
+
+stressors changes. Non-natal rearing winter-run juve -
+
+niles in this analysis would have begun migrating 
+
+shortly after emergence; a well-documented life-his -
+
+tory strategy among Central Valley salmonids (Miller 
+
+et al.  2010 ; Sturrock et al.  2015 ; Phillis et al.  2018 ). 
+
+This suggests an ability to disperse in response to 
+
+localized density-dependent pressures as fish transi -
+
+tion to different life stages (Sorel et al.  2023 ). How -
+
+ever, habitat for these dispersing fish appears limited 
+
+via density dependence. Consequently, restoration 
+
+actions targeted at improving rearing habitat capac -
+
+ity would be expected to yield higher per-capita pro -
+
+duction across all spawner densities. For example, 
+
+the steady increase in natal rearing passage coincides 
+
+with concerted restoration efforts. These projects 
+
+improved side-channel connectivity, flow, and depth 
+
+in marginal rearing zones, while adding rock wads 
+
+to deepwater habitats and injecting gravel to expand 
+
+spawning areas (Banet et al.  2023 ; U.S. Bureau of 
+
+Reclamation  2024 ). While we cannot definitively 
+
+attribute this increase in natal rearing proportion 
+
+to restoration efforts without direct evaluation, if 
+
+improved habitat availability is contributing to this 
+
+trend, it would suggest that expanding upstream rear -
+
+ing capacity may promote an increase in natal rearing. 
+
+Recognizing the value of multiple life-history 
+
+pathways, the challenge lies in identifying a scheme 
+
+to support these strategies that facilitates popula -
+
+tion recovery. Our results suggest that a combina -
+
+tion of flow management and habitat restoration, 
+
+while maintaining a suitable thermal regime, will 
+
+be needed. Sturrock et al. ( 2020 ) found that the sta -
+
+bilized, anthropogenically modified flow regimes 
+
+in the Central Valley may be selecting against 
+
+non-natal rearing and reducing the population’s Environ Biol Fish (2027) 110:7 7 Page 16 of 19 Vol:. (1234567890) 
+
+life history plasticity. Implementing a  facilitated 
+
+migration  framework as demonstrated by Burford 
+
+et al. ( 2025 ) may offer a partial path forward. This 
+
+approach focuses on strategic, pulse-mediated flow 
+
+releases designed to align reservoir operations with 
+
+natural migration phenology. By doing so, manag -
+
+ers could not only increase the overall abundance 
+
+of oceanward migrants, but also actively promote 
+
+diverse downriver rearing strategies (Zeug et al. 
+
+2014 ), provided that fish are moved downstream 
+
+when appropriate rearing habitats are activated. 
+
+However, any flow strategy will have limited effec -
+
+tiveness if there are physical habitat limitations 
+
+on population productivity, such as the density-
+
+dependent relationship between female spawn -
+
+ers and natal rearing we described here. Failure to 
+
+address habitat limitation while implementing tar -
+
+geted migration flows may increase per-capita sur -
+
+vival during migration only to lose those gains to 
+
+density dependence during subsequent life stages. 
+
+This analysis highlights the need for a diversi -
+
+fied portfolio of management actions that extends 
+
+beyond maximizing individual metrics to optimize 
+
+the full suite of environmental conditions that sup -
+
+port all life stages. This is especially important as 
+
+climate change is projected to have major impacts in 
+
+areas characterized by Mediterranean climates, with 
+
+California expected to have more extreme events such 
+
+as prolonged drought or wet periods (Mastrandrea 
+
+and Luers  2012 ). This would further compress the 
+
+operational bandwidth by warming temperatures and 
+
+reducing dissolved oxygen (Yates et al.  2008 ; Graham 
+
+et al.  2025 ), complicating the already narrow win -
+
+dow for flow and temperature management. Effective 
+
+conservation of winter-run Chinook salmon requires 
+
+integrating: (1) optimized flow management to main -
+
+tain suitable conditions during egg incubation and fry 
+
+emergence, (2) strategic habitat restoration to expand 
+
+rearing capacity upstream of RBDD, (3) operational 
+
+flexibility that balances natal rearing production with 
+
+downstream non-natal rearing by timing flow releases 
+
+to coincide with habitat activation, and (4) continued 
+
+monitoring to evaluate population-level responses 
+
+to these integrated actions and support adaptive 
+
+management. 
+
+Acknowledgements  We thank the Sacramento River Settle -
+
+ment Contractors and the United States Bureau of Reclama -
+
+tion for funding this study. We are grateful to the California 
+
+Department of Fish and Wildlife and the United States Fish and 
+
+Wildlife Service for the collection and curation of the data ana -
+
+lyzed here. 
+
+Author contribution  All authors contributed to the study 
+
+conception, design, and writing. Initial conceptualization and 
+
+analyses were conducted by Cavallo, Ross, and Zeug. Final 
+
+modeling and first draft of the manuscript was written by Ehlo 
+
+with input provided by all authors before approving and sub -
+
+mitting the final manuscript. 
+
+Funding  This study was funded by the Sacramento River 
+
+Settlement Contractors and the United States Bureau of 
+
+Reclamation. 
+
+Data availability  The summarized dataset used for the 
+
+analysis and the analysis code are available upon request. Raw 
+
+data used in the analysis can be queried from multiple sources 
+
+including Central Valley Prediction and Assessment of Salmon 
+
+https:// www. cbr. washi ngton. edu/ sacra mento/ , Environmental 
+
+Data Initiative  https:// edire posit ory. org/ , CalFish  https:// www. 
+
+calfi sh. org/ Home. aspx , and California Data Exchange Center 
+
+https:// cdec. water. ca. gov/ .
+
+Declarations 
+
+Ethics statement  This study used data from the U.S. Fish and 
+
+Wildlife Service Red Bluff Diversion Dam Rotary Screw Trap 
+
+monitoring and the California Department of Fish and Wildlife 
+
+Chinook salmon carcass surveys. Both surveys follow estab -
+
+lished state and federal protocols for the monitoring of Chinook 
+
+salmon in the Central Valley of California. As the analyses were 
+
+conducted solely on existing data collected under these stand -
+
+ardized procedures, no additional ethical approval was required. 
+
+Competing interests  The authors declare no competing interests. 
+
+Open Access  This article is licensed under a Creative Com -
+
+mons Attribution-NonCommercial-NoDerivatives 4.0 Interna -
+
+tional License, which permits any non-commercial use, shar -
+
+ing, distribution and reproduction in any medium or format, as 
+
+long as you give appropriate credit to the original author(s) and 
+
+the source, provide a link to the Creative Commons licence, 
+
+and indicate if you modified the licensed material. You do 
+
+not have permission under this licence to share adapted mate -
+
+rial derived from this article or parts of it. The images or other 
+
+third party material in this article are included in the article’s 
+
+Creative Commons licence, unless indicated otherwise in a 
+
+credit line to the material. If material is not included in the arti -
+
+cle’s Creative Commons licence and your intended use is not 
+
+permitted by statutory regulation or exceeds the permitted use, 
+
+you will need to obtain permission directly from the copyright 
+
+holder. To view a copy of this licence, visit  http://creativecom -
+
+mons.org/licenses/by-nc-nd/4.0/ .Environ Biol Fish (2027) 110:7  Page 17 of 19  7Vol.: (0123456789) 
+
+References 
+
+Anderson JJ, Beer WN, Israel JA, Greene S (2022) Targeting 
+
+river operations to the critical thermal window of fish 
+
+incubation: model and case study on Sacramento River 
+
+winter-run Chinook salmon. River Res Appl 38:895–905. 
+
+https:// doi. org/ 10.  1002/ rra. 3965 
+
+Apgar TM, Merz JE, Martin BT, Palkovacs EP (2021) Alter -
+
+native migratory strategies are widespread in subyearling 
+
+Chinook salmon. Ecol Freshw Fish 30:125–139.  https:// 
+
+doi. org/ 10. 1111/ eff. 12570 
+
+Armstrong JD, Nislow KH (2012) Modelling approaches for 
+
+relating effects of change in river flow to populations of 
+
+Atlantic salmon and brown trout. Fish Manag Ecol 19:527– 
+
+536.  https:// doi. org/ 10. 1111/j. 1365-2400. 2011. 00835.x 
+
+Arthaud DL, Greene CM, Guilbault K, Morrow JV (2010) 
+
+Contrasting life-cycle impacts of stream flow on two Chi -
+
+nook salmon populations. Hydrobiologia 655:171–188. 
+
+https:// doi. org/ 10.  1007/ s10750-010-0419-0 
+
+Azat J, Killam D (2025) GrandTab 2025.06.09: California 
+
+Central Valley Chinook Escapement Database Report. 
+
+California Department of Fish and Wildlife 
+
+Banet A, Tussing S, Doolittle G (2023) The Upper Sacramento 
+
+River Anadromous Fish Habitat Restoration Project: 
+
+Monitoring of Habitat Restoration Sites in the Upper Sac -
+
+ramento River in 2021–2022 
+
+Beer WN, Anderson JJ (2013) Sensitivity of salmonid fresh -
+
+water life history in western  US  streams to future climate 
+
+conditions. Glob Chang Biol 19:2547–2556.  https:// doi. 
+
+org/ 10. 1111/ gcb. 12242 
+
+Bennett TR, Roni P, Denton K et al (2015) Nomads no more: 
+
+early juvenile coho salmon migrants contribute to the 
+
+adult return. Ecol Freshw Fish 24:264–275.  https:// doi. 
+
+org/ 10. 1111/ eff. 12144 
+
+Beverton RJH, Holt SJ (1993) On the dynamics of exploited 
+
+fish populations. Springer Netherlands, Dordrecht 
+
+Burford BP, Notch JJ, Poytress WR, Michel CJ (2025) Facili -
+
+tated migration could bolster migrant passage through 
+
+anthropogenically altered ecosystems. Ecol Appl 
+
+35:e70070.  https:// doi. org/ 10. 1002/ eap. 70070 
+
+Burnham KP, Anderson DR (2011) Model selection and 
+
+multi-model inference: a practical information-theoretic 
+
+approach, New. Springer, New York, London 
+
+Carlson SM, Satterthwaite WH (2011) Weakened portfolio 
+
+effect in a collapsed salmon population complex. Can J 
+
+Fish Aquat Sci 68:1579–1589.  https:// doi. org/ 10. 1139/ 
+
+f2011-084 
+
+Coleman L, Johnson R, Cordoleani F, et al (2022) Variation 
+
+in juvenile salmon growth opportunities across a shift -
+
+ing habitat mosaic. San Franc Estuary Watershed Sci 
+
+20(1).  https:// doi. org/ 10. 15447/ sfews. 2022v 20iss 1art1 
+
+Cordoleani F, Phillis CC, Sturrock AM et al (2021) Threat -
+
+ened salmon rely on a rare life history strategy in a 
+
+warming landscape. Nat Clim Chang 11:982–988. 
+
+https:// doi. org/ 10. 1038/ s41558-021-01186-4 
+
+Crozier LG, Hendry AP, Lawson PW et al (2008) Potential 
+
+responses to climate change in organisms with complex 
+
+life histories: evolution and plasticity in Pacific salmon. 
+
+Evol Appl 1:252–270.  https:// doi. org/ 10. 1111/j. 1752-
+
+4571. 2008. 00033.x 
+
+Del Rosario RB, Newman K, Brandes PL, et al (2013) Migra -
+
+tion patterns of juvenile winter-run-sized Chinook salmon 
+
+(Oncorhynchus tshawytscha) through the Sacramento– 
+
+San Joaquin Delta. San Franc Estuary Watershed Sci 
+
+11(1).  https:// doi. org/ 10. 15447/ sfews. 2013v 11iss 1art3 
+
+Dormann CF, Elith J, Bacher S et al (2013) Collinearity: a 
+
+review of methods to deal with it and a simulation study 
+
+evaluating their performance. Ecography 36:27–46. 
+
+https:// doi. org/ 10.  1111/j. 1600-0587.  2012.  07348.x 
+
+Dudley PN (2019) S4: a spatially continuous, individual-based 
+
+model of salmonid redd superimposition. Trans Am Fish 
+
+Soc 148:352–372.  https:// doi. org/ 10.  1002/ tafs. 10139 
+
+Einum S, Sundt ‐Hansen L, Nislow KH (2006) The partitioning of 
+
+density ‐dependent dispersal, growth and survival through -
+
+out ontogeny in a highly fecund organism. Oikos 113:489– 
+
+496.  https:// doi. org/ 10. 1111/j. 2006. 0030-1299. 14806.x 
+
+National Marine Fisheries Service (2024) Endangered species 
+
+act section 7(a)(2) programmatic biological opinion for 
+
+the reinitiation of consultation on the long-term operation 
+
+of the central valley project and state water project 
+
+Gendaszek AS, Burton K, Magirl CS, Konrad CP (2018) Stre -
+
+ambed scour of salmon spawning habitat in a regulated 
+
+river influenced by management of peak discharge. Freshw 
+
+Biol 63:917–927.  https:// doi. org/ 10. 1111/ fwb. 12987 
+
+Graham DJ, Bierkens MFP, Jones ER et al (2025) Climate 
+
+change drives low dissolved oxygen and increased hypoxia 
+
+rates in rivers worldwide. Nat Clim Chang 15:1348–1354. 
+
+https:// doi. org/ 10.  1038/ s41558-025-02483-y 
+
+Greene CM, Beechie TJ (2004) Consequences of potential 
+
+density-dependent mechanisms on recovery of ocean-type 
+
+chinook salmon ( Oncorhynchus tshawytscha ). Can J Fish 
+
+Aquat Sci 61:590–602.  https:// doi. org/ 10.  1139/ f04-024 
+
+Groot C, Margolis L (eds) (1991) Pacific salmon life histories. 
+
+UBC Press, Vancouver 
+
+Hallnan R, Saito L, Busby D, Tyler S (2020) Modeling Shasta 
+
+Reservoir water-temperature response to the 2015 drought 
+
+and response under future climate change. J Water Resour 
+
+Plann Manage 146:04020018.  https:// doi. org/ 10.  1061/ 
+
+(ASCE) WR. 1943-5452.  00011  86 
+
+Hanna RB, Saito L, Bartholow JM, Sandelin J (1999) Results 
+
+of simulated temperature control device operations on 
+
+in-reservoir and discharge water temperatures using CE-
+
+QUAL-W2. Lake Reserv Manag 15:87–102.  https:// doi. 
+
+org/ 10.  1080/ 07438  14990  93539  54 
+
+Harvey BC, Nakamoto RJ, White JL (2006) Reduced stream -
+
+flow lowers dry-season growth of rainbow trout in a small 
+
+stream. Trans Am Fish Soc 135:998–1005.  https:// doi. org/ 
+
+10.  1577/ T05-233.1 
+
+Hassrick JL, Ammann AJ, Perry RW et al (2022) Factors 
+
+affecting spatiotemporal variation in survival of endan -
+
+gered winter-run Chinook salmon out-migrating from 
+
+the Sacramento River. N Am J Fish Manag 42:375–395. 
+
+https:// doi. org/ 10.  1002/ nafm. 10748 
+
+Hellmair M, Peterson M, Mulvey B et al (2018) Physical char -
+
+acteristics influencing nearshore habitat use by juvenile 
+
+Chinook salmon in the Sacramento River, California. N 
+
+Am J Fish Manag 38:959–970.  https:// doi. org/ 10.  1002/ 
+
+nafm. 10201 
+
+Jeffres CA, Opperman JJ, Moyle PB (2008) Ephemeral flood -
+
+plain habitats provide best growth conditions for juvenile Environ Biol Fish (2027) 110:7 7 Page 18 of 19 Vol:. (1234567890) 
+
+Chinook salmon in a California river. Environ Biol Fish 
+
+83:449–458.  https:// doi. org/ 10.  1007/ s10641-008-9367-1 
+
+Johnson RA (1980) Oxygen transport in salmon spawning 
+
+gravels. Can J Fish Aquat Sci 37:155–162.  https:// doi. org/ 
+
+10. 1139/ f80-020 
+
+Katz JVE, Jeffres C, Conrad JL et al (2017) Floodplain farm 
+
+fields provide novel rearing habitat for Chinook salmon. 
+
+PLoS ONE 12:e0177409.  https:// doi. org/ 10.  1371/ journ al. 
+
+pone. 01774 09 
+
+Kendall NW, Unrein J, Volk C et al (2023) Life cycle model 
+
+reveals sensitive life stages and evaluates recovery options 
+
+for a dwindling Pacific salmon population. N Am J Fish 
+
+Manag 43:203–230.  https:// doi. org/ 10.  1002/ nafm. 10859 
+
+Killam D (2025) Salmonid populations of the Upper Sacra -
+
+mento River Basin in 2024. California Department of Fish 
+
+and Wildlife 
+
+Koski KV (2009) The fate of coho salmon nomads: the story 
+
+of an estuarine-rearing strategy promoting resilience. Ecol 
+
+Soc 14:art4.  https:// doi. org/ 10.  5751/ ES- 02625-140104 
+
+Laćan I, Resh VH (2016) A case study in integrated manage -
+
+ment: Sacramento-San Joaquin rivers and Delta of Cali -
+
+fornia, USA. Ecohydrol Hydrobiol 16:215–228.  https:// 
+
+doi. org/ 10. 1016/j. ecohyd. 2016.  09.  004 
+
+Lapointe MF, Bergeron NE, Bérubé F et al (2004) Interactive 
+
+effects of substrate sand and silt contents, redd-scale hydrau -
+
+lic gradients, and interstitial velocities on egg-to-emergence 
+
+survival of Atlantic salmon ( Salmo salar ). Can J Fish Aquat 
+
+Sci 61:2271–2277.  https:// doi. org/ 10. 1139/ f04-236 
+
+Mall NK, Herman JD (2019) Water shortage risks from perennial 
+
+crop expansion in California’s Central Valley. Environ Res 
+
+Lett 14:104014.  https:// doi. org/ 10. 1088/ 1748-9326/ ab4035 
+
+Martin BT, Pike A, John SN et al (2017) Phenomenological vs. 
+
+biophysical models of thermal stress in aquatic eggs. Ecol 
+
+Lett 20:50–59.  https:// doi. org/ 10.  1111/ ele. 12705 
+
+Martin BT, Dudley PN, Kashef NS et al (2020) The biophysi -
+
+cal basis of thermal tolerance in fish eggs. Proc R Soc B 
+
+287:20201550.  https:// doi. org/ 10.  1098/ rspb. 2020.  1550 
+
+Mastrandrea MD, Luers AL (2012) Climate change in Califor -
+
+nia: scenarios and approaches for adaptation. Clim Change 
+
+111:5–16.  https:// doi. org/ 10.  1007/ s10584-011-0240-4 
+
+May CL, Pryor B, Lisle TE, Lang M (2009) Coupling hydrody -
+
+namic modeling and empirical measures of bed mobility to 
+
+predict the risk of scour and fill of salmon redds in a large 
+
+regulated river. Water Resour Res 45:2007WR006498. 
+
+https:// doi. org/ 10.  1029/ 2007W R0064 98 
+
+McNeish DM (2015) Using Lasso for predictor selection and to 
+
+assuage overfitting: a method long overlooked in behavio -
+
+ral sciences. Multivariate Behav Res 50:471–484.  https:// 
+
+doi. org/ 10. 1080/ 00273  171.  2015.  10369 65 
+
+Merz JE, Brown RA, Sellheim K, Zeug SC (2024) Disruption 
+
+of natural disturbance regime decouples habitat and life 
+
+stage in a keystone species. Ecosphere 15:e70017.  https:// 
+
+doi. org/ 10. 1002/ ecs2. 70017 
+
+Michalková M, Piégay H, Kondolf GM, Greco SE (2011) Lat -
+
+eral erosion of the Sacramento River, California (1942– 
+
+1999), and responses of channel and floodplain lake to 
+
+human influences. Earth Surf Process Landf 36:257–272. 
+
+https:// doi. org/ 10.  1002/ esp. 2106 
+
+Michel CJ, Ammann AJ, Lindley ST et al (2015) Chinook 
+
+salmon outmigration survival in wet and dry years in 
+
+California’s Sacramento River. Can J Fish Aquat Sci 
+
+72:1749–1759.  https:// doi. org/ 10.  1139/ cjfas-2014-0528 
+
+Miller J, Gray A, Merz J (2010) Quantifying the contribution 
+
+of juvenile migratory phenotypes in a population of Chi -
+
+nook salmon  Oncorhynchus tshawytscha . Mar Ecol Prog 
+
+Ser 408:227–240.  https:// doi. org/ 10.  3354/ meps0 8613 
+
+Munsch SH, Andrews KS, Crozier LG et al (2020) Potential for 
+
+ecological nonlinearities and thresholds to inform Pacific 
+
+salmon management. Ecosphere 11:e03302.  https:// doi. 
+
+org/ 10.  1002/ ecs2. 3302 
+
+National Academies of Sciences, Engineering, and Medicine 
+
+(2025) Review of the long-term operations of the Central 
+
+Valley Project and the State Water Project. National Acad -
+
+emies Press, Washington, D.C. 
+
+Nehlsen W, Williams JE, Lichatowich JA (1991) Pacific 
+
+Salmon at the crossroads: stocks at risk from Califor -
+
+nia, Oregon, Idaho, and Washington. Fisheries 16:4–21. 
+
+https://  doi.  org/  10.  1577/  1548- 8446(1991)  016.  3C0004: 
+
+PSATCS. 3E2.0. CO;2 
+
+Nichols FH, Cloern JE, Luoma SN, Peterson DH (1986) The 
+
+modification of an estuary. Science 231:567–573.  https:// 
+
+doi. org/ 10.  1126/ scien ce. 231.  4738.  567 
+
+Nickel DK, Brett MT, Jassby AD (2004) Factors regulat -
+
+ing Shasta Lake (California) cold water accumulation, 
+
+a resource for endangered salmon conservation. Water 
+
+Resour Res 40:2003WR002669.  https:// doi. org/ 10. 1029/ 
+
+2003W R0026 69 
+
+Pathak T, Maskey M, Dahlberg J et al (2018) Climate change 
+
+trends and impacts on California agriculture: a detailed 
+
+review. Agronomy 8:25.  https:// doi. org/ 10. 3390/ agron 
+
+omy80 30025 
+
+Peterson ML, Lee DJ, Montgomery J et al (2020) Stability 
+
+in reproductive timing and habitat usage of Chinook 
+
+salmon across six years of varying environmental con -
+
+ditions and abundance. Fish Manag Ecol 27:399–416. 
+
+https:// doi. org/ 10. 1111/ fme. 12421 
+
+Phillis CC, Sturrock AM, Johnson RC, Weber PK (2018) 
+
+Endangered winter-run Chinook salmon rely on diverse 
+
+rearing habitats in a highly altered landscape. Biol Conserv 
+
+217:358–362.  https:// doi. org/ 10. 1016/j. biocon. 2017. 10. 023 
+
+Posit team (2026) RStudio: integrated development environ -
+
+ment for R. Posit Software, PBC, Boston, MA 
+
+Poytress WR, Mccraney WT (2025) 2022 and 2023 red bluff 
+
+diversion dam rotary trap juvenile anadromous fish 
+
+abundance estimates.  https:// doi. org/ 10. 13140/ RG.2. 2. 
+
+29983. 47527 
+
+Poytress W, Gruber J, Carillo F, Voss S (2014) Compendium 
+
+report of red bluff diversion dam rotary trap juvenile 
+
+anadromous fish production indices for years 2002– 
+
+2012. Report of U.S. Fish and Wildlife Service to Cali -
+
+fornia Department of Fish and Wildlife and US Bureau 
+
+of Reclamation 
+
+R Core Team (2025) R: a language and environment for sta -
+
+tistical computing. R Foundation for Statistical Comput -
+
+ing, Vienna, Austria 
+
+Register F (1994) National Marine Fisheries Service. Final Rule: 
+
+endangered and threatened species; status of sacramento 
+
+River Winter-run Chinook Salmon. Vol 59 p 440–450 
+
+Ricker WE (1954) Stock and recruitment. J Fish Res Bd Can 
+
+11:559–623.  https:// doi. org/ 10. 1139/ f54-039 Environ Biol Fish (2027) 110:7  Page 19 of 19  7Vol.: (0123456789) 
+
+Saltveit SJ, Bremnes T, Lindå OR (1995) Effect of sudden 
+
+increase in discharge in a large river on newly emerged 
+
+Atlantic salmon ( Salmo salar ) and brown trout ( Salmo 
+
+trutta ) fry. Ecol Freshw Fish 4:168–174.  https:// doi. org/ 
+
+10. 1111/j. 1600-0633. 1995. tb000 29.x 
+
+Sapin JR, Saito L, Dai A et al (2017) Demonstration of 
+
+integrated reservoir operations and extreme hydrocli -
+
+mate modeling of water temperatures for fish sustain -
+
+ability below Shasta Lake. J Water Resour Plan Manag 
+
+143:04017062.  https:// doi. org/ 10. 1061/ (ASCE) WR. 
+
+1943-5452. 00008 34 
+
+Satterthwaite WH, Carlson SM, Criss A (2017) Ocean size 
+
+and corresponding life history diversity among the 
+
+four run timings of California Central Valley Chinook 
+
+salmon. Trans Am Fish Soc 146:594–610.  https:// doi. 
+
+org/ 10. 1080/ 00028 487. 2017. 12935 62 
+
+Sommer TR, Harrell WC, Nobriga ML (2005) Habitat use 
+
+and stranding risk of juvenile Chinook salmon on a sea -
+
+sonal floodplain. N Am J Fish Manag 25:1493–1504. 
+
+https:// doi. org/ 10. 1577/ M04-208.1 
+
+Sorel MH, Murdoch AR, Zabel RW et al (2023) Effects of 
+
+population density and environmental conditions on 
+
+life-history prevalence in a migratory fish. Ecol Evol 
+
+13:e10087.  https:// doi. org/ 10. 1002/ ece3. 10087 
+
+Stewart IT, Rogers J, Graham A (2020) Water security under 
+
+severe drought and climate change: disparate impacts of 
+
+the recent severe drought on environmental flows and 
+
+water supplies in Central California. J Hydrol X 7:100054. 
+
+https:// doi. org/ 10.  1016/j. hydroa. 2020. 100054 
+
+Sturrock AM, Wikert JD, Heyne T et al (2015) Reconstruct -
+
+ing the migratory behavior and long-term survivorship 
+
+of juvenile chinook salmon under contrasting hydrologic 
+
+regimes. PLoS ONE 10:e0122380.  https:// doi. org/ 10. 
+
+1371/ journ al. pone. 01223  80 
+
+Sturrock AM, Carlson SM, Wikert JD et al (2020) Unnatural selec -
+
+tion of salmon life histories in a modified riverscape. Glob 
+
+Chang Biol 26:1235–1247.  https:// doi. org/ 10. 1111/ gcb. 14896 
+
+Taylor EB (1990) Environmental correlates of life-history vari -
+
+ation in juvenile chinook salmon,  Oncorhynchus tshawyts -
+
+cha  (Walbaum). J Fish Biol 37:1–17.  https:// doi. org/ 10. 
+
+1111/j. 1095-8649.  1990. tb059 22.x 
+
+Tibshirani R (1996) Regression shrinkage and selection via the 
+
+lasso. J R Stat Soc Series B Stat Methodol 58:267–288. 
+
+https:// doi. org/ 10.  1111/j. 2517-6161.  1996. tb020 80.x 
+
+Tiffan KF, Garland RD, Rondorf DW (2002) Quantifying flow-
+
+dependent changes in subyearling fall Chinook salmon 
+
+rearing habitat using two-dimensional spatially explicit 
+
+modeling. N Am J Fish Manag 22:713–726.  https:// doi. 
+
+org/ 10. 1577/ 1548-8675(2002) 022. 3C0713: QFDCIS. 3E2.0. 
+
+CO;2 
+
+U.S. Bureau of Reclamation (2024) Long-term operations 
+
+of the Central Valley Project and State Water Project -
+
+Appendix AB - Biological Assessment - Chapter 5 - Win -
+
+ter-Run Chinook Salmon 
+
+U.S. Fish and Wildlife Service (1999) Effect of temperature 
+
+on early-life survival of Sacramento River fall- and win -
+
+ter-run Chinook Salmon. U.S. Fish and Wildlife Service, 
+
+Northern Central Valley Fish and Wildlife Office Red 
+
+Bluff, California 
+
+Warkentin L, Parken CK, Bailey R, Moore JW (2022) Low 
+
+summer river flows associated with low productivity of 
+
+Chinook salmon in a watershed with shifting hydrology. 
+
+Ecol Sol and Evidence 3:e12124.  https:// doi. org/ 10.  1002/ 
+
+2688-8319.  12124 
+
+Williams JG (2006) Central Valley Salmon: a perspective on 
+
+Chinook and Steelhead in the Central Valley of California. 
+
+San Franc Estuary Watershed Sci 4(3).  https:// doi. org/ 10. 
+
+15447/ sfews. 2006v  4iss3 art2 
+
+Yates D, Galbraith H, Purkey D et al (2008) Climate warming, 
+
+water storage, and Chinook salmon in California’s Sacra -
+
+mento Valley. Clim Change 91:335–350.  https:// doi. org/ 
+
+10.  1007/ s10584-008-9427-8 
+
+Yoshiyama RM, Fisher FW, Moyle PB (1998) Historical abun -
+
+dance and decline of Chinook salmon in the Central Val -
+
+ley region of California. N Am J Fish Manag 18:487–521. 
+
+https://  doi.  org/  10.  1577/  1548- 8675(1998)  018.  3C0487: 
+
+HAADOC. 3E2.0. CO;2 
+
+Zeug SC, Albertson LK, Lenihan H et al (2011) Predictors of 
+
+Chinook salmon extirpation in California’s Central Val -
+
+ley. Fish Manag Ecol 18:61–71.  https:// doi. org/ 10.  1111/j. 
+
+1365-2400.  2010.  00769.x 
+
+Zeug SC, Sellheim K, Watry C et al (2014) Response of juve -
+
+nile Chinook salmon to managed flow: lessons learned 
+
+from a population at the southern extent of their range in 
+
+North America. Fish Manag Ecol 21:155–168.  https:// doi. 
+
+org/ 10.  1111/ fme. 12063 
+
+Publisher’s Note  Springer Nature remains neutral with regard 
+
+to jurisdictional claims in published maps and institutional 
+
+affiliations.

@@ -48,17 +48,17 @@
 <section class="dpr-home-dashboard-card dpr-home-report-card">
   <div class="dpr-home-dashboard-header">
     <div>
-      <span class="dpr-home-dashboard-kicker">2026-12-09</span>
+      <span class="dpr-home-dashboard-kicker">2026-12-10</span>
       <h3 class="dpr-home-dashboard-title">今日汇总</h3>
     </div>
-    <strong class="dpr-home-dashboard-count">共 14 篇</strong>
+    <strong class="dpr-home-dashboard-count">共 3 篇</strong>
   </div>
   <dl class="dpr-home-dashboard-stats">
     <div class="dpr-home-dashboard-stat"><dt>累计更新</dt><dd>1 次</dd></div>
-    <div class="dpr-home-dashboard-stat"><dt>精读</dt><dd>0</dd></div>
-    <div class="dpr-home-dashboard-stat"><dt>速读</dt><dd>14</dd></div>
+    <div class="dpr-home-dashboard-stat"><dt>精读</dt><dd>1</dd></div>
+    <div class="dpr-home-dashboard-stat"><dt>速读</dt><dd>2</dd></div>
   </dl>
-  <p class="dpr-home-dashboard-body">最近更新：2026-12-09 04:20:25 UTC<br>状态：成功</p>
+  <p class="dpr-home-dashboard-body">最近更新：2026-12-10 08:37:50 UTC<br>状态：成功</p>
 </section>
 <section class="dpr-home-dashboard-card dpr-home-brief-card">
   <div class="dpr-home-dashboard-header">
@@ -69,7 +69,7 @@
     <strong class="dpr-home-dashboard-count">AI</strong>
   </div>
   <div class="dpr-home-dashboard-body">
-<p>今日速读14篇水环境论文，重点关注大坝下游鱼类群落、农业轮作下的营养盐路径与水库藻毒素预测。最值得看的是向家坝下游水动力对鱼类群落营养动态的调控（8.0分），以及叶绿素a对微囊藻毒素预测偏弱这一提醒。普通读者可优先读前两篇，理解水文过程如何影响水质与生态，再据此关注本地水源监测。</p>
+<p>今日精选3篇文献：1篇精读聚焦濒危鲑科鱼类对尾水流量变化的幼体补充响应，2篇速读涉及水位波动带土壤氮过程与生态模型领域库构建。最值得关注的是尾水流量调控如何影响濒危鱼类早期生活史，以及水位波动带氮循环的生态环境效应。普通读者可先读精读的鲑鱼流量响应研究，再按兴趣浏览另外两篇的方法与结论。</p>
   </div>
 </section>
 <section class="dpr-home-dashboard-card dpr-home-deep-card">
@@ -78,12 +78,12 @@
       <span class="dpr-home-dashboard-kicker">今日累计</span>
       <h3 class="dpr-home-dashboard-title">精读推荐</h3>
     </div>
-    <strong class="dpr-home-dashboard-count">0 篇</strong>
+    <strong class="dpr-home-dashboard-count">1 篇</strong>
   </div>
   <div class="dpr-home-dashboard-body">
-<p class="dpr-home-dashboard-empty">今日暂无推荐。</p>
+<ul class="dpr-home-dashboard-paper-list"><li><span class="dpr-home-dashboard-paper-title" title="Juvenile recruitment and early life history responses by an endangered salmonid to flow in a heavily altered tailwater">Juvenile recruitment and early life history responses by an endangered salmonid to flow in a heavily altered tailwater</span></li></ul>
   </div>
-
+  <div class="dpr-home-dashboard-tags"><span class="dpr-home-dashboard-tag">hydropeaking <strong>1</strong></span></div>
 </section>
 <section class="dpr-home-dashboard-card dpr-home-skim-card">
   <div class="dpr-home-dashboard-header">
@@ -91,12 +91,12 @@
       <span class="dpr-home-dashboard-kicker">今日累计</span>
       <h3 class="dpr-home-dashboard-title">速读推荐</h3>
     </div>
-    <strong class="dpr-home-dashboard-count">14 篇</strong>
+    <strong class="dpr-home-dashboard-count">2 篇</strong>
   </div>
   <div class="dpr-home-dashboard-body">
-<ul class="dpr-home-dashboard-paper-list"><li><span class="dpr-home-dashboard-paper-title" title="Hydrodynamic regulation and trophic dynamics of fish communities downstream of Xiangjiaba Dam, Lower Jinsha River">Hydrodynamic regulation and trophic dynamics of fish communities downstream of Xiangjiaba Dam, Lower Jinsha River</span></li><li><span class="dpr-home-dashboard-paper-title" title="Hydrologic Pathways Control Surface and Groundwater Nutrient Delivery Under Agricultural Fallow and Crop Rotation in the Fuxian Lake Watershed">Hydrologic Pathways Control Surface and Groundwater Nutrient Delivery Under Agricultural Fallow and Crop Rotation in the Fuxian Lake Watershed</span></li><li><span class="dpr-home-dashboard-paper-title" title="Chlorophyll-a Is a Weak Predictor of Microcystin in Three North-Central U.S. Reservoirs (Mississinewa, Salamonie, and Shafer Lakes, Indiana): A 2024 Spatiotemporal Water-Quality Assessment">Chlorophyll-a Is a Weak Predictor of Microcystin in Three North-Central U.S. Reservoirs (Mississinewa, Salamonie, and Shafer Lakes, Indiana): A 2024 Spatiotemporal Water-Quality Assessment</span></li></ul>
+<ul class="dpr-home-dashboard-paper-list"><li><span class="dpr-home-dashboard-paper-title" title="Soil Nitrogen in Water-Level Fluctuation Zones: Processes, Controls, and Eco-Environmental Implication">Soil Nitrogen in Water-Level Fluctuation Zones: Processes, Controls, and Eco-Environmental Implication</span></li><li><span class="dpr-home-dashboard-paper-title" title="From reusable building blocks to domain libraries: Organising ecological knowledge in individual-based models, as illustrated with GoFish, a library for migratory fish">From reusable building blocks to domain libraries: Organising ecological knowledge in individual-based models, as illustrated with GoFish, a library for migratory fish</span></li></ul>
   </div>
-  <div class="dpr-home-dashboard-tags"><span class="dpr-home-dashboard-tag">reservoir-wq <strong>7</strong></span><span class="dpr-home-dashboard-tag">fish-habitat <strong>6</strong></span><span class="dpr-home-dashboard-tag">hydropeaking <strong>1</strong></span></div>
+  <div class="dpr-home-dashboard-tags"><span class="dpr-home-dashboard-tag">fish-habitat <strong>1</strong></span><span class="dpr-home-dashboard-tag">reservoir-wq <strong>1</strong></span></div>
 </section>
 </div>
 

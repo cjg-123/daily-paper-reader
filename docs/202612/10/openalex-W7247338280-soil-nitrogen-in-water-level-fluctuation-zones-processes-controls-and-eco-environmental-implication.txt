@@ -1,0 +1,431 @@
+Title: 6753
+
+URL Source: https://ojs.ijnres.org/index.php/IJNRES/article/download/6251/6753
+
+Number of Pages: 5
+
+Markdown Content:
+International Journal of Natural Resources and Environmental Studies 
+
+> ISSN: 3006-2012 (Print), ISSN: 3006-0834 (Online) Volume 8, Number 11, Year 2026 DOI: https://doi.org/10.62051/ijnres.v8n11.04
+> Content from this work may be used under the terms of CC BY-NC 4.0 licence (https://creativecommons.org/licenses/by-nc/4.0/). Published by Warwick Evans Publishing.
+
+# WEP Warwick 
+
+> Evans Publishing
+
+# Soil Nitrogen in Water -Level Fluctuation Zones: Processes, 
+
+# Controls, and Eco -Environmental Implication 
+
+Yuefeng Ma *
+
+Institute of Resources and Environment, Henan Polytechnic University, Jiaozuo, 454003, China; 
+
+*Corresponding Author: Yuefeng Ma 
+
+ABSTRACT 
+
+Water -level fluctuation zones (WLFZs), also termed drawdown zones or riparian ecotones, 
+
+are transitional areas between aquatic and terrestrial ecosystems that experience periodic 
+
+flooding and exposure. These wet –dry cycles strongly regulate soil nitrogen ( N) pools and 
+
+transformation processes. This short review summarizes current understanding of soil N 
+
+forms and distribution in WLFZs, the responses of key N transformation processes —
+
+mineralization, nitrification, denitrification, anaerobic ammonium oxidatio n (anammox), and 
+
+dissimilatory nitrate reduction to ammonium (DNRA) —to wet –dry alternation, and the main 
+
+regulating factors, including hydrological regime, temperature, vegetation, microbial 
+
+communities, and soil properties. WLFZ soils typically show enhan ced N mineralization and 
+
+nitrification during dry periods, leading to nitrate accumulation, followed by a pulse of nitrate 
+
+release and elevated denitrification, anammox, and DNRA after reflooding. These processes 
+
+are coupled and often exhibit threshold and  “hot moment” behavior. The resulting N losses 
+
+can contribute to surface -water eutrophication and N ₂O emissions, while healthy WLFZs 
+
+also retain N and mitigate downstream pollution. Future research should quantify process 
+
+coupling, resolve microbial mechan isms, identify hydrological thresholds, and assess 
+
+responses to global change. A concise list of representative references is provided rather 
+
+than an exhaustive bibliography. 
+
+KEYWORDS 
+
+DNRA; Soil nitrogen; Water -level fluctuation zone; Wet –dry cycles 
+
+## 1.  INTRODUCTION 
+
+Water -level fluctuation zones (WLFZs) are ecotones formed by periodic water -level changes in 
+
+reservoirs, rivers, lakes, and tidal systems. In large reservoirs, WLFZs can occupy extensive areas 
+
+and experience strong seasonal contrasts between inundation and  exposure. Because these zones sit 
+
+at the land –water interface, they regulate the transfer of nutrients, including nitrogen (N), from 
+
+catchments to receiving waters [1 –3] . Soil N in WLFZs is therefore important for ecosystem 
+
+productivity, water quality, and  greenhouse -gas emissions. 
+
+WLFZs are characterized by repeated wet –dry cycles. During exposure, soil becomes aerobic, 
+
+promoting organic -N mineralization and nitrification and leading to nitrate (NO₃⁻) accumulation. 
+
+During inundation, oxygen is rapidly depleted, and denitrification,  anammox, and DNRA become 
+
+favored [4] . Reflooding after a dry period can produce a “pulse” of NO₃⁻ release and N₂O emission, 58 
+
+often concentrated in the first days to weeks [5] . These dynamics make WLFZs biogeochemical 
+
+hotspots and hot moments in landscapes [6] .
+
+This review provides a concise synthesis of soil N pools and patterns in WLFZs, key transformation 
+
+processes and their responses to wet –dry alternation, major controls, and eco -environmental 
+
+implications. It aims to identify robust generalizations and prio rity research needs rather than to 
+
+provide an exhaustive literature survey. 
+
+## 2.  SOIL NITROGEN POOLS AND PATTERNS 
+
+2.1.  Nitrogen forms 
+
+Soil N in WLFZs occurs mainly as organic N, which typically accounts for more than 90 –95% of 
+
+total N, and as inorganic N, mainly ammonium (NH₄⁺), nitrate (NO₃⁻), and nitrite (NO₂⁻). Although 
+
+inorganic N is a small fraction of total N, it is highly dynamic  and directly linked to plant uptake, 
+
+microbial transformations, and N loss to water. Organic N must be mineralized before it becomes 
+
+available to most plants and microbes [7] .
+
+The proportions of NH₄⁺ and NO₃⁻ in WLFZ soils vary strongly with hydrological phase. Dry periods 
+
+generally favor NO₃⁻ accumulation because aerobic nitrification is active, whereas flooded periods 
+
+favor NH₄⁺ accumulation because nitrification is inhibited  and NO₃⁻ is consumed by denitrification, 
+
+anammox, and DNRA  [8] . These shifts are central to the “N pulse” behavior of WLFZs. 
+
+2.2.  Spatial heterogeneity 
+
+WLFZ soil N shows pronounced spatial heterogeneity along elevation gradients, lateral transitions, 
+
+and sediment textures. Lower elevations that are flooded more frequently often accumulate finer 
+
+sediments and organic matter, which can increase N retention.  However, opposite patterns can occur 
+
+where vegetation inputs, erosion, or agricultural runoff dominate. Fine -textured sediments generally 
+
+adsorb NH₄⁺ more strongly than coarse sediments, whereas sandy soils may be more prone to leaching 
+
+and rapid redox ch ange. These local contrasts mean that WLFZ N patterns are context -dependent and 
+
+cannot be predicted from elevation alone. 
+
+2.3.  Temporal dynamics 
+
+Temporal N dynamics in WLFZs are driven primarily by hydrological rhythm. A typical cycle 
+
+includes dry exposure, rewetting, prolonged inundation, and drainage. During dry exposure, aerobic 
+
+mineralization and nitrification increase NO₃⁻ pools. During inunda tion, anaerobic processes 
+
+consume NO₃⁻ and produce N gases or NH₄⁺. Upon reflooding, accumulated NO₃⁻ can be released to 
+
+overlying water or rapidly denitrified, producing a short -lived but intense biogeochemical response [9] .
+
+The magnitude of this pulse dep ends on dry -period length, soil texture, organic -matter availability, 
+
+and the rate of rewetting. 
+
+## 3.  KEY NITROGEN TRANSFORMATION PROCESSES AND RESPONSES 
+
+## TO WET –DRY CYCLES 
+
+3.1.  Mineralization 
+
+Mineralization converts organic N to NH₄⁺ and is the starting point of the internal N cycle. Drying 
+
+and rewetting often stimulate mineralization transiently, a phenomenon known as the wetting –drying 
+
+priming effect [10] . Proposed mechanisms include microbial cell lysis during drying, disruption of soil 
+
+aggregates that exposes protected organic matter, and rapid microbial reactivation after rewetting [11] .
+
+Repeated wet –dry cycles may either accelerate organic -matter turnover or select for adapted 59 
+
+microbial communities, depending on soil type and cycle frequency [12] . Thus, the long -term net effect 
+
+of WLFZ wet –dry cycles on N availability remains uncertain. 
+
+3.2.  Nitrification 
+
+Nitrification oxidizes NH₄⁺ to NO₂⁻ and then NO₃⁻. It is performed by ammonia -oxidizing archaea 
+
+(AOA), ammonia -oxidizing bacteria (AOB), nitrite -oxidizing bacteria, and, as recently recognized, 
+
+complete ammonia oxidizers (comammox) [13] . In WLFZs, nitrification is strongly favored during dry 
+
+exposure and strongly inhibited during inundation because of oxygen limitation. AOA and AOB may 
+
+occupy different niches depending on NH₄⁺ availability, pH, and oxygen status [14] . Comammox adds 
+
+an additional pathway that can couple ammonia and nitrite oxidation in a single organism, but its role 
+
+in WLFZ soils remains poorly quantified [15] .
+
+A notable feature of WLFZs is the lag in nitrifier recovery after prolonged flooding. Ammonia -
+
+oxidizer abundance and activity may decline under anoxia and require time to recover after drainage, 
+
+so early dry -period nitrification may be lower than expected.  This lag influences NO₃⁻ accumulation 
+
+and subsequent N loss. 
+
+3.3.  Denitrification 
+
+Denitrification reduces NO₃⁻ to NO₂⁻, NO, N₂O, and N₂ under low -oxygen conditions and is a major 
+
+N-removal pathway in WLFZs. Flooding generally stimulates denitrification by creating anoxia, but 
+
+the response depends on NO₃⁻ supply, available carbon, redox  potential, and microbial community 
+
+composition. Dry -period NO₃⁻ accumulation can fuel a denitrification pulse after rewetting, but 
+
+carbon limitation may constrain the process. Incomplete denitrification can increase N₂O emissions, 
+
+particularly during trans itions between oxic and anoxic conditions. The ratio of N₂O to N₂ depends 
+
+partly on nosZ -bearing communities and environmental conditions, making WLFZs potential N₂O 
+
+hotspots. 
+
+3.4.  Anammox and DNRA 
+
+Anammox couples NH₄⁺ oxidation to N₂ production using NO₂⁻ as the electron acceptor under anoxic 
+
+conditions. It is now recognized as an important N -loss pathway in many aquatic and wetland 
+
+sediments. In WLFZ soils, anammox activity is favored during inunda tion and can contribute 
+
+substantially to N₂ production, although its relative importance varies with NO₂⁻ availability, organic 
+
+matter, and redox conditions. 
+
+DNRA reduces NO₃⁻ to NH₄⁺ and thus retains N in the ecosystem rather than removing it as gas. 
+
+DNRA is favored by high C/NO₃⁻ ratios and low redox potential, conditions that can occur in flooded 
+
+WLFZ soils. Because DNRA competes with denitrification for NO₃ ⁻, its balance with denitrification 
+
+influences whether WLFZ N is removed or recycled. However, DNRA rates and controls in WLFZs 
+
+remain understudied compared with denitrification. 
+
+3.5.  Coupling and threshold behavior 
+
+N transformation processes in WLFZs are tightly coupled. Nitrification –denitrification coupling can 
+
+remove N within spatially heterogeneous soils, where oxic microsites supply NO₃⁻ to adjacent anoxic 
+
+microsites. Anammox and denitrification compete for NO₂⁻  and NO₃⁻, while DNRA competes with 
+
+denitrification for NO₃⁻. The relative importance of these pathways shifts with wet –dry phase, 
+
+creating nonlinear, threshold -like responses to soil moisture and redox potential. Such “hot moment” 
+
+behavior helps explain w hy WLFZ N dynamics are difficult to predict from average conditions alone. 60 
+
+## 4.  REGULATING FACTORS 
+
+Hydrological regime. Flooding duration, frequency, and depth are primary controls on soil redox 
+
+status and thus on N transformation pathways. Longer flooding generally favors denitrification and 
+
+anammox, whereas longer exposure favors nitrification and NO₃ ⁻ accumulation. Frequent short cycles 
+
+can produce stronger priming effects than less frequent long cycles. 
+
+Temperature. Temperature affects microbial activity and enzyme kinetics. Warm dry periods 
+
+canenhance mineralization and nitrification, whereas cold inundation can slow denitrification. 
+
+However, temperature effects interact with oxygen and substrate availab ility, so simple temperature 
+
+responses are not always observed. 
+
+Vegetation. Plants influence WLFZ N cycling through nutrient uptake, root exudation, litter input, 
+
+and rhizosphere effects. Plant uptake can reduce N loss, while root -derived carbon can fuel 
+
+denitrification. Vegetation restoration may therefore enhance N r etention, but species effects vary. 
+
+Microbial communities. The composition and activity of microbial communities ultimately control N 
+
+transformations. Wet –dry cycles reshape community structure and functional gene abundance, 
+
+including amoA, nirK/nirS, nosZ, and nrfA. However, gene abundance  alone does not determine 
+
+process rates; substrate supply, enzyme activity, and environmental conditions also matter. 
+
+Soil properties. Texture, pH, organic matter, and C/N ratio regulate water retention, redox buffering, 
+
+substrate supply, and microbial habitats. Fine -textured soils tend to have slower redox fluctuations 
+
+and greater NH₄⁺ retention, whereas coarse soils may  respond more rapidly to wetting and drying. 
+
+WLFZ soils are biogeochemically dynamic interfaces where wet –dry cycles drive repeated shifts 
+
+between aerobic and anaerobic N processing. Dry periods promote mineralization and nitrification 
+
+and accumulate NO₃⁻; reflooding stimulates denitrification, anamm ox, and DNRA and can produce 
+
+pulses of NO₃⁻ release and N₂O emission. These responses are coupled, threshold -dependent, and 
+
+strongly modulated by hydrology, temperature, vegetation, microbes, and soil properties. Managing 
+
+WLFZs for water -quality protection  requires understanding these coupled processes and their hot 
+
+moments rather than relying on average conditions alone. Enhance mineralization and nitrification, 
+
+whereas cold inundation can slow denitrification. However, temperature effects interact with ox ygen 
+
+and substrate availability, so simple temperature responses are not always observed. 
+
+Vegetation. Plants influence WLFZ N cycling through nutrient uptake, root exudation, litter input, 
+
+and rhizosphere effects. Plant uptake can reduce N loss, while root -derived carbon can fuel 
+
+denitrification. Vegetation restoration may therefore enhance N r etention, but species effects vary. 
+
+Microbial communities. The composition and activity of microbial communities ultimately control N 
+
+transformations. Wet –dry cycles reshape community structure and functional gene abundance, 
+
+including amoA, nirK/nirS, nosZ, and nrfA. However, gene abundance  alone does not determine 
+
+process rates; substrate supply, enzyme activity, and environmental conditions also matter. 
+
+Soil properties. Texture, pH, organic matter, and C/N ratio regulate water retention, redox buffering, 
+
+substrate supply, and microbial habitats. Fine -textured soils tend to have slower redox fluctuations 
+
+and greater NH₄⁺ retention, whereas coarse soils may  respond more rapidly to wetting and drying. 
+
+## 5.  CONCLUSIONS 
+
+WLFZ soils are biogeochemically dynamic interfaces where wet –dry cycles drive repeated shifts 
+
+between aerobic and anaerobic N processing. Dry periods promote mineralization and nitrification 
+
+and accumulate NO₃⁻; reflooding stimulates denitrification, anamm ox, and DNRA and can produce 
+
+pulses of NO₃⁻ release and N₂O emission. These responses are coupled, threshold -dependent, and 
+
+strongly modulated by hydrology, temperature, vegetation, microbes, and soil properties. Managing 61 
+
+WLFZs for water -quality protection requires understanding these coupled processes and their hot 
+
+moments rather than relying on average conditions alone. 
+
+## REFERENCES 
+
+[1]  Yu, J., Zhang, Y., Zhong, J., Ding, H., Zheng, X., Wang, Z., & Zhang, Y. (2020). Water -level alterations modified 
+
+nitrogen cycling across sediment -water interface in the Three Gorges Reservoir. Environmental Science and 
+
+Pollution Research, 27(21), 25886 –25 898. https://doi.org/10.1007/s11356 -019 -06656 -z
+
+[2]  Li, J., Bao, Y., Wei, J., He, X., Tang, Q., Zhang, X., Wu, S., Huang, P., & Li, H. (2023). Application of 210Pbex in 
+
+elucidating contemporary sedimentary dynamics in the water -level fluctuation zone of the Three Gorges Reservoir, 
+
+China. CATENA, 229, Articl e 107227. https://doi.org/10.1016/j.catena.2023.107227 
+
+[3]  Kuypers, M. M. M., Marchant, H. K., & Kartal, B. (2018). The microbial nitrogen -cycling network. Nature Reviews 
+
+Microbiology,, 16(5), 263 –276. 
+
+[4]  Ali, A., Jabeen, N., Farruhbek, R., Chachar, Z., Laghari, A. A., Chachar, S., Ahmed, N., Ahmed, S., & Yang, Z. 
+
+(2025). Enhancing nitrogen use efficiency in agriculture by integrating agronomic practices and genetic advances. 
+
+Frontiers in Plant Science, 16.  https://doi.org/10.3389/fpls.2025.1543714 
+
+[5]  Coggins, S., McDonald, A. J., Silva, J. V., Urfels, A., Nayak, H. S., Sherpa, S. R., Jat, M. L., Jat, H. S., Krupnik, T., 
+
+Kumar, V., Malik, R. K., Sapkota, T. B., Nayak, A. K., & Craufurd, P. (2025). Data -driven strategies to improve 
+
+nitrogen use efficienc y of rice farming in South Asia. Nature Sustainability, 8(1), 22 –33. 
+
+https://doi.org/10.1038/s41893 -024 -01496 -3
+
+[6]  Yang, Z., Yan, H., Liu, H., Yang, L., Mi, G., & Wang, P. (2025). Enhancing Crop Nitrogen Efficiency: The Role of 
+
+Mixed Nitrate and Ammonium Supply in Plant Growth and Development. Biology, 14(5), 546. 
+
+https://doi.org/10.3390/biology14050546 
+
+[7]  Ren, T., Smreczak, B., Ukalska -Jaruga, A., Hassan, W., & Cai, A. (2025). Asymmetric responses of soil dissolved 
+
+organic carbon and dissolved organic nitrogen to warming: A meta -analysis. CATENA, 252, Article 108871. 
+
+https://doi.org/10.1016/j.catena.2025.10 8871 
+
+[8]  Shu, Y., Gong, X., & Wu, J. (2025). Characteristics of soil organic nitrogen fractions under vegetation restoration 
+
+in karst areas. Scientific Reports, 15(1). https://doi.org/10.1038/s41598 -025 -08232 -7
+
+[9]  Li, X., Huo, C., Yang, X., Liu, Q., Su, Z., Fan, X., Liu, Z., & Chen, Z. (2025). AM fungi modulate organic nitrogen 
+
+preference of Eucalyptus to enhance seedling growth under low fertilization. Frontiers in Plant Science, 16. 
+
+https://doi.org/10.3389/fpls.20 25.1597451 
+
+[10]  Zhang, M., He, T., Wu, P., Wang, C., & Zheng, C. (2025). Recent advances in the nitrogen cycle involving 
+
+actinomycetes: Current situation, prospect and challenge. Bioresource Technology, 419, Article 132100. 
+
+https://doi.org/10.1016/j.biortech.2025.132100 
+
+[11]  Li, L., Xu, L., Wang, H., Wei, H., Tang, C., Li, G., Dou, Y., Liu, H. K., & Dou, S. X. (2024). Electrocatalytic 
+
+nitrogen cycle: mechanism, materials, and momentum. Energy & Environmental Science, 17(23), 9027 –9050. 
+
+https://doi.org/10.1039/d4ee03156c 
+
+[12]  Tang, G., Nicholls, Z., Norton, A., Zaehle, S., & Meinshausen, M. (2025). Synthesizing global carbon –nitrogen 
+
+coupling effects  – the MAGICC coupled carbon –nitrogen cycle model v1.0. Geoscientific Model Development, 
+
+18(7), 2193 –2230. https://doi.org/10.5194 /gmd -18 -2193 -2025 
+
+[13]  Li, B., Ding, J., Liu, X., Zhu, D., Zhang, M., Qu, L., Li, W., Wang, Y., & Li, X. (2024). Returning farmland to 
+
+forests and grasslands promotes soil quality restoration in Northeast China: Evidence from soil nitrogen cycle. 
+
+Applied Soil Ecology, 203, Artic le 105655. https://doi.org/10.1016/j.apsoil.2024.105655 
+
+[14]  Arrigo, K. R., Mills, M. M., & Juranek, L. W. (2024). The Arctic Ocean Nitrogen Cycle. Journal of Geophysical 
+
+Research: Biogeosciences, 129(7). https://doi.org/10.1029/2024jg008088 
+
+[15]  Galloway, J. N., Townsend, A. R., Erisman, J. W., Bekunda, M., Cai, Z., Freney, J. R., Martinelli, L. A., Seitzinger, 
+
+S. P., & Sutton, M. A. (2008). Transformation of the Nitrogen Cycle: Recent Trends, Questions, and Potential 
+
+Solutions. Science, 320(5878) , 889 –892. https://doi.org/10.1126/science.1136674

@@ -1,0 +1,163 @@
+{
+  "mode": "standard",
+  "generated_at": "2026-12-10T08:37:03.555705+00:00",
+  "stats": {
+    "mode": "standard",
+    "tag_count": 3,
+    "deep_divecandidates": 1,
+    "deep_cap": 8,
+    "deep_selected": 1,
+    "quick_candidates": 2,
+    "quick_skim_target": 13,
+    "quick_selected": 2
+  },
+  "deep_dive": [
+    {
+      "id": "openalex-W7214340594",
+      "source": "openalex",
+      "title": "Juvenile recruitment and early life history responses by an endangered salmonid to flow in a heavily altered tailwater",
+      "abstract": "Diverse life-history strategies allow species to spread risk across a mosaic of habitat conditions. In Chinook salmon ( Oncorhynchus tshawytscha ), particularly in the Central Valley of California, this is expressed through varied adult run timings, delineated by season, and juvenile outmigration strategies, delineated by variation in outmigration timing and space. Anthropogenic impacts, particularly dams, disrupt these fundamental life-stage transitions, often forcing managed populations to adapt to homogenized, less stochastic hydrologic regimes. This is exemplified in the Sacramento River, where the conservation of winter-run Chinook salmon, a run that is listed as endangered under the United States Endangered Species Act, requires balancing complex water operations with the ecological needs of a population confined to a short stretch of approximately 10 river kilometers of suitable habitat downstream of Shasta Reservoir, a major impoundment on the upper Sacramento River. Using a 23-year dataset (2002–2024), we evaluated the combined effects of flow, temperature, and spawner abundance on juvenile production and life-history expression in this habitat. We found that flow and spawner abundance, not temperature, best predicted juvenile abundance at Red Bluff Diversion Dam, a decommissioned dam approximately 100-km downstream of Shasta Reservoir. The proportion of juveniles utilizing upstream natal rearing habitat exhibited significant density dependence that was negatively correlated to both female spawner abundance and peak flows. These results suggest focusing on temperature management alone may be insufficient. Effective management strategies should consider flow variability and habitat restoration to facilitate varying migration strategies and expand upstream rearing capacity. By addressing these physical and hydrologic constraints, managers can better support the full suite of life-history strategies necessary for the resilience of winter-run Chinook salmon.",
+      "authors": [
+        "Chase A. Ehlo",
+        "Brad Cavallo",
+        "Kai L. Ross",
+        "Steven C. Zeug"
+      ],
+      "primary_category": "Environmental Biology of Fishes",
+      "categories": [],
+      "published": "2026-12-08",
+      "link": "https://doi.org/10.1007/s10641-026-01951-4",
+      "doi": "https://doi.org/10.1007/s10641-026-01951-4",
+      "journal": "Environmental Biology of Fishes",
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/s10641-026-01951-4.pdf",
+      "official_link": "https://doi.org/10.1007/s10641-026-01951-4",
+      "is_oa": true,
+      "tags": [
+        "keyword:fish-habitat",
+        "keyword:hydropeaking",
+        "keyword:reservoir-wq",
+        "query:fish-habitat",
+        "query:hydropeaking"
+      ],
+      "llm_score": 8.0,
+      "llm_evidence_en": "endangered salmonid juvenile recruitment and early life history responses to flow in an altered tailwater",
+      "llm_evidence_cn": "濒危鲑科鱼类幼鱼补充与早期生活史对尾水流量的响应",
+      "llm_evidence": "濒危鲑科鱼类幼鱼补充与早期生活史对尾水流量的响应",
+      "canonical_evidence": "濒危鲑科鱼类幼鱼补充与早期生活史对尾水流量的响应",
+      "llm_tldr_en": "Chinook salmon juvenile recruitment and early life-history responses to flow in a heavily altered tailwater show that homogenized dam-regulated hydrology reshapes life-stage transitions.",
+      "llm_tldr_cn": "大坝运行使尾水文情势趋于均一，威胁依赖多样生活史策略的鱼类种群。研究以加州萨克拉门托河濒危冬游奇努克鲑为对象，分析幼鱼补充与早期生活史阶段对高度改造尾水流量的响应。结果表明不同孵化时间与降海策略的幼鱼对流量条件的响应存在差异，流量变化直接影响补充过程。研究强调保留水文变异性对维持鲑鱼生活史多样性与种群存续具有重要意义。",
+      "llm_tldr": "大坝运行使尾水文情势趋于均一，威胁依赖多样生活史策略的鱼类种群。研究以加州萨克拉门托河濒危冬游奇努克鲑为对象，分析幼鱼补充与早期生活史阶段对高度改造尾水流量的响应。结果表明不同孵化时间与降海策略的幼鱼对流量条件的响应存在差异，流量变化直接影响补充过程。研究强调保留水文变异性对维持鲑鱼生活史多样性与种群存续具有重要意义。",
+      "llm_title_zh": "高度改造尾水中濒危鲑科鱼类幼鱼补充与早期生活史对流量响应",
+      "llm_motivation_cn": "大坝导致水文情势均一化，干扰鱼类关键生活史阶段的转换过程。",
+      "llm_method_cn": "以萨克拉门托河冬游奇努克鲑为对象，分析幼鱼补充与早期生活史对尾水流量的响应。",
+      "llm_result_cn": "不同孵化时间与降海策略的幼鱼对流量条件响应不同，进而影响种群补充量。",
+      "llm_conclusion_cn": "维持尾流水文变异性有助于保护濒危鲑鱼的生活史多样性与种群存续。",
+      "llm_tags": [
+        "query:hydropeaking"
+      ],
+      "matched_query_tag": "query:hydropeaking",
+      "matched_query_text": "Riverine fish responses to hydropeaking disturbance",
+      "matched_requirement_id": "req-3",
+      "selection_source": "fresh_fetch"
+    }
+  ],
+  "quick_skim": [
+    {
+      "id": "openalex-W7247338280",
+      "source": "openalex",
+      "title": "Soil Nitrogen in Water-Level Fluctuation Zones: Processes, Controls, and Eco-Environmental Implication",
+      "abstract": "Water-level fluctuation zones (WLFZs), also termed drawdown zones or riparian ecotones, are transitional areas between aquatic and terrestrial ecosystems that experience periodic flooding and exposure. These wet–dry cycles strongly regulate soil nitrogen (N) pools and transformation processes. This short review summarizes current understanding of soil N forms and distribution in WLFZs, the responses of key N transformation processes—mineralization, nitrification, denitrification, anaerobic ammonium oxidation (anammox), and dissimilatory nitrate reduction to ammonium (DNRA)—to wet–dry alternation, and the main regulating factors, including hydrological regime, temperature, vegetation, microbial communities, and soil properties. WLFZ soils typically show enhanced N mineralization and nitrification during dry periods, leading to nitrate accumulation, followed by a pulse of nitrate release and elevated denitrification, anammox, and DNRA after reflooding. These processes are coupled and often exhibit threshold and “hot moment” behavior. The resulting N losses can contribute to surface-water eutrophication and N₂O emissions, while healthy WLFZs also retain N and mitigate downstream pollution. Future research should quantify process coupling, resolve microbial mechanisms, identify hydrological thresholds, and assess responses to global change. A concise list of representative references is provided rather than an exhaustive bibliography.",
+      "authors": [
+        "Yuefeng Ma"
+      ],
+      "primary_category": "International Journal of Natural Resources and Environmental Studies",
+      "categories": [],
+      "published": "2026-12-05",
+      "link": "https://doi.org/10.62051/ijnres.v8n11.04",
+      "doi": "https://doi.org/10.62051/ijnres.v8n11.04",
+      "journal": "International Journal of Natural Resources and Environmental Studies",
+      "pdf_url": "https://ojs.ijnres.org/index.php/IJNRES/article/download/6251/6753",
+      "official_link": "https://doi.org/10.62051/ijnres.v8n11.04",
+      "is_oa": true,
+      "tags": [
+        "keyword:hydropeaking",
+        "keyword:reservoir-wq",
+        "query:fish-habitat",
+        "query:hydropeaking",
+        "query:reservoir-wq"
+      ],
+      "llm_score": 7.0,
+      "llm_evidence_en": "water-level fluctuation zone soil nitrogen transformations and drawdown release",
+      "llm_evidence_cn": "水位波动带土壤氮转化与消落带释放",
+      "llm_evidence": "水位波动带土壤氮转化与消落带释放",
+      "canonical_evidence": "水位波动带土壤氮转化与消落带释放",
+      "llm_tldr_en": "This review synthesizes soil nitrogen forms and transformation processes in water-level fluctuation zones, showing how wet-dry cycles and hydrological, thermal and microbial controls regulate nitrogen pools with implications for reservoir water quality.",
+      "llm_tldr_cn": "针对水库消落带反复淹水—出露下土壤氮循环认识分散的问题，该综述总结了水位波动带土壤氮形态与分布，以及矿化、硝化、反硝化、厌氧氨氧化和硝酸盐异化还原等过程对干湿交替的响应。文章梳理了水文情势、温度、植被和微生物等调控因素，指出消落带是氮素释放与转化的热点。该工作为水库水位变化下内源氮释放和水质风险管理提供了机理参考。",
+      "llm_tldr": "针对水库消落带反复淹水—出露下土壤氮循环认识分散的问题，该综述总结了水位波动带土壤氮形态与分布，以及矿化、硝化、反硝化、厌氧氨氧化和硝酸盐异化还原等过程对干湿交替的响应。文章梳理了水文情势、温度、植被和微生物等调控因素，指出消落带是氮素释放与转化的热点。该工作为水库水位变化下内源氮释放和水质风险管理提供了机理参考。",
+      "llm_title_zh": "水位波动带土壤氮：过程、控制因素与生态环境意义",
+      "llm_motivation_cn": "厘清水位波动带干湿交替如何调控土壤氮库与氮转化过程。",
+      "llm_method_cn": "综述水位波动带土壤氮形态、关键转化过程及水文、温度、植被和微生物等控制因素。",
+      "llm_result_cn": "干湿交替显著影响矿化、硝化、反硝化和厌氧氨氧化等过程，使消落带成为氮转化热点。",
+      "llm_conclusion_cn": "为水库水位变化下氮释放与水质风险管理提供机理依据。",
+      "llm_tags": [
+        "query:reservoir-wq:composite"
+      ],
+      "matched_query_tag": "query:reservoir-wq:composite",
+      "matched_query_text": "Papers central to 请帮我检索水库、湖泊及囤蓄型水库水质演变机制、水生态环境风险及调控方面的研究。重点关注外源污染输入、水动力扰动、水位变化、水温分层与季节性翻转对水体氮磷循环、沉积物内源释放、溶解氧、叶绿素a、微生物群落及藻类水华的影响。关注沉积物—水界面物质交换、底泥再悬浮、消落带淹没释放、水体富营养化及水质风险形成机制。优先关注基于现场监测、控制实验、水动力—水质耦合模型、机器学习及多源数据融合开展的水质评价、污染溯源、风险预测、预警及水库生态调控研究。, especially work that connects or combines: l; sediment internal nitrogen and phosphorus release in reservoirs; sediment resuspension and its effects on water quality; thermal stratification and seasonal turnover effects on water quality; Studies on water quality evolution and eutrophication risk mechanisms in reservoirs and lakes under external pollution input, hydrodynamic disturbance, water level changes, and thermal stratification.; Field monitoring, control experiments, and coupled hydrodynamic water quality models for sediment water interface exchange, internal nutrient release, dissolved oxygen, chlorophyll a, and algal blooms..",
+      "matched_requirement_id": "req-composite-reservoir-wq",
+      "selection_source": "fresh_fetch",
+      "quick_tier": "7"
+    },
+    {
+      "id": "openalex-W7242094703",
+      "source": "openalex",
+      "title": "From reusable building blocks to domain libraries: Organising ecological knowledge in individual-based models, as illustrated with GoFish, a library for migratory fish",
+      "abstract": "Individual-based models (IBMs) encode decades of ecological theory and domain expertise, but this knowledge is rarely reused because models are typically built as question-specific monoliths that leave behavioural rules embedded in project-specific code. Reusable Building Blocks (RBBs) address this by making ecological processes independently documented, implemented and tested for reuse across applications. The next step in individual-based ecology is to organise related RBBs into domain libraries that preserve their scientific independence, while providing the shared conventions for composition. Domain libraries can connect individual RBBs, complete models and community repositories, allowing ecological knowledge to accumulate across applications. We define a domain as the focal phenomenon a library is built to explain, contained within the system in which it is built to study. We illustrate the concept with GoFish, a behavioural library built to explain methylmercury exposure in migratory fish in estuaries, co-developed through a participatory workshop. From this experience, we derive a sequence of steps that modellers can follow to build domain libraries for their own systems. GoFish coordinates twelve RBBs through a shared variable schema, documented read–write interfaces, dependency-based scheduling rules and expert judgement of compatibility and has been downloaded over 600 times since its release.",
+      "authors": [
+        "Vanessa M. Quintana",
+        "Kimberly D. Huguenard",
+        "Kaylyn Zipp",
+        "Joseph Dello Russo",
+        "Todd M. Swannack"
+      ],
+      "primary_category": "Individual-based Ecology",
+      "categories": [],
+      "published": "2026-12-02",
+      "link": "https://doi.org/10.3897/ibe.2.215163",
+      "doi": "https://doi.org/10.3897/ibe.2.215163",
+      "journal": "Individual-based Ecology",
+      "pdf_url": "https://ibe.pensoft.net/article/215163/download/pdf/",
+      "official_link": "https://doi.org/10.3897/ibe.2.215163",
+      "is_oa": true,
+      "tags": [
+        "keyword:fish-habitat",
+        "keyword:hydropeaking",
+        "keyword:reservoir-wq",
+        "query:fish-habitat",
+        "query:hydropeaking",
+        "query:reservoir-wq"
+      ],
+      "llm_score": 6.0,
+      "llm_evidence_en": "individual-based modeling library for migratory fish ecology",
+      "llm_evidence_cn": "面向迁徙鱼类生态的个体模型领域库",
+      "llm_evidence": "面向迁徙鱼类生态的个体模型领域库",
+      "canonical_evidence": "面向迁徙鱼类生态的个体模型领域库",
+      "llm_tldr_en": "The paper proposes reusable building blocks and domain libraries to make individual-based models of migratory fish more reusable, illustrating with GoFish and discussing composition of ecological knowledge into complete models.",
+      "llm_tldr_cn": "针对个体模型多为一次性单体、行为规则难以复用的问题，文章提出将生态过程封装为可复用构建块，并进一步组织为领域库，以GoFish迁徙鱼类库为例展示如何组合成完整模型。该框架有助于整合鱼类生活史、行为与迁移过程，提升模型的可重复性和跨应用复用。虽然不直接开展水动力栖息地模拟，但可为鱼类行为与洄游通道建模提供方法基础。",
+      "llm_tldr": "针对个体模型多为一次性单体、行为规则难以复用的问题，文章提出将生态过程封装为可复用构建块，并进一步组织为领域库，以GoFish迁徙鱼类库为例展示如何组合成完整模型。该框架有助于整合鱼类生活史、行为与迁移过程，提升模型的可重复性和跨应用复用。虽然不直接开展水动力栖息地模拟，但可为鱼类行为与洄游通道建模提供方法基础。",
+      "llm_title_zh": "从可复用构建块到领域库：以GoFish迁徙鱼类库为例组织个体模型中的生态知识",
+      "llm_motivation_cn": "解决个体模型生态知识难以复用、模型重复建设的问题。",
+      "llm_method_cn": "提出可复用构建块和领域库的组织方式，并以GoFish迁徙鱼类库为例说明模型组合。",
+      "llm_result_cn": "形成可独立记录、实现和测试的生态过程模块，支持构建完整鱼类个体模型。",
+      "llm_conclusion_cn": "促进鱼类个体生态模型的知识复用，为行为和洄游建模提供框架。",
+      "llm_tags": [
+        "query:fish-habitat:composite"
+      ],
+      "matched_query_tag": "query:fish-habitat:composite",
+      "matched_query_text": "Papers central to 检索河流鱼类栖息地评价、生态水力学及生态修复研究，重点关注基于水动力数值模拟、野外生态调查、鱼类行为观测与追踪技术构建的栖息地适宜度模型，以及产卵场、索饵场、越冬场、早期生活史栖息地和洄游通道识别评价与水文情势变化下的栖息地演变。, especially work that connects or combines: river fish habitat assessment and suitability modeling; composite habitat suitability index integrating flow depth temperature substrate and turbulence; Research on Schizothorax prenanti ecology, life history, and conservation in upper Yangtze rivers; Ecological and life-history studies of Schizothoracinae fishes in mountain rivers of the upper Yangtze basin; Growth, ontogeny, and developmental responses of freshwater fish to environmental conditions; How are habitat suitability curves and composite suitability indices developed for river fish using hydrodynamic simulation and field ecological surveys?; How can weighted usable area and habitat suitability models identify fish spawning feeding overwintering and early life history habitats?; How do hydrological regime changes affect spatiotemporal evolution fragmentation and connectivity of river fish habitats and migration corridors?; How are fish behavior observation and tracking technologies integrated into ecohydraulic habitat assessment and river restoration?.",
+      "matched_requirement_id": "req-composite-fish-habitat",
+      "selection_source": "fresh_fetch",
+      "quick_tier": "6"
+    }
+  ]
+}
